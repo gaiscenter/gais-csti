@@ -1,29 +1,43 @@
 {
  "date": "2026-11-28",
- "generated_at": "2026-11-28T09:30:11.902389",
+ "generated_at": "2026-11-28T21:21:03.497847",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 21,
- "n_coded": 21,
- "n_relevant": 3,
+ "n_articles": 55,
+ "n_coded": 55,
+ "n_relevant": 6,
  "stats": {
-  "api_calls": 21,
+  "api_calls": 34,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 220720,
-  "input_uncached": 8856,
+  "cache_read": 364188,
+  "input_uncached": 5824,
   "folded": 0
  },
  "articles": {
-  "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/": {
+  "http://www.goskagit.com/news/world/taiwan-awaits-local-election-results-as-china-watches/article_0202ae38-cc57-5239-b77d-bc979e4353d7.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 14,
+   "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China | News | goskagit.com"
+  },
+  "https://www.nile.eg/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%84%D8%AD%D8%B2%D8%A8-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Donald Trump inaugurará una planta que entrega chips a Nvidia en una señal de respaldo a Jensen Huang como CEO de la empresa - Infobae"
+   "title": "قناة النيل للأخبار | مكاسب لحزب تايوان الحاكم في انتخابات محلية تراقبها الصين"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/11/29/2003868564": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "China embracing Pili rings hollow - Taipei Times"
   },
   "https://executivedigest.sapo.pt/trump-vai-inaugurar-fabrica-que-produz-chips-para-a-nvidia-apos-reconducao-de-jensen-huang/": {
    "tags": {
@@ -31,6 +45,20 @@
    },
    "mentions": 10,
    "title": "Trump vai inaugurar fábrica que produz chips para a Nvidia após recondução de Jensen Huang"
+  },
+  "https://zn.ua/ukr/WORLD/na-tajvani-vidbulisja-mistsevi-vibori-za-jakimi-uvazhno-stezhit-kitaj-shcho-pokazali-poperedni-rezultati.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Місцеві вибори на Тайвані - Китай уважно стежить за результатами – ZN.ua"
+  },
+  "https://executivedigest.sapo.pt/taiwan-inicia-eleicoes-locais-sob-alertas-de-interferencia-chinesa/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan inicia eleições locais sob alertas de interferência chinesa"
   },
   "https://www.aljazeera.net/news/2026/11/28/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B1%D8%B5%D8%AF-33-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%8812-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84": {
    "tags": {
@@ -51,26 +79,45 @@
    "mentions": 10,
    "title": "Taiwan votes in local elections to choose mayors, other leaders | Elections News | Al Jazeera"
   },
-  "https://executivedigest.sapo.pt/taiwan-inicia-eleicoes-locais-sob-alertas-de-interferencia-chinesa/": {
+  "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Taiwan inicia eleições locais sob alertas de interferência chinesa"
+   "title": "Donald Trump inaugurará una planta que entrega chips a Nvidia en una señal de respaldo a Jensen Huang como CEO de la empresa - Infobae"
   },
-  "https://dominicanrepublicpost.com/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders/": {
+  "https://fraza.ua/na-tajvani-prohodyat-vybory-na-tli-vijskovogo-tysku-kytayu/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "На Тайвані проходять вибори на тлі військового тиску Китаю"
+  },
+  "https://focustaiwan.tw:443/politics/202611290003": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "DPP flips Taichung, 5 other seats in local elections; KMT holds onto Taipei - Focus Taiwan"
+  },
+  "https://www.inquisitr.com/chiang-wan-wins-taipei-puma-shen/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Taiwan votes in local elections to choose mayors, other leaders  - Dominican Republic Post – Caribbean News, Business, Travel & Culture"
+   "title": "Taipei Mayor Chiang Wan-an wins another term as Puma Shen concedes"
   },
-  "https://www.dw.com/en/polls-open-in-taiwans-closely-watched-local-elections/a-80083086": {
+  "http://bworldonline.com/world/2026/11/27/797275/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
    },
    "mentions": 8,
-   "title": "Taiwan goes to polls in closely watched local elections"
+   "title": "Chinese military tests new Taiwan landing tactics in coastal drills - BusinessWorld Online"
   },
   "https://www.theepochtimes.com/china/china-tests-floating-bridge-made-of-civilian-ships-in-military-landing-drills-6130194": {
    "tags": {
@@ -98,6 +145,32 @@
    "mentions": 8,
    "title": "Taiwan heads for local elections ahead of 2028 presidential race, China keeps a close eye | World News"
   },
+  "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Taiwan elections in focus: How China’s alleged AI campaign and military pressure are shaping the stakes- Moneycontrol.com"
+  },
+  "https://dominicanrepublicpost.com/taiwan-votes-in-local-elections-to-choose-mayors-other-leaders/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Taiwan votes in local elections to choose mayors, other leaders  - Dominican Republic Post – Caribbean News, Business, Travel & Culture"
+  },
+  "https://www.independent.co.uk/asia/east-asia/taiwan-vote-election-result-china-warplanes-b3093124.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Taiwan heads to polls in key test for ruling party as China sends warplanes around island | The Independent"
+  },
   "https://jang.com.pk/news/1637276": {
    "tags": {
     "v1": "no"
@@ -117,6 +190,62 @@
    "mentions": 8,
    "title": "Jelang Pemilu Taiwan, China Kerahkan 30 Penerbangan Militer, 26 Lintasi Garis Tengah Selat | Republika Online"
   },
+  "https://www.theadvocate.com/baton_rouge/news/business/louisiana-formosa-environment-pollution-plastics-industry/article_bde0fb84-3028-4590-9a6a-25d4f7c75f0c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Louisiana proposes fines for Formosa plant 25 years later | Business | theadvocate.com"
+  },
+  "https://www.dw.com/en/polls-open-in-taiwans-closely-watched-local-elections/a-80083086": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Taiwan goes to polls in closely watched local elections"
+  },
+  "https://www.aol.co.uk/articles/victory-democracy-taiwan-ruling-party-152952000.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade - AOL"
+  },
+  "https://www.fairobserver.com/geopolitical-philosophy/taiwans-fate-off-the-agenda-but-on-the-table/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Taiwan’s Fate: Off the Agenda but on the Table"
+  },
+  "https://www.rtvslo.si/svet/vladajoci-dpp-izboljsal-uspeh-na-lokalnih-volitvah-kuomintang-obdrzal-svojega-zupana-v-tajpeju/801570": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Vladajoči DPP izboljšal uspeh na lokalnih volitvah. Kuomintang obdržal svojega župana v Tajpeju. - RTV SLO"
+  },
+  "http://www.taiwansun.com/news/279470934/taiwan-mayoral-candidate-criticised-by-beijing-concedes-defeat": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Taiwan mayoral candidate criticised by Beijing concedes defeat"
+  },
+  "https://www.danas.rs/svet/na-izborima-za-prvog-coveka-tajpeja-kandidat-koga-kina-naziva-izdajnikom-priznao-poraz/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Na izborima za prvog čoveka Tajpeja kandidat koga Kina naziva izdajnikom priznao poraz - Svet - Dnevni list Danas"
+  },
+  "http://www.dailyadvance.com/news/world/candidate-criticized-by-china-concedes-taipei-mayoral-race-in-taiwan-s-local-elections/article_4e2be8b7-b4ed-5be1-b25e-2fbb12f5826e.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China | News | dailyadvance.com"
+  },
   "https://orf.at/stories/3449504/": {
    "tags": {
     "v1": "no"
@@ -124,12 +253,52 @@
    "mentions": 6,
    "title": "Stimmungstest für 2028: Kommunalwahlen in Taiwan - news.ORF.at"
   },
+  "https://www.el-balad.com/17070688": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Local Election Results: Chiang Wan-an wins re-election in Taipei - El-Balad.com"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/11/28/2003868556": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "2026 Elections: Preliminary Taipei voter turnout hits nearly 69% as polls close - Taipei Times"
+  },
   "https://www.sbctv.gr/2026/11/%CF%84%CE%B1%CE%B9%CE%B2%CE%B1%CE%BD-%CE%BF%CE%B9-%CF%88%CE%B7%CF%86%CE%BF%CF%86%CE%BF%CF%81%CE%BF%CE%B9-%CE%B5%CE%BA%CE%BB%CE%B5%CE%B3%CE%BF%CF%85%CE%BD/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
    "title": "Ταϊβάν: Οι ψηφοφόροι εκλέγουν δημάρχους με το Πεκίνο να παρεμβαίνει"
+  },
+  "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-trenuvavsya-vysadzhuvaty-desant-na-tayvan-cherez-800-metrovyy-mist-iz-tsyvilnykh-suden-u-reuters-rozkryly-podrobytsi-28-11-2026.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Китай тренувався висаджувати десант на Тайвань 800-метровим мостом із цивільних суден | OBOZ.UA"
+  },
+  "https://www.spokesman.com/stories/2026/nov/27/taiwan-votes-in-local-elections-as-china-sends-war/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate"
+  },
+  "https://www.smh.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "China-sanctioned candidate fails to win Taipei mayoral race"
   },
   "https://www.aljazeera.com/opinions/2026/11/28/trumps-tariffs-have-become-americas-new-normal": {
    "tags": {
@@ -152,12 +321,19 @@
    "mentions": 3,
    "title": "Taiwan holds elections to choose mayors and other local leaders as China looks on"
   },
-  "https://www.business-standard.com/world-news/taiwan-heads-to-polls-in-tight-local-elections-as-china-watches-closely-126112800101_1.html": {
+  "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868596": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Taiwan heads to polls in tight local elections as China watches closely | World News - Business Standard"
+   "title": "Recounts loom as Hualien, Yunlin races go down to the wire - Taipei Times"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5656990": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "《TAIPEI TIMES》2026 Elections: DPP takes control of Yilan County and Chiayi City - 焦點 - 自由時報電子報"
   },
   "https://www.businesstimes.com.sg/international/taiwan-goes-polls-tight-local-elections-china-watches": {
    "tags": {
@@ -166,12 +342,75 @@
    "mentions": 2,
    "title": "Taiwan goes to polls in tight local elections as China watches - The Business Times"
   },
-  "https://www.asiaone.com/asia/taiwan-local-elections-china-sends-warplanes-lambastes-taipei-candidate": {
+  "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Candidate criticised by China concedes Taipei mayoral race in Taiwan's local elections - ABC News"
+  },
+  "https://www.edenmagnet.com.au/story/9399773/ruling-party-set-to-make-gains-in-taiwanese-elections/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Ruling party set to make gains in Taiwanese elections | Magnet | Eden, NSW"
+  },
+  "https://dominicanrepublicpost.com/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan opposition party wins re-election in Taipei mayoral race  - Dominican Republic Post – Caribbean News, Business, Travel & Culture"
+  },
+  "https://sana.sy/international/2647223/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "تايوان تنتخب قياداتها المحلية وسط توترات عسكرية مع الصين"
+  },
+  "https://www.channelnewsasia.com/east-asia/taipei-mayor-reelected-taiwan-election-race-6589471": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "KMT retains Taipei as ruling DPP makes gains in local elections - CNA"
+  },
+  "http://www.goskagit.com/news/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china/article_0202ae38-cc57-5239-b77d-bc979e4353d7.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China | News | goskagit.com"
+  },
+  "https://www.union-bulletin.com/news/world/candidate-criticized-by-china-concedes-taipei-mayoral-race-in-taiwan-s-local-elections/article_6487f29f-28c6-5a2e-8c89-ac7fa18bb33b.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China | World | union-bulletin.com"
+  },
+  "https://www.business-standard.com/world-news/taiwan-heads-to-polls-in-tight-local-elections-as-china-watches-closely-126112800101_1.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan heads to polls in tight local elections as China watches closely | World News - Business Standard"
+  },
+  "https://www.thehindu.com/news/international/taipei-mayor-re-elected-in-tight-race/article71755528.ece": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate, Asia News - AsiaOne"
+   "title": "Taipei mayor re-elected in tight race - The Hindu"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "2026 Elections: DPP takes control of  Yilan County and Chiayi City - Taipei Times"
   },
   "https://www.inquisitr.com/taiwan-local-elections-puma-shen/": {
    "tags": {
@@ -179,6 +418,20 @@
    },
    "mentions": 1,
    "title": "Taiwan voters cast ballots as Puma Shen challenges Taipei mayor"
+  },
+  "https://www.channelnewsasia.com/watch/taiwan-local-elections-dpps-taipei-mayoral-candidate-puma-shen-concedes-defeat-6589386": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Taiwan local elections: DPP's Taipei mayoral candidate Puma Shen concedes defeat - CNA"
+  },
+  "https://www.asiaone.com/asia/taiwan-local-elections-china-sends-warplanes-lambastes-taipei-candidate": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Taiwan votes in local elections as China sends warplanes, lambastes Taipei candidate, Asia News - AsiaOne"
   }
  }
 }
