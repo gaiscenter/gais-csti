@@ -1,20 +1,20 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T09:29:22.456899",
+ "generated_at": "2026-11-29T21:30:28.536897",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 35,
- "n_coded": 35,
- "n_relevant": 19,
+ "n_articles": 64,
+ "n_coded": 64,
+ "n_relevant": 28,
  "stats": {
-  "api_calls": 35,
+  "api_calls": 29,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 375224,
-  "input_uncached": 5466,
+  "cache_read": 309008,
+  "input_uncached": 13919,
   "folded": 0
  },
  "articles": {
@@ -73,21 +73,28 @@
    "mentions": 14,
    "title": "China says ‘reunification’ cannot be stopped, after Taiwan election - KSEV Radio 700"
   },
-  "https://aninews.in/news/world/asia/taiwan-urges-china-to-respect-democratic-election-results-calls-for-dialogue-without-preconditions20261129142735/": {
+  "http://www.asiabulletin.com/news/279472629/chinese-operatives-allegedly-used-taiwanese-citizens-photos-to-create-20000-fake-facebook-accounts": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 12,
+   "title": "Chinese operatives allegedly used Taiwanese citizens' photos to create 20,000 fake Facebook accounts"
+  },
+  "https://vecer.mk/svet/kina-po-izborite-na-tajvan-nikoj-ne-mozhe-da-go-zapre-obedinuvanjeto-703fee08-3a77-4c1e-9e4c-27dbef10a3f5": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 10,
+   "title": "ÐÐ¸Ð½Ð° Ð¿Ð¾ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½: ÐÐ¸ÐºÐ¾Ñ Ð½Ðµ Ð¼Ð¾Ð¶Ðµ Ð´Ð° Ð³Ð¾ Ð·Ð°Ð¿ÑÐµ Ð¾Ð±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµÑÐ¾"
+  },
+  "https://pina.com.fj/2026/11/30/ffa-members-seek-common-ground-with-partners-ahead-of-wcpfc/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Taiwan urges China to respect democratic election results, calls for dialogue without preconditions"
+   "title": "FFA members seek common ground with Partners ahead of WCPFC | PINA"
   },
-  "https://www.bursa.ro/the-korea-times-serviciile-de-informatii-sud-coreene-neaga-ca-ar-fi-oferit-informatii-chinei-despre-taiwan-67112168": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "The Korea Times: Serviciile de informaţii sud-coreene neagă că ar fi oferit informaţii Chinei despre Taiwan"
-  },
-  "https://www.dagospia.com/politica/occhio-dragone-e-tutt-altro-pacifico-per-pechino-riunificazione-taiwan-495469": {
+  "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
@@ -97,38 +104,35 @@
     "conf": "high"
    },
    "mentions": 10,
-   "title": "Occhio al dragone, È tutt’altro che ‘pacifico’ – per pechino la riunificazione con taiwan È..."
+   "title": "Beijing's Reported Taiwan Invasion Rehearsal Has a New Trick Up Its Sleeve: Civilian Ships – RedState"
   },
-  "https://www.skai.gr/news/world/pekino-i-epanenosi-me-tin-taivan-den-mporei-na-stamatisei": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Πεκίνο: Η επανένωση με την Ταϊβάν «δεν μπορεί να σταματήσει, ούτε να ανακοπεί»"
-  },
-  "https://whbl.com/2026/11/28/china-says-reunification-cannot-be-stopped-after-taiwan-election/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "China responds to Taiwan local elections with new call for ‘reunification’ | 1330 & 101.5 WHBL"
-  },
-  "https://www.mediafax.ro/stirile-zilei/serviciile-secrete-din-coreea-de-sud-neaga-ca-ar-fi-oferit-chinei-informatii-despre-taiwan-spionajul-ar-fi-vizat-eliberarea-unui-detinut-sud-coreean-23851507": {
+  "https://www.federalna.ba/nakon-izbora-na-tajvanu-nr-kina-upozorila-da-se-ponovno-ujedinjenje-ne-moze-zaustaviti-u8mel": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Serviciile secrete din Coreea de Sud neagă că ar fi oferit Chinei informații despre Taiwan. Spionajul ar fi vizat eliberarea unui deținut sud-coreean"
+   "title": "Nakon izbora na Tajvanu, NR Kina upozorila da se ponovno ujedinjenje ne može zaustaviti"
+  },
+  "https://lactualite.com/actualites/lopposition-taiwanaise-conserve-le-controle-de-taipei-lors-delections-locales/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "L'opposition taïwanaise conserve le contrôle de Taipei lors d'élections locales | L’actualité"
+  },
+  "https://aninews.in/news/world/asia/taiwan-urges-china-to-respect-democratic-election-results-calls-for-dialogue-without-preconditions20261129142735/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan urges China to respect democratic election results, calls for dialogue without preconditions"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "MAC urges China to respect elections - Taipei Times"
   },
   "https://www.madata.gr/epikairotita/world/997993-i-taivan-zita-apo-tin-kina-na-sevastei-to-dimokratiko-tis-systima.html": {
    "tags": {
@@ -142,6 +146,99 @@
    "mentions": 10,
    "title": "Η Ταϊβάν ζητά από την Κίνα να σεβαστεί το δημοκρατικό της σύστημα"
   },
+  "https://www.dagospia.com/politica/occhio-dragone-e-tutt-altro-pacifico-per-pechino-riunificazione-taiwan-495469": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Occhio al dragone, È tutt’altro che ‘pacifico’ – per pechino la riunificazione con taiwan È..."
+  },
+  "https://www.lexpress.fr/monde/asie/taiwan-pekin-brandit-a-nouveau-la-menace-de-la-reunification-apres-les-elections-locales-TKO5FMWIBVDSBNVIKZBESSVZW4/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Taïwan : Pékin brandit à nouveau la menace de la \"réunification\" après les élections locales – L'Express"
+  },
+  "https://www.chinatechnews.com/2026/11/29/133916-china-responds-to-taiwan-local-elections-with-new-call-for-reunification": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China responds to Taiwan local elections with new call for 'reunification' - ChinaTechNews.com"
+  },
+  "https://www.mediafax.ro/stirile-zilei/serviciile-secrete-din-coreea-de-sud-neaga-ca-ar-fi-oferit-chinei-informatii-despre-taiwan-spionajul-ar-fi-vizat-eliberarea-unui-detinut-sud-coreean-23851507": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Serviciile secrete din Coreea de Sud neagă că ar fi oferit Chinei informații despre Taiwan. Spionajul ar fi vizat eliberarea unui deținut sud-coreean"
+  },
+  "https://www.bursa.ro/the-korea-times-serviciile-de-informatii-sud-coreene-neaga-ca-ar-fi-oferit-informatii-chinei-despre-taiwan-67112168": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "The Korea Times: Serviciile de informaţii sud-coreene neagă că ar fi oferit informaţii Chinei despre Taiwan"
+  },
+  "https://www.glassrpske.com/cir/novosti/svijet/peking-politicke-promjene-na-tajvanu-nece-zaustaviti-ujedinjenje-kine/664323": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Пекинг: Политичке промјене на Тајвану неће зауставити уједињење Кине - Glas Srpske"
+  },
+  "https://whbl.com/2026/11/28/china-says-reunification-cannot-be-stopped-after-taiwan-election/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China responds to Taiwan local elections with new call for ‘reunification’ | 1330 & 101.5 WHBL"
+  },
+  "https://www.skai.gr/news/world/pekino-i-epanenosi-me-tin-taivan-den-mporei-na-stamatisei": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Πεκίνο: Η επανένωση με την Ταϊβάν «δεν μπορεί να σταματήσει, ούτε να ανακοπεί»"
+  },
+  "https://www.publico.pt/2026/11/29/mundo/noticia/china-reage-eleicoes-locais-taiwan-novo-apelo-reunificacao-inevitavel-2196700": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "China reage às eleições locais de Taiwan com novo apelo à “reunificação inevitável”\r\n | Ásia | PÚBLICO"
+  },
   "https://www.theepochtimes.com/china/taiwans-ruling-party-gains-in-local-elections-fails-to-flip-capital-6130386": {
    "tags": {
     "v1": "no"
@@ -149,71 +246,21 @@
    "mentions": 10,
    "title": "Taiwan’s Ruling Party Gains in Local Elections, Fails to Flip Capital | The Epoch Times"
   },
-  "https://lactualite.com/actualites/lopposition-taiwanaise-conserve-le-controle-de-taipei-lors-delections-locales/": {
+  "https://focustaiwan.tw:443/business/202611290009": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 10,
-   "title": "L'opposition taïwanaise conserve le contrôle de Taipei lors d'élections locales | L’actualité"
+   "mentions": 9,
+   "title": "Taiwan vote signals healthy democracy, stable U.S. ties: Scholar - Focus Taiwan"
   },
-  "https://www.straitstimes.com/asia/east-asia/china-says-reunification-cannot-be-stopped-after-taiwan-election": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "China warns Taiwan over reunification after local polls | The Straits Times"
-  },
-  "https://www.thenews.com.pk/latest/1425613-china-says-taiwan-reunification-inevitable-after-dpp-election-gains": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "China says Taiwan 'reunification' inevitable after DPP election gains"
-  },
-  "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push": {
+  "https://www.alwatan.com.sa/article/1190210": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Trump to break ground on massive TSMC expansion in Arizona to Bolster US chipmaking push"
+   "title": "100 سفينة صينية تهز معادلة النفوذ الأمريكي - جريدة الوطن السعودية"
   },
-  "https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%AE%D8%B1%D9%8A%D8%B7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "انتخابات تايوان تعزز نفوذ الحزب الحاكم وبكين تلوّح بـ\"حتمية التوحيد\" | أخبار | الجزيرة نت"
-  },
-  "https://www.mk.ru/politics/2026/11/29/pravyashhaya-partiya-tayvanya-dobilas-luchshego-rezultata-za-poslednee-desyatiletie.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Правящая партия Тайваня добилась лучшего результата за последнее десятилетие - МК"
-  },
-  "https://www.globaltimes.cn/page/202611/1375252.shtml": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "Political changes on Taiwan island cannot stop historical trend of reunification: mainland spokesperson on local election results - Global Times"
-  },
-  "https://anbaaonline.com/news/350459": {
+  "https://www.globaltimes.cn/page/202611/1375274.shtml": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
@@ -223,19 +270,7 @@
     "conf": "high"
    },
    "mentions": 8,
-   "title": "الصين ترد على انتخابات تايوان المحلية بدعوة جديدة إلى \"إعادة التوحيد\" | جريدة الأنباء الإلكترونية"
-  },
-  "https://www.moneycontrol.com/world/china-responds-to-taiwan-local-elections-with-new-call-for-reunification-article-14091052.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "China responds to Taiwan local elections with new call for 'reunification'- Moneycontrol.com"
+   "title": "Political changes on Taiwan island cannot stop trend of reunification: spokesperson - Global Times"
   },
   "https://www.businesstimes.com.sg/international/china-responds-taiwan-election-new-call-reunification-ruling-dpp-gains-key-cities": {
    "tags": {
@@ -249,6 +284,129 @@
    "mentions": 8,
    "title": "China responds to Taiwan election with new call for 'reunification'; ruling DPP gains key cities - The Business Times"
   },
+  "https://www.straitstimes.com/asia/east-asia/china-says-reunification-cannot-be-stopped-after-taiwan-election": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China warns Taiwan over reunification after local polls | The Straits Times"
+  },
+  "https://www.mk.ru/politics/2026/11/29/pravyashhaya-partiya-tayvanya-dobilas-luchshego-rezultata-za-poslednee-desyatiletie.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Правящая партия Тайваня добилась лучшего результата за последнее десятилетие - МК"
+  },
+  "https://www.moneycontrol.com/world/china-responds-to-taiwan-local-elections-with-new-call-for-reunification-article-14091052.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China responds to Taiwan local elections with new call for 'reunification'- Moneycontrol.com"
+  },
+  "https://www.thenews.com.pk/latest/1425613-china-says-taiwan-reunification-inevitable-after-dpp-election-gains": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China says Taiwan 'reunification' inevitable after DPP election gains"
+  },
+  "https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%AE%D8%B1%D9%8A%D8%B7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "انتخابات تايوان تعزز نفوذ الحزب الحاكم وبكين تلوّح بـ\"حتمية التوحيد\" | أخبار | الجزيرة نت"
+  },
+  "https://www.theepochtimes.com/china/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan-6130613": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan | The Epoch Times"
+  },
+  "https://www.globaltimes.cn/page/202611/1375252.shtml": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Political changes on Taiwan island cannot stop historical trend of reunification: mainland spokesperson on local election results - Global Times"
+  },
+  "https://focustaiwan.tw/politics/202611290010": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "DPP leads in major cities' council seats, KMT ahead nationwide - Focus Taiwan"
+  },
+  "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Trump to break ground on massive TSMC expansion in Arizona to Bolster US chipmaking push"
+  },
+  "https://www.busan.com/view/busan/view.php?code=2026112917434459311": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "위기의 젠슨황… 불륜 상대 연계 中시설서 ‘블랙웰’ 발견 - 부산일보"
+  },
+  "https://anbaaonline.com/news/350459": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "الصين ترد على انتخابات تايوان المحلية بدعوة جديدة إلى \"إعادة التوحيد\" | جريدة الأنباء الإلكترونية"
+  },
+  "http://www.washingtonexaminer.com/op-eds/4815479/us-allies-defense-spending-israel-ukraine-taiwan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "America needs allies that fight their own battles"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868631": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "2026 Elections: Taiwan vote signals healthy democracy: scholar - Taipei Times"
+  },
+  "https://news.bg/comments/kitay-ne-hrani-ilyuzii-za-trayno-razvedryavane-sas-sasht-i-barza-da-izpolzva-blagovolenieto-na-tramp.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Китай не храни илюзии за трайно разведряване със САЩ и бърза да използва благоволението на Тръмп - News.bg"
+  },
   "https://focustaiwan.tw/politics/202611290007": {
    "tags": {
     "v1": "no"
@@ -256,12 +414,19 @@
    "mentions": 6,
    "title": "DPP's local election gains reflect voter appetite for change: Analysts - Focus Taiwan"
   },
-  "https://www.guampdn.com/news/gvb-showcases-guam-at-asia-s-largest-travel-fair-attracting-more-than-380k-visitors/article_59be74a3-af25-4a59-bb9f-e50274e8e879.html": {
+  "https://www.objevit.cz/cina-znovu-zduraznuje-sve-naroky-na-tchaj-wan-vysledky-mistnich-voleb-podle-pekingu-na-sjednoceni-nic-nezmeni-t247240": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "GVB showcases Guam at Asia’s largest travel fair, attracting more than 380K visitors | News | guampdn.com"
+   "title": "Čína znovu zdůrazňuje své nároky na Tchaj-wan. Výsledky místních voleb podle Pekingu na sjednocení nic nezmění | Objevit.cz"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868623": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "2026 Elections: ‘Ocean Wave’ lifted boats nationwide - Taipei Times"
   },
   "https://www.jpost.com/international/article-916411": {
    "tags": {
@@ -274,6 +439,32 @@
    },
    "mentions": 6,
    "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post"
+  },
+  "https://www.guampdn.com/news/gvb-showcases-guam-at-asia-s-largest-travel-fair-attracting-more-than-380k-visitors/article_59be74a3-af25-4a59-bb9f-e50274e8e879.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "GVB showcases Guam at Asia’s largest travel fair, attracting more than 380K visitors | News | guampdn.com"
+  },
+  "https://alquds.com/ar/posts/280017": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "تايوان ترصد تحركات بحرية صينية مكثفة حول الجزيرة وبكين تؤكد حتمية التوحيد | جريدة القدس"
+  },
+  "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Taiwans progressieve regeringspartij wint bij lokale verkiezingen, maar grijpt naast hoofdstad Taipei - NRC"
   },
   "https://www.latimes.com/world-nation/story/2026-11-28/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china": {
    "tags": {
@@ -301,12 +492,48 @@
    "mentions": 4,
    "title": "Prediction: This Is What Nvidia Will Be Worth in 2030 | The Motley Fool"
   },
+  "https://pjmedia.com/lucas-greenberg/2026/11/29/china-calls-reunification-inevitable-just-18-of-taiwanese-polled-want-it-now-n4959835": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "China Says 'Reunification' Is Inevitable. Just 1.8% of Taiwanese Want It Now. – PJ Media"
+  },
   "https://www.theage.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 3,
    "title": "Taipei mayoral race: China-sanctioned candidate fails to win"
+  },
+  "https://noticias.r7.com/internacional/apos-eleicoes-em-taiwan-china-afirma-que-a-reunificacao-nao-pode-ser-impedida-29112026/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Após eleições em Taiwan, China afirma que a “reunificação” não pode ser impedida – R7 Notícias"
+  },
+  "https://www.dailymail.com/news/article-16330429/China-issues-warning-Taiwan-claiming-unification-inevitable.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "China issues chilling warning to Taiwan claiming unification is 'inevitable' after island nation's ruling party makes gains in elections | Daily Mail Online"
   },
   "https://economictimes.indiatimes.com/news/international/world-news/china-taiwan-reunification-cannot-be-stopped-after-election-beijing-warns/articleshow/136258372.cms": {
    "tags": {
@@ -332,12 +559,19 @@
    "mentions": 2,
    "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China"
   },
-  "https://lancasteronline.com/news/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china/article_a763efde-547b-53fc-8af3-48bb3c957e29.html": {
+  "https://www.taipeitimes.com/News/biz/archives/2026/11/30/2003868598": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "US Senate to question Jensen Huang - Taipei Times"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5657803": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China | World News | lancasteronline.com"
+   "title": "《TAIPEI TIMES》 MAC urges China to respect elections - 焦點 - 自由時報電子報"
   },
   "https://www.theepochtimes.com/china/taiwan-warns-of-ccps-use-of-citizens-personal-data-for-political-manipulation-and-surveillance-6129980": {
    "tags": {
@@ -357,6 +591,20 @@
    },
    "mentions": 1,
    "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains | News | Al Jazeera"
+  },
+  "https://lancasteronline.com/news/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china/article_a763efde-547b-53fc-8af3-48bb3c957e29.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China | World News | lancasteronline.com"
+  },
+  "https://www.manilatimes.net/2026/11/30/world/asia-oceania/taiwan-ruling-party-concedes-defeat-in-taipei-polls/2479634": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Taiwan ruling party concedes defeat in Taipei polls | The Manila Times"
   }
  }
 }

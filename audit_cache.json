@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "prompt_version": 3,
-  "saved_at": "2026-11-29T09:27:49.704128",
+  "saved_at": "2026-11-29T21:28:45.978236",
   "entries": {
     "https://www.bursa.ro/the-korea-times-serviciile-de-informatii-sud-coreene-neaga-ca-ar-fi-oferit-informatii-chinei-despre-taiwan-67112168|060|pos": {
       "ok": false,
@@ -1205,6 +1205,202 @@
         "c2": true,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 캐나다-대만 간의 무역협상과 경제관계를 주로 다루고 있으며, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 영토분쟁 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 대만과의 무역협력 추진, 경제관계 강화라는 긍정적이고 협력적인 내용으로, GDELT의 긍정적 코드(+6.4)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://pina.com.fj/2026/11/30/ffa-members-seek-common-ground-with-partners-ahead-of-wcpfc/|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "FFA members seek common ground with Partners ahead of WCPFC | PINA",
+      "text_len": 1891,
+      "paragraph_1": "Pacific fisheries leaders are seeking common ground with key fishing partners on tuna management, allocation and transhipment ahead of negotiations at the 23rd Regular Session of the Western and Central Pacific Fisheries Commission (WCPFC23).",
+      "paragraph_2": "Members of the Pacific Islands Forum Fisheries Agency (FFA) held bilateral meetings with delegations from Chinese Taipei, the United States and French Polynesia, followed by talks with the Republic of Korea on Sunday.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 태평양섬나라포럼어업청(FFA)이 여러 국가/지역과 진행한 다자간 협상을 다루고 있으며, 중국 타이베이와의 양자회담은 참치 할당에 관한 지역 어업 협상의 일부일 뿐 양국 간 직접적인 안보 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 \"공동의 이해 추구\"와 \"협력적 협상\"으로 명확히 긍정적이며, GoldsteinScale +7.0의 협력적 분류와 일치합니다. "
+      }
+    },
+    "https://www.federalna.ba/nakon-izbora-na-tajvanu-nr-kina-upozorila-da-se-ponovno-ujedinjenje-ne-moze-zaustaviti-u8mel|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nakon izbora na Tajvanu, NR Kina upozorila da se ponovno ujedinjenje ne može zaustaviti",
+      "text_len": 2171,
+      "paragraph_1": "NR Kina je u nedelju upozorila da se ponovno ujedinjenje ne može zaustaviti, reagujući na lokalne izbore na Tajvanu gdje je vladajuća Demokratska progresivna stranka (DPP) udvostručila broj gradova i okruga koje kontroliše, iako je izgubila izbore za gradonačelnika glavnog grada Taipeija.",
+      "paragraph_2": "Kineski Ured za poslove Tajvana objavio je da je \"primio k znanju\" rezultate izbora, dodajući da \"glavnina javnog mnijenja\" na Tajvanu želi mir, razvoj, razmjenu i saradnju.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거 결과에 대한 중국의 공식 입장 표명일 뿐, 중국이 대만을 직접 겨냥한 군사행동·위협·침범 등의 구체적 행위를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 \"재통일 불가피\" 주장, 분리주의 세력에 대한 \"강경 대응\" 의지, 외부 개입 반대 등 대전적·위협적 내용이므로 긍정적 코드(+7.0)와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534|150|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwans progressieve regeringspartij wint bij lokale verkiezingen, maar grijpt naast hoofdstad Taipei - NRC",
+      "text_len": 2500,
+      "paragraph_1": "De progressieve regeringspartij DPP van president Lai Ching-te heeft zaterdag flink aan terrein gewonnen bij de lokale verkiezingen in Taiwan. Maar op de hoofdprijs, het burgemeesterschap van de hoofdstad Taipei, wist ze geen beslag te leggen.",
+      "paragraph_2": "Taiwan ging zaterdag naar de stembus voor zogenoemde 9-in-1-verkiezingen, waarbij lokale bestuurders werden gekozen op allerlei niveaus, variërend van burgemeesters tot dorps- en wijkhoofden. De progressieve regeringspartij DPP en de nationalistische Kuomintang (KMT) voerden vooral campagne rond lokale onderwerpen, zoals leefbaarheid, verkeer, of huisvesting.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거 결과를 주로 다루고 있으며, 중국-대만 간 직접적인 군사행동, 위협, 무력시위, 영공·영해 침범 등의 구체적 사건이 아니라 중국과의 관계가 미래 정치에 미칠 영향을 배경으로만 언급하고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만의 지방선거 결과 보도이며 중립적·정보제공적이지, 중국-대만 간 갈등·충돌·위협의 사건 자체를 다루지 않고 있습"
+      }
+    },
+    "https://www.theepochtimes.com/china/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan-6130613|138|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan | The Epoch Times",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI, Taiwan—Taiwan’s local elections on Nov. 28 delivered significant gains for the ruling party and key victories for the opposition in two major cities, as Beijing reiterated that reunification remained inevitable.",
+      "paragraph_2": "The ruling Democratic Progressive Party (DPP) won 10 of the 22 mayoral and county magistrate races, doubling its 2022 total after flipping six seats from the opposition while losing one.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 대만의 지방선거라는 국내 사건을 다루면서, 중국(베이징)이 \"통일은 필연적\"이라며 대만을 겨냥한 명시적 위협/의도를 표명하고, 대만 정부가 이에 대응하는 양측 간 직접적인 상호작용을 보도하고 있습니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다: 중국의 통일 위협 선언, 대만의 이에 대한 거부적 대응, 양측의 대립적 입장이 명확히 드러나 있으며, Golds"
+      }
+    },
+    "https://www.publico.pt/2026/11/29/mundo/noticia/china-reage-eleicoes-locais-taiwan-novo-apelo-reunificacao-inevitavel-2196700|120|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "China reage às eleições locais de Taiwan com novo apelo à “reunificação inevitável”\r\n | Ásia | PÚBLICO",
+      "text_len": 2500,
+      "paragraph_1": "Exclusivo Gostaria de Ouvir? Assine já",
+      "paragraph_2": "A China avisou este domingo que a “reunificação” não pode ser travada, em resposta às eleições locais em Taiwan, nas quais o Partido Democrático Progressista (DPP), no poder, duplicou o número de cidades e condados que controla, apesar de ter perdido a eleição para a câmara municipal da capital, Taipé.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 대만 선거에 대한 중국의 공식 반응, 무력 시위(전투기·군함 파견), 위협적 성명(\"reunificação inevitável\", 분리주의 세력 \"억압\")을 다루고 있으며, 이는 대만-중국 간 직접적 대립 행위입니다. 조건2: 예 — 기사의 실제 논조는 갈등적입니다: 중국의 위협적 언사, 군사력 과시(전투기·군함), 대만 정부에 대한 거부와 비난, 그리고 대만의 반박이"
+      }
+    },
+    "https://ksevradio.com/china-says-reunification-cannot-be-stopped-after-taiwan-election/|016|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "China says ‘reunification’ cannot be stopped, after Taiwan election - KSEV Radio 700",
+      "text_len": 1458,
+      "paragraph_1": "TAIPEI, Nov 29 (Reuters) – China’s government said on Sunday that “reunification” cannot be stopped, responding to Taiwan’s local elections where the ruling Democratic Progressive Party (DPP) doubled the number of cities and counties it controls, though it lost the Taipei mayoral vote.    China views democratically governed Taiwan as its own territory and has never renounced the use of force to bring the island under its control. Taiwan’s government rejects Beijing’s territorial claims.    China’s Taiwan Affairs Office said in a statement that it “noted” the election result, adding that “mainstream public opinion” in Taiwan wanted peace, development, exchanges and cooperation.    “No matter how the internal political situation in the island changes, it cannot change the direction and trend of the forward development of exchanges across the Taiwan Strait,” it said.    “Moreover, it cannot stop the historical trend that the motherland must and inevitably will be reunified,” the office added.    The government will continue to “firmly crack down on Taiwan independence separatist forces and oppose external interference”, it said.    China refuses to speak with Taiwan President Lai Ching-te, saying he is a “separatist”. Lai, who is also DPP chairman, says only Taiwan’s people can decide their future.",
+      "paragraph_2": "(Reporting by Ben Blanchard; editing by Lincoln Feast.)",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 대만 선거 결과에 대한 중국의 공식 성명을 다루고 있으며, 중국이 대만의 정치 상황에 대해 \"통일 불가피\"라는 위협적 입장을 표명하고 \"분리주의 세력을 단호히 억압\"할 것이라 명시하고 있어, 양국 정부 간의 직접적 갈등 사항입니다. 조건2: 예 — 기사의 실제 논조는 중국의 위협적이고 강압적인 입장(\"reunification cannot be stopped\", \"cra"
+      }
+    },
+    "https://www.objevit.cz/cina-znovu-zduraznuje-sve-naroky-na-tchaj-wan-vysledky-mistnich-voleb-podle-pekingu-na-sjednoceni-nic-nezmeni-t247240|120|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Čína znovu zdůrazňuje své nároky na Tchaj-wan. Výsledky místních voleb podle Pekingu na sjednocení nic nezmění | Objevit.cz",
+      "text_len": 2500,
+      "paragraph_1": "Napětí mezi Čínou a Tchaj-wanem pokračuje i po skončení místních voleb na ostrově. Čínská vláda v reakci na jejich výsledky zopakovala, že sjednocení Tchaj-wanu s pevninskou Čínou považuje za nevyhnutelný historický proces. Zároveň dala najevo, že politické změny na ostrově nemohou podle jejího názoru ovlivnit dlouhodobé cíle Pekingu. Tchajwanská vláda však čínské územní nároky odmítá a zdůrazňuje právo obyvatel rozhodovat o vlastní budoucnosti.",
+      "paragraph_2": "V místních volbách, které se konaly ve 22 městech a okresech, posílila vládnoucí Demokratická pokroková strana (DPP). Ta zdvojnásobila počet samosprávných oblastí, ve kterých získala kontrolu. Přesto se jí nepodařilo uspět ve volbách starosty hlavního města Tchaj-peje. Kandidát DPP Puma Šen zde podlehl dosavadnímu starostovi Čchiang Wan-anovi, který zastupuje opoziční stranu Kuomintang (KMT). Ta dlouhodobě podporuje užší vztahy s Čínou.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 중국의 대만 통일 주장과 대만의 이에 대한 거부, 양측의 상충하는 입장을 직접 다루고 있으며, 중국이 대만의 정치 변화에 관계없이 통일 추진을 계속하겠다는 일방적 입장을 표현하고 있어 두 국가 간 직접적인 사건입니다. 조건2: 예 — 기사의 실제 논조는 긴장 상태(napětí), 상충하는 주장, 중국의 위협적 태도(\"군사력 사용 거부 거부\" 언급), 대만의 거부 등으로"
+      }
+    },
+    "https://vecer.mk/svet/kina-po-izborite-na-tajvan-nikoj-ne-mozhe-da-go-zapre-obedinuvanjeto-703fee08-3a77-4c1e-9e4c-27dbef10a3f5|016|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "ÐÐ¸Ð½Ð° Ð¿Ð¾ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½: ÐÐ¸ÐºÐ¾Ñ Ð½Ðµ Ð¼Ð¾Ð¶Ðµ Ð´Ð° Ð³Ð¾ Ð·Ð°Ð¿ÑÐµ Ð¾Ð±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµÑÐ¾",
+      "text_len": 2500,
+      "paragraph_1": "ÐÐ¸Ð½Ð° ÑÑÑÐ¾Ð²Ð¾ Ð¿ÑÐµÐ´ÑÐ¿ÑÐµÐ´Ð¸ Ð´ÐµÐºÐ° âÐ¾Ð±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµÑÐ¾â Ð½Ðµ Ð¼Ð¾Ð¶Ðµ Ð´Ð° ÑÐµ Ð·Ð°Ð¿ÑÐµ, ÑÐµÐ°Ð³Ð¸ÑÐ°ÑÑÐ¸ Ð½Ð° ÑÐµÐ·ÑÐ»ÑÐ°ÑÐ¸ÑÐµ Ð¾Ð´ Ð»Ð¾ÐºÐ°Ð»Ð½Ð¸ÑÐµ Ð¸Ð·Ð±Ð¾ÑÐ¸ Ð²Ð¾ Ð¢Ð°ÑÐ²Ð°Ð½ , Ð½Ð° ÐºÐ¾Ð¸ Ð²Ð»Ð°Ð´ÐµÑÐ°ÑÐºÐ°ÑÐ° ÐÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ° Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð° Ð¿Ð°ÑÑÐ¸ÑÐ° (ÐÐÐ) Ð³Ð¾ Ð´ÑÐ¿Ð»Ð¸ÑÐ°ÑÐµ Ð±ÑÐ¾ÑÐ¾Ñ Ð½Ð° Ð³ÑÐ°Ð´Ð¾Ð²Ð¸ Ð¸ Ð¾ÐºÑÑÐ·Ð¸ Ð¿Ð¾Ð´ Ð½ÐµÑÐ·Ð¸Ð½Ð° Ð²Ð»Ð°ÑÑ, Ð¸ Ð¿Ð¾ÐºÑÐ°Ñ ÑÐ¾Ð° ÑÑÐ¾ ÑÐ° Ð·Ð°Ð³ÑÐ±Ð¸ ÑÑÐºÐ°ÑÐ° Ð·Ð° Ð³ÑÐ°Ð´Ð¾Ð½Ð°ÑÐ°Ð»Ð½Ð¸Ðº Ð½Ð° Ð¢Ð°ÑÐ¿ÐµÑ. ÐÐ¸Ð½Ð° Ð³Ð¾ ÑÐ¼ÐµÑÐ° Ð´ÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ¸ ÑÐ¿ÑÐ°Ð²ÑÐ²Ð°Ð½Ð¸Ð¾Ñ Ð¢Ð°ÑÐ²Ð°Ð½ Ð·Ð° Ð´ÐµÐ» Ð¾Ð´ ÑÐ²Ð¾ÑÐ°ÑÐ° ÑÐµÑÐ¸ÑÐ¾ÑÐ¸ÑÐ° Ð¸ Ð½Ð¸ÐºÐ¾Ð³Ð°Ñ Ð½Ðµ ÑÐ° Ð¸ÑÐºÐ»ÑÑÐ¸Ð»Ð° Ð¼Ð¾Ð¶Ð½Ð¾ÑÑÐ° Ð·Ð° ÑÐ¿Ð¾ÑÑÐµÐ±Ð° Ð½Ð° ÑÐ¸Ð»Ð° Ð·Ð° Ð´Ð° Ð³Ð¾ ÑÑÐ°Ð²Ð¸ Ð¾ÑÑÑÐ¾Ð²Ð¾Ñ Ð¿Ð¾Ð´ ÑÐ²Ð¾ÑÐ° ÐºÐ¾Ð½ÑÑÐ¾Ð»Ð°. Ð¢Ð°ÑÐ²Ð°Ð½ÑÐºÐ°ÑÐ° Ð²Ð»Ð°Ð´Ð° Ð³Ð¸ Ð¾ÑÑÑÐ»Ð° ÑÐµÑÐ¸ÑÐ¾ÑÐ¸ÑÐ°Ð»Ð½Ð¸ÑÐµ Ð¿ÑÐµÑÐµÐ½Ð·Ð¸Ð¸ Ð½Ð° ÐÐµÐºÐ¸Ð½Ð³. ÐÐ¸Ð½Ð°: ÐÐ±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµÑÐ¾ Ðµ Ð½ÐµÐ¸Ð·Ð±ÐµÐ¶Ð½Ð¾ ÐÐ°Ð½ÑÐµÐ»Ð°ÑÐ¸ÑÐ°ÑÐ° Ð·Ð° Ð¿ÑÐ°ÑÐ°ÑÐ° Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð½Ð° ÐÐ¸Ð½Ð° ÑÐ¾Ð¾Ð¿ÑÑÐ¸ Ð´ÐµÐºÐ° Ð³Ð¸ Ð·ÐµÐ¼Ð° Ð¿ÑÐµÐ´Ð²Ð¸Ð´ ÑÐµÐ·ÑÐ»ÑÐ°ÑÐ¸ÑÐµ Ð¾Ð´ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ, Ð´Ð¾Ð´Ð°Ð²Ð°ÑÑÐ¸ Ð´ÐµÐºÐ° Ð¼Ð½Ð¾Ð·Ð¸Ð½ÑÑÐ²Ð¾ÑÐ¾ Ð¢Ð°ÑÐ²Ð°Ð½ÑÐ¸ ÑÐ°ÐºÐ°Ð°Ñ Ð¼Ð¸Ñ, ÑÐ°Ð·Ð²Ð¾Ñ, ÑÐ°Ð·Ð¼ÐµÐ½Ð° Ð¸ ÑÐ¾ÑÐ°Ð±Ð¾ÑÐºÐ°. âÐÐµÐ· Ð¾Ð³Ð»ÐµÐ´ Ð½Ð° Ð¿ÑÐ¾Ð¼ÐµÐ½Ð¸ÑÐµ Ð½Ð° Ð¿Ð¾Ð»Ð¸ÑÐ¸ÑÐºÐ°ÑÐ° ÑÑÐµÐ½Ð° Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½, ÑÐ¸Ðµ Ð½Ðµ Ð¼Ð¾Ð¶Ð°Ñ Ð´Ð° Ð³Ð¾ Ð¿ÑÐ¾Ð¼ÐµÐ½Ð°Ñ Ð¿ÑÐ°Ð²ÐµÑÐ¾Ñ Ð¸ ÑÐ°Ð·Ð²Ð¾ÑÐ¾Ñ Ð½Ð° Ð¾Ð´Ð½Ð¾ÑÐ¸ÑÐµ Ð¼ÐµÑÑ Ð´Ð²ÐµÑÐµ ÑÑÑÐ°Ð½Ð¸ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ÑÐºÐ¸Ð¾Ñ ÑÐµÑÐ½ÐµÑ Ð¸Ð»Ð¸ Ð´Ð° Ð³Ð¾ Ð·Ð°Ð¿ÑÐ°Ñ Ð¸ÑÑÐ¾ÑÐ¸ÑÐºÐ¸Ð¾Ñ Ð¿ÑÐ¾ÑÐµÑ Ð²Ð¾ ÐºÐ¾Ñ ÑÐ°ÑÐºÐ¾Ð²Ð¸Ð½Ð°ÑÐ° Ð¼Ð¾ÑÐ° Ð¸ Ð½ÐµÐ¸Ð·Ð±ÐµÐ¶Ð½Ð¾ ÑÐµ Ð±Ð¸Ð´Ðµ Ð¿Ð¾Ð²ÑÐ¾ÑÐ½Ð¾ Ð¾Ð±ÐµÐ´Ð¸Ð½ÐµÑÐ°â, ÑÐµ Ð²ÐµÐ»Ð¸ Ð²Ð¾ ÑÐ¾Ð¾Ð¿ÑÑÐµÐ½Ð¸ÐµÑÐ¾. ÐÐ¸Ð½ÐµÑÐºÐ°ÑÐ° Ð²Ð»Ð°Ð´Ð° ÑÐµ Ð¿ÑÐ¾Ð´Ð¾Ð»Ð¶Ð¸ âÑÐµÑÐ¸ÑÐµÐ»Ð½Ð¾ Ð´Ð° ÑÐµ ÑÐ¿ÑÐ°Ð²ÑÐ²Ð° ÑÐ¾ ÑÐµÐ¿Ð°ÑÐ°ÑÐ¸ÑÑÐ¸ÑÐºÐ¸ÑÐµ ÑÐ¸Ð»Ð¸ ÐºÐ¾Ð¸ ÑÐµ Ð·Ð°Ð»Ð°Ð³Ð°Ð°Ñ Ð·Ð° Ð½ÐµÐ·Ð°Ð²Ð¸ÑÐ½Ð¾ÑÑ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð¸ Ð´Ð° ÑÐµ ÑÐ¿ÑÐ¾ÑÐ¸Ð²ÑÑÐ°Ð²ÑÐ²Ð° Ð½Ð° Ð½Ð°Ð´Ð²Ð¾ÑÐµÑÐ½Ð¾ÑÐ¾ Ð¼ÐµÑÐ°ÑÐµâ Ð¸ Ð´Ð° ÑÐ° Ð¿ÑÐ¾Ð¼Ð¾Ð²Ð¸ÑÐ° âÐ³Ð¾Ð»ÐµÐ¼Ð°ÑÐ° ÑÐµÐ» Ð·Ð° Ð½Ð°ÑÐ¸Ð¾Ð½Ð°Ð»Ð½Ð¾ Ð¾Ð±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµâ, Ð´Ð¾Ð´Ð°Ð´Ðµ ÑÐ°Ð°. Ð¢Ð°ÑÐ²Ð°Ð½ Ð¼Ñ Ð¾Ð´Ð³Ð¾Ð²Ð¾ÑÐ¸ Ð½Ð° ÐÐµÐºÐ¸Ð½Ð³ Ð¢Ð°ÑÐ²Ð°Ð½ÑÐºÐ°ÑÐ° Ð²Ð»Ð°Ð´Ð° Ð¸Ð·ÑÐ°Ð²Ð¸ Ð´ÐµÐºÐ° ÐÐ¸Ð½Ð° ÑÑÐµÐ±Ð° Ð´Ð° Ð³Ð¾ Ð¿Ð¾ÑÐ¸ÑÑÐ²Ð° Ð´ÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ¸Ð¾Ñ ÑÐ¸ÑÑÐµÐ¼ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð¸ Ð¾Ð´Ð»ÑÐºÐ¸ÑÐµ Ð½Ð° Ð½ÐµÐ³Ð¾Ð²Ð¸ÑÐµ Ð³ÑÐ°ÑÐ°Ð½Ð¸ Ð¸ Ð¿ÑÐ°Ð³Ð¼Ð°ÑÐ¸ÑÐ½Ð¾ Ð´Ð° Ð¿ÑÐ¸ÑÑÐ°Ð¿Ð¸ ÐºÐ¾Ð½ ÑÐµÐ·ÑÐ»ÑÐ°ÑÐ¸ÑÐµ Ð¾Ð´ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ. ÐÐµÐºÐ¸Ð½Ð³ ÑÑÐµÐ±Ð° Ð´Ð° Ð²Ð¾Ð´Ð¸ ÑÐ°Ð·Ð³Ð¾Ð²Ð¾ÑÐ¸ ÑÐ¾ Ð´ÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ¸ Ð¸Ð·Ð±ÑÐ°Ð½Ð°ÑÐ°, Ð»ÐµÐ³Ð¸ÑÐ¸Ð¼Ð½Ð° Ð²Ð»Ð°Ð´Ð° Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð²ÑÐ· Ð¾ÑÐ½Ð¾Ð²Ð° Ð½Ð° ÐµÐ´Ð½Ð°ÐºÐ²Ð¾ÑÑ Ð¸ Ð¼ÐµÑÑÑÐµÐ±Ð½Ð¾ Ð¿Ð¾ÑÐ¸ÑÑÐ²Ð°ÑÐµ, Ð±ÐµÐ· Ð¿Ð¾ÑÑÐ°Ð²ÑÐ²Ð°ÑÐµ Ð¿ÑÐµÐ´ÑÑÐ»Ð¾Ð²Ð¸, Ð¸Ð·ÑÐ°Ð²Ð¸ Ð¡Ð¾Ð²ÐµÑÐ¾Ñ Ð·Ð° Ð¿ÑÐ°ÑÐ°ÑÐ° Ð½Ð° ÐºÐ¾Ð½ÑÐ¸Ð½ÐµÐ½ÑÐ°Ð»Ð½Ð° ÐÐ¸Ð½Ð° Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½, ÐºÐ¾Ñ Ðµ Ð·Ð°Ð´Ð¾Ð»Ð¶ÐµÐ½ Ð·Ð° Ð¾Ð±Ð»Ð¸ÐºÑÐ²Ð°ÑÐµ Ð½Ð° Ð¿Ð¾Ð»Ð¸ÑÐ¸ÐºÐ°ÑÐ° ÐºÐ¾Ð½ ÐÐµÐºÐ¸Ð½Ð³. ÐÐ¸Ð½Ð° Ð¾Ð´Ð±Ð¸Ð²Ð° Ð´Ð° ÑÐ°Ð·Ð³Ð¾Ð²Ð°ÑÐ° ÑÐ¾ Ð¿ÑÐµÑÑÐµÐ´Ð°ÑÐµÐ»Ð¾Ñ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½, ÐÐ°Ð¸ Ð§Ð¸Ð½Ð³-ÑÐµ, ÐºÐ¾Ð³Ð¾ Ð³Ð¾ Ð½Ð°ÑÐµÐºÑÐ²Ð° âÑÐµÐ¿Ð°ÑÐ°ÑÐ¸ÑÑâ. ÐÐ°Ð¸, ÐºÐ¾Ñ Ðµ Ð¸ Ð¿ÑÐµÑÑÐµÐ´Ð°ÑÐµÐ» Ð½Ð° ÐÐÐ, Ð¸ÑÑÐ°ÐºÐ½ÑÐ²Ð° Ð´ÐµÐºÐ° ÑÐ°Ð¼Ð¾ Ð½Ð°ÑÐ¾Ð´Ð¾Ñ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð¼Ð¾Ð¶Ðµ Ð´Ð° Ð¾Ð´Ð»ÑÑÐ¸ Ð·Ð° ÑÐ²Ð¾ÑÐ°ÑÐ° Ð¸Ð´Ð½Ð¸Ð½Ð°. ÐÑÐµÐ´ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ, ÐÐ¸Ð½Ð° Ð¸ÑÐ¿ÑÐ°ÑÐ¸ Ð´ÐµÑÐµÑÐ¸ÑÐ¸ Ð²Ð¾ÐµÐ½Ð¸ Ð°Ð²Ð¸Ð¾Ð½Ð¸ Ð¸ Ð±ÑÐ¾Ð´Ð¾Ð²Ð¸ Ð²Ð¾ Ð¢Ð°ÑÐ²Ð°Ð½ ÐÐ´Ð½Ð¾ÑÐ¸ÑÐµ ÑÐ¾ ÐÐ¸Ð½Ð° Ð½Ðµ Ð±ÐµÐ° Ð¼ÐµÑÑ Ð³Ð»Ð°Ð²Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¸ Ð½Ð° Ð¸Ð·Ð±Ð¾ÑÐ½Ð°ÑÐ° ÐºÐ°Ð¼Ð¿Ð°ÑÐ°, ÐºÐ¾ÑÐ° ÑÐµ ÑÐ¾ÐºÑÑÐ¸ÑÐ°ÑÐµ Ð½Ð° Ð´Ð¾Ð¼Ð°ÑÐ½Ð¸ Ð¿ÑÐ°ÑÐ°ÑÐ° ÐºÐ°ÐºÐ¾ ÑÑÐ¾ ÑÐµ Ð±ÐµÐ·Ð±ÐµÐ´Ð½Ð¾ÑÑÐ° Ð½Ð° Ð²Ð¾Ð´Ð°ÑÐ° Ð¸ ÑÑÐ¸Ð»Ð¸ÑÐ½Ð¸ÑÐµ Ð¾Ð±ÑÐ¾ÑÐ¸. Ð¡ÐµÐ¿Ð°Ðº, ÐÐ¸Ð½Ð° Ð¿Ð¾ÑÑÐ¾ÑÐ°Ð½Ð¾ Ð³Ð¾ ÐºÑÐ¸ÑÐ¸ÐºÑÐ²Ð°ÑÐµ ÐºÐ°Ð½Ð´Ð¸Ð´Ð°ÑÐ¾Ñ Ð½Ð° ÐÐÐ Ð·Ð° Ð³ÑÐ°Ð´Ð¾Ð½Ð°ÑÐ°Ð»Ð½Ð¸Ðº Ð½Ð° Ð¢Ð°ÑÐ¿ÐµÑ, ÐÑÐ¼Ð° Ð¨ÐµÐ½, Ð¿ÑÐµÐ´ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ Ð¸ Ð¼Ñ Ð²Ð¾Ð²ÐµÐ´Ðµ ÑÐ°Ð½ÐºÑÐ¸Ð¸ Ð·Ð° âÑÐµÐ¿Ð°ÑÐ°ÑÐ¸Ð·Ð°Ð¼â. ÐÐ¾ Ð¿ÐµÑÐ¾ÐºÐ¾Ñ, ÐÐ¸Ð½Ð° Ð¸ÑÐ¿ÑÐ°ÑÐ¸ Ð´ÐµÑÐµÑÐ¸ÑÐ¸ Ð²Ð¾ÐµÐ½Ð¸ Ð°Ð²Ð¸Ð¾Ð½Ð¸ Ð¸ Ð²Ð¾ÐµÐ½Ð¸ Ð±ÑÐ¾Ð´Ð¾Ð²Ð¸ Ð²Ð¾ Ð²Ð¾Ð·Ð´ÑÑÐ½Ð¸Ð¾Ñ Ð¿ÑÐ¾ÑÑÐ¾Ñ Ð¸ Ð²Ð¾Ð´Ð¸ÑÐµ Ð¾ÐºÐ¾Ð»Ñ Ð¢Ð°ÑÐ²Ð°Ð½.",
+      "paragraph_2": "ÐÐ¸Ð½Ð° ÑÑÑÐ¾Ð²Ð¾ Ð¿ÑÐµÐ´ÑÐ¿ÑÐµÐ´Ð¸ Ð´ÐµÐºÐ° âÐ¾Ð±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµÑÐ¾â Ð½Ðµ Ð¼Ð¾Ð¶Ðµ Ð´Ð° ÑÐµ Ð·Ð°Ð¿ÑÐµ, ÑÐµÐ°Ð³Ð¸ÑÐ°ÑÑÐ¸ Ð½Ð° ÑÐµÐ·ÑÐ»ÑÐ°ÑÐ¸ÑÐµ Ð¾Ð´ Ð»Ð¾ÐºÐ°Ð»Ð½Ð¸ÑÐµ Ð¸Ð·Ð±Ð¾ÑÐ¸ Ð²Ð¾ Ð¢Ð°ÑÐ²Ð°Ð½ , Ð½Ð° ÐºÐ¾Ð¸ Ð²Ð»Ð°Ð´ÐµÑÐ°ÑÐºÐ°ÑÐ° ÐÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ° Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð° Ð¿Ð°ÑÑÐ¸ÑÐ° (ÐÐÐ) Ð³Ð¾ Ð´ÑÐ¿Ð»Ð¸ÑÐ°ÑÐµ Ð±ÑÐ¾ÑÐ¾Ñ Ð½Ð° Ð³ÑÐ°Ð´Ð¾Ð²Ð¸ Ð¸ Ð¾ÐºÑÑÐ·Ð¸ Ð¿Ð¾Ð´ Ð½ÐµÑÐ·Ð¸Ð½Ð° Ð²Ð»Ð°ÑÑ, Ð¸ Ð¿Ð¾ÐºÑÐ°Ñ ÑÐ¾Ð° ÑÑÐ¾ ÑÐ° Ð·Ð°Ð³ÑÐ±Ð¸ ÑÑÐºÐ°ÑÐ° Ð·Ð° Ð³ÑÐ°Ð´Ð¾Ð½Ð°ÑÐ°Ð»Ð½Ð¸Ðº Ð½Ð° Ð¢Ð°ÑÐ¿ÐµÑ.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "기사 텍스트가 Cyrillic(키릴 문자, 러시아어로 보이는) 인코딩 오류로 인해 읽을 수 없는 상태입니다. 하지만 제목과 맥락에서 추론하면: **제목 번역(추정):** \"타이완 선거에 대한 중국: 니콕(통일?)은 먼저 금지될 수 없다\" 또는 유사한 내용으로 보입니다. **본문 추정 내용:** 타이완 선거 결과에 대한 중국의 반응, 통일 가능성에 대한 중국의 경고/위협, 타이완 정부의 영토 "
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612|026|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "MAC urges China to respect elections - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "The Mainland Affairs Council (MAC) yesterday urged Beijing to respect Taiwan’s democracy and the choices of its people after the Chinese government responded to Saturday’s local election results by reiterating its goal of unification.",
+      "paragraph_2": "The smooth completion of the elections demonstrated the maturity and resilience of Taiwanese democracy, as well as the freedom of Taiwanese voters to choose their preferred candidates in a “festive election atmosphere,” the MAC said. “The Beijing authorities should respect Taiwan’s democratic system and the choices of Taiwanese.”",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만-중국 간의 직접적인 군사행동, 위협, 침범 등 일방적 행위가 아닌 외교적 입장 표명과 대화 촉구만 다루고 있으며, 이는 국가 간 안보에 직접 영향을 주는 행위가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 긴장·갈등(중국의 통일 주장 반복, 대만의 민주주의 존중 촉구, 양측의 입장 대립)을 다루고 있으나 CAMEO 026과 +4.0 점수는 협력적/긍정적으"
+      }
+    },
+    "https://news.ltn.com.tw/news/focus/breakingnews/5657803|026|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "《TAIPEI TIMES》 MAC urges China to respect elections - 焦點 - 自由時報電子報",
+      "text_len": 2500,
+      "paragraph_1": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。",
+      "paragraph_2": "Republic of China flags and a podium at the Mainland Affairs Council in Taipei are pictured in an undated photograph.\r\nPhoto: Chen Yu-fu, Taipei Times",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 MAC의 성명과 중국 대응을 보도하지만, 실제 군사적·안보적 행위(미사일 발사, 무력시위, 영공침범, 위협 등)가 아닌 선거 결과에 대한 외교적 입장 표명과 대화 촉구만을 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 \"대화와 협력 촉구, 평등과 존엄 원칙 강조\"로 협력적·긍정적 방향과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://english.aawsat.com/world/5346198-chinese-military-tests-new-taiwan-landing-tactics-coastal-drills|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
+      "text_len": 2500,
+      "paragraph_1": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
+      "paragraph_2": "China views democratically governed Taiwan as its own territory, despite Taipei's rejection of Beijing's sovereignty claims, and has never renounced the use of force to bring it under Chinese control.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국이 대만을 겨냥하여 상정한 대규모 군사훈련(상륙작전 시뮬레이션)을 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 일방적 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 위협적 군사 역량 강화와 대만 침공 시나리오 준비를 다루고 있어 명백히 부정적/갈등적이나, GDELT가 +5.0(협력적/긍정적)으로 분류했으므로 심각한 불일치입니다. 최종: 아니오"
+      }
+    },
+    "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Beijing's Reported Taiwan Invasion Rehearsal Has a New Trick Up Its Sleeve: Civilian Ships – RedState",
+      "text_len": 2500,
+      "paragraph_1": "A week-long amphibious landing exercise being carried out by China's military is making some people in Taiwan very nervous. Other people in places ranging from Japan to the Philippines are likely keeping an eye on this as well.",
+      "paragraph_2": "The exercise reportedly is introducing a new twist: Using civilian cargo ships to help bridge the 175-mile ocean gap between Taiwan and China.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 중국이 대만을 겨냥하여 상정한 군사훈련(양서류 상륙 연습, 침략 대비 작전)을 수행하고 있으며, 이는 대만의 안보에 직접적으로 영향을 주는 국가 간 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 대만 침략 시뮬레이션, 무력 위협, 군사 능력 시연을 다루고 있어 명백히 갈등적/위협적이나, GDELT가 부여한 GoldsteinScale +1.9는 \"협력적/긍정적\"을 "
+      }
+    },
+    "https://focustaiwan.tw:443/business/202611290009|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan vote signals healthy democracy, stable U.S. ties: Scholar - Focus Taiwan",
+      "text_len": 2500,
+      "paragraph_1": "San Francisco, Nov. 28 (CNA) Taiwan's local election results showed that the country's democracy remains healthy, with voters willing to consider alternative candidates, while Taipei's ties with Washington were unlikely to change significantly following the vote, a U.S. scholar said Saturday.",
+      "paragraph_2": "Speaking with CNA, Kharis Templeman (祁凱立), a scholar at Stanford University's Hoover Institution, said the ruling Democratic Progressive Party (DPP) and opposition Kuomintang (KMT) remained competitive in most races, with the DPP making gains in mayoral and county magistrate elections across Taiwan.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만의 국내 선거 결과를 다루고 있으며, 대만-미국 간 직접적인 국가급 행위(군사행동, 외교 조치, 위협 등)가 아니라 미국 학자의 선거 평가와 향후 관계 전망에 대한 의견만 담고 있습니다. 조건2: 예 — 기사의 논조는 대만 민주주의의 건전성을 긍정적으로 평가하고 미국과의 관계가 안정적으로 유지될 것으로 전망하는 우호적 내용입니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868631|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "2026 Elections: Taiwan vote signals healthy democracy: scholar - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan’s local election results showed that the country’s democracy remains  healthy, with voters willing to consider alternative  candidates, while Taipei’s ties with Washington were  unlikely to change significantly following the vote, a US  scholar said Saturday.",
+      "paragraph_2": "Kharis Templeman (祁凱立), a  scholar at Stanford University’s Hoover Institution, said the  ruling Democratic Progressive Party (DPP) and opposition Chinese Nationalist Party (KMT) remained competitive in most races,  with the DPP making gains in mayoral and county  magistrate elections across Taiwan.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 국내 선거 결과와 민주주의 평가를 주로 다루며, 대만-미국 간 국가급 행위(군사행동, 정책 결정, 공식 외교 조치 등)를 직접적으로 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 대만 민주주의의 건강성을 긍정적으로 평가하고 대만-미국 관계의 연속성과 안정성을 강조하는 우호적 내용으로, 양수 점수(+3.5)와 일치합니다. 최종: 아니오"
       }
     }
   }

@@ -1,20 +1,20 @@
 {
  "date": "2026-11-29",
- "generated_at": "2026-11-29T09:29:22.456899",
+ "generated_at": "2026-11-29T21:30:28.536897",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 35,
- "n_coded": 35,
- "n_relevant": 19,
+ "n_articles": 64,
+ "n_coded": 64,
+ "n_relevant": 28,
  "stats": {
-  "api_calls": 35,
+  "api_calls": 29,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 375224,
-  "input_uncached": 5466,
+  "cache_read": 309008,
+  "input_uncached": 13919,
   "folded": 0
  },
  "articles": {
@@ -357,6 +357,254 @@
    },
    "mentions": 1,
    "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains | News | Al Jazeera"
+  },
+  "http://www.asiabulletin.com/news/279472629/chinese-operatives-allegedly-used-taiwanese-citizens-photos-to-create-20000-fake-facebook-accounts": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 12,
+   "title": "Chinese operatives allegedly used Taiwanese citizens' photos to create 20,000 fake Facebook accounts"
+  },
+  "https://vecer.mk/svet/kina-po-izborite-na-tajvan-nikoj-ne-mozhe-da-go-zapre-obedinuvanjeto-703fee08-3a77-4c1e-9e4c-27dbef10a3f5": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 10,
+   "title": "ÐÐ¸Ð½Ð° Ð¿Ð¾ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½: ÐÐ¸ÐºÐ¾Ñ Ð½Ðµ Ð¼Ð¾Ð¶Ðµ Ð´Ð° Ð³Ð¾ Ð·Ð°Ð¿ÑÐµ Ð¾Ð±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµÑÐ¾"
+  },
+  "https://pina.com.fj/2026/11/30/ffa-members-seek-common-ground-with-partners-ahead-of-wcpfc/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "FFA members seek common ground with Partners ahead of WCPFC | PINA"
+  },
+  "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Beijing's Reported Taiwan Invasion Rehearsal Has a New Trick Up Its Sleeve: Civilian Ships – RedState"
+  },
+  "https://www.federalna.ba/nakon-izbora-na-tajvanu-nr-kina-upozorila-da-se-ponovno-ujedinjenje-ne-moze-zaustaviti-u8mel": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Nakon izbora na Tajvanu, NR Kina upozorila da se ponovno ujedinjenje ne može zaustaviti"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "MAC urges China to respect elections - Taipei Times"
+  },
+  "https://www.lexpress.fr/monde/asie/taiwan-pekin-brandit-a-nouveau-la-menace-de-la-reunification-apres-les-elections-locales-TKO5FMWIBVDSBNVIKZBESSVZW4/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Taïwan : Pékin brandit à nouveau la menace de la \"réunification\" après les élections locales – L'Express"
+  },
+  "https://www.chinatechnews.com/2026/11/29/133916-china-responds-to-taiwan-local-elections-with-new-call-for-reunification": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China responds to Taiwan local elections with new call for 'reunification' - ChinaTechNews.com"
+  },
+  "https://www.glassrpske.com/cir/novosti/svijet/peking-politicke-promjene-na-tajvanu-nece-zaustaviti-ujedinjenje-kine/664323": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Пекинг: Политичке промјене на Тајвану неће зауставити уједињење Кине - Glas Srpske"
+  },
+  "https://www.publico.pt/2026/11/29/mundo/noticia/china-reage-eleicoes-locais-taiwan-novo-apelo-reunificacao-inevitavel-2196700": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "China reage às eleições locais de Taiwan com novo apelo à “reunificação inevitável”\r\n | Ásia | PÚBLICO"
+  },
+  "https://focustaiwan.tw:443/business/202611290009": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 9,
+   "title": "Taiwan vote signals healthy democracy, stable U.S. ties: Scholar - Focus Taiwan"
+  },
+  "https://www.alwatan.com.sa/article/1190210": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "100 سفينة صينية تهز معادلة النفوذ الأمريكي - جريدة الوطن السعودية"
+  },
+  "https://www.globaltimes.cn/page/202611/1375274.shtml": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Political changes on Taiwan island cannot stop trend of reunification: spokesperson - Global Times"
+  },
+  "https://www.theepochtimes.com/china/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan-6130613": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan | The Epoch Times"
+  },
+  "https://focustaiwan.tw/politics/202611290010": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "DPP leads in major cities' council seats, KMT ahead nationwide - Focus Taiwan"
+  },
+  "https://www.busan.com/view/busan/view.php?code=2026112917434459311": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "위기의 젠슨황… 불륜 상대 연계 中시설서 ‘블랙웰’ 발견 - 부산일보"
+  },
+  "http://www.washingtonexaminer.com/op-eds/4815479/us-allies-defense-spending-israel-ukraine-taiwan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "America needs allies that fight their own battles"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868631": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "2026 Elections: Taiwan vote signals healthy democracy: scholar - Taipei Times"
+  },
+  "https://news.bg/comments/kitay-ne-hrani-ilyuzii-za-trayno-razvedryavane-sas-sasht-i-barza-da-izpolzva-blagovolenieto-na-tramp.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Китай не храни илюзии за трайно разведряване със САЩ и бърза да използва благоволението на Тръмп - News.bg"
+  },
+  "https://www.objevit.cz/cina-znovu-zduraznuje-sve-naroky-na-tchaj-wan-vysledky-mistnich-voleb-podle-pekingu-na-sjednoceni-nic-nezmeni-t247240": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Čína znovu zdůrazňuje své nároky na Tchaj-wan. Výsledky místních voleb podle Pekingu na sjednocení nic nezmění | Objevit.cz"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868623": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "2026 Elections: ‘Ocean Wave’ lifted boats nationwide - Taipei Times"
+  },
+  "https://alquds.com/ar/posts/280017": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "تايوان ترصد تحركات بحرية صينية مكثفة حول الجزيرة وبكين تؤكد حتمية التوحيد | جريدة القدس"
+  },
+  "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Taiwans progressieve regeringspartij wint bij lokale verkiezingen, maar grijpt naast hoofdstad Taipei - NRC"
+  },
+  "https://pjmedia.com/lucas-greenberg/2026/11/29/china-calls-reunification-inevitable-just-18-of-taiwanese-polled-want-it-now-n4959835": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "China Says 'Reunification' Is Inevitable. Just 1.8% of Taiwanese Want It Now. – PJ Media"
+  },
+  "https://noticias.r7.com/internacional/apos-eleicoes-em-taiwan-china-afirma-que-a-reunificacao-nao-pode-ser-impedida-29112026/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Após eleições em Taiwan, China afirma que a “reunificação” não pode ser impedida – R7 Notícias"
+  },
+  "https://www.dailymail.com/news/article-16330429/China-issues-warning-Taiwan-claiming-unification-inevitable.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "China issues chilling warning to Taiwan claiming unification is 'inevitable' after island nation's ruling party makes gains in elections | Daily Mail Online"
+  },
+  "https://www.taipeitimes.com/News/biz/archives/2026/11/30/2003868598": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "US Senate to question Jensen Huang - Taipei Times"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5657803": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "《TAIPEI TIMES》 MAC urges China to respect elections - 焦點 - 自由時報電子報"
+  },
+  "https://www.manilatimes.net/2026/11/30/world/asia-oceania/taiwan-ruling-party-concedes-defeat-in-taipei-polls/2479634": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Taiwan ruling party concedes defeat in Taipei polls | The Manila Times"
   }
  }
 }

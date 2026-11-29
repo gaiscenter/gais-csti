@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:23:13.016700",
+  "generated_at": "2026-11-29T21:27:55.221425",
   "query_date": "2026-11-29",
   "total_rows": 123,
   "dates": [
@@ -100,7 +100,7 @@
       -1.4041,
       1.1286,
       2.2815,
-      0.4614
+      -0.5906
     ],
     "CHN_response": [
       -0.1043,
@@ -133,7 +133,7 @@
       -1.4432,
       0.4028,
       1.4568,
-      -0.8769
+      0.8717
     ],
     "USA_threat": [
       -0.0635,
@@ -166,7 +166,7 @@
       -2.2534,
       -0.165,
       -1.3336,
-      -0.0261
+      -0.0533
     ],
     "USA_response": [
       -4.0045,
@@ -203,9 +203,9 @@
     ]
   },
   "current": {
-    "CHN_threat": 0.4614,
-    "CHN_response": -0.8769,
-    "USA_threat": -0.0261,
+    "CHN_threat": -0.5906,
+    "CHN_response": 0.8717,
+    "USA_threat": -0.0533,
     "USA_response": -0.4816
   },
   "level": {
@@ -248,7 +248,7 @@
           -1.4041,
           1.1286,
           2.2815,
-          0.4614
+          -0.5906
         ],
         "CHN_response": [
           -0.1043,
@@ -281,7 +281,7 @@
           -1.4432,
           0.4028,
           1.4568,
-          -0.8769
+          0.8717
         ],
         "USA_threat": [
           -0.0635,
@@ -314,7 +314,7 @@
           -2.2534,
           -0.165,
           -1.3336,
-          -0.0261
+          -0.0533
         ],
         "USA_response": [
           -4.0045,
@@ -351,9 +351,9 @@
         ]
       },
       "current": {
-        "CHN_threat": 0.4614,
-        "CHN_response": -0.8769,
-        "USA_threat": -0.0261,
+        "CHN_threat": -0.5906,
+        "CHN_response": 0.8717,
+        "USA_threat": -0.0533,
         "USA_response": -0.4816
       },
       "level": {
@@ -528,7 +528,7 @@
           0.2857,
           0.4404,
           0.6097,
-          -1.5108
+          -1.7106
         ],
         "CHN_response": [
           -0.1043,
@@ -560,8 +560,8 @@
           -0.5559,
           0.0124,
           0.6397,
-          2.5012,
-          -0.1861
+          2.4819,
+          0.2221
         ],
         "USA_threat": [
           -0.0635,
@@ -594,7 +594,7 @@
           -3.2322,
           -2.6671,
           -0.0521,
-          -1.5603
+          -0.4622
         ],
         "USA_response": [
           -4.0045,
@@ -627,12 +627,11 @@
           -3.7738,
           -2.3611,
           -0.9632,
-          -1.025
+          -1.9115
         ]
       },
       "carried_forward": {
-        "USA_response": true,
-        "USA_threat": true
+        "USA_response": true
       }
     },
     "military": {
@@ -668,7 +667,7 @@
           0.0112,
           0.5417,
           3.2232,
-          1.4738
+          2.1436
         ],
         "CHN_response": [
           0.7333,
@@ -701,7 +700,7 @@
           0.0952,
           1.6667,
           0.5841,
-          0.5538
+          1.6491
         ],
         "USA_threat": [
           0.0,
@@ -771,13 +770,13 @@
         ]
       },
       "current": {
-        "CHN_threat": 1.4738,
-        "CHN_response": 0.5538,
+        "CHN_threat": 2.1436,
+        "CHN_response": 1.6491,
         "USA_threat": 0.0,
         "USA_response": 0.0
       },
       "level": {
-        "CHN_threat": "mod",
+        "CHN_threat": "crit",
         "CHN_response": "mod",
         "USA_threat": "mod",
         "USA_response": "mod"
@@ -948,7 +947,7 @@
           0.0889,
           -0.9667,
           0.1723,
-          -0.2769
+          0.6722
         ],
         "CHN_response": [
           0.7333,
@@ -981,7 +980,7 @@
           0.0952,
           1.6667,
           3.7154,
-          2.8571
+          1.75
         ],
         "USA_threat": [
           0.0,
@@ -1504,7 +1503,7 @@
           -0.0,
           -0.594,
           2.5781,
-          1.5037
+          1.2163
         ],
         "CHN_response": [
           0.0,
@@ -1537,7 +1536,7 @@
           0.1399,
           0.0952,
           1.2398,
-          1.1534
+          2.0218
         ],
         "USA_threat": [
           0.0,
@@ -1607,14 +1606,14 @@
         ]
       },
       "current": {
-        "CHN_threat": 1.5037,
-        "CHN_response": 1.1534,
+        "CHN_threat": 1.2163,
+        "CHN_response": 2.0218,
         "USA_threat": -0.2917,
         "USA_response": -0.1805
       },
       "level": {
         "CHN_threat": "mod",
-        "CHN_response": "mod",
+        "CHN_response": "high",
         "USA_threat": "mod",
         "USA_response": "mod"
       },
@@ -1784,7 +1783,7 @@
           -1.1881,
           -0.7138,
           1.1984,
-          -0.5233
+          -0.8171
         ],
         "CHN_response": [
           0.0,
@@ -1817,7 +1816,7 @@
           -0.8723,
           -0.5406,
           4.2725,
-          1.7562
+          2.1109
         ],
         "USA_threat": [
           0.0,
@@ -2037,23 +2036,23 @@
     "window_days": 30,
     "run_date": "2026-11-29",
     "events": {
-      "total_events_matched": 4689,
-      "total_mentions_matched": 18921,
-      "military_events": 117,
-      "military_mentions": 560,
+      "total_events_matched": 4766,
+      "total_mentions_matched": 19309,
+      "military_events": 126,
+      "military_mentions": 596,
       "supply_events": 114,
       "supply_mentions": 490,
-      "diplomatic_events": 537,
-      "diplomatic_mentions": 2036,
+      "diplomatic_events": 550,
+      "diplomatic_mentions": 2096,
       "by_partner": {
         "CHN": {
-          "events_all": 3219,
-          "events_military": 115,
+          "events_all": 3285,
+          "events_military": 124,
           "events_supply": 85,
-          "events_diplomatic": 417
+          "events_diplomatic": 430
         },
         "USA": {
-          "events_all": 1470,
+          "events_all": 1481,
           "events_military": 2,
           "events_supply": 29,
           "events_diplomatic": 120
@@ -2070,104 +2069,108 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-11-29",
-      "checked": 86,
-      "flagged": 73,
+      "checked": 95,
+      "flagged": 78,
       "flagged_urls": [
-        "https://executivedigest.sapo.pt/taiwan-inicia-eleicoes-locais-sob-alertas-de-interferencia-chinesa/",
-        "https://www.dw.com/en/australia-solomon-islands-sign-sweeping-pact-seen-as-countering-china/a-80043646",
-        "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html",
-        "http://www.goskagit.com/news/world/taiwan-awaits-local-election-results-as-china-watches/article_0202ae38-cc57-5239-b77d-bc979e4353d7.html",
-        "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/",
-        "https://ksevradio.com/china-says-reunification-cannot-be-stopped-after-taiwan-election/",
-        "https://focustaiwan.tw:443/politics/202611290008",
-        "https://www.smh.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
-        "https://lactualite.com/actualites/lopposition-taiwanaise-conserve-le-controle-de-taipei-lors-delections-locales/",
-        "https://www.rediff.com/news/report/alice-huang-was-in-touch-with-china-during-affair-with-ex-nvidia-ceo-report/20261123.htm",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
-        "https://www.arabtimesonline.com/news/us-takes-china-dispute-over-taiwan-flight-restrictions-to-un-aviation-body/",
-        "https://lufkindailynews.com/news_reuters/top_news/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/article_8e741ad5-0954-57c6-8062-fec432a55c67.html",
-        "https://ria.ru/20261125/kitay-2133758804.html",
-        "https://www.theage.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
-        "https://www.kathimerini.com.cy/gr/kosmos/apeiles-tramp-gia-neoys-dasmoys",
-        "https://focustaiwan.tw/politics/202611260013",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/24/2003868283",
-        "https://japantoday.com/category/world/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders",
-        "https://www.guampdn.com/news/gvb-showcases-guam-at-asia-s-largest-travel-fair-attracting-more-than-380k-visitors/article_59be74a3-af25-4a59-bb9f-e50274e8e879.html",
-        "https://www.kathimerini.gr/world/564614521/apeiles-tramp-gia-neoys-dasmoys-pos-antedrasan-kina-vrazilia-e-e-kai-dimokratikoi-stis-ipa/",
-        "https://www.dw.com/en/fact-check-deepfakes-and-us-abandons-taiwan-claims-spread-ahead-of-vote/a-80004834",
-        "https://www.merimbulanewsweekly.com.au/story/9399903/china-says-reunification-with-taiwan-cannot-be-stopped/",
-        "https://www.hindustantimes.com/world-news/taiwan-heads-for-local-elections-ahead-of-2028-presidential-race-china-keeps-a-close-eye-101795827184750.html",
-        "https://www.ng.ru/world/2026-11-24/6_9631_elections.html",
-        "https://www.centralwesterndaily.com.au/story/9399903/china-says-reunification-with-taiwan-cannot-be-stopped/",
-        "https://anbaaonline.com/news/350459",
-        "https://focustaiwan.tw:443/politics/202611240008",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5656990",
-        "https://www.theglobeandmail.com/politics/article-taiwan-middle-power-pitch-belongs-carneys-trade-diversification-push/",
-        "https://www.nile.eg/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%84%D8%AD%D8%B2%D8%A8-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85",
-        "https://www.lasillavacia.com/en-vivo/bula-se-reunio-con-embajador-chino-tras-visita-de-congresistas-a-taiwan/",
-        "https://www.bursa.ro/the-korea-times-serviciile-de-informatii-sud-coreene-neaga-ca-ar-fi-oferit-informatii-chinei-despre-taiwan-67112168",
-        "https://www.straitstimes.com/asia/east-asia/jensen-huang-is-back-but-it-wont-be-business-as-usual-for-taiwans-tech-industry",
-        "http://www.thejakartapost.com/world/2026/11/25/australia-solomon-islands-sign-sweeping-pact-stymieing-china",
-        "https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%AE%D8%B1%D9%8A%D8%B7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9",
-        "https://www.moneycontrol.com/world/china-responds-to-taiwan-local-elections-with-new-call-for-reunification-article-14091052.html",
-        "https://www.businesstimes.com.sg/international/china-responds-taiwan-election-new-call-reunification-ruling-dpp-gains-key-cities",
-        "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/",
-        "https://www.mediafax.ro/stirile-zilei/serviciile-secrete-din-coreea-de-sud-neaga-ca-ar-fi-oferit-chinei-informatii-despre-taiwan-spionajul-ar-fi-vizat-eliberarea-unui-detinut-sud-coreean-23851507",
-        "https://www.jpost.com/business-and-innovation/article-915861",
-        "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
-        "https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/11/27/taiwan-celebra-elecciones-locales-que-mediran-las-fuerzas-de-los-partidos-pro-y-anti-pekin.shtml",
-        "http://www.dailyadvance.com/news/world/candidate-criticized-by-china-concedes-taipei-mayoral-race-in-taiwan-s-local-elections/article_4e2be8b7-b4ed-5be1-b25e-2fbb12f5826e.html",
-        "https://www.thecattlesite.com/news/us-beef-exports-to-taiwan-jump-23-in-september",
-        "https://www.straitstimes.com/asia/east-asia/china-says-reunification-cannot-be-stopped-after-taiwan-election",
-        "https://www.theepochtimes.com/world/taiwan-warns-carney-about-chinas-weaponization-of-interdependence-as-ottawa-seeks-deeper-ties-6128004",
-        "https://www.latimes.com/world-nation/story/2026-11-28/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
-        "https://www.businesstimes.com.sg/international/taiwan-goes-polls-tight-local-elections-china-watches",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/24/2003868281",
-        "https://www.mk.ru/politics/2026/11/29/pravyashhaya-partiya-tayvanya-dobilas-luchshego-rezultata-za-poslednee-desyatiletie.html",
-        "https://japantoday.com/category/world/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills",
-        "https://www.el-balad.com/17070688",
-        "https://www.lrt.lt/naujienos/pozicija/679/3126112/dovydas-skarolskis-taivanas-ar-kinijos-komunistai-leisimes-nukirsdinami",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5652219",
         "https://www.inquisitr.com/chiang-wan-wins-taipei-puma-shen/",
-        "https://www.riotimesonline.com/un-agency-faces-us-push-over-taiwan-flight-to-eswatini/",
-        "https://slguardian.org/taiwan-is-preparing-for-a-war-that-could-reshape-the-world/",
-        "https://timesofindia.indiatimes.com/india/asia-power-index-2026-us-china-india-rank-as-top-3-powers-pm-modi-second-to-xi-in-regional-leadership/articleshow/136088182.cms",
-        "https://www.fool.com/investing/2026/11/29/prediction-this-is-what-nvidia-will-be-worth-in-2030/",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/25/2003868355",
-        "https://www.ocregister.com/2026/11/24/from-yalta-to-shenzhen-the-return-of-spheres-of-influence-and-the-collapse-of-consensus/",
-        "https://asianews.network/jensen-huang-is-back-but-it-wont-be-business-as-usual-for-taiwans-tech-industry/",
-        "https://dominicanrepublicpost.com/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race/",
-        "https://www.inquisitr.com/taiwan-local-elections-puma-shen/",
-        "https://www.theepochtimes.com/opinion/should-the-us-preempt-china-with-a-naval-blockade-before-its-too-late-6126437",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5656990",
+        "https://www.dw.com/en/australia-solomon-islands-sign-sweeping-pact-seen-as-countering-china/a-80043646",
+        "https://www.rediff.com/news/report/alice-huang-was-in-touch-with-china-during-affair-with-ex-nvidia-ceo-report/20261123.htm",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/30/2003868631",
+        "https://www.orissapost.com/taiwan-welcomes-jensen-huangs-return-as-nvidia-ceo/",
+        "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916",
+        "https://www.lasillavacia.com/en-vivo/bula-se-reunio-con-embajador-chino-tras-visita-de-congresistas-a-taiwan/",
+        "https://www.el-balad.com/17070688",
+        "https://www.theage.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
+        "https://www.nile.eg/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%84%D8%AD%D8%B2%D8%A8-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85",
+        "https://www.ng.ru/world/2026-11-24/6_9631_elections.html",
+        "http://www.thejakartapost.com/world/2026/11/25/australia-solomon-islands-sign-sweeping-pact-stymieing-china",
+        "https://www.arabtimesonline.com/news/us-takes-china-dispute-over-taiwan-flight-restrictions-to-un-aviation-body/",
+        "https://www.kathimerini.gr/world/564614521/apeiles-tramp-gia-neoys-dasmoys-pos-antedrasan-kina-vrazilia-e-e-kai-dimokratikoi-stis-ipa/",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5652219",
+        "http://www.dailyadvance.com/news/world/candidate-criticized-by-china-concedes-taipei-mayoral-race-in-taiwan-s-local-elections/article_4e2be8b7-b4ed-5be1-b25e-2fbb12f5826e.html",
         "http://bworldonline.com/world/2026/11/27/797275/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
-        "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push",
-        "https://www.skai.gr/news/world/pekino-i-epanenosi-me-tin-taivan-den-mporei-na-stamatisei",
-        "https://focustaiwan.tw/politics/202611290007",
-        "https://www.taipeitimes.com/News/front/archives/2026/11/27/2003868470",
+        "https://japantoday.com/category/world/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills",
+        "https://dominicanrepublicpost.com/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race/",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/24/2003868283",
+        "https://focustaiwan.tw:443/politics/202611240008",
+        "https://www.straitstimes.com/asia/east-asia/china-says-reunification-cannot-be-stopped-after-taiwan-election",
+        "https://www.theglobeandmail.com/politics/article-taiwan-middle-power-pitch-belongs-carneys-trade-diversification-push/",
+        "https://executivedigest.sapo.pt/taiwan-inicia-eleicoes-locais-sob-alertas-de-interferencia-chinesa/",
+        "https://lufkindailynews.com/news_reuters/top_news/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/article_8e741ad5-0954-57c6-8062-fec432a55c67.html",
+        "https://www.smh.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
+        "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
+        "https://www.businesstimes.com.sg/international/taiwan-goes-polls-tight-local-elections-china-watches",
+        "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/",
+        "https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%AE%D8%B1%D9%8A%D8%B7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9",
+        "https://www.mk.ru/politics/2026/11/29/pravyashhaya-partiya-tayvanya-dobilas-luchshego-rezultata-za-poslednee-desyatiletie.html",
         "https://www.segye.com:443/newsView/20261127505562",
-        "https://www.orissapost.com/taiwan-welcomes-jensen-huangs-return-as-nvidia-ceo/"
+        "https://focustaiwan.tw/politics/202611290007",
+        "https://anbaaonline.com/news/350459",
+        "https://www.riotimesonline.com/un-agency-faces-us-push-over-taiwan-flight-to-eswatini/",
+        "https://www.lrt.lt/naujienos/pozicija/679/3126112/dovydas-skarolskis-taivanas-ar-kinijos-komunistai-leisimes-nukirsdinami",
+        "https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/11/27/taiwan-celebra-elecciones-locales-que-mediran-las-fuerzas-de-los-partidos-pro-y-anti-pekin.shtml",
+        "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/",
+        "https://www.bursa.ro/the-korea-times-serviciile-de-informatii-sud-coreene-neaga-ca-ar-fi-oferit-informatii-chinei-despre-taiwan-67112168",
+        "https://focustaiwan.tw:443/politics/202611290008",
+        "https://www.straitstimes.com/asia/east-asia/jensen-huang-is-back-but-it-wont-be-business-as-usual-for-taiwans-tech-industry",
+        "https://www.dw.com/en/fact-check-deepfakes-and-us-abandons-taiwan-claims-spread-ahead-of-vote/a-80004834",
+        "https://www.hindustantimes.com/world-news/taiwan-heads-for-local-elections-ahead-of-2028-presidential-race-china-keeps-a-close-eye-101795827184750.html",
+        "https://slguardian.org/taiwan-is-preparing-for-a-war-that-could-reshape-the-world/",
+        "https://pina.com.fj/2026/11/30/ffa-members-seek-common-ground-with-partners-ahead-of-wcpfc/",
+        "https://www.inquisitr.com/taiwan-local-elections-puma-shen/",
+        "https://japantoday.com/category/world/taiwan-holds-elections-to-choose-mayors-and-other-local-leaders",
+        "https://asianews.network/jensen-huang-is-back-but-it-wont-be-business-as-usual-for-taiwans-tech-industry/",
+        "https://www.theepochtimes.com/opinion/should-the-us-preempt-china-with-a-naval-blockade-before-its-too-late-6126437",
+        "https://www.businesstimes.com.sg/international/china-responds-taiwan-election-new-call-reunification-ruling-dpp-gains-key-cities",
+        "https://www.fool.com/investing/2026/11/29/prediction-this-is-what-nvidia-will-be-worth-in-2030/",
+        "https://ria.ru/20261125/kitay-2133758804.html",
+        "https://focustaiwan.tw/politics/202611260013",
+        "https://www.theepochtimes.com/world/taiwan-warns-carney-about-chinas-weaponization-of-interdependence-as-ottawa-seeks-deeper-ties-6128004",
+        "https://www.moneycontrol.com/world/china-responds-to-taiwan-local-elections-with-new-call-for-reunification-article-14091052.html",
+        "https://english.aawsat.com/world/5346198-chinese-military-tests-new-taiwan-landing-tactics-coastal-drills",
+        "https://www.merimbulanewsweekly.com.au/story/9399903/china-says-reunification-with-taiwan-cannot-be-stopped/",
+        "https://www.kathimerini.com.cy/gr/kosmos/apeiles-tramp-gia-neoys-dasmoys",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
+        "http://www.goskagit.com/news/world/taiwan-awaits-local-election-results-as-china-watches/article_0202ae38-cc57-5239-b77d-bc979e4353d7.html",
+        "https://www.federalna.ba/nakon-izbora-na-tajvanu-nr-kina-upozorila-da-se-ponovno-ujedinjenje-ne-moze-zaustaviti-u8mel",
+        "https://www.centralwesterndaily.com.au/story/9399903/china-says-reunification-with-taiwan-cannot-be-stopped/",
+        "https://focustaiwan.tw:443/business/202611290009",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/25/2003868355",
+        "https://www.latimes.com/world-nation/story/2026-11-28/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+        "https://timesofindia.indiatimes.com/india/asia-power-index-2026-us-china-india-rank-as-top-3-powers-pm-modi-second-to-xi-in-regional-leadership/articleshow/136088182.cms",
+        "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push",
+        "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
+        "https://www.thecattlesite.com/news/us-beef-exports-to-taiwan-jump-23-in-september",
+        "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html",
+        "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534",
+        "https://www.taipeitimes.com/News/front/archives/2026/11/27/2003868470",
+        "https://www.guampdn.com/news/gvb-showcases-guam-at-asia-s-largest-travel-fair-attracting-more-than-380k-visitors/article_59be74a3-af25-4a59-bb9f-e50274e8e879.html",
+        "https://www.mediafax.ro/stirile-zilei/serviciile-secrete-din-coreea-de-sud-neaga-ca-ar-fi-oferit-chinei-informatii-despre-taiwan-spionajul-ar-fi-vizat-eliberarea-unui-detinut-sud-coreean-23851507",
+        "https://www.ocregister.com/2026/11/24/from-yalta-to-shenzhen-the-return-of-spheres-of-influence-and-the-collapse-of-consensus/",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5657803",
+        "https://www.jpost.com/business-and-innovation/article-915861"
       ],
       "corrections_applied": 13,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 86,
+      "api_calls": 14,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 164000,
-        "output_tokens": 22458,
+        "input_tokens": 29626,
+        "output_tokens": 3957,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 0,
+      "cache_hits": 81,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.USA_threat",
         "overall.USA_response",
-        "overall.USA_threat",
         "supply.CHN_response",
         "supply.CHN_threat"
       ],
-      "carried_forward_count": 5
+      "carried_forward_count": 4
     }
   },
   "partner_names": {
@@ -2179,27 +2182,37 @@
     "overall": {
       "CHN_threat": [
         {
-          "url": "https://www.jpost.com/international/article-916411",
-          "goldstein": -5.0,
-          "mentions": 6,
+          "url": "https://ksevradio.com/china-says-reunification-cannot-be-stopped-after-taiwan-election/",
+          "goldstein": 4.0,
+          "mentions": 8,
           "actor1": "CHINA",
-          "actor2": "TAIWANESE",
-          "event_code": "125",
-          "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
+          "actor2": "TAIWAN",
+          "event_code": "030",
+          "title": "China says ‘reunification’ cannot be stopped, after Taiwan election - KSEV Radio 700",
           "days_ago": 0
         },
         {
-          "url": "https://www.dagospia.com/politica/occhio-dragone-e-tutt-altro-pacifico-per-pechino-riunificazione-taiwan-495469",
-          "goldstein": 2.8,
+          "url": "https://www.chinatechnews.com/2026/11/29/133916-china-responds-to-taiwan-local-elections-with-new-call-for-reunification",
+          "goldstein": 3.0,
           "mentions": 10,
           "actor1": "CHINA",
           "actor2": "TAIWAN",
-          "event_code": "043",
+          "event_code": "020",
           "title": null,
           "days_ago": 0
         }
       ],
       "CHN_response": [
+        {
+          "url": "https://www.theepochtimes.com/china/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan-6130613",
+          "goldstein": -7.0,
+          "mentions": 8,
+          "actor1": "TAIPEI",
+          "actor2": "BEIJING",
+          "event_code": "138",
+          "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan | The Epoch Times",
+          "days_ago": 0
+        },
         {
           "url": "https://www.theepochtimes.com/china/taiwans-ruling-party-gains-in-local-elections-fails-to-flip-capital-6130386",
           "goldstein": -5.0,
@@ -2209,42 +2222,53 @@
           "event_code": "128",
           "title": "Taiwan’s Ruling Party Gains in Local Elections, Fails to Flip Capital | The Epoch Times",
           "days_ago": 0
-        },
-        {
-          "url": "https://www.madata.gr/epikairotita/world/997993-i-taivan-zita-apo-tin-kina-na-sevastei-to-dimokratiko-tis-systima.html",
-          "goldstein": 4.0,
-          "mentions": 10,
-          "actor1": "TAIWAN",
-          "actor2": "BEIJING",
-          "event_code": "036",
-          "title": null,
-          "days_ago": 0
         }
       ],
       "USA_response": [],
-      "USA_threat": []
+      "USA_threat": [
+        {
+          "url": "http://www.washingtonexaminer.com/op-eds/4815479/us-allies-defense-spending-israel-ukraine-taiwan/",
+          "goldstein": 0.4,
+          "mentions": 7,
+          "actor1": "WASHINGTON",
+          "actor2": "TAIWAN",
+          "event_code": "013",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.busan.com/view/busan/view.php?code=2026112917434459311",
+          "goldstein": 0.0,
+          "mentions": 8,
+          "actor1": "NVIDIA",
+          "actor2": "TAIWAN",
+          "event_code": "010",
+          "title": null,
+          "days_ago": 0
+        }
+      ]
     },
     "diplomatic": {
       "CHN_response": [
         {
-          "url": "https://whbl.com/2026/11/28/china-says-reunification-cannot-be-stopped-after-taiwan-election/",
-          "goldstein": -2.0,
-          "mentions": 6,
+          "url": "https://www.publico.pt/2026/11/29/mundo/noticia/china-reage-eleicoes-locais-taiwan-novo-apelo-reunificacao-inevitavel-2196700",
+          "goldstein": -4.0,
+          "mentions": 10,
           "actor1": "TAIWAN",
           "actor2": "BEIJING",
-          "event_code": "016",
-          "title": null,
+          "event_code": "120",
+          "title": "China reage às eleições locais de Taiwan com novo apelo à “reunificação inevitável”\r\n | Ásia | PÚBLICO",
           "days_ago": 0
         },
         {
-          "url": "https://www.aljazeera.net/news/2026/11/28/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B1%D8%B5%D8%AF-33-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%8812-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84",
-          "goldstein": -2.0,
-          "mentions": 10,
+          "url": "https://www.theepochtimes.com/china/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan-6130613",
+          "goldstein": -7.2,
+          "mentions": 4,
           "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "090",
-          "title": "تايوان ترصد تحركات عسكرية صينية مكثفة في محيطها | أخبار | الجزيرة نت",
-          "days_ago": 1
+          "actor2": "CHINA",
+          "event_code": "154",
+          "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan | The Epoch Times",
+          "days_ago": 0
         }
       ],
       "USA_response": [
@@ -2262,16 +2286,6 @@
       "USA_threat": [],
       "CHN_threat": [
         {
-          "url": "https://www.jpost.com/international/article-916411",
-          "goldstein": -5.0,
-          "mentions": 6,
-          "actor1": "CHINA",
-          "actor2": "TAIWANESE",
-          "event_code": "125",
-          "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
-          "days_ago": 0
-        },
-        {
           "url": "https://www.independent.co.uk/asia/east-asia/taiwan-vote-election-result-china-warplanes-b3093124.html",
           "goldstein": -10.0,
           "mentions": 6,
@@ -2280,32 +2294,20 @@
           "event_code": "190",
           "title": "Taiwan heads to polls in key test for ruling party as China sends warplanes around island | The Independent",
           "days_ago": 1
+        },
+        {
+          "url": "https://www.jpost.com/international/article-916411",
+          "goldstein": -5.0,
+          "mentions": 6,
+          "actor1": "CHINA",
+          "actor2": "TAIWANESE",
+          "event_code": "125",
+          "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
+          "days_ago": 0
         }
       ]
     },
     "military": {
-      "CHN_response": [
-        {
-          "url": "https://www.aljazeera.net/news/2026/11/28/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B1%D8%B5%D8%AF-33-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%8812-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84",
-          "goldstein": -2.0,
-          "mentions": 10,
-          "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "090",
-          "title": "تايوان ترصد تحركات عسكرية صينية مكثفة في محيطها | أخبار | الجزيرة نت",
-          "days_ago": 1
-        },
-        {
-          "url": "https://english.aawsat.com/world/5346198-chinese-military-tests-new-taiwan-landing-tactics-coastal-drills",
-          "goldstein": -10.0,
-          "mentions": 4,
-          "actor1": "TAIWAN",
-          "actor2": "CHINA",
-          "event_code": "190",
-          "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
-          "days_ago": 2
-        }
-      ],
       "CHN_threat": [
         {
           "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-trenuvavsya-vysadzhuvaty-desant-na-tayvan-cherez-800-metrovyy-mist-iz-tsyvilnykh-suden-u-reuters-rozkryly-podrobytsi-28-11-2026.html",
@@ -2318,14 +2320,36 @@
           "days_ago": 1
         },
         {
-          "url": "https://english.aawsat.com/world/5346198-chinese-military-tests-new-taiwan-landing-tactics-coastal-drills",
-          "goldstein": 5.0,
-          "mentions": 10,
+          "url": "https://www.unian.ua/world/kitay-proviv-masshtabni-navchannya-iz-visadki-desantu-na-tayvan-reuters-13573749.html",
+          "goldstein": -9.0,
+          "mentions": 4,
           "actor1": "CHINA",
           "actor2": "TAIWAN",
-          "event_code": "080",
-          "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
+          "event_code": "180",
+          "title": "Китай провів масштабні навчання із висадки десанту на Тайвань, - Reuters",
           "days_ago": 2
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "https://www.theepochtimes.com/china/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan-6130613",
+          "goldstein": -7.2,
+          "mentions": 4,
+          "actor1": "TAIWAN",
+          "actor2": "CHINA",
+          "event_code": "154",
+          "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan | The Epoch Times",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.aljazeera.net/news/2026/11/28/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B1%D8%B5%D8%AF-33-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%8812-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "TAIWAN",
+          "actor2": "CHINESE",
+          "event_code": "090",
+          "title": "تايوان ترصد تحركات عسكرية صينية مكثفة في محيطها | أخبار | الجزيرة نت",
+          "days_ago": 1
         }
       ]
     },
@@ -2352,6 +2376,7 @@
           "days_ago": 3
         }
       ],
+      "CHN_response": [],
       "USA_threat": [
         {
           "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868483",
@@ -2364,14 +2389,13 @@
           "days_ago": 3
         }
       ],
-      "CHN_response": [],
       "CHN_threat": []
     }
   },
   "commentary": {
-    "ko": "중국에서 대만으로의 관계가 어제보다 협력 방향으로 1.82 하락했다. 외교 채널은 1.07 하락했으나, 중국이 대만 총선 시기에 전투기를 출동시켰다는 보도와 재통일 촉구 성명이 긴장을 높였다. 군사 채널은 1.75 하락했으나, 중국이 상륙 전술을 훈련했다는 보도 두 건이 엇갈린 신호를 보냈다(하나는 긴장을 완화시킨 반면 다른 하나는 긴장을 높였음). 대만에서 중국으로의 관계는 2.33 하락하여 협력 방향으로 나아갔으며, 대만이 중국 군사 활동을 감시했다는 보도가 작은 폭의 군사 채널 긴장을 기여했다.",
-    "en": "China-to-Taiwan relations improved by 1.82 points from yesterday, though diplomatic channels saw competing signals: Beijing's warplane deployment during Taiwan's elections and calls for reunification heightened tensions, while military reporting on Chinese landing drills produced mixed effects. Taiwan-to-China relations improved by 2.33 points; Taiwan's monitoring of intensive Chinese military activity provided minimal military channel tension. US-Taiwan relations remain stable across both directions, with agricultural tariff exemptions showing continued supply chain cooperation.",
-    "zh": "中國對臺灣的關係昨日以來改善1.82點。外交管道下降1.07點，但中國在臺灣選舉期間派遣戰機並呼籲統一的報導提高了緊張；軍事管道下降1.75點，惟中國登陸戰術演習的兩則報導方向相反。臺灣對中國的關係改善2.33點，臺灣偵測中國密集軍事活動的報導造成輕微軍事管道緊張。美臺關係保持穩定，農業關稅豁免顯示供應鏈合作持續。",
+    "ko": "중국→대만 관계에서 외교 채널이 +1.22로 상승했다. 중국이 대만 선거 이후 '재통일 불가피'를 주장하는 성명을 발표했고, 중국 전투기가 대만 주변을 비행했다는 보도가 긴장을 높였다. 동시에 중국이 '재통일을 멈출 수 없다'고 표명한 보도도 있었으나 외교 채널은 여전히 양수 상태다. 대만→중국 관계에서도 외교 채널이 +2.02로 상승했는데, 대만 여당의 선거 승리와 관련된 보도와 중국의 재통일 주장에 대한 대응이 긴장을 높였다. 군사 채널도 대만→중국에서 +1.65를 기록했으나 어제 대비 상승했으며, 대만이 중국의 군사 활동을 적극 감시·보도한 것으로 보인다. 미국→대만 관계는 전체 채널에서 -0.05를 유지하고 있으며, 농산물 관세 면제 항목 유지가 협력을 지지했다.",
+    "en": "In the China→Taiwan direction, the diplomatic channel rose to +1.22. China issued statements calling 'reunification inevitable' following Taiwan's elections, and reports of Chinese warplanes flying around Taiwan heightened tensions. However, a report of China stating 'reunification cannot be stopped' was also recorded amid continued positive readings on the diplomatic channel. The Taiwan→China diplomatic channel also rose to +2.02, with reports of Taiwan's ruling party's election victory and responses to China's reunification claims driving the increase. The military channel in the Taiwan→China direction recorded +1.65 and rose from the previous day, reflecting Taiwan's active monitoring and reporting of Chinese military activities. The US→Taiwan relationship maintained -0.05 on the overall channel, with the continuation of agricultural tariff exemptions supporting cooperation.",
+    "zh": "中國→臺灣方向的外交管道升至 +1.22。中國在臺灣選舉後發表聲明，主張「統一不可避免」，以及中國戰機在臺灣周邊飛行的報導提高了緊張局勢。同時也有中國表示「統一無法阻止」的報導，但外交管道仍維持正值狀態。臺灣→中國方向的外交管道亦升至 +2.02，臺灣執政黨選舉勝利的報導與對中國統一主張的回應推高了緊張度。臺灣→中國方向的軍事管道錄得 +1.65 並較前日上升，反映臺灣對中國軍事活動的積極監測與報導。美國→臺灣關係在整體管道維持 -0.05，農產品關稅豁免項目的延續支撐合作態勢。",
     "sources": [
       {
         "url": "https://www.independent.co.uk/asia/east-asia/taiwan-vote-election-result-china-warplanes-b3093124.html",
@@ -2380,20 +2404,38 @@
         "actor2": "TAIPEI"
       },
       {
+        "url": "https://www.theepochtimes.com/china/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan-6130613",
+        "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan | The Epoch Times",
+        "actor1": "TAIPEI",
+        "actor2": "BEIJING"
+      },
+      {
         "url": "https://www.theepochtimes.com/china/taiwans-ruling-party-gains-in-local-elections-fails-to-flip-capital-6130386",
         "title": "Taiwan’s Ruling Party Gains in Local Elections, Fails to Flip Capital | The Epoch Times",
         "actor1": "TAIWAN",
         "actor2": "CHINESE"
       },
       {
-        "url": "https://english.aawsat.com/world/5346198-chinese-military-tests-new-taiwan-landing-tactics-coastal-drills",
-        "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
-        "actor1": "CHINA",
-        "actor2": "TAIWAN"
+        "url": "https://www.publico.pt/2026/11/29/mundo/noticia/china-reage-eleicoes-locais-taiwan-novo-apelo-reunificacao-inevitavel-2196700",
+        "title": "China reage às eleições locais de Taiwan com novo apelo à “reunificação inevitável”\r\n | Ásia | PÚBLICO",
+        "actor1": "TAIWAN",
+        "actor2": "BEIJING"
       },
       {
         "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-trenuvavsya-vysadzhuvaty-desant-na-tayvan-cherez-800-metrovyy-mist-iz-tsyvilnykh-suden-u-reuters-rozkryly-podrobytsi-28-11-2026.html",
         "title": "Китай тренувався висаджувати десант на Тайвань 800-метровим мостом із цивільних суден | OBOZ.UA",
+        "actor1": "CHINA",
+        "actor2": "TAIWAN"
+      },
+      {
+        "url": "https://www.unian.ua/world/kitay-proviv-masshtabni-navchannya-iz-visadki-desantu-na-tayvan-reuters-13573749.html",
+        "title": "Китай провів масштабні навчання із висадки десанту на Тайвань, - Reuters",
+        "actor1": "CHINA",
+        "actor2": "TAIWAN"
+      },
+      {
+        "url": "https://ksevradio.com/china-says-reunification-cannot-be-stopped-after-taiwan-election/",
+        "title": "China says ‘reunification’ cannot be stopped, after Taiwan election - KSEV Radio 700",
         "actor1": "CHINA",
         "actor2": "TAIWAN"
       },
@@ -2414,10 +2456,16 @@
         "title": "تايوان ترصد تحركات عسكرية صينية مكثفة في محيطها | أخبار | الجزيرة نت",
         "actor1": "TAIWAN",
         "actor2": "CHINESE"
+      },
+      {
+        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868482",
+        "title": "Taiwan outlines US investment support - Taipei Times",
+        "actor1": "TAIWANESE",
+        "actor2": "UNITED STATES"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-11-29T09:29:29.661632",
+    "generated_at": "2026-11-29T21:30:38.011246",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }
