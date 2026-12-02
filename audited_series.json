@@ -20,7 +20,7 @@
   "cyber|USA": 0.1495
  },
  "_meta": {
-  "updated_at": "2026-12-01T04:16:22.115487",
+  "updated_at": "2026-12-02T12:04:39.755931",
   "note": "날짜별로 그날 감사를 거쳐 공개된 값. 계열은 매 회차 재계산되므로 overlay_audited_series()가 이 기록으로 과거 날짜를 되살린다."
  },
  "2026-11-12": {
@@ -382,5 +382,25 @@
   "diplomatic|USA_response": -0.2744,
   "cyber|CHN": 0.227,
   "cyber|USA": 0.2796
+ },
+ "2026-12-02": {
+  "overall|CHN_threat": 0.3502,
+  "overall|CHN_response": 0.5714,
+  "overall|USA_threat": -0.9692,
+  "overall|USA_response": -1.1591,
+  "military|CHN_threat": 0.9602,
+  "military|CHN_response": 0.7366,
+  "military|USA_threat": 0.0,
+  "military|USA_response": 0.0,
+  "supply|CHN_threat": 1.6306,
+  "supply|CHN_response": -2.3446,
+  "supply|USA_threat": -0.3149,
+  "supply|USA_response": -0.3686,
+  "diplomatic|CHN_threat": 0.1514,
+  "diplomatic|CHN_response": 1.3615,
+  "diplomatic|USA_threat": -0.1692,
+  "diplomatic|USA_response": -0.0231,
+  "cyber|CHN": 0.2044,
+  "cyber|USA": 0.3007
  }
 }

@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-01T04:11:33.353715",
-  "query_date": "2026-12-01",
-  "total_rows": 122,
+  "generated_at": "2026-12-02T11:59:24.909743",
+  "query_date": "2026-12-02",
+  "total_rows": 123,
   "dates": [
-    "11-01",
     "11-02",
     "11-03",
     "11-04",
@@ -33,10 +32,10 @@
     "11-28",
     "11-29",
     "11-30",
-    "12-01"
+    "12-01",
+    "12-02"
   ],
   "full_dates": [
-    "2026-11-01",
     "2026-11-02",
     "2026-11-03",
     "2026-11-04",
@@ -66,11 +65,11 @@
     "2026-11-28",
     "2026-11-29",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "series": {
     "CHN_threat": [
-      0.5024,
       1.5036,
       0.74,
       -1.328,
@@ -100,10 +99,10 @@
       2.2815,
       -0.5906,
       2.3704,
-      -0.1731
+      -0.1731,
+      0.3502
     ],
     "CHN_response": [
-      0.4119,
       1.2292,
       0.5473,
       -0.5854,
@@ -133,10 +132,10 @@
       1.4568,
       0.8717,
       -0.0,
-      1.0
+      1.0,
+      0.5714
     ],
     "USA_threat": [
-      -0.2857,
       -0.4784,
       -0.2727,
       -2.3644,
@@ -166,12 +165,12 @@
       -1.3336,
       -0.0533,
       -1.2152,
-      -1.1993
+      -1.1993,
+      -0.9692
     ],
     "USA_response": [
-      -0.2857,
       -1.1802,
-      -0.7652,
+      -0.7587,
       -2.9526,
       -0.6209,
       -2.9136,
@@ -199,14 +198,15 @@
       -0.125,
       -0.4816,
       -1.0836,
-      0.5117
+      0.5117,
+      -1.1591
     ]
   },
   "current": {
-    "CHN_threat": -0.1731,
-    "CHN_response": 1.0,
-    "USA_threat": -1.1993,
-    "USA_response": 0.5117
+    "CHN_threat": 0.3502,
+    "CHN_response": 0.5714,
+    "USA_threat": -0.9692,
+    "USA_response": -1.1591
   },
   "level": {
     "CHN_threat": "mod",
@@ -218,7 +218,6 @@
     "overall": {
       "series": {
         "CHN_threat": [
-          0.5024,
           1.5036,
           0.74,
           -1.328,
@@ -248,10 +247,10 @@
           2.2815,
           -0.5906,
           2.3704,
-          -0.1731
+          -0.1731,
+          0.3502
         ],
         "CHN_response": [
-          0.4119,
           1.2292,
           0.5473,
           -0.5854,
@@ -281,10 +280,10 @@
           1.4568,
           0.8717,
           -0.0,
-          1.0
+          1.0,
+          0.5714
         ],
         "USA_threat": [
-          -0.2857,
           -0.4784,
           -0.2727,
           -2.3644,
@@ -314,12 +313,12 @@
           -1.3336,
           -0.0533,
           -1.2152,
-          -1.1993
+          -1.1993,
+          -0.9692
         ],
         "USA_response": [
-          -0.2857,
           -1.1802,
-          -0.7652,
+          -0.7587,
           -2.9526,
           -0.6209,
           -2.9136,
@@ -347,14 +346,15 @@
           -0.125,
           -0.4816,
           -1.0836,
-          0.5117
+          0.5117,
+          -1.1591
         ]
       },
       "current": {
-        "CHN_threat": -0.1731,
-        "CHN_response": 1.0,
-        "USA_threat": -1.1993,
-        "USA_response": 0.5117
+        "CHN_threat": 0.3502,
+        "CHN_response": 0.5714,
+        "USA_threat": -0.9692,
+        "USA_response": -1.1591
       },
       "level": {
         "CHN_threat": "mod",
@@ -498,7 +498,6 @@
       },
       "series_raw": {
         "CHN_threat": [
-          0.5024,
           1.5036,
           0.74,
           -1.328,
@@ -522,16 +521,16 @@
           1.3642,
           -0.6107,
           -1.3154,
-          -0.707,
+          -0.9587,
           0.2857,
           0.4404,
           0.6097,
           -1.7106,
-          -0.3463,
-          -1.4694
+          -0.23,
+          -0.6664,
+          -2.8647
         ],
         "CHN_response": [
-          0.4119,
           1.2292,
           0.5473,
           -0.5854,
@@ -561,10 +560,10 @@
           2.4819,
           0.2221,
           0.92,
-          -0.9664
+          -0.2559,
+          -0.2546
         ],
         "USA_threat": [
-          -0.2857,
           -0.4784,
           -0.2727,
           -2.3644,
@@ -594,12 +593,12 @@
           -0.0521,
           -0.6754,
           -1.2312,
-          -1.1993
+          -1.9385,
+          -1.8954
         ],
         "USA_response": [
-          -0.2857,
           -1.1802,
-          -0.7652,
+          -0.7587,
           -2.9526,
           -0.6209,
           -2.9136,
@@ -627,18 +626,18 @@
           -0.9632,
           -2.1671,
           1.0234,
-          -2.0
+          -2.3182,
+          -0.5167
         ]
       },
       "carried_forward": {
-        "USA_response": true,
-        "CHN_threat": true
+        "USA_threat": true,
+        "USA_response": true
       }
     },
     "military": {
       "series": {
         "CHN_threat": [
-          0.0,
           1.62,
           0.9969,
           0.5635,
@@ -668,16 +667,16 @@
           3.2232,
           2.1436,
           0.9069,
-          0.5029
+          0.5029,
+          0.9602
         ],
         "CHN_response": [
-          0.8727,
           1.1624,
           0.4648,
           0.7921,
-          0.6947,
+          0.662,
           -0.0,
-          0.3489,
+          0.3279,
           0.0222,
           0.0795,
           0.75,
@@ -701,10 +700,10 @@
           0.5841,
           1.6491,
           1.5019,
-          1.0999
+          1.0999,
+          0.7366
         ],
         "USA_threat": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -734,6 +733,7 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ],
         "USA_response": [
@@ -771,8 +771,8 @@
         ]
       },
       "current": {
-        "CHN_threat": 0.5029,
-        "CHN_response": 1.0999,
+        "CHN_threat": 0.9602,
+        "CHN_response": 0.7366,
         "USA_threat": 0.0,
         "USA_response": 0.0
       },
@@ -784,7 +784,7 @@
       },
       "measured": {
         "CHN_threat": [
-          false,
+          true,
           true,
           true,
           true,
@@ -854,14 +854,14 @@
           false,
           false,
           false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
           false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
           false,
           false,
           false,
@@ -918,7 +918,6 @@
       },
       "series_raw": {
         "CHN_threat": [
-          0.0,
           1.62,
           0.9969,
           0.5635,
@@ -948,16 +947,16 @@
           0.1723,
           0.6722,
           0.1309,
-          0.0869
+          1.2143,
+          0.6147
         ],
         "CHN_response": [
-          0.8727,
           1.1624,
           0.4648,
           0.7921,
-          0.6947,
+          0.662,
           -0.0,
-          0.3489,
+          0.3279,
           0.0222,
           0.0795,
           0.75,
@@ -981,10 +980,10 @@
           3.7154,
           1.75,
           0.8889,
-          0.3333
+          0.9143,
+          1.333
         ],
         "USA_threat": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -1014,6 +1013,7 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ],
         "USA_response": [
@@ -1054,7 +1054,6 @@
     "supply": {
       "series": {
         "CHN_threat": [
-          0.0,
           0.0,
           2.2857,
           1.9394,
@@ -1084,10 +1083,10 @@
           -1.2932,
           -1.0896,
           2.2857,
-          1.9394
+          1.9394,
+          1.6306
         ],
         "CHN_response": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -1117,10 +1116,10 @@
           -0.9866,
           -3.3547,
           -3.0502,
-          -1.6914
+          -1.6914,
+          -2.3446
         ],
         "USA_threat": [
-          0.0,
           -1.2333,
           -1.0207,
           -0.8397,
@@ -1150,10 +1149,10 @@
           -0.7062,
           -0.5945,
           -0.4756,
-          -0.3877
+          -0.3877,
+          -0.3149
         ],
         "USA_response": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -1183,14 +1182,15 @@
           -0.8397,
           -1.1446,
           -0.5603,
-          -0.4551
+          -0.4551,
+          -0.3686
         ]
       },
       "current": {
-        "CHN_threat": 1.9394,
-        "CHN_response": -1.6914,
-        "USA_threat": -0.3877,
-        "USA_response": -0.4551
+        "CHN_threat": 1.6306,
+        "CHN_response": -2.3446,
+        "USA_threat": -0.3149,
+        "USA_response": -0.3686
       },
       "level": {
         "CHN_threat": "mod",
@@ -1201,7 +1201,7 @@
       "measured": {
         "CHN_threat": [
           false,
-          false,
+          true,
           true,
           true,
           true,
@@ -1236,7 +1236,7 @@
           false,
           false,
           false,
-          false,
+          true,
           true,
           true,
           true,
@@ -1266,7 +1266,7 @@
           true
         ],
         "USA_threat": [
-          false,
+          true,
           true,
           true,
           true,
@@ -1307,7 +1307,7 @@
           false,
           false,
           false,
-          false,
+          true,
           true,
           true,
           true,
@@ -1334,7 +1334,6 @@
       },
       "series_raw": {
         "CHN_threat": [
-          0.0,
           0.0,
           2.2857,
           1.9394,
@@ -1364,10 +1363,10 @@
           -1.362,
           -1.138,
           2.2857,
-          1.8878
+          1.8878,
+          -2.1143
         ],
         "CHN_response": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -1397,10 +1396,10 @@
           -4.1934,
           -3.8128,
           -2.1143,
-          -2.9307
+          -2.9307,
+          -1.8359
         ],
         "USA_threat": [
-          0.0,
           -1.2333,
           -1.0207,
           -0.8397,
@@ -1430,10 +1429,10 @@
           -0.7262,
           -0.5945,
           -0.4846,
-          -0.3936
+          -0.3936,
+          -0.3188
         ],
         "USA_response": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -1463,7 +1462,8 @@
           -2.8606,
           -2.5118,
           -2.1795,
-          -1.8703
+          -1.8703,
+          -1.5885
         ]
       },
       "carried_forward": {
@@ -1474,7 +1474,6 @@
     "diplomatic": {
       "series": {
         "CHN_threat": [
-          0.0,
           0.625,
           0.3333,
           -0.8444,
@@ -1504,10 +1503,10 @@
           2.5781,
           1.2163,
           0.5924,
-          0.3919
+          0.3919,
+          0.1514
         ],
         "CHN_response": [
-          0.0,
           -1.1667,
           -0.6364,
           -1.0043,
@@ -1537,10 +1536,10 @@
           1.2398,
           2.0218,
           2.1424,
-          1.8157
+          1.8157,
+          1.3615
         ],
         "USA_threat": [
-          0.0,
           0.0,
           0.5714,
           0.3333,
@@ -1570,10 +1569,10 @@
           0.0571,
           -0.2917,
           0.0125,
-          -0.1727
+          -0.1727,
+          -0.1692
         ],
         "USA_response": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -1603,14 +1602,15 @@
           -0.3524,
           -0.1805,
           -0.0914,
-          -0.2744
+          -0.2744,
+          -0.0231
         ]
       },
       "current": {
-        "CHN_threat": 0.3919,
-        "CHN_response": 1.8157,
-        "USA_threat": -0.1727,
-        "USA_response": -0.2744
+        "CHN_threat": 0.1514,
+        "CHN_response": 1.3615,
+        "USA_threat": -0.1692,
+        "USA_response": -0.0231
       },
       "level": {
         "CHN_threat": "mod",
@@ -1620,7 +1620,7 @@
       },
       "measured": {
         "CHN_threat": [
-          false,
+          true,
           true,
           true,
           true,
@@ -1653,7 +1653,7 @@
           true
         ],
         "CHN_response": [
-          false,
+          true,
           true,
           true,
           true,
@@ -1687,7 +1687,7 @@
         ],
         "USA_threat": [
           false,
-          false,
+          true,
           true,
           true,
           true,
@@ -1722,7 +1722,7 @@
           false,
           false,
           false,
-          false,
+          true,
           true,
           true,
           true,
@@ -1754,7 +1754,6 @@
       },
       "series_raw": {
         "CHN_threat": [
-          0.0,
           0.625,
           0.3333,
           -0.8444,
@@ -1784,10 +1783,10 @@
           1.1984,
           -0.8171,
           -0.3591,
-          0.0286
+          0.0233,
+          -2.6679
         ],
         "CHN_response": [
-          0.0,
           -1.1667,
           -0.6364,
           -1.0043,
@@ -1817,10 +1816,10 @@
           4.2725,
           2.1109,
           1.3611,
-          2.2667
+          0.0667,
+          -1.1667
         ],
         "USA_threat": [
-          0.0,
           0.0,
           0.5714,
           0.3333,
@@ -1850,10 +1849,10 @@
           -0.5833,
           -0.7432,
           -0.5533,
-          -0.3384
+          -0.3384,
+          -0.5667
         ],
         "USA_response": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -1883,20 +1882,23 @@
           -0.8541,
           -1.2547,
           1.6364,
-          -0.1549
+          -0.1549,
+          1.6364
         ]
+      },
+      "carried_forward": {
+        "USA_threat": true
       }
     },
     "cyber": {
       "series": {
         "CHN": [
-          0.2458,
-          0.2012,
-          0.2141,
-          0.2038,
-          0.1958,
-          0.2045,
-          0.2043,
+          0.1401,
+          0.1879,
+          0.1826,
+          0.1771,
+          0.19,
+          0.1913,
           0.1864,
           0.1963,
           0.1556,
@@ -1920,16 +1922,16 @@
           0.2178,
           0.2191,
           0.2037,
-          0.227
+          0.227,
+          0.2044
         ],
         "USA": [
-          0.2512,
-          0.2558,
-          0.3135,
-          0.2971,
-          0.2734,
-          0.2712,
-          0.2682,
+          0.2279,
+          0.3158,
+          0.2965,
+          0.2697,
+          0.2677,
+          0.2645,
           0.2639,
           0.2575,
           0.1632,
@@ -1953,22 +1955,22 @@
           0.1879,
           0.2105,
           0.2248,
-          0.2796
+          0.2796,
+          0.3007
         ]
       },
       "current": {
-        "CHN": 0.227,
-        "USA": 0.2796
+        "CHN": 0.2044,
+        "USA": 0.3007
       },
       "series_raw": {
         "CHN": [
-          0.2458,
-          0.2012,
-          0.2141,
-          0.2038,
-          0.1958,
-          0.2045,
-          0.2043,
+          0.1401,
+          0.1879,
+          0.1826,
+          0.1771,
+          0.19,
+          0.1913,
           0.1864,
           0.1963,
           0.1556,
@@ -1992,16 +1994,16 @@
           0.219,
           0.2182,
           0.2212,
-          0.227
+          0.2224,
+          0.2044
         ],
         "USA": [
-          0.2512,
-          0.2558,
-          0.3135,
-          0.2971,
-          0.2734,
-          0.2712,
-          0.2682,
+          0.2279,
+          0.3158,
+          0.2965,
+          0.2697,
+          0.2677,
+          0.2645,
           0.2639,
           0.2575,
           0.1632,
@@ -2025,133 +2027,144 @@
           0.2043,
           0.2171,
           0.253,
-          0.2796
+          0.2724,
+          0.3007
         ]
       }
     }
   },
   "stats": {
     "window_days": 30,
-    "run_date": "2026-12-01",
+    "run_date": "2026-12-02",
     "events": {
-      "total_events_matched": 4827,
-      "total_mentions_matched": 19600,
-      "military_events": 128,
-      "military_mentions": 607,
-      "supply_events": 114,
-      "supply_mentions": 485,
-      "diplomatic_events": 562,
-      "diplomatic_mentions": 2129,
+      "total_events_matched": 4956,
+      "total_mentions_matched": 20164,
+      "military_events": 125,
+      "military_mentions": 571,
+      "supply_events": 116,
+      "supply_mentions": 489,
+      "diplomatic_events": 577,
+      "diplomatic_mentions": 2197,
       "by_partner": {
         "CHN": {
-          "events_all": 3342,
-          "events_military": 127,
-          "events_supply": 89,
-          "events_diplomatic": 438
+          "events_all": 3432,
+          "events_military": 124,
+          "events_supply": 91,
+          "events_diplomatic": 446
         },
         "USA": {
-          "events_all": 1485,
+          "events_all": 1524,
           "events_military": 1,
           "events_supply": 25,
-          "events_diplomatic": 124
+          "events_diplomatic": 131
         }
       }
     },
     "gkg_cyber": {
-      "total_documents_matched": 2569,
+      "total_documents_matched": 2618,
       "by_partner": {
-        "CHN": 1307,
-        "USA": 1441
+        "CHN": 1335,
+        "USA": 1450
       }
     },
     "audit": {
       "enabled": true,
-      "date_audited": "2026-12-01",
-      "checked": 90,
-      "flagged": 61,
+      "date_audited": "2026-12-02",
+      "checked": 95,
+      "flagged": 70,
       "flagged_urls": [
-        "https://www.smh.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
-        "https://www.straitstimes.com/asia/east-asia/jensen-huang-is-back-but-it-wont-be-business-as-usual-for-taiwans-tech-industry",
-        "http://www.austinglobe.com/news/279476155/ups-and-downs-for-chairman-xi",
-        "https://lufkindailynews.com/news_reuters/top_news/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/article_8e741ad5-0954-57c6-8062-fec432a55c67.html",
-        "https://theshillongtimes.com/2026/12/01/world-watch-952/",
-        "https://www.arabtimesonline.com/news/us-takes-china-dispute-over-taiwan-flight-restrictions-to-un-aviation-body/",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5657803",
-        "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/",
-        "https://www.ng.ru/world/2026-11-24/6_9631_elections.html",
-        "https://lactualite.com/actualites/lopposition-taiwanaise-conserve-le-controle-de-taipei-lors-delections-locales/",
-        "http://www.dailyadvance.com/news/world/candidate-criticized-by-china-concedes-taipei-mayoral-race-in-taiwan-s-local-elections/article_4e2be8b7-b4ed-5be1-b25e-2fbb12f5826e.html",
-        "https://www.globaltimes.cn/page/202611/1375374.shtml",
-        "https://www.kathimerini.com.cy/gr/kosmos/apeiles-tramp-gia-neoys-dasmoys",
-        "https://www.businesstimes.com.sg/international/taiwan-goes-polls-tight-local-elections-china-watches",
-        "https://www.riotimesonline.com/un-agency-faces-us-push-over-taiwan-flight-to-eswatini/",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5656990",
-        "https://focustaiwan.tw:443/politics/202611240008",
-        "https://www.inquisitr.com/taiwan-local-elections-puma-shen/",
-        "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
-        "https://www.kbtx.com/2026/12/01/texas-am-semiconductor-director-sees-opportunity-proposed-brazos-valley-projects/",
-        "https://www.segye.com:443/newsView/20261127505562",
-        "https://www.hindustantimes.com/world-news/taiwan-heads-for-local-elections-ahead-of-2028-presidential-race-china-keeps-a-close-eye-101795827184750.html",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868483",
-        "https://www.lrt.lt/naujienos/pozicija/679/3126112/dovydas-skarolskis-taivanas-ar-kinijos-komunistai-leisimes-nukirsdinami",
-        "https://ria.ru/20261125/kitay-2133758804.html",
-        "http://www.goskagit.com/news/world/taiwan-awaits-local-election-results-as-china-watches/article_0202ae38-cc57-5239-b77d-bc979e4353d7.html",
-        "https://www.dw.com/en/australia-solomon-islands-sign-sweeping-pact-seen-as-countering-china/a-80043646",
-        "https://www.el-balad.com/17070688",
-        "http://bworldonline.com/world/2026/11/27/797275/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
-        "https://www.rappler.com/world/asia-pacific/china-hosts-taiwan-opposition-after-election-setback/",
-        "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
-        "https://www.taipeitimes.com/News/front/archives/2026/11/27/2003868470",
-        "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916",
-        "https://www.kathimerini.gr/world/564614521/apeiles-tramp-gia-neoys-dasmoys-pos-antedrasan-kina-vrazilia-e-e-kai-dimokratikoi-stis-ipa/",
-        "https://focustaiwan.tw/politics/202611260013",
-        "http://www.thejakartapost.com/world/2026/11/25/australia-solomon-islands-sign-sweeping-pact-stymieing-china",
-        "https://www.dw.com/en/fact-check-deepfakes-and-us-abandons-taiwan-claims-spread-ahead-of-vote/a-80004834",
+        "https://www.aljazeera.net/politics/2026/12/1/%D9%87%D9%84-%D8%A8%D8%A7%D8%AA%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A3%D9%82%D8%B1%D8%A8",
+        "https://whbl.com/2026/12/01/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation/",
+        "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534",
         "https://anbaaonline.com/news/350459",
-        "https://dominicanrepublicpost.com/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race/",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/25/2003868355",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
-        "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/",
-        "https://www.theepochtimes.com/china/4-taiwan-candidates-facing-china-related-criminal-charges-lose-elections-a-5th-wins-6130697",
-        "https://www.theglobeandmail.com/politics/article-taiwan-middle-power-pitch-belongs-carneys-trade-diversification-push/",
-        "https://lamag.com/crimeinla/inside-admitted-chinese-agents-ca-pols-campaign-donations/",
-        "https://www.latimes.com/world-nation/story/2026-11-28/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
-        "https://www.nile.eg/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%84%D8%AD%D8%B2%D8%A8-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85",
-        "https://www.theage.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
         "https://focustaiwan.tw/politics/202611290007",
-        "https://www.lasillavacia.com/en-vivo/bula-se-reunio-con-embajador-chino-tras-visita-de-congresistas-a-taiwan/",
-        "https://orf.at/stories/3449504/",
-        "https://www.thecattlesite.com/news/us-beef-exports-to-taiwan-jump-23-in-september",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5652219",
-        "https://www.ocregister.com/2026/11/24/from-yalta-to-shenzhen-the-return-of-spheres-of-influence-and-the-collapse-of-consensus/",
-        "https://asianews.network/jensen-huang-is-back-but-it-wont-be-business-as-usual-for-taiwans-tech-industry/",
-        "https://www.merimbulanewsweekly.com.au/story/9399903/china-says-reunification-with-taiwan-cannot-be-stopped/",
-        "https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%AE%D8%B1%D9%8A%D8%B7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9",
-        "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html",
-        "https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/11/27/taiwan-celebra-elecciones-locales-que-mediran-las-fuerzas-de-los-partidos-pro-y-anti-pekin.shtml",
+        "http://www.thejakartapost.com/world/2026/11/25/australia-solomon-islands-sign-sweeping-pact-stymieing-china",
+        "https://www.dw.com/en/australia-solomon-islands-sign-sweeping-pact-seen-as-countering-china/a-80043646",
+        "https://www.latimes.com/world-nation/story/2026-11-28/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+        "https://aninews.in/news/world/asia/eva-air-sees-full-bookings-on-first-three-taipei-delhi-flights-as-direct-air-links-resume-after-6-years20261202090306/",
+        "https://www.kathimerini.gr/world/564614521/apeiles-tramp-gia-neoys-dasmoys-pos-antedrasan-kina-vrazilia-e-e-kai-dimokratikoi-stis-ipa/",
+        "http://arabic.news.cn/20261202/4d5f23ed2d944913a87f7c5fea1db03e/c.html",
+        "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/",
+        "https://lufkindailynews.com/news_reuters/top_news/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/article_8e741ad5-0954-57c6-8062-fec432a55c67.html",
         "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/",
-        "https://www.orissapost.com/taiwan-welcomes-jensen-huangs-return-as-nvidia-ceo/"
+        "https://www.el-balad.com/17070688",
+        "https://www.taipeitimes.com/News/front/archives/2026/11/27/2003868470",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5656990",
+        "https://www.mk.ru/politics/2026/11/29/pravyashhaya-partiya-tayvanya-dobilas-luchshego-rezultata-za-poslednee-desyatiletie.html",
+        "https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/11/27/taiwan-celebra-elecciones-locales-que-mediran-las-fuerzas-de-los-partidos-pro-y-anti-pekin.shtml",
+        "https://focustaiwan.tw:443/politics/202612020004",
+        "http://bworldonline.com/world/2026/11/27/797275/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
+        "http://www.goskagit.com/news/world/taiwan-awaits-local-election-results-as-china-watches/article_0202ae38-cc57-5239-b77d-bc979e4353d7.html",
+        "https://www.publico.pt/2026/11/29/mundo/noticia/china-reage-eleicoes-locais-taiwan-novo-apelo-reunificacao-inevitavel-2196700",
+        "https://www.segye.com:443/newsView/20261127505562",
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation",
+        "https://www.kathimerini.com.cy/gr/kosmos/apeiles-tramp-gia-neoys-dasmoys",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
+        "https://focustaiwan.tw/politics/202611260013",
+        "https://english.aawsat.com/world/5346198-chinese-military-tests-new-taiwan-landing-tactics-coastal-drills",
+        "https://dailynorthwestern.com/2026/12/02/featured-stories/holiday-guide-featured-stories/2026-holiday-guide/students-travel-across-continents-to-find-family-festivity-over-winter-break/",
+        "https://japantoday.com/category/world/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills",
+        "https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%AE%D8%B1%D9%8A%D8%B7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9",
+        "https://www.arabtimesonline.com/news/us-takes-china-dispute-over-taiwan-flight-restrictions-to-un-aviation-body/",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868759",
+        "https://www.thedailybeast.com/nvidia-vice-president-kimberly-powell-sidelined-over-scandal-with-reinstated-sex-mad-ceo-jensen-huang",
+        "https://www.lasillavacia.com/en-vivo/bula-se-reunio-con-embajador-chino-tras-visita-de-congresistas-a-taiwan/",
+        "https://focustaiwan.tw/politics/202612020004",
+        "https://news.webindia123.com/news/Articles/World/20261202/4527165.html",
+        "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
+        "https://lamag.com/crimeinla/inside-admitted-chinese-agents-ca-pols-campaign-donations/",
+        "https://www.nile.eg/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%84%D8%AD%D8%B2%D8%A8-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85",
+        "https://www.hindustantimes.com/world-news/taiwan-heads-for-local-elections-ahead-of-2028-presidential-race-china-keeps-a-close-eye-101795827184750.html",
+        "https://ria.ru/20261125/kitay-2133758804.html",
+        "https://www.merimbulanewsweekly.com.au/story/9399903/china-says-reunification-with-taiwan-cannot-be-stopped/",
+        "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916",
+        "https://www.businesstimes.com.sg/international/taiwan-goes-polls-tight-local-elections-china-watches",
+        "https://www.dw.com/en/fact-check-deepfakes-and-us-abandons-taiwan-claims-spread-ahead-of-vote/a-80004834",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868483",
+        "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
+        "https://dominicanrepublicpost.com/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race/",
+        "https://www.inquisitr.com/chiang-wan-wins-taipei-puma-shen/",
+        "https://executivedigest.sapo.pt/taiwan-inicia-eleicoes-locais-sob-alertas-de-interferencia-chinesa/",
+        "https://www.theage.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
+        "https://orf.at/stories/3449504/",
+        "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html",
+        "https://lamag.com/news-and-politics/jensen-huang-grilled-about-china-spy-ties-on-capitol-hill/",
+        "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push",
+        "https://www.theglobeandmail.com/politics/article-taiwan-middle-power-pitch-belongs-carneys-trade-diversification-push/",
+        "https://www.telegraf.rs/vesti/svet/4443121-kina-ne-odustaje-od-tajvana-posle-lokalnih-izbora-ponovo-najavila-ujedinjenje-pominje-se-i-upotreba-sile",
+        "https://www.glassrpske.com/lat/novosti/svijet/peking-optuzio-sorosa-za-finansiranje-separatizma-na-tajvanu/664804",
+        "https://www.infobae.com/america/mundo/2026/12/02/estados-unidos-respaldo-a-taiwan-en-su-derecho-a-ejercer-su-democracia-libre-ante-las-amenazas-del-regimen-chino/",
+        "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/",
+        "https://www.lrt.lt/naujienos/pozicija/679/3126112/dovydas-skarolskis-taivanas-ar-kinijos-komunistai-leisimes-nukirsdinami",
+        "https://www.dnes.bg/a/581-voynata-v-ukrayna/744318-svetat-na-golemite-sili-zashto-lichnite-sdelki-na-tramp-putin-i-si-ne-nosyat-mir",
+        "https://www.smh.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
+        "https://www.thecattlesite.com/news/us-beef-exports-to-taiwan-jump-23-in-september",
+        "https://asianews.network/jensen-huang-is-back-but-it-wont-be-business-as-usual-for-taiwans-tech-industry/",
+        "https://www.riotimesonline.com/un-agency-faces-us-push-over-taiwan-flight-to-eswatini/",
+        "https://www.theepochtimes.com/china/4-taiwan-candidates-facing-china-related-criminal-charges-lose-elections-a-5th-wins-6130697",
+        "http://russian.news.cn/20261202/8a42fae4a56f45b58d8de49d8960327c/c.html"
       ],
-      "corrections_applied": 13,
+      "corrections_applied": 14,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 83,
+      "api_calls": 94,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 164820,
-        "output_tokens": 22199,
+        "input_tokens": 192211,
+        "output_tokens": 25249,
         "cache_write": 0,
         "cache_read": 0
       },
       "cache_hits": 0,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
-        "overall.CHN_threat",
+        "diplomatic.USA_threat",
         "overall.USA_response",
+        "overall.USA_threat",
         "supply.CHN_response",
         "supply.USA_threat"
       ],
-      "carried_forward_count": 4
+      "carried_forward_count": 5
     }
   },
   "partner_names": {
@@ -2163,16 +2176,6 @@
     "diplomatic": {
       "USA_response": [
         {
-          "url": "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push",
-          "goldstein": 2.8,
-          "mentions": 8,
-          "actor1": "TAIWAN SEMICONDUCTOR MANUFACTURING CO",
-          "actor2": "UNITED STATES",
-          "event_code": "043",
-          "title": null,
-          "days_ago": 2
-        },
-        {
           "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868482",
           "goldstein": 7.4,
           "mentions": 1,
@@ -2180,19 +2183,30 @@
           "actor2": "UNITED STATES",
           "event_code": "071",
           "title": "Taiwan outlines US investment support - Taipei Times",
-          "days_ago": 5
+          "days_ago": 6
         }
       ],
-      "USA_threat": [
+      "USA_threat": [],
+      "CHN_threat": [
         {
-          "url": "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push",
-          "goldstein": 1.9,
-          "mentions": 8,
-          "actor1": "UNITED STATES",
-          "actor2": "TAIWAN SEMICONDUCTOR MANUFACTURING CO",
-          "event_code": "042",
-          "title": null,
-          "days_ago": 2
+          "url": "https://www.independent.co.uk/asia/east-asia/taiwan-vote-election-result-china-warplanes-b3093124.html",
+          "goldstein": -10.0,
+          "mentions": 6,
+          "actor1": "CHINESE",
+          "actor2": "TAIPEI",
+          "event_code": "190",
+          "title": "Taiwan heads to polls in key test for ruling party as China sends warplanes around island | The Independent",
+          "days_ago": 4
+        },
+        {
+          "url": "https://www.jpost.com/international/article-916411",
+          "goldstein": -5.0,
+          "mentions": 6,
+          "actor1": "CHINA",
+          "actor2": "TAIWANESE",
+          "event_code": "125",
+          "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
+          "days_ago": 3
         }
       ],
       "CHN_response": [
@@ -2203,8 +2217,8 @@
           "actor1": "TAIWAN",
           "actor2": "BEIJING",
           "event_code": "016",
-          "title": "Reunificación de Taiwán: China insiste en que es inevitable",
-          "days_ago": 1
+          "title": null,
+          "days_ago": 2
         },
         {
           "url": "https://www.moneycontrol.com/world/china-responds-to-taiwan-local-elections-with-new-call-for-reunification-article-14091052.html",
@@ -2214,47 +2228,36 @@
           "actor2": "CHINA",
           "event_code": "100",
           "title": "China responds to Taiwan local elections with new call for 'reunification'- Moneycontrol.com",
-          "days_ago": 2
-        }
-      ],
-      "CHN_threat": [
-        {
-          "url": "https://www.jpost.com/international/article-916411",
-          "goldstein": -5.0,
-          "mentions": 6,
-          "actor1": "CHINA",
-          "actor2": "TAIWANESE",
-          "event_code": "125",
-          "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
-          "days_ago": 2
-        },
-        {
-          "url": "https://www.independent.co.uk/asia/east-asia/taiwan-vote-election-result-china-warplanes-b3093124.html",
-          "goldstein": -10.0,
-          "mentions": 6,
-          "actor1": "CHINESE",
-          "actor2": "TAIPEI",
-          "event_code": "190",
-          "title": "Taiwan heads to polls in key test for ruling party as China sends warplanes around island | The Independent",
           "days_ago": 3
         }
       ]
     },
     "overall": {
-      "USA_response": [],
-      "CHN_response": [
+      "CHN_threat": [
         {
-          "url": "https://www.asiaone.com:443/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol",
+          "url": "https://www.glassrpske.com/cir/novosti/svijet/peking-optuzio-sorosa-za-finansiranje-separatizma-na-tajvanu/664804",
           "goldstein": -2.0,
-          "mentions": 10,
-          "actor1": "TAIPEI",
-          "actor2": "CHINA",
-          "event_code": "111",
-          "title": "Taiwan condemns post-election Chinese coast guard patrol, Asia News - AsiaOne",
+          "mentions": 8,
+          "actor1": "BEIJING",
+          "actor2": "TAIWAN",
+          "event_code": "112",
+          "title": "Пекинг оптужио Сороша за финансирање сепаратизма на Тајвану - Glas Srpske",
           "days_ago": 0
         },
         {
-          "url": "https://www.breitbart.com/tech/2026/11/30/nvidia-ai-chips-found-in-chinese-data-center-tied-to-alleged-spy-alice-huang-were-smuggled-from-malaysia/",
+          "url": "https://foreignpolicy.com/2026/12/01/china-xi-jinping-purge-chen-jining-ccp-politburo-paranoia/",
+          "goldstein": -2.0,
+          "mentions": 4,
+          "actor1": "BEIJING",
+          "actor2": "TAIWAN",
+          "event_code": "016",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "https://www.breitbart.com/politics/2026/11/30/nvidia-ai-chips-found-in-chinese-data-center-tied-to-alleged-spy-alice-huang-were-smuggled-from-malaysia/",
           "goldstein": -2.0,
           "mentions": 1,
           "actor1": "TAIPEI",
@@ -2264,55 +2267,22 @@
           "days_ago": 0
         }
       ],
-      "CHN_threat": []
-    },
-    "military": {
-      "CHN_response": [
-        {
-          "url": "https://www.asiaone.com:443/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol",
-          "goldstein": -2.0,
-          "mentions": 6,
-          "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "111",
-          "title": "Taiwan condemns post-election Chinese coast guard patrol, Asia News - AsiaOne",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.laregione.ch/estero/estero/1965946/taiwan-cooperazione-scambi-portavoce-riunificazione-pechino-puo-fermata-essere",
-          "goldstein": -2.0,
-          "mentions": 10,
-          "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "090",
-          "title": "Pechino afferma che la riunificazione con Taiwan non può essere fermata | laRegione.ch",
-          "days_ago": 1
-        }
-      ],
-      "CHN_threat": [
-        {
-          "url": "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534",
-          "goldstein": -7.2,
-          "mentions": 6,
-          "actor1": "CHINESE",
-          "actor2": "TAIWANESE",
-          "event_code": "150",
-          "title": "Taiwans progressieve regeringspartij wint bij lokale verkiezingen, maar grijpt naast hoofdstad Taipei - NRC",
-          "days_ago": 2
-        },
-        {
-          "url": "https://japantoday.com/category/world/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills",
-          "goldstein": 5.0,
-          "mentions": 16,
-          "actor1": "CHINA",
-          "actor2": "TAIWAN",
-          "event_code": "080",
-          "title": null,
-          "days_ago": 4
-        }
-      ]
+      "USA_threat": [],
+      "USA_response": []
     },
     "supply": {
+      "CHN_threat": [
+        {
+          "url": "https://www.mk.ru/politics/2026/11/30/kitay-zayavil-chto-vybory-na-tayvane-ne-pomeshayut-vossoedineniyu.html",
+          "goldstein": -8.0,
+          "mentions": 8,
+          "actor1": "BEIJING",
+          "actor2": "TAIPEI",
+          "event_code": "163",
+          "title": "Китай заявил, что выборы на Тайване не помешают воссоединению - МК",
+          "days_ago": 2
+        }
+      ],
       "USA_response": [
         {
           "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868482",
@@ -2322,41 +2292,75 @@
           "actor2": "UNITED STATES",
           "event_code": "071",
           "title": "Taiwan outlines US investment support - Taipei Times",
-          "days_ago": 5
+          "days_ago": 6
         }
       ],
       "USA_threat": [],
-      "CHN_response": [],
+      "CHN_response": []
+    },
+    "military": {
       "CHN_threat": [
         {
-          "url": "https://www.mk.ru/politics/2026/11/30/kitay-zayavil-chto-vybory-na-tayvane-ne-pomeshayut-vossoedineniyu.html",
-          "goldstein": -8.0,
-          "mentions": 8,
-          "actor1": "BEIJING",
-          "actor2": "TAIPEI",
-          "event_code": "163",
-          "title": null,
+          "url": "https://zn.ua/ukr/china/kitaj-prijnjav-delehatsiju-opozitsiji-tajvanju-ta-povtoriv-zaklik-do-vozzjednannja.html",
+          "goldstein": -5.0,
+          "mentions": 6,
+          "actor1": "CHINESE",
+          "actor2": "TAIWAN",
+          "event_code": "100",
+          "title": "КНР проти Тайваню - представники опозиційної партії острова відвідали Пекін – ZN.ua",
           "days_ago": 1
+        },
+        {
+          "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-trenuvavsya-vysadzhuvaty-desant-na-tayvan-cherez-800-metrovyy-mist-iz-tsyvilnykh-suden-u-reuters-rozkryly-podrobytsi-28-11-2026.html",
+          "goldstein": -9.0,
+          "mentions": 4,
+          "actor1": "CHINA",
+          "actor2": "TAIWAN",
+          "event_code": "180",
+          "title": "Китай тренувався висаджувати десант на Тайвань 800-метровим мостом із цивільних суден | OBOZ.UA",
+          "days_ago": 4
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "https://www.asiaone.com:443/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol",
+          "goldstein": -2.0,
+          "mentions": 6,
+          "actor1": "TAIWAN",
+          "actor2": "CHINESE",
+          "event_code": "111",
+          "title": "Taiwan condemns post-election Chinese coast guard patrol, Asia News - AsiaOne",
+          "days_ago": 1
+        },
+        {
+          "url": "https://www.laregione.ch/estero/estero/1965946/taiwan-cooperazione-scambi-portavoce-riunificazione-pechino-puo-fermata-essere",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "TAIWAN",
+          "actor2": "CHINESE",
+          "event_code": "090",
+          "title": "Pechino afferma che la riunificazione con Taiwan non può essere fermata | laRegione.ch",
+          "days_ago": 2
         }
       ]
     }
   },
   "commentary": {
-    "ko": "대만-중국 관계에서 외교 채널이 긴장을 주도했다. 중국이 대만 지방선거 직후 전투기를 출동시키고 재통일을 촉구하는 성명을 발표했으며, 대만이 선거 후 중국 해안경비대의 순찰을 규탄하면서 양측 외교 긴장이 고조됐다. 한편 대만에서 중국으로의 군사 채널 긴장지수는 소폭 완화됐고, 중국에서 대만으로의 군사 채널도 전날 대비 낮아졌다. 대만-미국 관계는 협력 기조를 유지했으며, 미국 방향 외교 채널은 안정적이다.",
-    "en": "The China-Taiwan relationship saw heightened tensions primarily through diplomatic channels. China deployed warplanes around Taiwan following local elections and issued renewed calls for reunification, while Taiwan condemned subsequent Chinese coast guard patrols in response to the election results. The military channel from China to Taiwan declined from the previous day, as did the military channel in the Taiwan-to-China direction. Taiwan-US relations remained cooperative, with stable diplomatic engagement in the US-to-Taiwan direction.",
-    "zh": "臺灣與中國關係中外交管道引發緊張升溫。中國在臺灣地方選舉後派遣戰機周邊並提出統一呼籲，臺灣則譴責隨後中國海警的巡邏活動。中國→臺灣的軍事管道較前日下降，臺灣→中國的軍事管道亦有下滑。臺灣與美國關係維持協力態勢，美國→臺灣外交管道保持穩定。",
+    "ko": "중국에서 대만으로의 긴장지수가 어제 대비 0.52 상승하여 +0.35를 기록했다. 군사 채널이 +0.96으로 가장 큰 움직임을 보였는데, 중국의 상륙 훈련 보도와 대표단 방중 관련 기사들이 기여했다. 공급망 채널은 +1.63으로 중국의 재통일 의지 표명 보도가 영향을 미쳤다. 대만에서 중국으로의 긴장지수는 어제 대비 0.43 하락하여 +0.57을 기록했으며, 군사·외교 채널 모두에서 하락했다. 미국과의 관계는 양방향 모두 협력 쪽에 머물러 있다.",
+    "en": "China-to-Taiwan tension rose 0.52 points to +0.35, with the military channel showing the largest movement at +0.96 following reports of amphibious drills and opposition party visits to Beijing. The supply chain channel climbed to +1.63 amid coverage of China's reunification statements. Taiwan-to-China tension fell 0.43 points to +0.57, declining in both military and diplomatic channels. Relations with the United States remain cooperative in both directions.",
+    "zh": "中國對臺灣的緊張指數上升0.52點至+0.35。軍事管道達到+0.96，受到中國登陸演習及反對黨訪京報導的推動。供應鏈管道上升至+1.63，由中國統一意願的報導引起。臺灣對中國的緊張指數下降0.43點至+0.57，軍事及外交管道均有下滑。臺灣與美國的雙向關係保持在協力立場。",
     "sources": [
+      {
+        "url": "https://www.mk.ru/politics/2026/11/30/kitay-zayavil-chto-vybory-na-tayvane-ne-pomeshayut-vossoedineniyu.html",
+        "title": "Китай заявил, что выборы на Тайване не помешают воссоединению - МК",
+        "actor1": "BEIJING",
+        "actor2": "TAIPEI"
+      },
       {
         "url": "https://www.independent.co.uk/asia/east-asia/taiwan-vote-election-result-china-warplanes-b3093124.html",
         "title": "Taiwan heads to polls in key test for ruling party as China sends warplanes around island | The Independent",
         "actor1": "CHINESE",
         "actor2": "TAIPEI"
-      },
-      {
-        "url": "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534",
-        "title": "Taiwans progressieve regeringspartij wint bij lokale verkiezingen, maar grijpt naast hoofdstad Taipei - NRC",
-        "actor1": "CHINESE",
-        "actor2": "TAIWANESE"
       },
       {
         "url": "https://www.moneycontrol.com/world/china-responds-to-taiwan-local-elections-with-new-call-for-reunification-article-14091052.html",
@@ -2365,16 +2369,22 @@
         "actor2": "CHINA"
       },
       {
+        "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-trenuvavsya-vysadzhuvaty-desant-na-tayvan-cherez-800-metrovyy-mist-iz-tsyvilnykh-suden-u-reuters-rozkryly-podrobytsi-28-11-2026.html",
+        "title": "Китай тренувався висаджувати десант на Тайвань 800-метровим мостом із цивільних суден | OBOZ.UA",
+        "actor1": "CHINA",
+        "actor2": "TAIWAN"
+      },
+      {
+        "url": "https://zn.ua/ukr/china/kitaj-prijnjav-delehatsiju-opozitsiji-tajvanju-ta-povtoriv-zaklik-do-vozzjednannja.html",
+        "title": "КНР проти Тайваню - представники опозиційної партії острова відвідали Пекін – ZN.ua",
+        "actor1": "CHINESE",
+        "actor2": "TAIWAN"
+      },
+      {
         "url": "https://www.jpost.com/international/article-916411",
         "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
         "actor1": "CHINA",
         "actor2": "TAIWANESE"
-      },
-      {
-        "url": "https://www.asiaone.com:443/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol",
-        "title": "Taiwan condemns post-election Chinese coast guard patrol, Asia News - AsiaOne",
-        "actor1": "TAIPEI",
-        "actor2": "CHINA"
       },
       {
         "url": "https://www.laregione.ch/estero/estero/1965946/taiwan-cooperazione-scambi-portavoce-riunificazione-pechino-puo-fermata-essere",
@@ -2383,14 +2393,20 @@
         "actor2": "CHINESE"
       },
       {
-        "url": "https://laverdad.com.mx/2026/11/reunificacion-de-taiwan-china-insiste-en-que-es-inevitable/",
-        "title": "Reunificación de Taiwán: China insiste en que es inevitable",
+        "url": "https://www.glassrpske.com/cir/novosti/svijet/peking-optuzio-sorosa-za-finansiranje-separatizma-na-tajvanu/664804",
+        "title": "Пекинг оптужио Сороша за финансирање сепаратизма на Тајвану - Glas Srpske",
+        "actor1": "BEIJING",
+        "actor2": "TAIWAN"
+      },
+      {
+        "url": "https://www.asiaone.com:443/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol",
+        "title": "Taiwan condemns post-election Chinese coast guard patrol, Asia News - AsiaOne",
         "actor1": "TAIWAN",
-        "actor2": "BEIJING"
+        "actor2": "CHINESE"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-01T04:16:54.556367",
+    "generated_at": "2026-12-02T12:05:48.757446",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }
