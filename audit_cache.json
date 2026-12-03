@@ -1,398 +1,216 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "prompt_version": 3,
-  "saved_at": "2026-12-02T12:04:39.750075",
+  "saved_at": "2026-12-03T16:09:14.052663",
   "entries": {
-    "https://www.arabtimesonline.com/news/us-takes-china-dispute-over-taiwan-flight-restrictions-to-un-aviation-body/|051|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "US takes China dispute over Taiwan flight restrictions to UN aviation body | arabtimes",
-      "text_len": 2500,
-      "paragraph_1": "US takes China dispute over Taiwan flight restrictions to UN aviation body",
-      "paragraph_2": "WASHINGTON, Nov 26: The United States has asked the United Nations aviation agency to investigate the withdrawal of overflight permits that disrupted Taiwan President Lai Ching-te's planned visit to Eswatini in April, escalating diplomatic tensions with China over Taiwan's international engagement.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 중심은 중국이 제3국(모리셔스, 세이셸)에 압력을 행사하여 대만 대통령 항공기의 영공 통과를 막은 사건이며, 미국-대만 간의 직접적인 갈등·대립·군사행위가 아니라 미국이 제3자 입장에서 국제기구에 제소하는 외교적 개입입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 정치적 압력으로 인한 국제법 위반 문제를 미국이 제기하는 갈등·대립 상황이므로, Goldstei"
-      }
-    },
-    "https://asianews.network/jensen-huang-is-back-but-it-wont-be-business-as-usual-for-taiwans-tech-industry/|050|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Jensen Huang is back, but it won’t be business as usual for Taiwan’s tech industry – Asia News Network",
-      "text_len": 2500,
-      "paragraph_1": "TAIPEI – Jensen Huang’s return to Nvidia was a shot in the arm for the Taiwan stock market, with investors and tech players heaving a sigh of relief.",
-      "paragraph_2": "But observers say it will not be business as usual for Taiwan’s tech industry, as manufacturers will now have to tread carefully around the geopolitics of the AI supply chain.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 이 기사는 개인 기업인 Nvidia의 CEO 인사 문제를 다루고 있으며, 대만 정부와 미국 정부 간의 국가급 행위나 상호작용(군사행동, 외교 갈등, 안보 위협 등)을 직접적으로 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 Jensen Huang의 복귀로 인한 긍정적 시장 반응, 대만 산업의 안정화, 그리고 대만-Nvidia 간 우호적 관계를 강조하고 있어 협"
-      }
-    },
-    "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push|043|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Trump to break ground on massive TSMC expansion in Arizona to Bolster US chipmaking push",
-      "text_len": 1350,
-      "paragraph_1": "United States President Donald Trump set to visit Phoenix on Dec. 4 to launch Phase 5 of TSMC’s $265 billion US chip push, expected to create 21,000 jobs for workers",
-      "paragraph_2": "United States President Donald Trump will travel to Phoenix on December 4, 2026, to headline the groundbreaking ceremony for the fifth phase of Taiwan Semiconductor Manufacturing Co.’s (TSMC) massive semiconductor expansion in Arizona.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 기업(TSMC)과 미국 기업/정부 간의 경제협력 사건으로, 대만 정부와 미국 정부 간의 국가급 행위(외교, 군사, 안보 관련 행동)를 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 TSMC의 대규모 투자와 일자리 창출을 통한 경제협력을 긍정적으로 보도하고 있으며, 양수 점수(+2.8)와 일치합니다. 최종: 아니오"
-      }
-    },
-    "https://www.riotimesonline.com/un-agency-faces-us-push-over-taiwan-flight-to-eswatini/|043|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "UN Agency Faces US Push Over Taiwan Flight",
-      "text_len": 2500,
-      "paragraph_1": "Washington says island states cannot use air traffic duties as a political tool. Beijing says the paper cites principles selectively, and Eswatini says it is waiting for the Council’s answer.",
-      "paragraph_2": "The United States has asked the governing council of the United Nations aviation agency to seek explanations from two Indian Ocean island states that pulled flight permissions for Taiwan’s president, who was heading to Eswatini. The agency is the International Civil Aviation Organization (ICAO), based in Montreal, which sets rules for civil flying.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 이 기사의 핵심은 미국-모리셔스/세이셸 간의 항공권 취소 분쟁이며, 대만-미국 간의 직접적인 국가급 행위(위협, 군사행동, 안보 충돌)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 항공권 취소라는 갈등적 사건이지만, GDELT가 긍정적 코드(+2.8, CAMEO 043=협력)를 부여했으므로 논조와 분류가 불일치합니다. 최종: 아니오"
-      }
-    },
-    "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868482|071|pos": {
+    "http://arabic.peopledaily.com.cn/n3/2026/1203/c31664-20525600.html|100|neg": {
       "ok": true,
       "article_fetched": true,
-      "title": "Taiwan outlines US investment support - Taipei Times",
+      "title": "Ø§ÙØ¨Ø± Ø§ÙØ±Ø¦ÙØ³Ù Ø§ÙØµÙÙÙ: Ø§ÙØªØºÙØ±Ø§Øª ÙÙ Ø§ÙÙØ´ÙØ¯ Ø§ÙØ³ÙØ§Ø³Ù ÙÙ ØªØ§ÙÙØ§Ù ÙØ§ ÙÙÙÙ Ø£Ù ØªØ¹Ø±ÙÙ Ø¥Ø¹Ø§Ø¯Ø© ØªÙØ­ÙØ¯ Ø§ÙØµÙÙ",
       "text_len": 2500,
-      "paragraph_1": "Taiwan has secured preferential treatment for potential US semiconductor tariffs and is helping Taiwanese companies expanding there obtain tariff exemptions and investment support, Vice Premier Cheng Li-chiun (鄭麗君) said yesterday.",
-      "paragraph_2": "The vice premier made the remarks after Washington proposed to impose tariffs on 14 economies under an investigation into manufacturing overcapacity.",
+      "paragraph_1": "Ø¨ÙÙÙ 2 Ø¯ÙØ³ÙØ¨Ø± 2026 (Ø´ÙÙØ®ÙØ§) ÙØ§ÙØª ÙØªØ­Ø¯Ø«Ø© Ø¨Ø§Ø³Ù Ø§ÙØ¨Ø± Ø§ÙØ±Ø¦ÙØ³Ù Ø§ÙØµÙÙÙ Ø§ÙÙÙÙ (Ø§ÙØ£Ø±Ø¨Ø¹Ø§Ø¡) Ø¥ÙÙ ÙÙÙØ§ ØªØºÙØ± Ø§ÙÙØ´ÙØ¯ Ø§ÙØ³ÙØ§Ø³Ù ÙÙ ØªØ§ÙÙØ§ÙØ ÙÙØ§ ÙÙÙÙ ÙÙÙ Ø§ÙØ§ØªØ¬Ø§Ù Ø§ÙØªØ§Ø±ÙØ®Ù Ø§ÙÙØªÙØ«Ù ÙÙ Ø£Ù Ø§ÙØµÙÙ ÙØ¬Ø¨ Ø£Ù ØªØ­ÙÙ Ø¥Ø¹Ø§Ø¯Ø© Ø§ÙØªÙØ­ÙØ¯Ø ÙØ³ØªØ­ÙÙÙØ§.",
+      "paragraph_2": "Ø£Ø¯ÙØª ØªØ´Ù ÙÙØº ÙÙØ§ÙØ Ø§ÙÙØªØ­Ø¯Ø«Ø© Ø¨Ø§Ø³Ù ÙÙØªØ¨ Ø´Ø¤ÙÙ ØªØ§ÙÙØ§Ù Ø§ÙØªØ§Ø¨Ø¹ ÙÙØ¬ÙØ³ Ø§ÙØ¯ÙÙØ© Ø§ÙØµÙÙÙØ Ø¨ÙØ°Ù Ø§ÙØªØµØ±ÙØ­Ø§Øª Ø±Ø¯Ø§ Ø¹ÙÙ Ø³Ø¤Ø§Ù Ø¨Ø´Ø£Ù ÙØªØ§Ø¦Ø¬ Ø£Ø­Ø¯Ø« Ø§ÙØªØ®Ø§Ø¨Ø§Øª ÙØ­ÙÙØ© ÙÙ ØªØ§ÙÙØ§Ù.",
       "detail": {
-        "c1": true,
-        "c2": true,
+        "c1": null,
+        "c2": false,
         "c3": null,
-        "reason": "조건1: 예 — 기사는 대만 정부(부총리, 경제부 장관)가 미국과 체결한 투자 협약 및 반도체 관세 협상에 관해 다루고 있으며, 이는 두 국가 간의 직접적인 국가급 경제협력 사건입니다. 조건2: 예 — 기사의 실제 논조는 대만이 미국 투자에 대한 세제 혜택, 관세 면제, 비자 지원 등을 확보하고 있는 경제협력 및 투자 지원으로서 긍정적·우호적이며, 이는 GoldsteinScale +7.4(협"
+        "reason": "기사 텍스트가 아랍어로 인코딩 오류가 있어 완전히 판독 불가능하지만, 제목과 가용 맥락으로부터 분석하겠습니다. 제목의 가독 부분: \"총통의 관점: 정치적 입장 변화와 대만 관계, 그리고 통일 재정의\" 기사 본문의 가독 부분에서 확인되는 내용: - 2026년 12월 2일 현직 총통 발언 관련 - 대만의 정치적 입장 변화에 대한 논의 - \"1992년 합의\" 언급 - 중국과의 관계에서 \"통일\" 문"
       }
     },
-    "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/|051|pos": {
+    "https://www.lavanguardia.com/internacional/vanguardia-dossier/revista/20261203/11640060/como-convertir-rehen-china-todos-miran-estrecho-malaca.html|073|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Trump faces rare GOP mutiny over Nvidia's Jensen Huang",
+      "title": "¿Cómo convertir en rehén a China? Todos miran al estrecho de Malaca",
       "text_len": 2500,
-      "paragraph_1": "President Trump’s rescue of Nvidia boss Jensen Huang has set off a GOP rebellion, with 13 congressional Republicans questioning — and several flatly opposing — the chip titan’s reinstatement ahead of his Capitol Hill grilling this week .",
-      "paragraph_2": "Rep. Michael McCaul of Texas blasted the president’s intervention, calling it “unprecedented,” on ABC’s “This Week.”",
+      "paragraph_1": "A principios de junio, las fuerzas de seguridad filipinas avistaron una extraña “estructura flotante”, de unos seis m2 y con varias personas a bordo, en la laguna de un gran arrecife de coral en la parte oriental del mar de China Meridional. El avistamiento desató el pánico en Manila, la capital de Filipinas, ya que los dirigentes del país temieron que China estuviera a punto de ocupar de forma permanente el arrecife, conocido internacionalmente como el banco de Scarborough. De desplegar China fuerzas militares en el arrecife y construir en él una base militar, controlaría el corazón del mar de China Meridional, por donde transitan cada año mercancías por valor de al menos tres billones de dólares. Sería un paso decisivo hacia el dominio chino de la región.",
+      "paragraph_2": "Tras dos semanas de repercusión mediática y presión por parte de Filipinas, la estructura flotante fue remolcada por un buque de investigación chino, lo cual puso fin a la crisis. No obstante, los responsables filipinos siguen convencidos de que el episodio podría ser un ensayo, un paso más en el plan de China de hacer en el banco de Scarborough lo que ya ha hecho en otras partes del mar de China Meridional: convertir un arrecife de coral virgen en una enorme base militar. No solo Filipinas está preocupada. Los dirigentes de toda la región temen que China aproveche los problemas de EE.UU. en Oriente Medio para llevar a cabo importantes maniobras estratégicas en Asia.",
       "detail": {
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국 내 정당 간 정책 논쟁(Trump과 GOP의 갈등)이 주요 내용이며, 대만과 대만-미국 간의 직접적인 국가급 행위나 상호작용을 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 Trump의 개입이 국가안보 위협이라고 비판하는 갈등적·부정적 내용이므로, GoldsteinScale +3.4(협력적/긍정적)와 불일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 주로 필리핀-중국 간 남중국해 분쟁(Scarborough Reef)과 해상 통로 통제 문제를 다루고 있으며, 대만은 Bashi 해협이 \"필리핀과 대만 사이\"의 위치로만 지리적으로 언급될 뿐 대만-중국 간의 직접적인 사건이나 행위는 없습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 해상 통제 시도, 군사 기지 구축 우려, 경제 \"인질화\" 위험 등 명백한 갈등과"
       }
     },
-    "https://lamag.com/news-and-politics/jensen-huang-grilled-about-china-spy-ties-on-capitol-hill/|173|neg": {
+    "https://focustaiwan.tw:443/politics/202612030018|061|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Nvidia CEO Jensen Huang Grilled Over Alleged Chinese Spy Ties",
+      "title": "MAC questions Beijing's motives behind Taitung fruit import measures - Focus Taiwan",
       "text_len": 2500,
-      "paragraph_1": "The tech titan at the helm of Nvidia insists he did not give ‘sensitive or confidential information’ to alleged Chinese spy",
-      "paragraph_2": "Nvidia tech titan Jensen Huang was grilled by federal lawmakers about his relationship with a reputed Chinese spy on Capitol Hill in a closed-door session Tuesday, the first of two hearings where the nation’s security around AI chips were the focus.",
-      "detail": {
-        "c1": false,
-        "c2": null,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 중국 첩보원과 Nvidia CEO의 관계, 중국의 정보 수집 활동을 다루고 있으며, 대만은 기사에 전혀 언급되지 않습니다. 조건2: 예|아니오 — 적용 불가 (조건1 불충족) 조건3: 예|아니오 — 적용 불가 (조건1 불충족) 최종: 아니오"
-      }
-    },
-    "https://lamag.com/crimeinla/inside-admitted-chinese-agents-ca-pols-campaign-donations/|173|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Chinese Agent Eileen Wang’s California Campaign Donations",
-      "text_len": 2500,
-      "paragraph_1": "Earlier this year the former longtime Arcadia pol Eileen Wang pleaded guilty to charges that she was acting as an unregistered foreign agent for Chinese handlers in her homeland",
-      "paragraph_2": "The May announcement from Arcadia Mayor Eileen Wang seemed to come out of nowhere. Effective immediately, the longtime politician for the city known as the “Chinese Beverly Hills” was giving up her top post in City Hall.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 중국의 대미 첩보활동(미국 내 중국 첩자의 활동)을 다루고 있으며, 대만과 미국 간의 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 중국의 비밀 첩보활동, 선거 자금 조작 등 부정적이고 위협적인 내용으로 일관되어 있습니다. 조건3: 해당 없음 — 조건1에서 이미 대만-미국 사건이 아님이 확인되었으므로 조건3을 평가할 대상이 없습니다."
-      }
-    },
-    "https://www.taipeitimes.com/News/front/archives/2026/11/27/2003868470|020|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Tariff terms with US solid, official says - Taipei Times",
-      "text_len": 2500,
-      "paragraph_1": "Taiwan is confident of preserving its tariff terms with the US of no more than 15 percent, Vice Premier Cheng Li-chiun (鄭麗君) said yesterday, after US Trade Representative Jamieson Greer on Wednesday proposed new duties on 14 major trading partners over alleged excess manufacturing capacity.",
-      "paragraph_2": "The US’ proposal would apply tariffs of up to 15 percent to Taiwanese goods, accounting for existing duties, while leaving open an alternative rate of up to 25 percent if Washington finds ongoing consultations and commitments unsatisfactory, the Office of the US Trade Representative (USTR) said.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국이 대만을 포함한 14개 국가에 대해 일방적으로 제시한 관세 제안을 다루고 있으며, 대만이 이에 대해 협상·대응하는 내용이지만, 대만이 미국을 직접 겨냥한 군사행동·위협·영공침범 등 안보 위협 행위를 하지 않고 있으므로 양국 간 직접적 안보 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 일방적 관세 제안이 대만에 위협이 될 수 있다는 우려와 협"
-      }
-    },
-    "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/|050|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Donald Trump inaugurará una planta que entrega chips a Nvidia en una señal de respaldo a Jensen Huang como CEO de la empresa - Infobae",
-      "text_len": 2500,
-      "paragraph_1": "El presidente de Estados Unidos, Donald Trump , viajará el 4 de diciembre a Phoenix , Arizona , para encabezar la inauguración de una nueva ampliación de la planta de Taiwan Semiconductor Manufacturing Company ( TSMC ), fabricante de chips para Nvidia , Apple y otras compañías tecnológicas prestigiosas.",
-      "paragraph_2": "La expansión prevé la creación de 10.000 empleos directos y 11.000 indirectos en la región, de acuerdo con información de la Casa Blanca difundida por medios estadounidenses. La visita se inscribe en la estrategia de Trump para aumentar la producción tecnológica dentro de Estados Unidos y sumar respaldo para Jensen Huang , el recientemente restituido a CEO de la empresa.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국 대통령이 미국 내 TSMC 공장 준공식에 참석하는 사건으로, 대만 정부나 국가 행위자가 직접 관여하거나 양국 간 국가급 상호작용(외교, 안보, 무역협상 등)을 다루고 있지 않으며, 주로 미국 내 기업 행사와 미국 정치인의 개입을 다루고 있습니다. 조건2: 예 — 기사의 논조는 TSMC의 미국 투자 확대, 일자리 창출, 기술 협력 등 경제협력적 내용으로 양수의 "
-      }
-    },
-    "https://whbl.com/2026/12/01/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation/|051|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "US says Taiwan must be able to exercise its democracy free from Chinese intimidation | 1330 & 101.5 WHBL",
-      "text_len": 2500,
-      "paragraph_1": "TAIPEI, Dec 2 (Reuters) – Taiwan’s people must be able to exercise their democratic rights free from Chinese intimidation and coercion, the US State Department said on Tuesday, offering its congratulations on last weekend’s election.",
-      "paragraph_2": "Taiwan’s ruling Democratic Progressive Party made gains in Saturday’s ​local elections, doubling the number of cities and counties it controls, while the opposition ‌Kuomintang (KMT), which favours close ties with Beijing, got a drubbing.",
+      "paragraph_1": "Taipei, Dec. 3 (CNA) Taiwan's top China affairs agency on Thursday questioned the political motives behind Beijing's decision to allow more Taitung County atemoya growers to export their produce to the Chinese market, just two days after Taiwan's local elections.",
+      "paragraph_2": "China's General Administration of Customs on Nov. 30 approved 39 atemoya orchards and one packing facility, all located in Taitung County in eastern Taiwan, for exports to China.",
       "detail": {
         "c1": true,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 예 — 기사는 미국 국무부의 대만에 대한 공개 성명과 중국의 대만에 대한 군사적 압박(해안경비대 순찰), 그리고 양측 간의 긴장 관계를 직접적으로 다루고 있으며, 이는 미국-대만 간의 국가급 상호작용입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사적·외교적·경제적 압박과 위협을 비난하고, 대만의 민주주의 수호를 강조하는 대립적·갈등적 내용이므로, 긍정적 코드(Goldste"
+        "reason": "조건1: 예 — 기사는 중국의 타이둥 과일 수입 허가 결정과 대만 선거 결과 간의 연관성을 중심으로 대만과 중국 정부 간의 경제·정치적 상호작용을 다루고 있습니다. 조건2: 아니오 — 기사의 논조는 중국이 정치적 의도를 가지고 경제 접근을 조종하려 한다는 비판적·의구심 가득한 내용으로, 실제로는 갈등적·의심적 성격을 띠고 있으나 긍정적 협력으로 코딩되었습니다. 최종: 아니오"
       }
     },
-    "https://www.lrt.lt/naujienos/pozicija/679/3126112/dovydas-skarolskis-taivanas-ar-kinijos-komunistai-leisimes-nukirsdinami|112|neg": {
-      "ok": false,
+    "https://aninews.in/news/world/asia/taiwan-accuses-beijing-of-using-fruit-trade-to-influence-domestic-politics20261203165836/|112|neg": {
+      "ok": true,
       "article_fetched": true,
-      "title": "Dovydas Skarolskis. Taivanas ar Kinijos komunistai: leisimÄs nukirsdinami? - LRT",
+      "title": "Taiwan accuses Beijing of using fruit trade to influence domestic politics",
       "text_len": 2500,
-      "paragraph_1": "PrieÅ¡ keletÄ metÅ³ Lietuva pasaulinÄse naujienose buvo minima kaip didvyriÅ¡ka maÅ¾a Å¡alis. Tuometiniai UÅ¾sienio reikalÅ³ ministerijos (URM) ir Seimo UÅ¾sienio reikalÅ³ komiteto (URK) politikai su Taivano atveju kasdien traukÄ agresyvÄjaÄios Rusijos metu bÅ«tinÄ tarptautinÄ¯ dÄmesÄ¯. PraradÄ porÄ Å¡imtÅ³ milijonÅ³ eurÅ³ iÅ¡ Kinijos (labiau ne mes naudojome kinÅ³ rinkÄ, o jie pardavinÄjo Å¡lamÅ¡tÄ mums), su JAV administracijos pagalba Ä¯tvirtinome milijardines Ä¯plaukas iÅ¡ RytÅ³ ir PietryÄiÅ³ Azijos bei Okeanijos bei paÄiÅ³ JAV.Â",
-      "paragraph_2": "Bet Å¡iandien padÄtis apsivertinÄja: tarptautinÄje politikoje esame tik plÅ«duras, o prezidento politinÄ laikysena degraduoja greiÄiau nei veganiÅ¡kas maiÅ¡elis.",
+      "paragraph_1": "ANI | Updated: Dec 03, 2026 16:58 IST",
+      "paragraph_2": "Taipei [ Taiwan ], December 3 (ANI): Taiwan 's ruling Democratic Progressive Party (DPP) lawmakers have accused China of using economic incentives and agricultural trade policies to interfere in the island's domestic affairs, after Beijing approved additional Taiwan ese atemoya exporters, according to a Taipei Times report. China 's Taiwan Affairs Office (TAO) announced that its customs authorities had added 40 packagers based in Taitung County to the list of authorised atemoya exporters to the Chinese market. However, Taiwan ese lawmakers have criticised the move after Beijing linked the trade decision to efforts to oppose \" Taiwan ese independence\" and promote the so-called \"1992 consensus\". According to Taipei Times, China 's General Administration of Customs had cited these political directives when announcing the policy change earlier this week.",
       "detail": {
-        "c1": false,
+        "c1": true,
         "c2": true,
         "c3": true,
-        "reason": "조건1: 아니오 — 기사는 주로 리투아니아의 대중국 정책과 대만 문제에 대한 리투아니아의 입장을 논의하는 것으로, 미국과 대만 간의 직접적인 국가 간 행위(군사행동, 위협, 무력시위 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 중국의 압력에 굴복하지 말아야 한다는 비판적·경고적 톤으로 일관하여 부정적 논조와 일치합니다. 조건3: 예 — 부정적 논조의 주체는 리투아니아 정치인("
+        "reason": "조건1: 예 — 기사는 중국의 농산물 수출 승인 정책과 그에 대한 대만의 비판으로, 중국 정부가 경제정책을 통해 대만의 국내정치에 영향력을 행사하려는 행위에 대한 대만-중국 간 직접적인 사건을 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 중국의 무역정책을 정치적 조건이 붙은 경제강압 수단으로 비판하고 있으며, 이는 \"갈등적/부정적\" 성격과 일치합니다. 조건3: 예 — 기사의 부정적 "
       }
     },
-    "https://www.segye.com:443/newsView/20261127505562|012|neg": {
+    "https://www.abc.com.py/internacionales/2026/12/03/japon-desplego-cazas-al-detectar-aviones-militares-chinos-en-medio-de-acusaciones-cruzadas/|112|neg": {
       "ok": false,
       "article_fetched": true,
-      "title": "다이빙 주한중국대사 “한·미동맹, 중국 겨냥해선 안돼” | 세계일보",
-      "text_len": 1495,
-      "paragraph_1": "다이빙 주한중국대사가 한·미 양국이 협력하기로 한 동맹 현대화와 전략적 유연성이 중국을 겨냥한 것으로 느껴진다며 우려를 표했다. 그러면서 한국이 한·중 관계와 한·미 관계 사이에서 균형 있게 관계를 관리해야 한다는 취지로 강조했다.",
-      "paragraph_2": "다이 대사는 26일 서울 중구의 한 호텔에서 열린 기자간담회에서 “최근 한국에 있는 미국 측 인사들의 발언을 보더라도 이른바 한·미동맹 현대화가 중국을 전략적 목표로 삼을 수 있다는 우리의 우려에는 근거가 있다”며 이 같이 언급했다. 그러면서 “중국은 한국에 미국과 중국 사이에서 어느 한쪽을 선택하라고 요구한 적 없다”며 “한·미동맹이 한·중 관계의 발전을 제약하는 요인이 되는 것도 바라지 않는다”고 했다.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주된 내용은 한·미동맹 현대화와 중국의 우려에 관한 것이며, 대만은 중국 대사의 언급 속에서 제3국 사건으로만 간접 언급될 뿐 대만과 미국 간의 직접적인 국가급 행위(미사일 발사, 무력시위, 영공침범, 위협 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 중국 대사의 우려 표현, 한·미동맹을 겨냥한 비판, 대만 문제의 민감성 강조 등으로 일관되게 "
-      }
-    },
-    "https://www.internazionale.it/ultime-notizie-reuters/2026/12/02/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation|0841|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "US says Taiwan must be able to exercise its democracy free from Chinese intimidation - Internazionale",
+      "title": "Japón desplegó cazas al detectar aviones militares chinos en medio de acusaciones cruzadas - Mundo - ABC Color",
       "text_len": 2500,
-      "paragraph_1": "TAIPEI, Dec 2 (Reuters) - Taiwan’s people must be able to exercise their democratic rights free from Chinese intimidation and coercion, the US State Department said on Tuesday, offering its congratulations on last weekend’s election.",
-      "paragraph_2": "Taiwan’s ruling Democratic Progressive Party made gains in Saturday’s local elections, doubling the number of cities and counties it controls, while the opposition Kuomintang (KMT), which favours close ties with Beijing, got a drubbing.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 기사는 중국의 대만에 대한 군사적 압박(해안경비대 순찰), 외교적 압박, 경제적 압박과 미국의 대만 지지 성명 등 대만-중국 간의 직접적인 국가급 행위와 갈등을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 군사·외교·경제적 압박, 위협, 강압과 미국의 대만 방어라는 갈등적 상황을 다루고 있으나, GDELT가 부여한 코드 0841과 +7.0 점수는 이를 \"협"
-      }
-    },
-    "https://www.telegraf.rs/vesti/svet/4443121-kina-ne-odustaje-od-tajvana-posle-lokalnih-izbora-ponovo-najavila-ujedinjenje-pominje-se-i-upotreba-sile|046|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Kina ne odustaje od Tajvana: Posle lokalnih izbora ponovo najavila ujedinjenje, pominje se i upotreba sile - Vesti - Telegraf.rs",
-      "text_len": 2500,
-      "paragraph_1": "Visoki kineski zvaničnik sastao se sa delegacijom najveće opozicione partije na Tajvanu , Kuomintanga (KMT), nakon što je ta stranka pretrpela težak poraz na lokalnim izborima prošlog vikenda, i ponovio poziv na \"ujedinjenje\" Kine i Tajvana, preneli su u ponedeljak uveče kineski državni mediji.",
-      "paragraph_2": "KMT, koji se tradicionalno zalaže za bliske odnose sa Pekingom , izgubio je pet gradova i okruga od vladajuće Demokratske progresivne partije (DPP) na subotnjim lokalnim izborima .",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 핵심은 중국 관리와 대만 야당(KMT) 간의 정당 대 정당 접촉이며, 국가 대 국가의 직접적인 군사행동이나 안보 위협이 아니라 정치적 외교 활동입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 무력 사용 미포기, 대만 침투 강화, 양측의 군사적 긴장(중국군의 대만 괴롭힘, 무력통일 가능성 언급)을 다루고 있어 갈등적/위협적이므로, +7.0의 긍정적 점수와 완전"
-      }
-    },
-    "https://focustaiwan.tw/politics/202612020004|0841|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "U.S. congratulates Taiwan on successful local elections, denies interference - Focus Taiwan",
-      "text_len": 2175,
-      "paragraph_1": "Washington, Dec. 1 (CNA) The United States on Tuesday congratulated Taiwan on holding successful local elections last week and rejected allegations of U.S. interference.",
-      "paragraph_2": "\"Allegations that the United States is interfering in Taiwan's elections are false. We congratulate the people on Taiwan on another successful democratic exercise and are prepared to work with whomever the electorate chooses, consistent with our longstanding policies,\" a U.S. State Department spokesperson told CNA.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 중심은 미국의 대만 축하 성명과 선거 간섭 혐의 부인이며, 중국의 해경 순찰은 부수적 언급일 뿐 대만-중국 간 직접적 군사행동이나 안보 위협 사건이 주된 내용이 아닙니다. 조건2: 예 — 미국의 대만 선거 축하, 간섭 혐의 부인, 평화적 대화 촉구 등 실제 내용이 협력적/긍정적 방향과 일치합니다. 최종: 아니오"
-      }
-    },
-    "http://arabic.news.cn/20261202/4d5f23ed2d944913a87f7c5fea1db03e/c.html|043|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "كبير المستشارين السياسيين الصينيين يلتقي ممثلي مجتمع الأعمال التايواني",
-      "text_len": 1978,
-      "paragraph_1": "بكين أول ديسمبر 2026 (شينخوا) التقى وانغ هو نينغ، كبير المستشارين السياسيين الصينيين، مندوبين مشاركين في المؤتمر السابع لأعضاء جمعية الشركات التايوانية المستثمرة في البر الرئيسي الصيني، اليوم (الثلاثاء) في بكين.",
-      "paragraph_2": "والتُقطت صور جماعية جمعت وانغ، عضو اللجنة الدائمة للمكتب السياسي للجنة المركزية للحزب الشيوعي الصيني ورئيس المجلس الوطني للمؤتمر الاستشاري السياسي للشعب الصيني، مع المشاركين في المؤتمر.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 중국 내 대만계 기업인들의 협회 회의와 중국 고위 관료의 참석을 다루고 있으며, 양국 정부 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 위협 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 경제협력, 사업 교류, 통일 추진이라는 협력적·긍정적 내용으로, GoldsteinScale +2.8의 긍정적 코드와 일치합니다. 최종: 아니오"
-      }
-    },
-    "https://focustaiwan.tw:443/politics/202612020004|0841|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "U.S. congratulates Taiwan on successful local elections, denies interference - Focus Taiwan",
-      "text_len": 2175,
-      "paragraph_1": "Washington, Dec. 1 (CNA) The United States on Tuesday congratulated Taiwan on holding successful local elections last week and rejected allegations of U.S. interference.",
-      "paragraph_2": "\"Allegations that the United States is interfering in Taiwan's elections are false. We congratulate the people on Taiwan on another successful democratic exercise and are prepared to work with whomever the electorate chooses, consistent with our longstanding policies,\" a U.S. State Department spokesperson told CNA.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국의 대만 선거 축하와 개입 부인이며, 중국의 해안경비대 순찰은 \"일상적 법집행\"으로만 언급되어 대만-중국 간 직접적인 안보 위협 행위(미사일, 무력시위, 영공침범 등)를 다루고 있지 않습니다. 조건2: 예 — 미국의 축하, 간섭 부인, 평화적 해결 촉구 등 기사 내용이 협력적/우호적 톤과 일치합니다. 최종: 아니오"
-      }
-    },
-    "http://russian.news.cn/20261202/8a42fae4a56f45b58d8de49d8960327c/c.html|030|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Председатель ВК НПКСК встретился с представителями Всекитайской ассоциации инвестиционных компаний тайваньских соотечественников_Russian.news.cn",
-      "text_len": 2500,
-      "paragraph_1": "1 декабря, Пекин. Член Постоянного комитета Политбюро ЦК КПК, председатель ВК НПКСК Ван Хунин проводит встречу с делегатами 7-го съезда Всекитайской ассоциации инвестиционных компаний тайваньских соотечественников. /Фото: Синьхуа/",
-      "paragraph_2": "Пекин, 1 декабря /Синьхуа/ -- Член Постоянного комитета Политбюро ЦК КПК, председатель Всекитайского комитета Народного политического консультативного совета Китая /ВК НПКСК/ Ван Хунин во вторник в Пекине встретился с участниками 7-го съезда Всекитайской ассоциации инвестиционных компаний тайваньских соотечественников.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 중국 공산당 지도부와 대만 기업가들 간의 민간 경제 조직(협회) 회의를 다루고 있으며, 양국 정부·국가급 행위자 간의 직접적인 국가 행위(군사행동, 외교 성명, 정책 결정 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 경제 협력, 교류 증진, 통일된 입장 표현 등 협력적·긍정적 내용이므로 Goldstein Scale +4.0(협력적/우호적)과 일"
-      }
-    },
-    "https://www.glassrpske.com/lat/novosti/svijet/peking-optuzio-sorosa-za-finansiranje-separatizma-na-tajvanu/664804|112|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Peking optužio Soroša za finansiranje separatizma na Tajvanu - Glas Srpske",
-      "text_len": 2169,
-      "paragraph_1": null,
-      "paragraph_2": null,
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 중국 정부가 미국의 조지 소로스와 대만의 민진당 의원을 비판하는 내용이며, 중국과 대만 간의 직접적인 군사행동, 위협, 영토침범 등 국가 간 행위가 아니라 제3자(소로스)를 매개로 한 정치적 비난입니다. 조건2: 예 — 기사의 실제 논조는 분리주의 비난, 외부 세력의 개입 비판, 대만 현 정부에 대한 부정적 평가로 일관되어 있으며, 갈등적/부정적 코드와 일치합니다."
-      }
-    },
-    "https://www.glassrpske.com/cir/novosti/svijet/peking-optuzio-sorosa-za-finansiranje-separatizma-na-tajvanu/664804|112|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "Пекинг оптужио Сороша за финансирање сепаратизма на Тајвану - Glas Srpske",
-      "text_len": 2143,
-      "paragraph_1": null,
-      "paragraph_2": null,
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": false,
-        "reason": "조건1: 아니오 — 기사는 중국이 대만 내 특정 인물과 조직(타이완 분석 연구소, 셴 바오양 의원)을 비판하는 내용이지만, 대만 정부 또는 대만 국가 행위자가 중국을 겨냥한 직접적 행위나 중국의 안보에 영향을 주는 행위는 보도되지 않으며, 중국의 비판도 대만 정부의 공식 정책이나 군사 행동이 아닌 제3자(소로스 재단)의 자금 지원 혐의와 개별 인물의 발언을 대상으로 합니다. 조건2: 예 — "
-      }
-    },
-    "https://aninews.in/news/world/asia/eva-air-sees-full-bookings-on-first-three-taipei-delhi-flights-as-direct-air-links-resume-after-6-years20261202090306/|160|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "EVA Air sees full bookings on first three Taipei-Delhi flights as direct air links resume after 6 years",
-      "text_len": 2500,
-      "paragraph_1": "ANI | Updated: Dec 02, 2026 09:03 IST",
-      "paragraph_2": "Taipei [Taiwan], December 2 (ANI): Taiwan-based carrier EVA Air has sold out its first three nonstop flights between Taipei and Delhi, signalling strong demand as direct air connectivity between Taiwan and India resumes after a six-year hiatus. Speaking at an inaugural flight ceremony at Taiwan Taoyuan International Airport on Tuesday, EVA Air President Sun Chia-ming noted that December bookings have been robust, with the overall load factor across both directions projected to surpass 80 per cent, Focus Taiwan reported. According to Sun, business travellers make up roughly 60 per cent of the passenger mix, while leisure travellers account for the remaining 40 per cent. Notably, about half of those flying are transit passengers, with many connecting through Taipei to Delhi from North America and Australia. The airline is currently operating five round-trip flights per week on the route, utilising Airbus A330-300 aircraft configured with 30 business-class and 279 economy-class seats. EVA Air has also established a codeshare partnership with India's flag carrier, Air India, to support the service, according to Focus Taiwan. Looking ahead, Sun stated that EVA Air aims to expand the Taipei-Delhi route to daily service, though increasing frequency will hinge on securing additional traffic rights and taking delivery of new aircraft. According to Focus Taiwan, the launch followed a Monday reception held a day before flights resumed after a six-year hiatus. Speaking at the event, India Taipei Association Director General Ninad Deshpande, who serves as India’s de facto envoy to Taiwan in the absence of official diplomatic ties, said air links are \"more than a means of transportation, but an enabler of closer ties between people.\"",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": false,
-        "reason": "조건1: 아니오 — 기사는 대만과 인도 간의 항공노선 개통을 다루고 있으며, 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 제재 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 항공연결 재개, 비즈니스 수요 증가, 양국 관계 강화 등 명백히 우호적이고 협력적인 내용이므로 \"갈등적/부정적\" 코드와 불일치합니다. 조건3: 아니오 — 기사는 대만-인도 간의 경제협력 "
-      }
-    },
-    "https://www.dnes.bg/a/581-voynata-v-ukrayna/744318-svetat-na-golemite-sili-zashto-lichnite-sdelki-na-tramp-putin-i-si-ne-nosyat-mir|120|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Светът на големите сили - защо личните сделки на Тръмп, Путин и Си не носят мир? - Новини от Dnes.bg",
-      "text_len": 2500,
-      "paragraph_1": "Защо днешните диктатори не могат да преговарят за мир",
-      "paragraph_2": "Добави в предпочитани източници",
+      "paragraph_1": "Un bombardero militar chino y dos aeronaves de inteligencia militar fueron detectados de forma individual el miércoles por la tarde sobrevolando las islas Danjo, un archipiélago deshabitado que forma parte de la prefectura de Nagasaki, y dirigiéndose hacia el suroeste, señalaron las autoridades japonesas en un comunicado.",
+      "paragraph_2": "Un bombardero militar chino y dos aeronaves de inteligencia militar fueron detectados de forma individual el miércoles por la tarde sobrevolando las islas Danjo, un archipiélago deshabitado que forma parte de la prefectura de Nagasaki, y dirigiéndose hacia el suroeste, señalaron las autoridades japonesas en un comunicado.",
       "detail": {
         "c1": false,
         "c2": null,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국-중국-러시아 간의 대국 외교와 우크라이나 전쟁 종식 협상에 관한 것으로, 대만과 대만-중국 간의 직접적인 사건(군사행동, 위협, 영토분쟁 등)을 다루고 있지 않습니다. 조건2: 예|아니오 — (평가 대상 아님) 조건3: 예|아니오 — (평가 대상 아님) 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 중국 군용기와 일본 간의 사건을 다루고 있으며, 대만과 대만-중국 간의 사건이 아니라 중국-일본 간의 사건입니다. 조건2: 예|아니오 — 해당 사항 없음 (조건1 불충족) 조건3: 예|아니오 — 해당 사항 없음 (조건1 불충족) 최종: 아니오"
       }
     },
-    "https://news.webindia123.com/news/Articles/World/20261202/4527165.html|160|neg": {
+    "https://lestimes.com/?p=92153|110|neg": {
       "ok": false,
       "article_fetched": true,
-      "title": "EVA Air sees full bookings on first three Taipei-Delhi flights as direct air links resume after 6 years",
+      "title": "Taiwan urges Africa to stand up to China – Lesotho Times",
       "text_len": 2500,
-      "paragraph_1": "Speaking at an inaugural flight ceremony at Taiwan Taoyuan International Airport on Tuesday, EVA Air President Sun Chia-ming noted that December bookings have been robust, with the overall load factor across both directions projected to surpass 80 per cent, Focus Taiwan reported. According to Sun, business travellers make up roughly 60 per cent of the passenger mix, while leisure travellers account for the remaining 40 per cent. Notably, about half of those flying are transit passengers, with many connecting through Taipei to Delhi from North America and Australia. The airline is currently operating five round-trip flights per week on the route, utilising Airbus A330-300 aircraft configured with 30 business-class and 279 economy-class seats. EVA Air has also established a codeshare partnership with India's flag carrier, Air India, to support the service, according to Focus Taiwan. Looking ahead, Sun stated that EVA Air aims to expand the Taipei-Delhi route to daily service, though increasing frequency will hinge on securing additional traffic rights and taking delivery of new aircraft. According to Focus Taiwan, the launch followed a Monday reception held a day before flights resumed after a six-year hiatus. Speaking at the event, India Taipei Association Director General Ninad Deshpande, who serves as Indias de facto envoy to Taiwan in the absence of official diplomatic ties, said air links are \"more than a means of transportation, but an enabler of closer ties between people.\" \"By bringing Taipei and Delhi closer, this new service will help unlock opportunities across multiple sectors,\" Deshpande said, according to Focus Taiwan. He noted that two-way trade reached US$13 billion in 2025 and roughly 400 Taiwanese companies operate in India, including major firms such as Hon Hai Precision Industry Co. (Foxconn), Taiwan Semiconductor Manufacturing Co., and Delta Electronics Inc. Focus Taiwan also reported that Deshpande pointed to tourism and hospitality potential across both destinations, citing cultural traditions, historical heritage, spiritual legacies, festivities, and natural landscapes, and remarked that both places are \"paradises for milk tea lovers.\" The service was announced in August this year, makingEVA Air the sole Taiwan-based airline offering direct passenger flights to India with five round-trip flights per week. Prior to the COVID-19 pandemic halting the route in early 2020, Taiwans China Airlines operated two weekly flights between Taipei and Delhi. Indian travellers can connect through Taipei to access EVA Air's North American network, supporting demand from corporate travellers, students, researchers, and relatives visiting family abroad. Eligible Indian nationals travelling onward to the United States or Canada can utilise Taiwan's conditional visa-waiver transit program. The program simplifies short stopovers in Taiwan while boosting local tourism. Delhi serves as India's political and commercial capital, acting as the entry point to the country's Golden Triangle route connecting Delhi, Agra, and Jaipur. EVA Air partners with travel agencies in Taiwan to offer six- to nine-day escorted tours featuring UNESCO World Heritage Sites and Mandarin-speaking guides. North American passengers can also access EVA Air's broader network across major Asian destinations via the Taipei hub. (ANI)",
-      "paragraph_2": "Speaking at an inaugural flight ceremony at Taiwan Taoyuan International Airport on Tuesday, EVA Air President Sun Chia-ming noted that December bookings have been robust, with the overall load factor across both directions projected to surpass 80 per cent, Focus Taiwan reported.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": false,
-        "reason": "조건1: 아니오 — 이 기사는 대만-인도 간 항공로 개설에 관한 사건으로, 대만과 중국 간의 직접적인 국가 행위(군사행동, 위협, 충돌 등)를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 항공 협력의 개시와 경제 관계 확대를 긍정적으로 보도하고 있으며, 갈등적/부정적 내용이 없습니다. 조건3: 아니오 — 해당 조건을 판단할 필요가 없으나, 기사에 대만-중국 간의 행위 자체가 없으"
-      }
-    },
-    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868759|043|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Taiwan condemns museum bomb threat over Canadian visit - Taipei Times",
-      "text_len": 2500,
-      "paragraph_1": "The Mainland Affairs Council yesterday condemned bomb threats targeting the National Taiwan Museum in Taipei over its reception of a visiting Canadian media delegation, describing such acts of intimidation as \"an infringement of Taiwan's sovereignty.\"",
-      "paragraph_2": "\"Taiwan is a free and democratic society, and the government welcomes international friends to Taiwan for exchanges,\" the council said in a written statement.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 캐나다 미디어 방문단 수용을 이유로 한 박물관 폭탄 위협 사건이며, 이는 대만-중국 두 국가 간의 직접적인 국가급 행위(정부 간 군사 행동, 외교적 교섭, 공식 정책 등)가 아니라 개인 또는 미상의 행위자에 의한 협박 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 폭탄 위협이라는 명백한 위협·협박 사건을 다루고 있으나, GDELT가 부여한 코드 0"
-      }
-    },
-    "https://www.infobae.com/america/mundo/2026/12/02/estados-unidos-respaldo-a-taiwan-en-su-derecho-a-ejercer-su-democracia-libre-ante-las-amenazas-del-regimen-chino/|051|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Estados Unidos respaldó a Taiwán en su derecho a ejercer su democracia libre ante las amenazas del régimen chino - Infobae",
-      "text_len": 2500,
-      "paragraph_1": "El Departamento de Estado de Estados Unidos pidió a China que cese la presión militar, diplomática y económica sobre Taiwán , después de las elecciones locales del sábado, en las que el gobernante Partido Democrático Progresista aumentó el número de ciudades y condados bajo su control .",
-      "paragraph_2": "“El pueblo de Taiwán debe poder ejercer sus derechos democráticos libre de la intimidación y la coacción de Pekín”, señaló la cartera a cargo del secretario Marco Rubio en un comunicado. Washington felicitó a la población taiwanesa por otro proceso democrático y afirmó que trabajará con las autoridades que el electorado elija.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 기사는 미국(국무부)이 대만의 민주주의 권리를 지지하면서 중국의 군사·외교·경제적 압박을 중단할 것을 요구하는 행위와, 중국이 대만 해역에 해안경비대 순찰을 보내는 행위를 다루고 있으며, 이는 대만-미국 간의 직접적인 국가급 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적·대립적이며(중국의 압박 비판, 위협 경고, 중국 군사행동 보도), GoldsteinScale "
-      }
-    },
-    "https://dailynorthwestern.com/2026/12/02/featured-stories/holiday-guide-featured-stories/2026-holiday-guide/students-travel-across-continents-to-find-family-festivity-over-winter-break/|042|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Students travel across continents to find family, festivity",
-      "text_len": 2500,
-      "paragraph_1": "Sitting in Allison dining hall with her younger sister the day Thanksgiving Break began, Weinberg first-year Seoyun Lee reflected on her decision to stay on campus during break.",
-      "paragraph_2": "Lee, an international student from Seoul, South Korea, said she decided to stay in Chicago with her sister and return home after finals because traveling to and from Seoul meant losing two full days of Northwestern’s five-day Thanksgiving break.",
+      "paragraph_1": "…says Lesotho could reap immense economic benefits from restoring diplomatic ties",
+      "paragraph_2": "…vows never to surrender its democracy to Beijing",
       "detail": {
         "c1": false,
         "c2": true,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국 대학에 다니는 대만 출신 학생의 개인적 휴가 계획에 관한 것으로, 미국과 대만 정부/국가 간의 국가급 행위(외교, 군사, 안보 관련)를 다루지 않습니다. 조건2: 예 — 기사의 논조는 학생들의 가족 방문과 휴일 전통에 관한 긍정적이고 우호적인 내용으로, 협력적/긍정적 성격과 일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 대만이 레소토와 아프리카 국가들을 대상으로 중국의 외교압력에 저항할 것을 촉구하는 내용으로, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 충돌 등)가 아니라 제3국(레소토, 아프리카)을 상대로 한 외교적 설득 활동입니다. 조건2: 예 — 기사의 실제 논조는 중국의 \"강압적 외교\"와 대만 고립 압력을 비판하고, 대만-중국 간의 \"해결불가능한 분쟁\"과 \"악"
       }
     },
-    "https://www.thedailybeast.com/nvidia-vice-president-kimberly-powell-sidelined-over-scandal-with-reinstated-sex-mad-ceo-jensen-huang|020|pos": {
+    "https://aninews.in/news/world/asia/us-urges-china-to-end-military-diplomatic-and-economic-pressure-on-taiwan-after-local-elections20261203142722/|022|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Nvidia Vice President Kimberly Powell Sidelined Over Scandal With Reinstated Sex-Mad CEO Jensen Huang",
+      "title": "US urges China to end military, diplomatic and economic pressure on Taiwan after local elections",
       "text_len": 2500,
-      "paragraph_1": "By clicking â SIGN UP â you agree to our Terms of Use and Privacy Policy .",
-      "paragraph_2": "The senior Nvidia executive who allegedly engaged in an affair with the companyâs billionaire CEO Jensen Huang is now on leave.",
+      "paragraph_1": "ANI | Updated: Dec 03, 2026 14:27 IST",
+      "paragraph_2": "Taipei [ Taiwan ], December 3 (ANI): The United States has urged China to end its military, diplomatic and economic pressure on Taiwan , stressing that the island’s people must be able to exercise their democratic rights without intimidation or coercion from Beijing, according to a report by The Epoch Times (TET). In a December 1 statement, the US State Department congratulated Taiwan ese voters on what it described as a “successful democratic exercise” following the November 28 local elections, in which the ruling Democratic Progressive Party (DPP) doubled the number of cities and counties it controls. The State Department said Washington was prepared to work with whoever Taiwan ’s electorate chooses and called on Beijing to engage with Taiwan ’s democratically elected authorities. “Beijing should cease its military, diplomatic, and economic pressure against Taiwan and engage its democratically elected authorities in meaningful dialogue,” the department said. According to TET, Beijing has refused formal dialogue with Taipei since 2016, when the DPP began a run of three consecutive presidential victories. The party secured two terms under former President Tsai Ing-wen, followed by President Lai Ching-te, who is now more than halfway through his tenure. Beijing has labelled both leaders “separatists” over their outspoken defence of Taiwan ’s sovereignty. Joseph Wu, secretary-general of Taiwan ’s National Security Council, thanked the US State Department in a post on X, saying that the local elections were not without Chinese coercion and interference. He added that Taiwan was “ready to defend” its democracy. TET reported that Taiwan ’s defence ministry detected 33 sorties of Chinese military aircraft near the island, along with eight navy vessels and four official ships, in the 24 hours ending at 6 a.m. local time on election day. Taiwan ’s Coast Guard Administration also reported detecting the Chinese coast guard vessel Zhujiajian off the island’s east coast on November 12. The vessel returned to China on November 27. Senator Jim Risch, Republican of Idaho and chairman of the US Senate Foreign Relations Committee, also congratulated the Taiwan ese people on the successful elections in a November 30 post on X.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 대만에 대한 군사적·외교적·경제적 압박(군용기 출격, 함정 배치, 형식적 대화 거부)을 직접 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 대만-중국 간의 양자 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 군사력 과시, 경제적·외교적 압박, 선거 간섭 등 대만에 대한 위협과 갈등 행위들을 보도하고 있으나, GDELT가 부여한 Goldstei"
+      }
+    },
+    "https://www.nippon.com/en/articles/-/58363|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "(Update 2) China Conducts Air Patrol to Counter Japan's \"Provocations\" | Nippon.com",
+      "text_len": 1134,
+      "paragraph_1": "Published: Dec 3, 2026 18:17",
+      "paragraph_2": "Beijing/Tokyo, Dec. 3 (Jiji Press)--The Chinese military recently conducted a combat readiness air patrol over the East China Sea, according to a statement from the military's Eastern Theater Command.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 중국-일본 간 동중국해 상공에서의 군사적 충돌이며, 대만은 단지 \"중국 동부전구가 대만 주변에서도 자주 순찰을 한다\"는 맥락에서만 언급되어 있어 대만-중국 간의 직접적인 사건이 아닙니다. 조건2: 해당 없음 — 조건1에서 이미 불일치. 조건3: 해당 없음 — 조건1에서 이미 불일치. 최종: 아니오"
+      }
+    },
+    "https://www.vecernji.hr/vijesti/xijev-inkvizitor-general-proveo-cistke-u-kineskoj-vojsci-pa-se-uspeo-na-vrh-2018033|180|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Čovjek kojeg se boji cijela kineska vojska: Za Xija je odrađivao prljavi posao, a onda se uspeo na vrh - Večernji.hr",
+      "text_len": 1499,
+      "paragraph_1": "General Zhang postao je nedavno član politbiroa kineske Komunističke partije, što predstavlja vrhunac njegova političkog napredovanja. Politbiro je nešto poput izvršnog odbora, najvažnije institucije unutar stranke, što znači da dobrim dijelom istovremeno upravlja zemljom",
+      "paragraph_2": "Kako je kineski general Zhang Shengmin postao možda i najmoćnija vojna figura u svojoj zemlji? Ne tako što se istaknuo kao zapovjednik na bojišnici jer Narodna Republika Kina nije vodila rat još od 1979. i kratkog sukoba s Vijetnamom. Ne ni tako što je postao poznat kao važan vojni strateg i teoretičar. Umjesto svega toga, Zhang se istaknuo po dvije stvari – odanošću predsjedniku Xi Jinpingu i, povezano s time, provođenju čistki u vojsci koje je naredio sam Xi u sklopu svoje protukorupcijske i ideološke kampanje. General Zhang uspeo se na najviše političke, ne samo vojne, pozicije u NR Kini, i tako postao lice i Xijevih čistki i moćne vojske za koju se uvijek veže vjerojatno najvažnije geopolitičko pitanje današnjice – hoće li kineska Crvena armija pokrenuti napad na Tajvan i možda tako ući u izravan rat protiv druge supersile, Sjedinjenih Država. Upravo zbog toga važno je pitanje tko su danas ljudi koji vode Crvenu armiju, ali i što se događa u kineskoj politici i vojsci – zbog čega predsjednik ne prestaje najvažnije ljude režima izbacivati iz partije?",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국 내부의 장성(張昇民) 장군의 정치적 승진과 시진핑의 숙청 캠페인에 관한 것이며, 대만과의 직접적인 양자 관계나 행위(군사행동, 위협, 도발 등)를 다루지 않고 대만은 단지 \"중국 붉은 군대가 공격할 수 있는 가능성\"으로만 추상적으로 언급되어 있습니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오"
+      }
+    },
+    "https://www.foxnews.com/politics/foreign-businesswoman-nabbed-us-airport-accused-mining-washington-insiders-sensitive-intel|173|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Di Jin indicted in Michigan for acting as unregistered foreign agent | Fox News",
+      "text_len": 2500,
+      "paragraph_1": "Questions emerge over Nvidia CEO Jensen Huang's alleged relationship with a woman suspected of Chinese intelligence ties. Lawmakers are reportedly seeking answers about potential national security risks, sensitive semiconductor technology and whether the relationship influenced the company's lobbying efforts.",
+      "paragraph_2": "A grand jury indicted a Chinese citizen on Tuesday who authorities claim was conducting intelligence work for the Chinese government through meetings with \"current or former U.S. government officials.\"",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국 국민이 미국에서 미등록 외국인 에이전트로 기소된 사건을 다루고 있으며, 대만과 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 영토 침범 등)가 아니라 중국-미국 간의 첩보 활동에 관한 것입니다. 조건2: 예 — 기사의 논조는 중국의 비밀 첩보 활동과 미국 국가안보에 대한 위협을 부정적으로 다루고 있으며, 부여된 갈등적/부정적 코드와 일치합니다. 조건3"
+      }
+    },
+    "https://www.ipsnews.net/2026/12/takeaways-from-the-2026-apec-shenzhen-summit/|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Takeaways from the 2026 APEC Shenzhen Summit | Inter Press Service",
+      "text_len": 2500,
+      "paragraph_1": "Thursday, December 3, 2026",
+      "paragraph_2": "Credit: www.kremlin.ru / Wiki Commons",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 2026년 APEC 정상회담 전반을 다루고 있으며, 대만과 미국(또는 대만-미국) 간의 직접적인 사건이나 양자 행위를 구체적으로 다루지 않고 있습니다. 조건2: 해당없음 — 조건1이 충족되지 않아 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://nypost.com/2026/12/03/business/nvidia-lawyer-says-alleged-chinese-spy-alice-huang-sought-job-contradicts-jensen-huang-on-key-issues/|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia lawyer says alleged Chinese spy Alice Huang asked for job while Jensen Huang joined Trump in Beijing",
+      "text_len": 2500,
+      "paragraph_1": "Nvidia’s top lawyer told House lawmakers Wednesday that alleged Chinese spy Alice Huang had sought a job at the chipmaking giant earlier this year and confirmed he was told to get information on a Commerce Department investigation of her firm, Megaspeed, for potential smuggling of AI tech to China.",
+      "paragraph_2": "Tim Teter appeared before the chairmen and ranking members of the House Foreign Affairs Committee and the House Select Committee on China one day after Nvidia CEO Jensen Huang was grilled for 12 hours behind closed doors about his extramarital relationship with Alice Huang (no relation), Nvidia’s willingness to approve chip sales to China despite US export control laws and the national security implications of the critical technology falling into the wrong hands.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 NVIDIA(미국 기업)와 중국 간 첩보·기술 유출 의혹, 그리고 미국 연방정부의 의회 조사이며, 대만과 대만-미국 두 국가(정부/국가급 행위자) 사이의 직접적인 사건이 아니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적이다(중국 첩보원 의혹, 기술 유출 의혹, 규제 위반 의혹, 미국 의회의 비판 등). 조건3: 해당 없음 — 조건1이 충족되지 "
+      }
+    },
+    "https://www.thestar.com.my/lifestyle/entertainment/2026/12/03/malaysian-born-actor-lawrence-wong-reunites-with-story-of-yanxi-palace-co-star-xu-kai-in-singapore|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Malaysian born actor Lawrence Wong reunites with Story Of Yanxi Palace co-star Xu Kai in Singapore | The Star",
+      "text_len": 1835,
+      "paragraph_1": "Malaysian born actor Lawrence Wong has taken fans of drama series Story Of Yanxi Palace (2018) down memory lane with his recent social media post.",
+      "paragraph_2": "Wong shared a photo with Chinese actor Xu Kai, his co-star in the popular Chinese period drama, on Instagram and Facebook on Dec 2. The two were dressed in casual attire and flashed a V-sign in the picture.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 말레이시아 태생 배우 Lawrence Wong과 중국 배우 Xu Kai의 개인적 재회에 관한 연예 기사일 뿐, 대만과 대만-미국(또는 Lawrence의 국적인 말레이시아) 간의 국가급 행위자 사이의 사건을 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 두 배우의 우호적인 재회, 협력적 감정 표현(\"brotherhood\", \"I'm rooting for you"
+      }
+    },
+    "https://thebulletin.org/2026/12/how-to-keep-china-off-a-hair-trigger-nuclear-posture/|013|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "How to keep China off a hair-trigger nuclear posture",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
       "detail": {
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 Nvidia 임직원 간의 개인적 스캔들을 다루고 있으며, 대만(Taiwan/ROC)과 미국 정부 간의 국가급 행위나 상호작용을 직접적으로 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 CEO의 불륜 스캔들, 보안 위험, 임직원의 휴직 등 부정적 내용이므로 \"+3.0(협력적/긍정적)\" 코드와 불일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 미국-중국-러시아 삼국 핵 정상회담과 핵 위험 감소 논의를 다루고 있으며, 대만은 본문에 전혀 언급되지 않고 미국-대만 간 직접적인 정부 간 사건도 없습니다. 조건2: 아니오 — 기사의 실제 논조는 핵 군축 협상의 부실함과 구체적 진전 부족을 비판하는 것으로, \"협력적/긍정적\"이라는 GoldsteinScale +0.4와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://econotimes.com/Trump-to-Address-TSMC-s-Fifth-Phoenix-Expansion-Phase-Friday-1782814|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump to Address TSMC’s Fifth Phoenix Expansion Phase Friday | EconoTimes",
+      "text_len": 1548,
+      "paragraph_1": "President Donald Trump is set to deliver remarks at Taiwan Semiconductor Manufacturing Co.’s Phoenix groundbreaking Friday, while Nvidia CEO Jensen Huang’s possible participation will depend on his responses during Thursday’s Senate Banking Committee hearing.",
+      "paragraph_2": "The White House and TSMC said the Dec. 4 ceremony will start work on the south campus, the fifth phase of TSMC’s Arizona project. Huang is not on Trump’s official Friday itinerary, and the White House has not disclosed whether they could meet privately. A joint appearance has not been finalized.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 대통령이 대만 기업(TSMC)의 미국 내 시설 건설식에 참석하는 사건으로, 대만 정부와 미국 정부 간의 직접적 상호작용(정책, 외교, 안보 행위)이 아니라 미국 내 경제 활동에 관한 것입니다. 조건2: 예 — 기사의 논조는 경제협력과 투자 확대에 관한 긍정적 내용으로, 양수 점수(+0.0, 협력적)와 일치합니다. 최종: 아니오"
       }
     },
     "https://www.mk.ru/politics/2026/11/30/kitay-zayavil-chto-vybory-na-tayvane-ne-pomeshayut-vossoedineniyu.html|163|neg": {
@@ -406,49 +224,77 @@
         "c1": true,
         "c2": true,
         "c3": true,
-        "reason": "조건1: 예 — 기사는 중국의 대만 통일 의지 표현, 대만 선거 결과에 대한 중국의 입장, 대만 독립 세력에 대한 중국의 반대, 그리고 중국의 군사력 전개(대만 해협으로 군용기와 군함 파견)를 다루고 있으며, 이는 중국이 대만을 겨냥한 일방적 행위(무력시위, 위협적 메시지)에 해당합니다. 조건2: 예 — 기사의 실제 내용은 중국의 강경 입장(통일 의지 강조, 독립 세력 반대, 제재 시행, 군"
+        "reason": "조건1: 예 — 기사는 중국의 대만통일 의지 표명, 대만 선거에 대한 중국의 입장, 중국의 대만 지도자 불인정, 제재 조치, 그리고 대만 해협으로의 군사력 전개(군용기·군함 파견)를 다루고 있으며, 이는 모두 양국 간의 직접적 사건입니다. 조건2: 예 — 기사의 실제 내용은 중국의 강경한 입장 표명, 대만 정치인에 대한 제재, 군사력 과시 등으로 구성되어 있으며, 이는 갈등적·대립적 성격이므"
       }
     },
-    "https://www.dw.com/en/fact-check-deepfakes-and-us-abandons-taiwan-claims-spread-ahead-of-vote/a-80004834|061|pos": {
+    "https://focustaiwan.tw/politics/202612020004|071|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Fact check: Taiwan vote hit by deepfakes, false claims",
+      "title": "U.S. congratulates Taiwan on successful local elections, denies interference - Focus Taiwan",
+      "text_len": 2175,
+      "paragraph_1": "Washington, Dec. 1 (CNA) The United States on Tuesday congratulated Taiwan on holding successful local elections last week and rejected allegations of U.S. interference.",
+      "paragraph_2": "\"Allegations that the United States is interfering in Taiwan's elections are false. We congratulate the people on Taiwan on another successful democratic exercise and are prepared to work with whomever the electorate chooses, consistent with our longstanding policies,\" a U.S. State Department spokesperson told CNA.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국의 대만 선거 축하와 중국의 대만에 대한 군사·외교·경제 압박, 해안경비대 순찰 활동 등 대만과 중국 간의 직접적인 정부 간 상호작용(군사적 위협 행위 포함)을 중심으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 대만에 대한 \"군사, 외교, 경제 압박\"과 \"위협과 강압\"을 비판하고, 평화적 해결을 촉구하는 내용으로 갈등/대립의 성격이 강하므로,"
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868787|071|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US urges China to end Taiwan coercion - Taipei Times",
       "text_len": 2500,
-      "paragraph_1": "On November 28, Taiwan will hold local elections that could reshape power dynamics between the sovereignty-leaning Democratic Progressive Party (DPP) and the Beijing-friendly Kuomintang (KMT) . The outcome could influence relations between Taiwan and China , as well as regional geopolitics and ties between Washington , Beijing and Taipei.",
-      "paragraph_2": "A month before the election, there was a spike in AI-generated content featuring DPP Taipei mayoral candidate Puma Shen. Claims that the US is abandoning Taiwan also increased during the same period. Experts say that fake quotes and misleading clips are being used as part of a campaign to weaken trust in US security commitments .",
+      "paragraph_1": "Taiwanese must be able to exercise their democratic rights free from Chinese intimidation and coercion, the US Department of State said on Tuesday, offering its congratulations on last week’s election, while denying US interference.",
+      "paragraph_2": "The ruling Democratic Progressive Party (DPP) made gains in Saturday’s local elections, more than doubling the number of cities and counties it controls, while the opposition Chinese Nationalist Party (KMT), which favors close ties with Beijing, got a drubbing.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 해안경비대 순찰(대만 동쪽 해역), 대만에 대한 군사·외교·경제적 압박, 그리고 미국의 중국 압박 중단 촉구 등 중국과 대만 간의 직접적인 안보 긴장 사건을 주요 내용으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 강압적 행동(coercion, intimidation, military/diplomatic/economic pressure)에 "
+      }
+    },
+    "http://www.goskagit.com/news/world/taiwan-awaits-local-election-results-as-china-watches/article_0202ae38-cc57-5239-b77d-bc979e4353d7.html|195|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
       "detail": {
         "c1": false,
         "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 국내 선거에서의 외국 디sinformation 문제를 다루고 있으며, 중국-대만 간 국가급 행위(군사행동, 무력시위, 영토침범 등)를 직접 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만에 대한 외국(중국 의심) 개입, 허위정보 전파, 선거 간섭 등 부정적/갈등적 내용이므로 긍정적 코드(+6.4)와 불일치합니다. 최종: 아니오"
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 대만의 지방선거 결과를 다루고 있으며, 중국이 \"지켜본다(watches)\"는 언급만 있을 뿐 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 제재 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 내용은 대만의 국내 정치 선거에 관한 중립적 보도이며, 갈등적/부정적 행위를 담고 있지 않습니다. 조건3: 아니오 — 해당 조건을 판단할 수 없습니다"
       }
     },
-    "https://www.independent.co.uk/asia/east-asia/taiwan-vote-election-result-china-warplanes-b3093124.html|190|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "Taiwan heads to polls in key test for ruling party as China sends warplanes around island | The Independent",
-      "text_len": 2500,
-      "paragraph_1": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
-      "paragraph_2": "Already a member? Log in",
-      "detail": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 중국이 대만 주변에 전투기 33대와 함정 8척을 배치한 것은 대만을 겨냥한 직접적인 군사 무력시위로서 대만의 안보에 직접 영향을 주는 국가 간 행위입니다. 조건2: 예 — 기사는 중국의 전투기 출동, 상태 미디어의 비난, 대만 정치인에 대한 공격 등 대만-중국 간 갈등 관계를 명확히 보도하고 있으며, 이는 부정적/갈등적 논조와 일치합니다. 조건3: 예 — 부정적 논조의 원천은"
-      }
-    },
-    "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/|020|pos": {
+    "https://www.telegraf.rs/vesti/svet/4443121-kina-ne-odustaje-od-tajvana-posle-lokalnih-izbora-ponovo-najavila-ujedinjenje-pominje-se-i-upotreba-sile|046|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Tras las elecciones en Taiwán, el régimen chino advirtió que la “reunificación” con la isla es “inevitable” - Infobae",
+      "title": "Kina ne odustaje od Tajvana: Posle lokalnih izbora ponovo najavila ujedinjenje, pominje se i upotreba sile - Vesti - Telegraf.rs",
       "text_len": 2500,
-      "paragraph_1": "El régimen chino presionó una vez más a Taipéi con la “reunificación” de Taiwán al considerarla “ inevitable ” tras las elecciones locales de la isla, en las que el gobernante Partido Democrático Progresista (PDP) aumentó de cinco a nueve las ciudades y condados bajo su control , aunque perdió la alcaldía de Taipéi.",
-      "paragraph_2": "“ Por mucho que cambie el panorama político de Taiwán , no podrá alterar la dirección ni la tendencia de las relaciones a través del estrecho, ni podrá detener la tendencia histórica de que la patria debe y será inevitablemente reunificada ”, indicó la Oficina de Asuntos de Taiwán de China. El organismo señaló que tomó nota de los resultados y sostuvo que la “opinión pública mayoritaria” de Taiwán busca paz, desarrollo, intercambios y cooperación .",
+      "paragraph_1": "Visoki kineski zvaničnik sastao se sa delegacijom najveće opozicione partije na Tajvanu , Kuomintanga (KMT), nakon što je ta stranka pretrpela težak poraz na lokalnim izborima prošlog vikenda, i ponovio poziv na \"ujedinjenje\" Kine i Tajvana, preneli su u ponedeljak uveče kineski državni mediji.",
+      "paragraph_2": "KMT, koji se tradicionalno zalaže za bliske odnose sa Pekingom , izgubio je pet gradova i okruga od vladajuće Demokratske progresivne partije (DPP) na subotnjim lokalnim izborima .",
       "detail": {
         "c1": true,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 예 — 기사는 대만 선거 이후 중국의 \"통일 불가피\" 주장, 무력시위(항공기·함정 파견), 분리주의 세력 탄압 위협 등 중국이 대만을 직접 겨냥한 일방적 행위들을 중심으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 위협·압박·무력시위·강압적 통일 주장으로 명확히 대립/갈등 성격이지만, GDELT는 이를 협력적/긍정적(+3.0)으로 분류하여 심각한 불일치를 보입니"
+        "reason": "조건1: 예 — 기사는 중국 관리의 대만 통일 촉구, 중국의 무력 사용 불포기 언급, 중국군의 대만 군사 활동 등 중국과 대만 간 직접적인 국가급 상호작용과 안보 관련 행위를 주요 내용으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 통일 압박, 무력 사용 가능성 언급, 군사 활동 계속 등 갈등적이고 위협적인 내용이 주를 이루고 있으나, GDELT가 부여한 Goldstei"
+      }
+    },
+    "http://www.dailyadvance.com/news/world/candidate-criticized-by-china-concedes-taipei-mayoral-race-in-taiwan-s-local-elections/article_4e2be8b7-b4ed-5be1-b25e-2fbb12f5826e.html|195|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거 결과를 보도하는 것으로, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 제재 등)가 아니라 대만 국내 정치 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 대만 야당의 선거 승리라는 중립적 뉴스 보도이며, 대만-중국 간 갈등/충돌 행위를 다루고 있지 않습니다. 조건3: 아니오 — 기사에서 부정적 논조가 발견되지 않으며, 중국이 선거를"
       }
     },
     "https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%AE%D8%B1%D9%8A%D8%B7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9|046|pos": {
@@ -462,203 +308,7 @@
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거 결과를 주요 내용으로 다루며, 중국의 반응은 선거 후 성명 발표와 과거의 군사 시위 언급에 불과하여 양국 간 직접적 상호작용 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 \"통일 불가피성\" 주장, \"분리주의 세력 단호한 억압\" 선언, 군 항공기·함정 파견 등 대만에 대한 압박과 위협으로 가득 차 있어서 긍정적/협력적 방향과 완전"
-      }
-    },
-    "https://www.nile.eg/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%84%D8%AD%D8%B2%D8%A8-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85|120|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "قناة النيل للأخبار | مكاسب لحزب تايوان الحاكم في انتخابات محلية تراقبها الصين",
-      "text_len": 2364,
-      "paragraph_1": "حقق الحزب الحاكم في تايوان مكاسب في الانتخابات المحلية التي جرت اليوم السبت وتراقبها الصين عن كثب، بينما احتفظت المعارضة بالعاصمة تايبه وذلك ​بعد سباق متقارب مع مشرع فرضت بكين عقوبات عليه.",
-      "paragraph_2": "وركزت الحملات في السباقات الانتخابية ‌بجميع مدن ومقاطعات تايوان البالغ عددها 22 على قضايا مثل النقل والبيئة، وليس على علاقات تايبه المثيرة للجدل مع بكين.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": true,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만의 국내 선거 결과이며, 중국의 행위(군사 위협·제재·미디어 공격)는 대만 선거에 대한 반응 또는 배경으로만 언급되어 있고, 대만-중국 간의 직접적인 양방향 상호작용이 아닙니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다. 중국의 군사 봉쇄, 보마 신에 대한 제재, 미디어 공격, 대만 지도자를 \"분리주의자\"로 규정하는 등의 적대적 행위들"
-      }
-    },
-    "https://www.hindustantimes.com/world-news/taiwan-heads-for-local-elections-ahead-of-2028-presidential-race-china-keeps-a-close-eye-101795827184750.html|080|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Taiwan heads for local elections ahead of 2028 presidential race, China keeps a close eye | World News",
-      "text_len": 2500,
-      "paragraph_1": "Taiwan heads to the polls Saturday for local elections that could reshape the political field ahead of the 2028 presidential contest, with voters galvanized by an unexpectedly close race in the capital Taipei.",
-      "paragraph_2": "Some 19.6 million people are eligible to vote for mayors and county chiefs across 22 cities and counties, with more than 11,000 smaller roles up for grabs. Polls run from 8 a.m. to 4 p.m., with initial results expected in the evening.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거를 주요 내용으로 다루고 있으며, 중국은 선거 결과를 \"주시한다\"는 수동적 언급만 있을 뿐 중국이 대만을 겨냥한 직접적인 행위(군사행동, 위협, 침범 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 대만 국내 정치 경쟁과 중국의 관심사 언급 수준이며, Goldstein Scale +5.0의 \"협력적/긍정적\" 코드와는 맞지 않습"
-      }
-    },
-    "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612|026|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "MAC urges China to respect elections - Taipei Times",
-      "text_len": 2500,
-      "paragraph_1": "The Mainland Affairs Council (MAC) yesterday urged Beijing to respect Taiwan’s democracy and the choices of its people after the Chinese government responded to Saturday’s local election results by reiterating its goal of unification.",
-      "paragraph_2": "The smooth completion of the elections demonstrated the maturity and resilience of Taiwanese democracy, as well as the freedom of Taiwanese voters to choose their preferred candidates in a “festive election atmosphere,” the MAC said. “The Beijing authorities should respect Taiwan’s democratic system and the choices of Taiwanese.”",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 기사는 중국과 대만 정부 간의 직접적인 상호작용(대만의 선거 결과에 대한 중국의 공식 입장 표명과 대만 정부의 이에 대한 대응)을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 통일 목표 재천명, 대만의 민주주의 존중 촉구, 양측 간의 대화 거부 등 갈등적·긴장적 성격을 띠고 있으나, GDELT가 +4.0(협력적/긍정적)으로 분류하여 논조와 불일치합니다. 최"
-      }
-    },
-    "https://www.lasillavacia.com/en-vivo/bula-se-reunio-con-embajador-chino-tras-visita-de-congresistas-a-taiwan/|036|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Bula se reunió con embajador chino tras visita de congresistas a Taiwán - La Silla Vacía",
-      "text_len": 2500,
-      "paragraph_1": "El canciller Omar Bula sostuvo un desayuno con el embajador de China, Zhu Jingyang, luego de la controversia por la visita a Taiwán de congresistas de la Comisión Segunda del Congreso, que se encarga de asuntos de política y comercio exterior. Ayer, el embajador pidió a Colombia “corregir el error y eliminar el impacto negativo” de la visita .",
-      "paragraph_2": "Según contó Jingyang, el canciller le reiteró la “coherente adhesión” del Estado al principio de “Una Sola China”, y que están dispuestos a seguir reforzando la relación entre ambos países.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 콜롬비아 의원들의 대만 방문과 중국의 항의, 그리고 콜롬비아 외교부장관의 중국 대사와의 회담이며, 중국과 대만 간의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사 논조는 중국의 항의(\"오류를 바로잡고 부정적 영향을 제거할 것\" 요구), 콜롬비아 대통령과의 갈등, 외교적 긴장을 강조하고 있어 실제로"
-      }
-    },
-    "https://orf.at/stories/3449504/|125|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Stimmungstest für 2028: Kommunalwahlen in Taiwan - news.ORF.at",
-      "text_len": 1962,
-      "paragraph_1": "In Taiwan sind heute die Kommunalwahlen zu Ende gegangen. Nach der Schließung der Wahllokale um 16.00 Uhr (Ortszeit, 09.00 Uhr MEZ) begannen die Behörden mit der Auszählung der Stimmzettel.",
-      "paragraph_2": "Ergebnisse werden am Abend erwartet. Die Abstimmung ist ein Stimmungstest für die Parteien vor der Präsidentschaftswahl auf der Insel im Jahr 2028.",
-      "detail": {
-        "c1": false,
-        "c2": null,
-        "c3": false,
-        "reason": "조건1: 아니오 — 기사의 중심은 대만의 지방선거(국내 정치 이벤트)이며, 중국의 행위(군사기 감시, 비판, 압력)는 대만 선거에 대한 외부 개입으로 언급될 뿐 두 국가 간 직접적인 군사·안보 충돌 사건이 아닙니다. 조건2: 예|아니오 — 기사 논조는 중국의 선거 간섭과 군사 압력을 비판적으로 보도하며 갈등적 성격이 반영되어 있습니다. 조건3: 아니오 — 기사의 부정적 논조는 대만 국내 정치"
-      }
-    },
-    "https://www.jpost.com/international/article-916411|125|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
-      "text_len": 2500,
-      "paragraph_1": null,
-      "paragraph_2": null,
-      "detail": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 중국이 대만 선거 결과에 응하여 \"통일은 피할 수 없다\"는 공개 경고를 발표하고 \"분리주의 세력을 단호히 진압\"하겠다고 밝혔으며, 이는 대만의 안보에 직접 영향을 주는 위협 성명입니다. 조건2: 예 — 기사의 실제 논조는 중국의 위협적 성명, 무력 사용 불포기, 대만 정부와의 불소통 등으로 일관되어 있으며, 이는 \"갈등적/부정적\" 코드와 일치합니다. 조건3: 예 — 부정적 논"
-      }
-    },
-    "https://focustaiwan.tw/politics/202611290007|190|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "DPP's local election gains reflect voter appetite for change: Analysts - Focus Taiwan",
-      "text_len": 2500,
-      "paragraph_1": "Taipei, Nov. 29 (CNA) The ruling Democratic Progressive Party's (DPP) gains in Taiwan's local elections, in which it wrested control of six cities and counties from the Kuomintang (KMT), reflected a desire for political change among voters, analysts said.",
-      "paragraph_2": "The DPP flipped six cities and counties -- Taichung, Chiayi City, Hsinchu County, Yunlin County, Changhua County and Yilan County -- but lost Penghu County, doubling the number of local governments under its control from five to 10.",
-      "detail": {
-        "c1": false,
-        "c2": null,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거 결과와 정당 간 정치 경쟁을 다루고 있으며, 중국(또는 중국 정부)의 행위나 대만-중국 간의 직접적인 상호작용이 전혀 언급되지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 불필요 조건3: 해당 없음 — 조건1이 충족되지 않으므로 평가 불필요 최종: 아니오"
-      }
-    },
-    "https://ria.ru/20261125/kitay-2133758804.html|051|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Пекин заявил о бесперспективности независимости Тайваня - РИА Новости, 25.11.2026",
-      "text_len": 2500,
-      "paragraph_1": null,
-      "paragraph_2": null,
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 중국-러시아-미국 3자 정상회담을 주요 사건으로 다루고 있으며, 중국의 대만 독립 반대 입장 표명은 그 회담의 맥락에서 언급된 부차적 내용일 뿐 중국과 대만 간의 직접적인 상호작용이 아닙니다. 조건2: 아니오 — 기사의 실제 내용은 중국이 대만 독립을 \"전망 없다\", \"분리주의 활동을 멈추라\"고 경고·위협하는 갈등적 논조이지만, GDELT는 이를 긍정적 점수(+3."
-      }
-    },
-    "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html|120|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Taiwan elections in focus: How China’s alleged AI campaign and military pressure are shaping the stakes",
-      "text_len": 2500,
-      "paragraph_1": "The ruling Democratic Progressive Party (DPP) made an important gain in Saturday's local elections by recapturing Taichung from the opposition Kuomintang (KMT), while retaining key strongholds such as Tainan and Kaohsiung. The KMT retained Taipei, where incumbent mayor Chiang Wan-an secured re-election after his challenger, Puma Shen, conceded defeat. The opposition party also appeared set to retain New Taipei City after DPP candidate Su Chiao-hui conceded defeat.",
-      "paragraph_2": "The vote across Taiwan's 22 cities and counties determined more than 11,000 local government positions across nine categories. While the results will not directly change Taiwan's policy towards China, they could influence the political standing of President William Lai Ching-te and shape the parties' strategies ahead of the 2028 presidential election.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만 내 지방선거 결과 보도이며, 중국의 행위(AI 영향력 캠페인, 군사 압박)는 선거에 영향을 미칠 수 있는 배경 요소로만 언급되어 있고 구체적인 행위나 직접적 충돌을 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 대만 국내 정치(지방선거 결과, 정당 성과, 2028년 대선 영향)에 초점이 맞춰져 있으며, 중국의 위협이나 갈등은 주변적으로만"
-      }
-    },
-    "https://www.businesstimes.com.sg/international/taiwan-goes-polls-tight-local-elections-china-watches|080|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Taiwan goes to polls in tight local elections as China watches - The Business Times",
-      "text_len": 2500,
-      "paragraph_1": "The positions up for grabs are all in local government",
-      "paragraph_2": "[TAIPEI] Taiwan heads to the polls Saturday (Nov 28) for local elections that could reshape the political field ahead of the 2028 presidential contest, with voters galvanised by an unexpectedly close race in the capital Taipei.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만의 국내 지방선거를 다루고 있으며, 중국과 대만 간의 직접적인 국가급 행위(군사행동, 위협, 무력시위 등)를 다루지 않고 있습니다. 조건2: 아니오 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 최종: 아니오"
-      }
-    },
-    "https://anbaaonline.com/news/350459|040|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "الصين ترد على انتخابات تايوان المحلية بدعوة جديدة إلى \"إعادة التوحيد\" | جريدة الأنباء الإلكترونية",
-      "text_len": 1599,
-      "paragraph_1": "حذرت الصين من أن \"إعادة التوحيد\" لا يمكن إيقافها، وذلك ردا على الانتخابات المحلية التي جرت في تايوان، والتي ضاعف فيها الحزب الديمقراطي التقدمي الحاكم عدد المدن والأقاليم التي يسيطر عليها، رغم خسارته انتخابات رئاسة بلدية تايبه.",
-      "paragraph_2": "وتعتبر الصين تايوان، التي تحكم ديمقراطيا، جزءا من أراضيها، ولم تتخل عن استخدام القوة لإخضاع الجزيرة لسيطرتها. وترفض حكومة تايوان المطالبات الإقليمية التي تطرحها بكين.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 기사는 대만 선거에 대한 중국의 공식 반응과 대만 정부의 역응을 다루고 있으며, 양측이 직접 대립하는 국가 간 사건(영토 주권, 통일 문제, 외교 관계)을 중심으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 \"재통일\" 압박, 무력 사용 불포기 언급, 대만 독립파에 대한 \"단호한 억압\" 선언 등 명백히 갈등적이고 위협적인 성격이지만, GDELT가 부여한 G"
-      }
-    },
-    "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585|032|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "2026 Elections: DPP takes control of  Yilan County and Chiayi City - Taipei Times",
-      "text_len": 2500,
-      "paragraph_1": "The Democratic Progressive Party (DPP) wrested control of Yilan County and Chiayi City from the Chinese Nationalist Party (KMT) in yesterday’s election, defeating candidates jointly backed by the KMT and the Taiwan People’s Party (TPP).",
-      "paragraph_2": "Five candidates ran in the Yilan county commissioner race. The DPP nominated local lawyer Lin Kuo-chang (林國漳), who faced KMT Legislator Wu Tsung-hsien (吳宗憲), the joint KMT-TPP candidate. Three independents ran: Chen Hung-yi (陳宏毅), Liu Tsan-hui (劉燦輝) and Yang Yi-ting (楊鉯婷).",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 이 기사는 대만 국내 지방선거(宜蘭縣, 嘉義市)에 관한 것으로, 중국(국가 행위자)과 대만(국가 행위자) 간의 국제적 상호작용이 아니라 대만 내 정당 간 선거 경쟁을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 국내 선거 결과이며 협력적이거나 우호적인 국제관계 사건이 아닙니다. 최종: 아니오"
-      }
-    },
-    "https://news.ltn.com.tw/news/focus/breakingnews/5656990|032|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "《TAIPEI TIMES》2026 Elections: DPP takes control of Yilan County and Chiayi City - 焦點 - 自由時報電子報",
-      "text_len": 2500,
-      "paragraph_1": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。",
-      "paragraph_2": "Democratic Progressive Party （DPP） Yilan County councilor candidates celebrate at party headquarters in Yilan County yesterday. All 14 DPP candidates won their races in the 34-seat Yilan County Council election, making the party the largest bloc in the incoming council.\r\nPhoto: Wang Chun-chi, Taipei Times",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거(이란현, 가의시 현수 선거)를 다루고 있으며, 중국(국가 행위자)과 대만 간의 직접적인 국가급 상호작용이나 안보 관련 행위(군사행동, 위협, 영공침범 등)를 전혀 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 내용(국내 정당 간 선거 경쟁)이 국가 간 협력이나 우호적 상호작용과 무관하므로, GoldsteinScale +4.5(협력적/긍정"
-      }
-    },
-    "http://www.dailyadvance.com/news/world/candidate-criticized-by-china-concedes-taipei-mayoral-race-in-taiwan-s-local-elections/article_4e2be8b7-b4ed-5be1-b25e-2fbb12f5826e.html|195|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China | News | dailyadvance.com",
-      "text_len": 2500,
-      "paragraph_1": "TAIPEI, Taiwan (AP) — Taiwan's ruling Democratic Progressive Party conceded defeat in the Taipei mayoral race Saturday, but declared victory in 10 out of the island’s 22 cities and counties in closely watched local elections .",
-      "paragraph_2": "The capital has traditionally been a stronghold of the opposition Nationalist Party, also known as the Kuomintang or KMT, which favors closer ties with China , whose government claims Taiwan as its territory and has not ruled out force to annex it. The KMT also held on to neighboring New Taipei City, one of 11 cities and counties it retained in Saturday's election, according to the semiofficial Central News Agency.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": false,
-        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거 결과를 다루고 있으며, 중국의 행위(제재, 조사, 여론 조작 시도)는 대만 국내 선거에 대한 간접적 영향력 행사일 뿐 양국 간 직접적인 군사·안보 충돌이나 국가 대 국가의 명시적 행동이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 대만의 민주적 선거 과정 자체에 대해 중립적이며, 부정적 논조는 중국의 개입 시도(제재, 조사, 여론 조작)에만"
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거 결과를 주요 내용으로 다루고 있으며, 중국의 반응은 선거 결과에 대한 논평 수준이지 대만을 겨냥한 직접적 군사행동이나 무력시위가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 \"통일 불가피성\" 주장, \"분리주의 세력 단호한 억압\" 선언, 선거 전 군용기·군함 파견 등 적대적·위협적 내용으로 가득 차 있어서 +7.0의 긍정적 코드와 명백"
       }
     },
     "https://www.el-balad.com/17070688|195|neg": {
@@ -670,9 +320,9 @@
       "paragraph_2": "Chiang, of the Kuomintang, won re-election in the capital after facing Puma Shen of the Democratic Progressive Party. Shen’s concession ended the mayoral contest in Taipei and left Chiang in place as the incumbent mayor.",
       "detail": {
         "c1": false,
-        "c2": true,
+        "c2": false,
         "c3": false,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만의 국내 지방선거 결과이며, 대만-중국 간 직접적인 국가 행위(위협, 무력시위, 영공침범 등)가 아니라 국내 정치 행사입니다. 조건2: 예 — 기사의 논조는 중립적이지만, 중국의 군사적 위협(33대의 중국 전투기와 8척의 군함이 대만을 포위)에 대한 언급이 포함되어 있어 갈등적 요소가 존재합니다. 조건3: 아니오 — 기사에서 부정적 논조의 주체는 제"
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만의 지방선거 결과(타이베이 시장 재선)이며, 대만-중국 간 직접 행위(위협, 군사행동, 영공침범 등)는 다루지 않고, 중국의 군기 출격은 선거와 무관한 배경 정보로만 한 줄 언급되어 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만 내 선거 결과 보도로 중립적이며, Goldstein Scale -10.0의 \"심각한 갈등\"은 기사 내용과 맞지 않"
       }
     },
     "https://www.latimes.com/world-nation/story/2026-11-28/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china|195|neg": {
@@ -684,9 +334,9 @@
       "paragraph_2": "TAIPEI, Taiwan — Taiwan’s ruling party conceded defeat in the Taipei mayoral race Saturday but declared victory in nine out of the island’s 22 cities and counties in closely watched local elections.",
       "detail": {
         "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거 결과를 다루고 있으며, 중국의 행위는 대만 후보자에 대한 제재와 조사 언급에만 한정되어 있고, 대만-중국 두 국가 간의 직접적인 군사·안보 충돌이나 일방적 위협 행위(미사일 발사, 무력시위, 영공·영해 침범 등)를 다루지 않습니다. 조건2: 예 — 기사는 중국의 제재와 조사, 대만을 자신의 영토로 주장하고 무력 사용을 배제하지 않는 중국의 입장을 "
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거 결과를 다루고 있으며, 중국과 대만 간의 직접적인 국가급 행위(군사행동, 위협, 제재 등)가 아니라 대만 국내 정치 선거를 주된 내용으로 하고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만의 민주적 선거 과정을 긍정적으로 보도하는 것이며, 중국의 제재나 위협은 배경 정보로만 언급되어 있어서 \"갈등적/부정적\" 코드와 불일치합니다. 조건3: "
       }
     },
     "https://www.moneycontrol.com/world/china-responds-to-taiwan-local-elections-with-new-call-for-reunification-article-14091052.html|100|neg": {
@@ -700,7 +350,7 @@
         "c1": true,
         "c2": true,
         "c3": true,
-        "reason": "조건1: 예 — 기사는 대만-중국 간 직접적인 갈등 행위(중국의 군사력 과시, 위협적 성명, 대만 선거에 대한 개입적 태도)를 중심으로 다루고 있으며, 중국의 \"dozens of warplanes and warships into the skies and waters around Taiwan\" 파견은 일방적 군사 위협 행위에 해당합니다. 조건2: 예 — 기사의 실제 논조는 중국의 위협·강압·군"
+        "reason": "조건1: 예 — 기사는 중국의 군사력 과시(전투기와 함정 배치), 위협적 성명, 대만 선거에 대한 대응 등 중국이 대만을 직접 겨냥한 행위를 중심으로 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 중국의 위협(\"reunification cannot be stopped\"), 군사 위협행동(전투기·함정 배치), 비협력적 입장(Lai와의 대화 거부) 등 명백히 갈등적이며, Goldstein"
       }
     },
     "https://www.businesstimes.com.sg/international/china-responds-taiwan-election-new-call-reunification-ruling-dpp-gains-key-cities|100|neg": {
@@ -714,7 +364,7 @@
         "c1": true,
         "c2": true,
         "c3": true,
-        "reason": "조건1: 예 — 기사는 중국의 군사위협(warplanes and warships 파견), 공개 경고(\"reunification cannot be stopped\"), 대만 정부 비난 등 대만을 겨냥한 중국의 직접적 행위와 대만 정부의 대응을 다루고 있으므로 양국 간 국가급 사건을 명확히 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 중국의 군사위협, 강경한 통일 압박, 현정부 거부 등을"
+        "reason": "조건1: 예 — 기사는 중국의 군사위협(전투기·전함 배치), 무력통일 경고, 대만 독립파 공격 등 중국이 대만을 직접 겨냥한 국가급 행위들을 중심으로 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(중국의 경고, 군사행동, 대만 정부 비판, 무력 위협). 조건3: 예 — 부정적 논조의 주체는 중국(중국 대만사무국의 경고문, 군사행동)이고 대만(정부의 응답)이며, 이들"
       }
     },
     "https://www.straitstimes.com/asia/east-asia/china-says-reunification-cannot-be-stopped-after-taiwan-election|100|neg": {
@@ -728,7 +378,7 @@
         "c1": true,
         "c2": true,
         "c3": true,
-        "reason": "조건1: 예 — 기사는 대만 선거에 대한 중국의 공개 경고, 중국의 군사 무력시위(해당 날짜 전투기·전함 배치), 그리고 양측의 상호 입장 표명을 다루고 있으며, 이는 두 국가 간 직접적인 갈등 상황입니다. 조건2: 예 — 기사의 실제 내용은 중국의 위협적 경고, 군사 무력시위(warplanes and warships), 대만의 거부 입장이 모두 포함되어 있으며, 이는 \"갈등적/부정적\" 코드"
+        "reason": "조건1: 예 — 기사는 중국의 공개 위협·경고(\"reunification cannot be stopped\")와 군사 위협행동(대만 해협 주변에 전투기·전함 배치)을 직접 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 국가 간 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국의 위협적 태도, 무력 시위(warplanes and warships 배치), 대만 민주주의 체제 거부 등 명"
       }
     },
     "https://www.publico.pt/2026/11/29/mundo/noticia/china-reage-eleicoes-locais-taiwan-novo-apelo-reunificacao-inevitavel-2196700|120|neg": {
@@ -741,8 +391,8 @@
       "detail": {
         "c1": true,
         "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 중국이 대만 지방선거에 반응하여 \"재통일 불가피\"를 주장하는 것은 대만을 겨냥한 정치적·이데올로기적 행위로서 대만의 정치적 지위에 직접 영향을 미치는 양측 간 사건입니다. 조건2: 아니오 — 기사 제목과 본문이 중국의 \"재통일 불가피\" 주장을 단순히 보도하고 있을 뿐, 이것이 갈등적·부정적 행위인지 우호적 행위인지 명확하지 않으며, 제시된 본문 내용이 불충분하여 실제 논조를 "
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 대만의 지방선거에 대한 중국의 반응과 \"재통일 불가피\"라는 주장을 다루고 있으며, 이는 대만과 중국 간의 직접적인 정치·안보 갈등을 다룬 것입니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 \"재통일 불가피\"라는 주장과 대만 선거에 대한 반응으로, 이는 중국의 일방적 정치적 주장·위협에 해당하며 갈등적 논조와 일치합니다. 그러나 제공된 기사 본문이 헤더와 네비게이션"
       }
     },
     "https://www.inquisitr.com/chiang-wan-wins-taipei-puma-shen/|130|neg": {
@@ -756,7 +406,35 @@
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거(타이베이 시장선거)에 관한 것으로, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 위협, 제재 등)가 아니라 대만 국내 정치 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 민주적 선거 과정과 평화로운 정권교대를 긍정적으로 묘사하고 있으며, 중국의 간섭 언급은 기사 말미의 부분적 인용일 뿐 기사의 주된 내용이 아닙니다. 조건3: 해당 "
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거(타이베이 시장선거)를 다루고 있으며, 대만과 중국 간의 국가급 행위(군사행동, 위협, 제재 등)가 아니라 대만 국내 정치 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 민주적 선거 과정과 평화로운 권력 이양을 긍정적으로 묘사하고 있으며, 갈등적/부정적이지 않습니다. 조건3: 해당 없음 — 조건1과 2에서 이미 부적합하므로 평가 불필요. 최종:"
+      }
+    },
+    "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan elections in focus: How China’s alleged AI campaign and military pressure are shaping the stakes",
+      "text_len": 2500,
+      "paragraph_1": "The ruling Democratic Progressive Party (DPP) made an important gain in Saturday's local elections by recapturing Taichung from the opposition Kuomintang (KMT), while retaining key strongholds such as Tainan and Kaohsiung. The KMT retained Taipei, where incumbent mayor Chiang Wan-an secured re-election after his challenger, Puma Shen, conceded defeat. The opposition party also appeared set to retain New Taipei City after DPP candidate Su Chiao-hui conceded defeat.",
+      "paragraph_2": "The vote across Taiwan's 22 cities and counties determined more than 11,000 local government positions across nine categories. While the results will not directly change Taiwan's policy towards China, they could influence the political standing of President William Lai Ching-te and shape the parties' strategies ahead of the 2028 presidential election.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만의 국내 지방선거 결과 분석이며, 중국과의 직접적인 국가 간 행위(군사행동, 위협, 제재 등)가 아니라 중국의 \"alleged AI 캠페인\"이라는 선거 개입 혐의와 군사 압박의 \"배경적 언급\"에 불과합니다. 조건2: 아니오 — 기사의 실제 논조는 대만 국내 선거 결과 보도이며, 갈등적 행위의 직접적 기술이 아니라 선거 정치의 중립적 분석입니다. 중국"
+      }
+    },
+    "https://www.independent.co.uk/asia/east-asia/taiwan-election-taipei-mayor-puma-shen-results-china-b3093668.html|100|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan’s ruling party gains ground in crucial local polls: ‘A victory for democracy’ | The Independent",
+      "text_len": 2500,
+      "paragraph_1": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+      "paragraph_2": "Already a member? Log in",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만의 국내 지방선거 결과를 다루고 있으며, 대만과 중국 정부 간의 직접적 행위(군사행동, 위협, 영토침범 등)를 다루지 않고 있습니다. 조건2: 예 — 기사는 중국의 \"reunification\" 경고와 \"separatist\" 비난, 그리고 대만 내 정당 간 중국과의 관계 차이를 부정적으로 묘사하여 갈등적 논조와 일치합니다. 조건3: 해당 없음 — 조건1에서 이미 "
       }
     },
     "https://www.smh.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html|190|neg": {
@@ -769,8 +447,8 @@
       "detail": {
         "c1": false,
         "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거(타이베이 시장 선거)라는 국내 정치 이벤트를 다루고 있으며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 위협, 제재 등)가 아닙니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(중국의 제재와 간섭, 친중 후보 지지자의 낙선 등). 조건3: 해당 없음 — 조건1에서 이미 사건 자체가 대만-중국 간 국가급 행위가 아니므로, 조"
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거(타이베이 시장선거)를 다루고 있으며, 대만과 중국 정부/국가 간의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)를 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(중국의 대만 개입 비판, 중국의 제재와 비난 언급, 긴장된 양측 관계 묘사). 조건3: 아니오 — 기사의 부정적 논조는 중국의 제재·비난이라는 중국의 일"
       }
     },
     "https://www.theage.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html|190|neg": {
@@ -782,9 +460,9 @@
       "paragraph_2": "The Democratic Progressive Party achieved its best local election result since 2014, winning 10 of Taiwan’s cities and counties, doubling its result from four years ago, while the China-friendly Kuomintang opposition won 11, down from 14.",
       "detail": {
         "c1": false,
-        "c2": true,
+        "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 이 기사는 대만 내 지방선거(타이베이 시장 선거)라는 국내 정치 사건을 다루고 있으며, 대만 정부와 중국 정부 간의 직접적인 국가급 행위(군사행동, 위협, 제재 등)가 아니라 대만 내 정당 간 경쟁을 중심으로 보도하고 있습니다. 조건2: 예 — 기사는 중국이 DPP 후보를 제재하고 \"독립분리주의자\"로 낙인하는 부정적 행위를 언급하고 있으며, 이는 \"갈등적/부정적\" 논조와 "
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거(타이베이 시장선거)를 다루고 있으며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 위협, 제재 등)가 아니라 대만 내부의 정당 간 선거 경쟁을 주요 내용으로 하고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만의 지방선거 결과를 보도하는 중립적 뉘앙스이며, 중국의 제재나 위협 행위 자체가 아니라 대만 내 선거 과정과 결과 분석에 "
       }
     },
     "https://www.merimbulanewsweekly.com.au/story/9399903/china-says-reunification-with-taiwan-cannot-be-stopped/|020|pos": {
@@ -795,14 +473,14 @@
       "paragraph_1": "China's government says \"reunification\" cannot be stopped, responding to Taiwan's ‌local elections where the ruling Democratic Progressive Party doubled ‌the number of cities and counties it controls, though ‌it lost the Taipei mayoral vote.",
       "paragraph_2": "Taiwan has been self-governed since 1949 but China views it as its own territory and has never renounced the use of force to bring ‌the island under its ‌control. ⁠Taiwan's government rejects Beijing's territorial claims.",
       "detail": {
-        "c1": true,
+        "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 예 — 기사는 대만 선거에 대한 중국의 공식 입장 표명과 대만 정부의 응답을 다루고 있으며, 중국의 \"통일 불가피\"라는 주장과 무력 사용 불포기 입장이 대만의 안보에 직접 관련된 국가 간 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 위협적 메시지(\"무력으로 통제할 수 있음을 암시\", \"분리주의 세력 단속\"), 대만에 대한 제재, 체포영장 발부 등 갈등적·위협적 내용이 "
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거 결과를 주로 다루고 있으며, 중국의 성명은 이 선거 결과에 대한 논평일 뿐 대만을 직접 겨냥한 군사행동, 위협, 영토침범 등 구체적인 국가 간 안보 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 무력통일 주장, 분리주의자 \"강경 대응\" 의지, 대만의 거부 입장 등 갈등적이고 대립적이므로 긍정적 코드(+3.0)와 맞지 않습니다. "
       }
     },
     "https://www.theepochtimes.com/china/taiwanese-president-hails-election-win-for-democracy-as-beijing-vows-to-take-taiwan-6130613|154|neg": {
-      "ok": true,
+      "ok": false,
       "article_fetched": true,
       "title": "Taiwanese President Hails Election Win for Democracy as Beijing Vows to Take Taiwan | The Epoch Times",
       "text_len": 2500,
@@ -812,7 +490,7 @@
         "c1": true,
         "c2": false,
         "c3": true,
-        "reason": "조건1: 예 — 기사는 대만의 지방선거(국가급 행위자인 대만 정부·국민의 행동)에 대해 중국이 \"통일은 필연적\"이라는 공개 위협·경고를 하는 양측 간의 직접적인 갈등 상황을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만의 민주주의 선거 성공과 그에 대한 중국의 위협적 반응을 보도하는 것이지만, GoldsteinScale -7.2는 대만과 중국 간의 직접적인 군사 충돌이나 심각"
+        "reason": "조건1: 예 — 중국 대변인의 \"통일은 필연적\"이라는 공개 위협·경고가 대만을 겨냥한 국가급 행위이며, 대만 정부의 공식 대응도 포함되어 있어 두 국가 간 직접적 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 대만의 민주주의 선거 성공을 긍정적으로 보도하고 있으며, 중국의 위협 표현은 대만 정부의 민주적 성과에 대한 대응으로 제시되어 있어, 전체적으로는 대만 측의 우호적/성공적 뉘앙스가"
       }
     },
     "https://ksevradio.com/china-says-reunification-cannot-be-stopped-after-taiwan-election/|016|neg": {
@@ -826,7 +504,7 @@
         "c1": true,
         "c2": true,
         "c3": true,
-        "reason": "조건1: 예 — 기사는 대만 선거 결과에 대한 중국의 공식 성명을 다루고 있으며, 중국이 대만의 정치 상황에 대해 \"통일 불가피\"라는 위협적 입장을 표명하고 있어 대만-중국 간 직접적인 정부 차원의 상호작용을 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 중국의 위협적이고 강압적인 성명(\"통일은 멈출 수 없다\", \"분리주의 세력 단호히 억압\"), 대만과의 대화 거부, 대만의 자결권 주"
+        "reason": "조건1: 예 — 기사는 대만 선거 결과에 대한 중국 정부의 공개적 위협·경고(\"reunification cannot be stopped\", \"crack down on Taiwan independence separatist forces\")를 다루고 있으며, 이는 대만을 겨냥한 중국의 일방적 위협 성명으로 대만-중국 간 직접적 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국의 강경한 위협과"
       }
     },
     "https://www.objevit.cz/cina-znovu-zduraznuje-sve-naroky-na-tchaj-wan-vysledky-mistnich-voleb-podle-pekingu-na-sjednoceni-nic-nezmeni-t247240|120|neg": {
@@ -840,7 +518,7 @@
         "c1": true,
         "c2": true,
         "c3": true,
-        "reason": "조건1: 예 — 기사는 중국의 대만 통일 주장과 대만의 이에 대한 거부, 양측의 상이한 입장 충돌을 직접 다루고 있으며, 중국이 대만을 상정하여 군사력 사용 가능성을 경고하는 내용을 포함하고 있다. 조건2: 예 — 기사의 실제 논조는 긴장·대립·충돌을 나타내며, 중국의 위협적 입장 반복, 대만의 거부, 양측의 근본적 입장 불일치 등이 \"갈등적/부정적\" 코드와 일치한다. 조건3: 예 — 부정적"
+        "reason": "조건1: 예 — 기사는 중국의 대만 통일 주장과 대만의 거부 입장, 그리고 양측의 상충하는 정치적·안보적 입장을 중심으로 두 정부 간의 직접적인 대립 관계를 다루고 있습니다. 조건2: 예 — 기사의 논조는 긴장(napětí), 갈등적 주장의 반복, 상호 거부 입장, 중국의 군사력 사용 경고 등을 담아내고 있어 명백히 갈등적/부정적입니다. 조건3: 예 — 부정적 논조는 중국 정부의 통일 주장 "
       }
     },
     "https://www.mk.ru/politics/2026/11/29/pravyashhaya-partiya-tayvanya-dobilas-luchshego-rezultata-za-poslednee-desyatiletie.html|020|pos": {
@@ -854,7 +532,21 @@
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만의 국내 지방선거 결과를 보도하는 것이며, 대만-중국 간 직접적인 국가급 행위(군사행동, 위협, 협력 등)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 분노 예상, 중국의 \"통일 불가피\" 주장, 그리고 중국의 선거 결과에 대한 우려 등 긴장관계를 나타내고 있어서 긍정적 협력과 맞지 않습니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거 결과를 보도하는 것이며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 외교 조치, 협력 사업 등)가 아니라 대만 국내 정치 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적/대립적입니다(중국의 \"분리주의자\" 비난, 중국의 위협적 성명, 중국 개입 우려 언급 등). GoldsteinScale +3.0의 \"협력적/긍정적\" 코드가 "
+      }
+    },
+    "https://laverdad.com.mx/2026/11/reunificacion-de-taiwan-china-insiste-en-que-es-inevitable/|016|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Reunificación de Taiwán: China insiste en que es inevitable",
+      "text_len": 2500,
+      "paragraph_1": "El Gobierno de China afirmó que la reunificación de Taiwán es una tendencia histórica “inevitable”, luego de los comicios locales celebrados en la isla el sábado 28 de noviembre, en los que el partido gobernante obtuvo diez de las 22 alcaldías en disputa.",
+      "paragraph_2": "La declaración fue realizada por Zhang Han, portavoz de la Oficina de Asuntos de Taiwán del Consejo de Estado chino, quien sostuvo que los resultados electorales no modificarán la postura de Pekín sobre el futuro de la isla.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 중국 정부의 대만 통일 불가피성 주장과 대만 정부의 거부 입장을 직접 다루고 있으며, 양측의 주권 문제와 대화 조건에 대한 상충하는 입장을 국가 간 사건으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 일방적 선언과 양측의 입장 대립을 보도하는 것으로, 실제 충돌·위협·제재 행위가 아니라 정치적 주장과 외교적 입장 표명에 불과하므로 갈등적 행위라기보"
       }
     },
     "https://vecer.mk/svet/kina-po-izborite-na-tajvan-nikoj-ne-mozhe-da-go-zapre-obedinuvanjeto-703fee08-3a77-4c1e-9e4c-27dbef10a3f5|016|neg": {
@@ -865,10 +557,10 @@
       "paragraph_1": "ÐÐ¸Ð½Ð° ÑÑÑÐ¾Ð²Ð¾ Ð¿ÑÐµÐ´ÑÐ¿ÑÐµÐ´Ð¸ Ð´ÐµÐºÐ° âÐ¾Ð±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµÑÐ¾â Ð½Ðµ Ð¼Ð¾Ð¶Ðµ Ð´Ð° ÑÐµ Ð·Ð°Ð¿ÑÐµ, ÑÐµÐ°Ð³Ð¸ÑÐ°ÑÑÐ¸ Ð½Ð° ÑÐµÐ·ÑÐ»ÑÐ°ÑÐ¸ÑÐµ Ð¾Ð´ Ð»Ð¾ÐºÐ°Ð»Ð½Ð¸ÑÐµ Ð¸Ð·Ð±Ð¾ÑÐ¸ Ð²Ð¾ Ð¢Ð°ÑÐ²Ð°Ð½ , Ð½Ð° ÐºÐ¾Ð¸ Ð²Ð»Ð°Ð´ÐµÑÐ°ÑÐºÐ°ÑÐ° ÐÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ° Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð° Ð¿Ð°ÑÑÐ¸ÑÐ° (ÐÐÐ) Ð³Ð¾ Ð´ÑÐ¿Ð»Ð¸ÑÐ°ÑÐµ Ð±ÑÐ¾ÑÐ¾Ñ Ð½Ð° Ð³ÑÐ°Ð´Ð¾Ð²Ð¸ Ð¸ Ð¾ÐºÑÑÐ·Ð¸ Ð¿Ð¾Ð´ Ð½ÐµÑÐ·Ð¸Ð½Ð° Ð²Ð»Ð°ÑÑ, Ð¸ Ð¿Ð¾ÐºÑÐ°Ñ ÑÐ¾Ð° ÑÑÐ¾ ÑÐ° Ð·Ð°Ð³ÑÐ±Ð¸ ÑÑÐºÐ°ÑÐ° Ð·Ð° Ð³ÑÐ°Ð´Ð¾Ð½Ð°ÑÐ°Ð»Ð½Ð¸Ðº Ð½Ð° Ð¢Ð°ÑÐ¿ÐµÑ. ÐÐ¸Ð½Ð° Ð³Ð¾ ÑÐ¼ÐµÑÐ° Ð´ÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ¸ ÑÐ¿ÑÐ°Ð²ÑÐ²Ð°Ð½Ð¸Ð¾Ñ Ð¢Ð°ÑÐ²Ð°Ð½ Ð·Ð° Ð´ÐµÐ» Ð¾Ð´ ÑÐ²Ð¾ÑÐ°ÑÐ° ÑÐµÑÐ¸ÑÐ¾ÑÐ¸ÑÐ° Ð¸ Ð½Ð¸ÐºÐ¾Ð³Ð°Ñ Ð½Ðµ ÑÐ° Ð¸ÑÐºÐ»ÑÑÐ¸Ð»Ð° Ð¼Ð¾Ð¶Ð½Ð¾ÑÑÐ° Ð·Ð° ÑÐ¿Ð¾ÑÑÐµÐ±Ð° Ð½Ð° ÑÐ¸Ð»Ð° Ð·Ð° Ð´Ð° Ð³Ð¾ ÑÑÐ°Ð²Ð¸ Ð¾ÑÑÑÐ¾Ð²Ð¾Ñ Ð¿Ð¾Ð´ ÑÐ²Ð¾ÑÐ° ÐºÐ¾Ð½ÑÑÐ¾Ð»Ð°. Ð¢Ð°ÑÐ²Ð°Ð½ÑÐºÐ°ÑÐ° Ð²Ð»Ð°Ð´Ð° Ð³Ð¸ Ð¾ÑÑÑÐ»Ð° ÑÐµÑÐ¸ÑÐ¾ÑÐ¸ÑÐ°Ð»Ð½Ð¸ÑÐµ Ð¿ÑÐµÑÐµÐ½Ð·Ð¸Ð¸ Ð½Ð° ÐÐµÐºÐ¸Ð½Ð³. ÐÐ¸Ð½Ð°: ÐÐ±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµÑÐ¾ Ðµ Ð½ÐµÐ¸Ð·Ð±ÐµÐ¶Ð½Ð¾ ÐÐ°Ð½ÑÐµÐ»Ð°ÑÐ¸ÑÐ°ÑÐ° Ð·Ð° Ð¿ÑÐ°ÑÐ°ÑÐ° Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð½Ð° ÐÐ¸Ð½Ð° ÑÐ¾Ð¾Ð¿ÑÑÐ¸ Ð´ÐµÐºÐ° Ð³Ð¸ Ð·ÐµÐ¼Ð° Ð¿ÑÐµÐ´Ð²Ð¸Ð´ ÑÐµÐ·ÑÐ»ÑÐ°ÑÐ¸ÑÐµ Ð¾Ð´ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ, Ð´Ð¾Ð´Ð°Ð²Ð°ÑÑÐ¸ Ð´ÐµÐºÐ° Ð¼Ð½Ð¾Ð·Ð¸Ð½ÑÑÐ²Ð¾ÑÐ¾ Ð¢Ð°ÑÐ²Ð°Ð½ÑÐ¸ ÑÐ°ÐºÐ°Ð°Ñ Ð¼Ð¸Ñ, ÑÐ°Ð·Ð²Ð¾Ñ, ÑÐ°Ð·Ð¼ÐµÐ½Ð° Ð¸ ÑÐ¾ÑÐ°Ð±Ð¾ÑÐºÐ°. âÐÐµÐ· Ð¾Ð³Ð»ÐµÐ´ Ð½Ð° Ð¿ÑÐ¾Ð¼ÐµÐ½Ð¸ÑÐµ Ð½Ð° Ð¿Ð¾Ð»Ð¸ÑÐ¸ÑÐºÐ°ÑÐ° ÑÑÐµÐ½Ð° Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½, ÑÐ¸Ðµ Ð½Ðµ Ð¼Ð¾Ð¶Ð°Ñ Ð´Ð° Ð³Ð¾ Ð¿ÑÐ¾Ð¼ÐµÐ½Ð°Ñ Ð¿ÑÐ°Ð²ÐµÑÐ¾Ñ Ð¸ ÑÐ°Ð·Ð²Ð¾ÑÐ¾Ñ Ð½Ð° Ð¾Ð´Ð½Ð¾ÑÐ¸ÑÐµ Ð¼ÐµÑÑ Ð´Ð²ÐµÑÐµ ÑÑÑÐ°Ð½Ð¸ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ÑÐºÐ¸Ð¾Ñ ÑÐµÑÐ½ÐµÑ Ð¸Ð»Ð¸ Ð´Ð° Ð³Ð¾ Ð·Ð°Ð¿ÑÐ°Ñ Ð¸ÑÑÐ¾ÑÐ¸ÑÐºÐ¸Ð¾Ñ Ð¿ÑÐ¾ÑÐµÑ Ð²Ð¾ ÐºÐ¾Ñ ÑÐ°ÑÐºÐ¾Ð²Ð¸Ð½Ð°ÑÐ° Ð¼Ð¾ÑÐ° Ð¸ Ð½ÐµÐ¸Ð·Ð±ÐµÐ¶Ð½Ð¾ ÑÐµ Ð±Ð¸Ð´Ðµ Ð¿Ð¾Ð²ÑÐ¾ÑÐ½Ð¾ Ð¾Ð±ÐµÐ´Ð¸Ð½ÐµÑÐ°â, ÑÐµ Ð²ÐµÐ»Ð¸ Ð²Ð¾ ÑÐ¾Ð¾Ð¿ÑÑÐµÐ½Ð¸ÐµÑÐ¾. ÐÐ¸Ð½ÐµÑÐºÐ°ÑÐ° Ð²Ð»Ð°Ð´Ð° ÑÐµ Ð¿ÑÐ¾Ð´Ð¾Ð»Ð¶Ð¸ âÑÐµÑÐ¸ÑÐµÐ»Ð½Ð¾ Ð´Ð° ÑÐµ ÑÐ¿ÑÐ°Ð²ÑÐ²Ð° ÑÐ¾ ÑÐµÐ¿Ð°ÑÐ°ÑÐ¸ÑÑÐ¸ÑÐºÐ¸ÑÐµ ÑÐ¸Ð»Ð¸ ÐºÐ¾Ð¸ ÑÐµ Ð·Ð°Ð»Ð°Ð³Ð°Ð°Ñ Ð·Ð° Ð½ÐµÐ·Ð°Ð²Ð¸ÑÐ½Ð¾ÑÑ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð¸ Ð´Ð° ÑÐµ ÑÐ¿ÑÐ¾ÑÐ¸Ð²ÑÑÐ°Ð²ÑÐ²Ð° Ð½Ð° Ð½Ð°Ð´Ð²Ð¾ÑÐµÑÐ½Ð¾ÑÐ¾ Ð¼ÐµÑÐ°ÑÐµâ Ð¸ Ð´Ð° ÑÐ° Ð¿ÑÐ¾Ð¼Ð¾Ð²Ð¸ÑÐ° âÐ³Ð¾Ð»ÐµÐ¼Ð°ÑÐ° ÑÐµÐ» Ð·Ð° Ð½Ð°ÑÐ¸Ð¾Ð½Ð°Ð»Ð½Ð¾ Ð¾Ð±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµâ, Ð´Ð¾Ð´Ð°Ð´Ðµ ÑÐ°Ð°. Ð¢Ð°ÑÐ²Ð°Ð½ Ð¼Ñ Ð¾Ð´Ð³Ð¾Ð²Ð¾ÑÐ¸ Ð½Ð° ÐÐµÐºÐ¸Ð½Ð³ Ð¢Ð°ÑÐ²Ð°Ð½ÑÐºÐ°ÑÐ° Ð²Ð»Ð°Ð´Ð° Ð¸Ð·ÑÐ°Ð²Ð¸ Ð´ÐµÐºÐ° ÐÐ¸Ð½Ð° ÑÑÐµÐ±Ð° Ð´Ð° Ð³Ð¾ Ð¿Ð¾ÑÐ¸ÑÑÐ²Ð° Ð´ÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ¸Ð¾Ñ ÑÐ¸ÑÑÐµÐ¼ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð¸ Ð¾Ð´Ð»ÑÐºÐ¸ÑÐµ Ð½Ð° Ð½ÐµÐ³Ð¾Ð²Ð¸ÑÐµ Ð³ÑÐ°ÑÐ°Ð½Ð¸ Ð¸ Ð¿ÑÐ°Ð³Ð¼Ð°ÑÐ¸ÑÐ½Ð¾ Ð´Ð° Ð¿ÑÐ¸ÑÑÐ°Ð¿Ð¸ ÐºÐ¾Ð½ ÑÐµÐ·ÑÐ»ÑÐ°ÑÐ¸ÑÐµ Ð¾Ð´ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ. ÐÐµÐºÐ¸Ð½Ð³ ÑÑÐµÐ±Ð° Ð´Ð° Ð²Ð¾Ð´Ð¸ ÑÐ°Ð·Ð³Ð¾Ð²Ð¾ÑÐ¸ ÑÐ¾ Ð´ÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ¸ Ð¸Ð·Ð±ÑÐ°Ð½Ð°ÑÐ°, Ð»ÐµÐ³Ð¸ÑÐ¸Ð¼Ð½Ð° Ð²Ð»Ð°Ð´Ð° Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð²ÑÐ· Ð¾ÑÐ½Ð¾Ð²Ð° Ð½Ð° ÐµÐ´Ð½Ð°ÐºÐ²Ð¾ÑÑ Ð¸ Ð¼ÐµÑÑÑÐµÐ±Ð½Ð¾ Ð¿Ð¾ÑÐ¸ÑÑÐ²Ð°ÑÐµ, Ð±ÐµÐ· Ð¿Ð¾ÑÑÐ°Ð²ÑÐ²Ð°ÑÐµ Ð¿ÑÐµÐ´ÑÑÐ»Ð¾Ð²Ð¸, Ð¸Ð·ÑÐ°Ð²Ð¸ Ð¡Ð¾Ð²ÐµÑÐ¾Ñ Ð·Ð° Ð¿ÑÐ°ÑÐ°ÑÐ° Ð½Ð° ÐºÐ¾Ð½ÑÐ¸Ð½ÐµÐ½ÑÐ°Ð»Ð½Ð° ÐÐ¸Ð½Ð° Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½, ÐºÐ¾Ñ Ðµ Ð·Ð°Ð´Ð¾Ð»Ð¶ÐµÐ½ Ð·Ð° Ð¾Ð±Ð»Ð¸ÐºÑÐ²Ð°ÑÐµ Ð½Ð° Ð¿Ð¾Ð»Ð¸ÑÐ¸ÐºÐ°ÑÐ° ÐºÐ¾Ð½ ÐÐµÐºÐ¸Ð½Ð³. ÐÐ¸Ð½Ð° Ð¾Ð´Ð±Ð¸Ð²Ð° Ð´Ð° ÑÐ°Ð·Ð³Ð¾Ð²Ð°ÑÐ° ÑÐ¾ Ð¿ÑÐµÑÑÐµÐ´Ð°ÑÐµÐ»Ð¾Ñ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½, ÐÐ°Ð¸ Ð§Ð¸Ð½Ð³-ÑÐµ, ÐºÐ¾Ð³Ð¾ Ð³Ð¾ Ð½Ð°ÑÐµÐºÑÐ²Ð° âÑÐµÐ¿Ð°ÑÐ°ÑÐ¸ÑÑâ. ÐÐ°Ð¸, ÐºÐ¾Ñ Ðµ Ð¸ Ð¿ÑÐµÑÑÐµÐ´Ð°ÑÐµÐ» Ð½Ð° ÐÐÐ, Ð¸ÑÑÐ°ÐºÐ½ÑÐ²Ð° Ð´ÐµÐºÐ° ÑÐ°Ð¼Ð¾ Ð½Ð°ÑÐ¾Ð´Ð¾Ñ Ð½Ð° Ð¢Ð°ÑÐ²Ð°Ð½ Ð¼Ð¾Ð¶Ðµ Ð´Ð° Ð¾Ð´Ð»ÑÑÐ¸ Ð·Ð° ÑÐ²Ð¾ÑÐ°ÑÐ° Ð¸Ð´Ð½Ð¸Ð½Ð°. ÐÑÐµÐ´ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ, ÐÐ¸Ð½Ð° Ð¸ÑÐ¿ÑÐ°ÑÐ¸ Ð´ÐµÑÐµÑÐ¸ÑÐ¸ Ð²Ð¾ÐµÐ½Ð¸ Ð°Ð²Ð¸Ð¾Ð½Ð¸ Ð¸ Ð±ÑÐ¾Ð´Ð¾Ð²Ð¸ Ð²Ð¾ Ð¢Ð°ÑÐ²Ð°Ð½ ÐÐ´Ð½Ð¾ÑÐ¸ÑÐµ ÑÐ¾ ÐÐ¸Ð½Ð° Ð½Ðµ Ð±ÐµÐ° Ð¼ÐµÑÑ Ð³Ð»Ð°Ð²Ð½Ð¸ÑÐµ ÑÐµÐ¼Ð¸ Ð½Ð° Ð¸Ð·Ð±Ð¾ÑÐ½Ð°ÑÐ° ÐºÐ°Ð¼Ð¿Ð°ÑÐ°, ÐºÐ¾ÑÐ° ÑÐµ ÑÐ¾ÐºÑÑÐ¸ÑÐ°ÑÐµ Ð½Ð° Ð´Ð¾Ð¼Ð°ÑÐ½Ð¸ Ð¿ÑÐ°ÑÐ°ÑÐ° ÐºÐ°ÐºÐ¾ ÑÑÐ¾ ÑÐµ Ð±ÐµÐ·Ð±ÐµÐ´Ð½Ð¾ÑÑÐ° Ð½Ð° Ð²Ð¾Ð´Ð°ÑÐ° Ð¸ ÑÑÐ¸Ð»Ð¸ÑÐ½Ð¸ÑÐµ Ð¾Ð±ÑÐ¾ÑÐ¸. Ð¡ÐµÐ¿Ð°Ðº, ÐÐ¸Ð½Ð° Ð¿Ð¾ÑÑÐ¾ÑÐ°Ð½Ð¾ Ð³Ð¾ ÐºÑÐ¸ÑÐ¸ÐºÑÐ²Ð°ÑÐµ ÐºÐ°Ð½Ð´Ð¸Ð´Ð°ÑÐ¾Ñ Ð½Ð° ÐÐÐ Ð·Ð° Ð³ÑÐ°Ð´Ð¾Ð½Ð°ÑÐ°Ð»Ð½Ð¸Ðº Ð½Ð° Ð¢Ð°ÑÐ¿ÐµÑ, ÐÑÐ¼Ð° Ð¨ÐµÐ½, Ð¿ÑÐµÐ´ Ð¸Ð·Ð±Ð¾ÑÐ¸ÑÐµ Ð¸ Ð¼Ñ Ð²Ð¾Ð²ÐµÐ´Ðµ ÑÐ°Ð½ÐºÑÐ¸Ð¸ Ð·Ð° âÑÐµÐ¿Ð°ÑÐ°ÑÐ¸Ð·Ð°Ð¼â. ÐÐ¾ Ð¿ÐµÑÐ¾ÐºÐ¾Ñ, ÐÐ¸Ð½Ð° Ð¸ÑÐ¿ÑÐ°ÑÐ¸ Ð´ÐµÑÐµÑÐ¸ÑÐ¸ Ð²Ð¾ÐµÐ½Ð¸ Ð°Ð²Ð¸Ð¾Ð½Ð¸ Ð¸ Ð²Ð¾ÐµÐ½Ð¸ Ð±ÑÐ¾Ð´Ð¾Ð²Ð¸ Ð²Ð¾ Ð²Ð¾Ð·Ð´ÑÑÐ½Ð¸Ð¾Ñ Ð¿ÑÐ¾ÑÑÐ¾Ñ Ð¸ Ð²Ð¾Ð´Ð¸ÑÐµ Ð¾ÐºÐ¾Ð»Ñ Ð¢Ð°ÑÐ²Ð°Ð½.",
       "paragraph_2": "ÐÐ¸Ð½Ð° ÑÑÑÐ¾Ð²Ð¾ Ð¿ÑÐµÐ´ÑÐ¿ÑÐµÐ´Ð¸ Ð´ÐµÐºÐ° âÐ¾Ð±ÐµÐ´Ð¸Ð½ÑÐ²Ð°ÑÐµÑÐ¾â Ð½Ðµ Ð¼Ð¾Ð¶Ðµ Ð´Ð° ÑÐµ Ð·Ð°Ð¿ÑÐµ, ÑÐµÐ°Ð³Ð¸ÑÐ°ÑÑÐ¸ Ð½Ð° ÑÐµÐ·ÑÐ»ÑÐ°ÑÐ¸ÑÐµ Ð¾Ð´ Ð»Ð¾ÐºÐ°Ð»Ð½Ð¸ÑÐµ Ð¸Ð·Ð±Ð¾ÑÐ¸ Ð²Ð¾ Ð¢Ð°ÑÐ²Ð°Ð½ , Ð½Ð° ÐºÐ¾Ð¸ Ð²Ð»Ð°Ð´ÐµÑÐ°ÑÐºÐ°ÑÐ° ÐÐµÐ¼Ð¾ÐºÑÐ°ÑÑÐºÐ° Ð¿ÑÐ¾Ð³ÑÐµÑÐ¸Ð²Ð½Ð° Ð¿Ð°ÑÑÐ¸ÑÐ° (ÐÐÐ) Ð³Ð¾ Ð´ÑÐ¿Ð»Ð¸ÑÐ°ÑÐµ Ð±ÑÐ¾ÑÐ¾Ñ Ð½Ð° Ð³ÑÐ°Ð´Ð¾Ð²Ð¸ Ð¸ Ð¾ÐºÑÑÐ·Ð¸ Ð¿Ð¾Ð´ Ð½ÐµÑÐ·Ð¸Ð½Ð° Ð²Ð»Ð°ÑÑ, Ð¸ Ð¿Ð¾ÐºÑÐ°Ñ ÑÐ¾Ð° ÑÑÐ¾ ÑÐ° Ð·Ð°Ð³ÑÐ±Ð¸ ÑÑÐºÐ°ÑÐ° Ð·Ð° Ð³ÑÐ°Ð´Ð¾Ð½Ð°ÑÐ°Ð»Ð½Ð¸Ðº Ð½Ð° Ð¢Ð°ÑÐ¿ÐµÑ.",
       "detail": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "reason": "기사 텍스트가 Cyrillic 문자로 인코딩되어 있어 정확한 내용 파악이 어렵지만, 제목과 가용한 부분을 분석하겠습니다. 제목: \"China on Taiwan Elections: Nikol cannot prevent reunification\" (대략적 의역) 본문: 대만 선거 결과에 대한 중국의 반응, 통일 불가능성 주장, 중국의 대만에 대한 위협과 무력 사용 가능성 언급 등이 포함된 것으로"
+        "c1": null,
+        "c2": null,
+        "c3": null,
+        "reason": "기사 텍스트가 Cyrillic 문자(러시아어)로 인코딩되어 있어 정확한 내용 파악이 어렵지만, 제목과 본문의 가독한 부분을 토대로 검토하겠습니다. 제목 해석: \"타이완 선거에서 중국: 니코스는 재통일을 금지할 수 없다\" 본문 해석: 타이완 선거 결과에 대한 중국의 반응, 민주진보당(DPP) 선거 승리, 중국의 경고와 통일 의무 주장 등이 포함된 것으로 보임. **조건1: 예** — 기사는 타"
       }
     },
     "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794|195|neg": {
@@ -882,139 +574,27 @@
         "c1": false,
         "c2": true,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거(타이베이 시장선거)를 다루고 있으며, 중국은 후보자에 제재를 가한 것으로만 언급되지만 대만-중국 두 국가 간 직접적인 군사·정치적 대립 행위(미사일, 군사훈련, 영공침범, 공개 위협 등)는 없습니다. 조건2: 예 — 기사에서 중국이 Puma Shen을 \"분리주의자\"로 낙인찍고 제재를 가했다는 내용이 보도되어 있으며, 이는 부정적/갈등적 논조와 일치"
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거 결과를 다루고 있으며, 중국의 행위(제재, 비난)는 대만 정부/국가에 대한 직접적 군사행동이나 안보 위협이 아니라 개별 후보자에 대한 정치적 압박일 뿐입니다. 조건2: 예 — 기사의 실제 논조는 중국의 제재와 압박, 그리고 중국이 대만 후보자를 \"분리주의자\"로 낙인찍은 내용으로, 갈등적/부정적 방향과 일치합니다. 조건3: 해당 없음 — 조건1이 충"
       }
     },
-    "https://executivedigest.sapo.pt/taiwan-inicia-eleicoes-locais-sob-alertas-de-interferencia-chinesa/|111|neg": {
+    "https://news.webindia123.com/news/Articles/World/20261203/4527799.html|051|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Taiwan inicia eleições locais sob alertas de interferência chinesa",
+      "title": "US urges China to end military, diplomatic and economic pressure on Taiwan after local elections",
       "text_len": 2500,
-      "paragraph_1": "As urnas abriram este sábado em Taiwan para umas eleições locais marcadas por uma disputa renhida na capital, Taipé, e por alertas de Taipei sobre alegadas tentativas de interferência da China no processo eleitoral.",
-      "paragraph_2": "As urnas abriram este sábado em Taiwan para umas eleições locais marcadas por uma disputa renhida na capital, Taipé, e por alertas de Taipei sobre alegadas tentativas de interferência da China no processo eleitoral.",
+      "paragraph_1": "In a December 1 statement, the US State Department congratulated Taiwanese voters on what it described as a successful democratic exercise following the November 28 local elections, in which the ruling Democratic Progressive Party (DPP) doubled the number of cities and counties it controls. The State Department said Washington was prepared to work with whoever Taiwans electorate chooses and called on Beijing to engage with Taiwans democratically elected authorities. Beijing should cease its military, diplomatic, and economic pressure against Taiwan and engage its democratically elected authorities in meaningful dialogue, the department said. According to TET, Beijing has refused formal dialogue with Taipei since 2016, when the DPP began a run of three consecutive presidential victories. The party secured two terms under former President Tsai Ing-wen, followed by President Lai Ching-te, who is now more than halfway through his tenure. Beijing has labelled both leaders separatists over their outspoken defence of Taiwans sovereignty. Joseph Wu, secretary-general of Taiwans National Security Council, thanked the US State Department in a post on X, saying that the local elections were not without Chinese coercion and interference. He added that Taiwan was ready to defend its democracy. TET reported that Taiwans defence ministry detected 33 sorties of Chinese military aircraft near the island, along with eight navy vessels and four official ships, in the 24 hours ending at 6 a.m. local time on election day. Taiwans Coast Guard Administration also reported detecting the Chinese coast guard vessel Zhujiajian off the islands east coast on November 12. The vessel returned to China on November 27. Senator Jim Risch, Republican of Idaho and chairman of the US Senate Foreign Relations Committee, also congratulated the Taiwanese people on the successful elections in a November 30 post on X. Risch said the US-Taiwan partnership was rooted in shared democratic values, highlighting growing cooperation in trade and technology. I look forward to working together to defend freedom in the Indo-Pacific, he added. In the November 28 local elections, voters elected officials for more than 11,000 positions across 22 cities and counties. The DPP won 10 of the 22 mayoral and county magistrate races, while the opposition Kuomintang (KMT) secured 11, retaining control of Taipei and neighbouring New Taipei, Taiwans most populous city. An independent candidate won the remaining race in Hsinchu City, TET reported. The local elections are widely viewed as an early indicator of political momentum ahead of Taiwans 2028 presidential election, when Lai may seek a second four-year term. The Central European Institute of Asian Studies, in a December 1 Facebook post, said the results offered Lai a political boost and provided the DPP with important momentum ahead of the 2028 presidential election. However, the institute also noted that the outcome could deepen internal divisions within the KMT. According to Taiwans Central News Agency, KMT chairperson Cheng Li-wun led party officials in bowing and apologising for the partys electoral setbacks during its Central Standing Committee meeting on Wednesday. Cheng also indicated that she would remain in her position and lead the party into the 2028 elections. Meanwhile, President Lai shared photographs on Facebook on Tuesday showing himself and Vice President Hsiao Bi-khim having Thanksgiving dinner with Raymond Greene, the de facto US ambassador to Taiwan. Looking ahead to the new year, we will work hand in hand with the United States to expand cooperation across all fields, promote key investments, and deepen industrial, economic and trade exchanges, Lai wrote. He added that Taiwan would continue strengthening its national defence and whole-of-society resilience to establish a stronger foundation for regional peace and stability. The United States does not maintain formal diplomatic relations with Taiwan but remains the island's most important arms supplier, according to TET. (ANI)",
+      "paragraph_2": "In a December 1 statement, the US State Department congratulated Taiwanese voters on what it described as a successful democratic exercise following the November 28 local elections, in which the ruling Democratic Progressive Party (DPP) doubled the number of cities and counties it controls.",
       "detail": {
         "c1": false,
         "c2": true,
-        "c3": false,
-        "reason": "조건1: 아니오 — 기사는 대만의 국내 선거 과정을 주로 다루고 있으며, 중국의 선거 간섭 혐의는 \"알려짐\" 수준의 언급일 뿐 구체적인 군사행동, 위협, 침범 등 국가 간 직접적인 대항 행위가 아닙니다. 조건2: 예 — 기사의 논조는 중국의 선거 간섭 시도를 부정적으로 다루고 있어 \"갈등적/부정적\" 코드와 일치합니다. 조건3: 아니오 — 부정적 논조는 제3자(포르투갈 언론)의 보도에서 비롯된"
-      }
-    },
-    "https://japantoday.com/category/world/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills|080|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Chinese military tests new Taiwan landing tactics in coastal drills",
-      "text_len": 2500,
-      "paragraph_1": null,
-      "paragraph_2": null,
-      "detail": {
-        "c1": false,
-        "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 중국의 대만 겨냥 군사훈련이 실제로 다루어지고 있는지 확인할 수 없습니다. 조건2: 아니오 — 기사 제목(\"Chinese military tests new Taiwan landing tactics in coastal drills\")은 명백히 중국의 대만 상정 군사훈련으로, 위협·군사적 긴장을 나타내므로 GoldsteinScale +5.0(협력적/"
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국이 중국을 상대로 대만에 대한 압력 중단을 촉구하는 것이며, 대만-미국 간의 직접적인 국가급 행위(군사행동, 무력시위, 영공침범 등)가 아니라 미국의 외교적 성명과 지지 표현에 관한 것입니다. 조건2: 예 — 기사의 실제 논조는 미국이 대만의 민주주의를 지지하고 미국-대만 파트너십을 강화하는 우호적이고 협력적인 내용으로, GoldsteinScale "
       }
     },
-    "https://english.aawsat.com/world/5346198-chinese-military-tests-new-taiwan-landing-tactics-coastal-drills|080|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
-      "text_len": 2500,
-      "paragraph_1": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
-      "paragraph_2": "China views democratically governed Taiwan as its own territory, despite Taipei's rejection of Beijing's sovereignty claims, and has never renounced the use of force to bring it under Chinese control.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 기사는 중국이 대만을 겨냥하여 상정한 대만 해안 침공 시나리오를 직접 목표로 하는 양륙 군사훈련을 수행하고 있으며, 이는 대만의 안보에 직접 영향을 주는 중국-대만 간 양자 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 대만 침공 능력 강화, 군사력 과시, 대만 점령 시나리오 훈련으로 명백히 갈등적·위협적 성격이지만, GDELT가 긍정적 점수(+5.0)를 부여한 "
-      }
-    },
-    "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534|150|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Taiwans progressieve regeringspartij wint bij lokale verkiezingen, maar grijpt naast hoofdstad Taipei - NRC",
-      "text_len": 2500,
-      "paragraph_1": "De progressieve regeringspartij DPP van president Lai Ching-te heeft zaterdag flink aan terrein gewonnen bij de lokale verkiezingen in Taiwan. Maar op de hoofdprijs, het burgemeesterschap van de hoofdstad Taipei, wist ze geen beslag te leggen.",
-      "paragraph_2": "Taiwan ging zaterdag naar de stembus voor zogenoemde 9-in-1-verkiezingen, waarbij lokale bestuurders werden gekozen op allerlei niveaus, variërend van burgemeesters tot dorps- en wijkhoofden. De progressieve regeringspartij DPP en de nationalistische Kuomintang (KMT) voerden vooral campagne rond lokale onderwerpen, zoals leefbaarheid, verkeer, of huisvesting.",
-      "detail": {
-        "c1": false,
-        "c2": null,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거 결과를 다루고 있으며, 중국이 대만을 겨냥한 직접적인 행위(군사행동, 위협, 침범 등)가 없고, 중국-대만 간 국가급 행위자 간의 사건이 아니라 대만 내부 정치 사건입니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오"
-      }
-    },
-    "http://bworldonline.com/world/2026/11/27/797275/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/|080|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Chinese military tests new Taiwan landing tactics in coastal drills - BusinessWorld Online",
-      "text_len": 2500,
-      "paragraph_1": "TAIPEI/HONG KONG — China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
-      "paragraph_2": "China views democratically governed Taiwan as its own territory, despite Taipei’s rejection of Beijing’s sovereignty claims, and has never renounced the use of force to bring it under Chinese control.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 중국군의 대만을 겨냥한 상륙작전 훈련으로, 대만의 안보에 직접 영향을 주는 군사력 시위이자 대만 침공 시나리오를 상정한 일방적 군사훈련입니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 위협적 군사훈련, 대만 점령 준비, 무력 사용 가능성을 다루고 있으나, GDELT가 부여한 GoldsteinScale +5.0(협력적/긍정적)은 명백히 불일치합니다. 최종: 아니오"
-      }
-    },
-    "https://www.unian.ua/world/kitay-proviv-masshtabni-navchannya-iz-visadki-desantu-na-tayvan-reuters-13573749.html|180|neg": {
+    "https://www.independent.co.uk/asia/east-asia/taiwan-vote-election-result-china-warplanes-b3093124.html|190|neg": {
       "ok": true,
       "article_fetched": true,
-      "title": "Китай провів масштабні навчання із висадки десанту на Тайвань, - Reuters",
-      "text_len": 2500,
-      "paragraph_1": "Китайці вивчають можливість використання великої кількості цивільних суден.",
-      "paragraph_2": "Китайські військові проводять масштабні навчання з відпрацювання морського десанту в провінції Фуцзянь, розташованій навпроти Тайваню . Під час маневрів армія випробовує новий спосіб висадки військ на узбережжя – створення плавучого мосту з цивільних суден. Про це повідомляє Reuters із посиланням на супутникові знімки та аналітичний звіт компанії ingeniSPACE.",
-      "detail": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 중국군이 대만 대면 지역에서 대만 상정 군사훈련을 실시하는 것으로, 대만의 안보에 직접 영향을 주는 일방적 행위이며 대만-중국 두 국가 간 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국의 군사훈련, 무력 증강, 침략 가능성 준비 등을 다루고 있어 \"갈등적/부정적\" 방향과 일치합니다. 조건3: 예 — 부정적 논조는 중국군의 대만 대면 군사훈련 행위 자체에서 비롯되었으며,"
-      }
-    },
-    "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-trenuvavsya-vysadzhuvaty-desant-na-tayvan-cherez-800-metrovyy-mist-iz-tsyvilnykh-suden-u-reuters-rozkryly-podrobytsi-28-11-2026.html|180|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "Китай тренувався висаджувати десант на Тайвань 800-метровим мостом із цивільних суден | OBOZ.UA",
-      "text_len": 2500,
-      "paragraph_1": "Китайські військові провели багатотижневі десантні навчання у провінції Фуцзянь, розташованій навпроти Тайваню , випробувавши нестандартний спосіб висадки військ . Народно-визвольна армія Китаю відпрацьовувала створення імпровізованого плавучого мосту з цивільних суден завдовжки близько 800 метрів.",
-      "paragraph_2": "Навчання відбулися в затоці Дачен, лише за 280 кілометрів від головного острова Тайваню . Про це повідомляє агентство Reuters з посиланням на супутникові знімки та звіт компанії геопросторових даних ingeniSPACE.",
-      "detail": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 중국이 대만을 직접 대상으로 대만해협을 건너는 상륙작전 시나리오를 염두에 두고 군사훈련을 실시한 것으로, 대만의 안보에 직접 겨냥한 일방적 행위입니다. 조건2: 예 — 기사의 논조는 중국의 상륙 능력 강화와 대만 해협에서의 군사적 위협 준비를 다루고 있으며, 이는 명백히 갈등적/부정적 내용입니다. 조건3: 예 — 부정적 논조는 중국 자체의 군사훈련이라는 행위에서 비롯되었으며,"
-      }
-    },
-    "https://zn.ua/ukr/china/kitaj-prijnjav-delehatsiju-opozitsiji-tajvanju-ta-povtoriv-zaklik-do-vozzjednannja.html|100|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "КНР проти Тайваню - представники опозиційної партії острова відвідали Пекін – ZN.ua",
-      "text_len": 2500,
-      "paragraph_1": "Високопоставлений китайський чиновник зустрівся з делегацією найбільшої опозиційної партії Тайваню — Гоміньдану — і повторив заклик до “возз’єднання” КНР з островом, пише Reuters .",
-      "paragraph_2": "Зокрема, очільник Управління у справах Тайваню при Держраді КНР Сун Тао зустрівся в Пекіні з делегацією на чолі із заступником лідера Гоміньдану Чжаном Жунгуном.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": true,
-        "reason": "조건1: 예 — 기사는 중국 고위 관리와 대만 야당 대표단 간 직접 접촉, 중국의 \"통일\" 압박, 중국군의 대만에 대한 군사적 압력 등 중국과 대만 정부 간의 직접적인 상호작용과 안보 문제를 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 일방적 통일 압박과 군사적 위협을 비판하는 내용이지만, 중국-대만 양측의 접촉 자체(대표단 방문)는 외교적 접촉이며, 대만 정부는 이를 \""
-      }
-    },
-    "https://www.theepochtimes.com/china/china-tests-floating-bridge-made-of-civilian-ships-in-military-landing-drills-6130194|150|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "China Tests Floating Bridge Made of Civilian Ships in Military Landing Drills | The Epoch Times",
-      "text_len": 2500,
-      "paragraph_1": "China’s military has been testing a floating bridge made of civilian vessels during weeks of landing exercises off its southeastern coast, according to satellite imagery analysis released on Nov. 27 by Taiwanese intelligence company ingeniSPACE.",
-      "paragraph_2": "The company identified eight civilian vessels and four military landing craft in the exercise area in Fujian Province’s Dacheng Bay, about 174 miles from Taiwan, with Chinese navy ships nearby.",
-      "detail": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 중국이 대만을 겨냥한 상정 하에서 대만 근처(174마일)에서 상륙작전 군사훈련을 실시하는 것으로, 대만의 안보에 직접 영향을 주는 일방적 군사행위입니다. 조건2: 예 — 기사의 논조는 중국의 군사력 강화와 대만 침공 능력 개선을 다루고 있으며, 이는 갈등적/부정적 내용과 일치합니다. 조건3: 예 — 부정적 논조는 중국의 군사훈련 행위 자체에서 나온 것이며, 제3국의 비판이 아"
-      }
-    },
-    "https://www.independent.co.uk/asia/china/china-taiwan-landing-drill-b3092537.html|150|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "Satellite images reveal China testing new method to land troops ashore in Taiwan drill | The Independent",
+      "title": "Taiwan heads to polls in key test for ruling party as China sends warplanes around island | The Independent",
       "text_len": 2500,
       "paragraph_1": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
       "paragraph_2": "Already a member? Log in",
@@ -1022,217 +602,273 @@
         "c1": true,
         "c2": true,
         "c3": true,
-        "reason": "조건1: 예 — 중국이 대만을 겨냥해 대만 해협 근처(푸젠성 대청만)에서 상륙 작전 훈련을 실시하는 것으로, 대만의 안보에 직접 영향을 주는 군사 위협 행위입니다. 조건2: 예 — 기사의 실제 내용은 중국의 군사훈련, 무력 시위, 대만 침공 시나리오 연습이므로 본질적으로 갈등적이며, GoldsteinScale -7.2(갈등/위협)와 일치합니다. 조건3: 예 — 부정적 논조는 중국이 직접 실행"
+        "reason": "조건1: 예 — 중국이 대만 선거 기간 중 대만 주변에 전투기 33대와 군함 8척을 배치하여 직접적인 군사 무력시위를 감행했으며, 이는 대만의 안보에 직접 영향을 주는 국가 간 행위입니다. 조건2: 예 — 기사의 실제 논조는 중국의 전투기 배치와 국영매체의 공격이라는 갈등적·부정적 행위를 중심으로 전개되며, 부정적 코드와 일치합니다. 조건3: 예 — 부정적 논조의 주체는 중국(전투기 배치, "
       }
     },
-    "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916|042|pos": {
+    "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/|020|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Beijing's Reported Taiwan Invasion Rehearsal Has a New Trick Up Its Sleeve: Civilian Ships – RedState",
+      "title": "Tras las elecciones en Taiwán, el régimen chino advirtió que la “reunificación” con la isla es “inevitable” - Infobae",
       "text_len": 2500,
-      "paragraph_1": "A week-long amphibious landing exercise being carried out by China's military is making some people in Taiwan very nervous. Other people in places ranging from Japan to the Philippines are likely keeping an eye on this as well.",
-      "paragraph_2": "The exercise reportedly is introducing a new twist: Using civilian cargo ships to help bridge the 175-mile ocean gap between Taiwan and China.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 기사는 중국의 대만 침공을 상정한 양서상륙훈련을 직접 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 중국의 일방적 군사행동입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 침략 시뮬레이션과 군사위협을 다루는 명백히 부정적·갈등적 내용인데, GDELT가 긍정적 점수(+1.9)를 부여한 것은 심각한 불일치입니다. 최종: 아니오"
-      }
-    },
-    "https://lufkindailynews.com/news_reuters/top_news/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/article_8e741ad5-0954-57c6-8062-fec432a55c67.html|080|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Chinese military tests new Taiwan landing tactics in coastal drills | Top News | lufkindailynews.com",
-      "text_len": 2500,
-      "paragraph_1": "By Yimou Lee and Greg Torode",
-      "paragraph_2": "TAIPEI/HONG KONG, Nov 27 (Reuters) - China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 중국이 대만을 겨냥하여 상륙작전 훈련을 실시하는 것으로, 대만의 안보에 직접 영향을 주는 군사행위이므로 양국 간 직접적인 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사위협과 대만 침공 시나리오를 다루는 명백한 갈등/위협 내용이지만, GDELT가 긍정적(+5.0)으로 분류했으므로 불일치입니다. 최종: 아니오"
-      }
-    },
-    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868736|090|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "No sign yet of any major PLA drills: military - Taipei Times",
-      "text_len": 2500,
-      "paragraph_1": "The military yesterday said it had detected no signs of the Chinese People’s Liberation Army (PLA) preparing large-scale military exercises around the country, a day after the China Coast Guard launched a new round of “law enforcement patrols” in waters to the east following Saturday’s local elections.",
-      "paragraph_2": "Colonel Pan Chun-kuang (潘俊光), deputy director of the Joint Intelligence Center in the Ministry of National Defense’s Deputy Chief of General Staff for Intelligence, said the ministry closely monitors PLA activities in the vicinity of the Taiwan Strait and along the First Island Chain at all times.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": true,
-        "reason": "조건1: 예 — 기사는 중국의 해안경비대 \"법집행 순찰\"과 PLA의 양서상륙훈련 등 중국의 군사활동을 대만 해협과 대만 주변에서 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 일방적 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적/중립적입니다. 대만 국방부 대변인이 \"현재까지 비상 징후가 감지되지 않았다\"고 명시하고 있으며, 중국의 행동을 위협적으로 묘사하기보다는 모니터링하"
-      }
-    },
-    "https://www.aljazeera.net/politics/2026/12/1/%D9%87%D9%84-%D8%A8%D8%A7%D8%AA%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A3%D9%82%D8%B1%D8%A8|130|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "جبهات تتسع وردع يتآكل.. هل باتت الحرب العالمية الثالثة أقرب مما نظن؟ | سياسة | الجزيرة نت",
-      "text_len": 2500,
-      "paragraph_1": "وقت القراءة: 10 دقائق",
-      "paragraph_2": "جندي أوكراني يرفع قطعة من حطام طائرة مسيّرة، بينما تشتعل شاحنة عسكرية بعد استهدافها بطائرة مسيّرة روسية في مدينة كراماتورسك بمنطقة دونيتسك (أسوشيتدبرس)",
+      "paragraph_1": "El régimen chino presionó una vez más a Taipéi con la “reunificación” de Taiwán al considerarla “ inevitable ” tras las elecciones locales de la isla, en las que el gobernante Partido Democrático Progresista (PDP) aumentó de cinco a nueve las ciudades y condados bajo su control , aunque perdió la alcaldía de Taipéi.",
+      "paragraph_2": "“ Por mucho que cambie el panorama político de Taiwán , no podrá alterar la dirección ni la tendencia de las relaciones a través del estrecho, ni podrá detener la tendencia histórica de que la patria debe y será inevitablemente reunificada ”, indicó la Oficina de Asuntos de Taiwán de China. El organismo señaló que tomó nota de los resultados y sostuvo que la “opinión pública mayoritaria” de Taiwán busca paz, desarrollo, intercambios y cooperación .",
       "detail": {
         "c1": false,
-        "c2": null,
+        "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 우크라이나-러시아 전쟁, 미국-이스라엘 대 이란 간 갈등, 예멘 후티 공격 등을 다루고 있으며, 대만과 중국 간의 직접적인 사건이나 행위를 전혀 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 조건3: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 중국의 일방적인 위협과 무력시위(항공기·함정 파견)를 다루고 있으나, 이는 대만 선거라는 제3국 내부 사건에 대한 중국의 반응이며, 양국 간 직접적인 상호작용이나 협상 사건이 아닙니다. 조건2: 아니오 — 기사 내용은 중국의 \"재통일 불가피\" 압박, 분리주의 세력에 대한 탄압 계속, 군사력 과시(항공기·함정 파견)로 명백히 갈등적·위협적이므로, GoldsteinSc"
       }
     },
-    "https://www.aljazeera.net/news/2026/11/28/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B1%D8%B5%D8%AF-33-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%8812-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84|090|neg": {
-      "ok": true,
+    "https://www.nile.eg/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%84%D8%AD%D8%B2%D8%A8-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85|120|neg": {
+      "ok": false,
       "article_fetched": true,
-      "title": "تايوان ترصد تحركات عسكرية صينية مكثفة في محيطها | أخبار | الجزيرة نت",
-      "text_len": 1982,
-      "paragraph_1": "وقت القراءة: 3 دقائق",
-      "paragraph_2": "القوات المسلحة التايوانية أكدت أنها راقبت التحركات الصينية وتعاملت معها (غيتي)",
+      "title": "قناة النيل للأخبار | مكاسب لحزب تايوان الحاكم في انتخابات محلية تراقبها الصين",
+      "text_len": 2364,
+      "paragraph_1": "حقق الحزب الحاكم في تايوان مكاسب في الانتخابات المحلية التي جرت اليوم السبت وتراقبها الصين عن كثب، بينما احتفظت المعارضة بالعاصمة تايبه وذلك ​بعد سباق متقارب مع مشرع فرضت بكين عقوبات عليه.",
+      "paragraph_2": "وركزت الحملات في السباقات الانتخابية ‌بجميع مدن ومقاطعات تايوان البالغ عددها 22 على قضايا مثل النقل والبيئة، وليس على علاقات تايبه المثيرة للجدل مع بكين.",
       "detail": {
-        "c1": true,
+        "c1": false,
         "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 기사는 대만과 중국 간의 직접적인 군사적 상호작용(중국 군항공기·해군의 대만 주변 활동과 대만군의 감시·대응)을 주요 내용으로 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 중국의 군사적 압박과 위협적 행동(대규모 항공기 출격, 함정 전개, 양서상륙 훈련)을 보도하는 것으로, GoldsteinScale -2.0의 갈등적/부정적 평가와 일치합니다. 조건3: 예 — 부정적"
-      }
-    },
-    "https://dominicanrepublicpost.com/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race/|195|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Taiwan opposition party wins re-election in Taipei mayoral race  - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
-      "text_len": 2029,
-      "paragraph_1": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
-      "paragraph_2": "The candidate for Taiwan’s opposition Kuomintang party (KMT) has secured re-election in the mayoral race for the capital, Taipei, after his main rival conceded defeat.",
-      "detail": {
-        "c1": false,
-        "c2": false,
         "c3": false,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만 국내 지방선거 결과이며, 대만-중국 간 직접적 행위(군사행동, 위협, 충돌)는 부수적으로만 언급되어 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만 국내 선거 보도로 중립적이며, 중국 관련 부분(군기 침입)도 객관적 사실 보도일 뿐 갈등적 논조가 아닙니다. 조건3: 아니오 — 기사에 나타난 부정적 요소(중국 군기 침입)는 단순 사실 보도이고"
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만의 국내 선거 결과이며, 중국의 행위(제재, 군사훈련, 미디어 공격)는 부수적으로만 언급되어 있고 대만-중국 간 직접적인 상호작용 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적이며, 중국의 제재, 군사 포위, 조직된 미디어 공격 등 대만에 대한 적대적 행위들을 보도하고 있습니다. 조건3: 아니오 — 부정적 논조가 발생하는 원인은"
       }
     },
-    "https://www.laregione.ch/estero/estero/1965946/taiwan-cooperazione-scambi-portavoce-riunificazione-pechino-puo-fermata-essere|090|neg": {
-      "ok": true,
+    "https://www.hindustantimes.com/world-news/taiwan-heads-for-local-elections-ahead-of-2028-presidential-race-china-keeps-a-close-eye-101795827184750.html|080|pos": {
+      "ok": false,
       "article_fetched": true,
-      "title": "Pechino afferma che la riunificazione con Taiwan non può essere fermata | laRegione.ch",
-      "text_len": 2037,
-      "paragraph_1": "La riunificazione della Cina con Taiwan è una tendenza storica che \"non può essere fermata\", indipendentemente dai cambiamenti del quadro politico sull'isola. Lo ha dichiarato Zhang Han, portavoce dell'Ufficio per gli affari di Taiwan del Consiglio di Stato cinese, commentando i risultati delle elezioni locali tenute sabato a Taiwan. Lo riferisce l'agenzia Xinhua.",
-      "paragraph_2": "Secondo Zhang, pace, sviluppo, scambi e cooperazione attraverso lo Stretto rappresentano le aspirazioni prevalenti nell'opinione pubblica taiwanese. La portavoce ha aggiunto che gli abitanti delle due sponde condividono il desiderio di rafforzare gli scambi e la cooperazione e salvaguardare la pace e la stabilità nello Stretto di Taiwan.",
-      "detail": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 기사는 중국의 재통일 주장, 대만 해협 순찰 활동, 그리고 대만의 이에 대한 비난과 모니터링으로 이루어져 있으며, 이는 양측 정부 간의 직접적인 갈등 행위를 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 갈등적입니다: 중국의 재통일 압박, 중국 해안경비대의 순찰 활동, 대만의 비난과 대응 모니터링이 모두 대립적 성격을 보이며, GoldsteinScale -2.0의 부정"
-      }
-    },
-    "https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/taiwan-condemns-post-election-chinese-coast-guard-patrol|111|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "Taiwan condemns post-election Chinese coast guard patrol - Internazionale",
+      "title": "Taiwan heads for local elections ahead of 2028 presidential race, China keeps a close eye | World News",
       "text_len": 2500,
-      "paragraph_1": "TAIPEI, Nov 30 (Reuters) - Taiwan’s government on Monday condemned China’s latest coast guard patrol off the island’s east coast as a violation of international law that would not shake Taipei’s commitment to democracy despite coming shortly after key local elections.",
-      "paragraph_2": "China, which views Taiwan as its own territory, has stepped up activity off the island’s east coast since June with regular coast guard patrols, and has publicised at least seven in total to date.",
+      "paragraph_1": "Taiwan heads to the polls Saturday for local elections that could reshape the political field ahead of the 2028 presidential contest, with voters galvanized by an unexpectedly close race in the capital Taipei.",
+      "paragraph_2": "Some 19.6 million people are eligible to vote for mayors and county chiefs across 22 cities and counties, with more than 11,000 smaller roles up for grabs. Polls run from 8 a.m. to 4 p.m., with initial results expected in the evening.",
       "detail": {
-        "c1": true,
+        "c1": false,
         "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 중국 해경의 대만 동쪽 해역 순찰은 대만의 영해/관할권을 침범하는 일방적 군사·준군사 행위로서, 대만의 안보에 직접 영향을 미치는 대만-중국 간 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국 해경의 순찰을 \"위반\", \"도발\", \"봉쇄 연습\"으로 묘사하며 대만 정부의 비난과 우려를 담아 명백히 갈등적·부정적입니다. 조건3: 예 — 부정적 논조는 중국의 해경 순찰 행위 자"
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거에 관한 것이며, 중국이 \"주시하고 있다\"는 간접적 언급만 있을 뿐 중국이 대만을 겨냥한 직접적인 군사행동, 위협, 침범 등의 행위를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 내용은 중립적인 선거 보도이며, 중국과의 갈등·협력을 주요 주제로 하지 않으므로 긍정적 코드와의 불일치는 없습니다. 최종: 아니오"
       }
     },
-    "https://www.asiaone.com:443/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol|111|neg": {
-      "ok": true,
+    "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612|026|pos": {
+      "ok": false,
       "article_fetched": true,
-      "title": "Taiwan condemns post-election Chinese coast guard patrol, Asia News - AsiaOne",
-      "text_len": 2239,
-      "paragraph_1": "TAIPEI — Taiwan's government on Monday (Nov 30) condemned China's latest coast guard patrol off the island's east coast as a violation of international law that would not shake Taipei's commitment to democracy despite coming shortly after key local elections.",
-      "paragraph_2": "China, which views Taiwan as its own territory, has stepped up activity off the island's east coast since June with regular coast guard patrols, and has publicised at least seven in total to date.",
+      "title": "MAC urges China to respect elections - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "The Mainland Affairs Council (MAC) yesterday urged Beijing to respect Taiwan’s democracy and the choices of its people after the Chinese government responded to Saturday’s local election results by reiterating its goal of unification.",
+      "paragraph_2": "The smooth completion of the elections demonstrated the maturity and resilience of Taiwanese democracy, as well as the freedom of Taiwanese voters to choose their preferred candidates in a “festive election atmosphere,” the MAC said. “The Beijing authorities should respect Taiwan’s democratic system and the choices of Taiwanese.”",
       "detail": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 중국 해경의 대만 동쪽 해역 순찰은 대만의 안보에 직접 영향을 주는 일방적 군사력 시위이며, 대만 정부가 이에 대응하여 자국 함정을 배치한 것으로 양국 간 직접적인 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국의 해경 순찰을 \"국제법 위반\"이자 \"해상 봉쇄 연습\"으로 묘사하며 \"지역 평화와 안정을 돕지 않는다\"고 명시하여, GoldsteinScale -2.0의 갈등적/"
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만의 선거 결과에 대한 중국의 반응과 대만의 반발을 다루고 있으나, 미사일·무력시위·영공침범·직접 위협 등 일방이 다른 쪽의 안보에 직접 영향을 주는 국가급 행위가 아니라 외교적 성명과 정치적 입장 표현일 뿐입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 통일 추진 입장 표명과 대만의 민주주의 존중 촉구라는 갈등적·대립적 내용인데, GoldsteinScal"
       }
     },
-    "https://www.inquisitr.com/taiwan-local-elections-puma-shen/|195|neg": {
+    "https://orf.at/stories/3449504/|125|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Stimmungstest für 2028: Kommunalwahlen in Taiwan - news.ORF.at",
+      "text_len": 1962,
+      "paragraph_1": "In Taiwan sind heute die Kommunalwahlen zu Ende gegangen. Nach der Schließung der Wahllokale um 16.00 Uhr (Ortszeit, 09.00 Uhr MEZ) begannen die Behörden mit der Auszählung der Stimmzettel.",
+      "paragraph_2": "Ergebnisse werden am Abend erwartet. Die Abstimmung ist ein Stimmungstest für die Parteien vor der Präsidentschaftswahl auf der Insel im Jahr 2028.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만의 지방선거 결과 보도이며, 중국-대만 간 직접적인 국가급 행위(군사행동, 위협, 제재 등)가 아니라 선거 과정에서의 중국의 개입과 비판, 그리고 배경 정보로서의 군사활동만 언급하고 있습니다. 조건2: 예 — 기사의 실제 논조는 중국의 선거 개입 비판, 대만 후보에 대한 중국의 압박, 중국 군용기의 대만 해협 중선 침범 등 갈등적이고 부정적인 내용으"
+      }
+    },
+    "https://www.jpost.com/international/article-916411|125|neg": {
       "ok": true,
       "article_fetched": true,
-      "title": "Taiwan voters cast ballots as Puma Shen challenges Taipei mayor",
+      "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
       "text_len": 2500,
       "paragraph_1": null,
       "paragraph_2": null,
       "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": false,
-        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거(Taipei 시장 선거)를 다루고 있으며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 위협, 제재 등)가 아니라 중국이 한 후보자를 \"wanted person\"으로 지명하고 비판한 간접적 개입만을 언급하고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만의 민주적 선거 과정을 긍정적으로 보도하고 있으며, 중국의 개입 시도(인포뎀"
-      }
-    },
-    "https://news.ltn.com.tw/news/focus/breakingnews/5658862|111|neg": {
-      "ok": true,
-      "article_fetched": true,
-      "title": "《TAIPEI TIMES》 Government condemns China Coast Guard activity - 焦點 - 自由時報電子報",
-      "text_len": 2177,
-      "paragraph_1": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。",
-      "paragraph_2": "A Coast Guard Administration vessel, front, shadows a China Coast Guard ship in waters off eastern Taiwan yesterday.\r\n\bPhoto courtesy of the Ocean Affairs Council",
-      "detail": {
         "c1": true,
         "c2": true,
         "c3": true,
-        "reason": "조건1: 예 — 중국 해경이 대만 동쪽 해역에서 순찰 활동을 수행한 것으로, 대만의 안보에 직접 영향을 주는 일방적 행위이며 두 국가(정부) 간의 사건입니다. 조건2: 예 — 기사의 논조는 중국 해경의 순찰을 \"국제법 위반\"이라 규정하고 \"지역 평화와 안정에 도움이 되지 않는다\"고 명시적으로 비판하고 있어, GoldsteinScale -2.0(갈등적/부정적)과 일치합니다. 조건3: 예 — 부"
+        "reason": "조건1: 예 — 중국이 대만 선거 결과에 대응하여 \"통일은 피할 수 없다\"는 공식 경고를 발표했으며, 이는 대만의 안보와 주권에 직접 영향을 미치는 일방적 위협 행위입니다. 조건2: 예 — 기사의 실제 논조는 중국의 위협적 태도, 대만 정부의 거부 입장, 양측의 첨예한 대립을 다루고 있어 \"갈등적/부정적\" 코드와 일치합니다. 조건3: 예 — 부정적 논조의 출처는 중국의 대만 통일 불가피성 주"
       }
     },
-    "https://www.thecattlesite.com/news/us-beef-exports-to-taiwan-jump-23-in-september|061|pos": {
+    "https://focustaiwan.tw/politics/202611290007|190|neg": {
       "ok": false,
       "article_fetched": true,
-      "title": "US beef exports to Taiwan jump 23% in September\n\t\t\t\t\t\t | The Cattle Site",
-      "text_len": 1834,
-      "paragraph_1": "Korea and Caribbean also gain as Asian demand holds up",
-      "paragraph_2": "Beef exports to Taiwan totalled 5,416 tonnes in September, up 23% from a year ago, while value soared 38% to $65.2 million, according to the US Meat Export Federation (USMEF). The result followed a near-record performance in August. Through the first three quarters of the year, shipments to Taiwan were up 15% to 48,316 tonnes, while value climbed 20% to $580 million. With a strong finish, exports to Taiwan could reach new heights in 2026. The current full-year records for Taiwan are 64,818 tonnes valued at $748 million, both from 2022.",
+      "title": "DPP's local election gains reflect voter appetite for change: Analysts - Focus Taiwan",
+      "text_len": 2500,
+      "paragraph_1": "Taipei, Nov. 29 (CNA) The ruling Democratic Progressive Party's (DPP) gains in Taiwan's local elections, in which it wrested control of six cities and counties from the Kuomintang (KMT), reflected a desire for political change among voters, analysts said.",
+      "paragraph_2": "The DPP flipped six cities and counties -- Taichung, Chiayi City, Hsinchu County, Yunlin County, Changhua County and Yilan County -- but lost Penghu County, doubling the number of local governments under its control from five to 10.",
       "detail": {
         "c1": false,
-        "c2": true,
+        "c2": null,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국의 대만 향 소고기 수출 증가에 관한 무역 통계 보도일 뿐, 정부 간 외교사건이나 한쪽이 다른 쪽을 겨냥한 국가 행위(군사행동, 위협, 경고 등)를 다루지 않습니다. 조건2: 예 — 기사의 논조는 무역 증가라는 경제적 협력 내용으로, 긍정적 코드와 일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거 결과와 정당 간 정치 경쟁을 다루고 있으며, 중국(대만과의 국가 간 관계)의 행위나 대만에 대한 직접적인 군사·외교 행동이 전혀 언급되지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 조건3: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
       }
     },
-    "https://www.kathimerini.gr/world/564614521/apeiles-tramp-gia-neoys-dasmoys-pos-antedrasan-kina-vrazilia-e-e-kai-dimokratikoi-stis-ipa/|061|pos": {
+    "https://www.businesstimes.com.sg/international/taiwan-goes-polls-tight-local-elections-china-watches|080|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Απειλές Τραμπ για νέους δασμούς – Πώς αντέδρασαν Κίνα, Βραζιλία, Ε.Ε. και Δημοκρατικοί στις ΗΠΑ | Η ΚΑΘΗΜΕΡΙΝΗ",
+      "title": "Taiwan goes to polls in tight local elections as China watches - The Business Times",
       "text_len": 2500,
-      "paragraph_1": "Η Βραζιλία ξεκαθάρισε ότι δεν πρόκειται να υποκύψει στη νέα «απειλή» των ΗΠΑ για επιβολή δασμών, ενώ η Κίνα κατηγόρησε την Ουάσιγκτον για «πολιτική χειραγώγηση», μετά την τελευταία κίνηση του Ντόναλντ Τραμπ στο μέτωπο του διεθνούς εμπορίου που αφορά 14 σημαντικούς εμπορικούς εταίρους των ΗΠΑ, μεταξύ των οποίων και Ευρωπαϊκή Ενωση.",
-      "paragraph_2": "Η κυβέρνηση της Βραζιλίας ανακοίνωσε χθες, Τετάρτη, πως « η Βραζιλία δεν πρόκειται να υποκύψει σε αυτού του είδους τις απειλές ».",
+      "paragraph_1": "The positions up for grabs are all in local government",
+      "paragraph_2": "[TAIPEI] Taiwan heads to the polls Saturday (Nov 28) for local elections that could reshape the political field ahead of the 2028 presidential contest, with voters galvanised by an unexpectedly close race in the capital Taipei.",
       "detail": {
         "c1": false,
-        "c2": false,
+        "c2": null,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국의 관세 위협에 대한 브라질, 중국, EU 등 여러 국가의 반응을 다루고 있으며, 대만은 기사 본문에 전혀 언급되지 않습니다. 조건2: 아니오 — 기사의 실제 내용은 미국의 관세 위협, 보복 가능성, 무역 긴장으로 충돌적인 성격을 띠고 있으나, GoldsteinScale +6.4는 협력적/긍정적으로 분류되어 있어 불일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 대만의 국내 지방선거를 다루고 있으며, 중국이 \"지켜보고 있다\"는 언급만 있을 뿐 중국의 직접적인 행위(위협, 무력시위, 영공·영해 침범 등)가 없어서 양국 간의 직접적인 사건이 아닙니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
       }
     },
-    "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868483|061|pos": {
+    "https://anbaaonline.com/news/350459|040|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "322 agricultural items still exempt from US tariffs - Taipei Times",
-      "text_len": 2500,
-      "paragraph_1": "Taiwan’s 322 agricultural products remain exempt from US tariffs, including 26 with additional exemptions, the Ministry of Agriculture Ministry said yesterday.",
-      "paragraph_2": "The US Trade Representative Office on Wednesday unveiled a report on 16 economies over potential structural excess capacity and production in manufacturing sectors that it identified as unfair or restrictive to US commerce under Section 301 of the US Trade Act.",
+      "title": "الصين ترد على انتخابات تايوان المحلية بدعوة جديدة إلى \"إعادة التوحيد\" | جريدة الأنباء الإلكترونية",
+      "text_len": 1599,
+      "paragraph_1": "حذرت الصين من أن \"إعادة التوحيد\" لا يمكن إيقافها، وذلك ردا على الانتخابات المحلية التي جرت في تايوان، والتي ضاعف فيها الحزب الديمقراطي التقدمي الحاكم عدد المدن والأقاليم التي يسيطر عليها، رغم خسارته انتخابات رئاسة بلدية تايبه.",
+      "paragraph_2": "وتعتبر الصين تايوان، التي تحكم ديمقراطيا، جزءا من أراضيها، ولم تتخل عن استخدام القوة لإخضاع الجزيرة لسيطرتها. وترفض حكومة تايوان المطالبات الإقليمية التي تطرحها بكين.",
       "detail": {
         "c1": true,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 예 — 기사는 미국의 관세 정책이 대만 농산물에 미치는 영향과 대만-미국 간 경제 협상의 결과를 다루고 있으며, 이는 두 국가 간의 직접적인 무역 관계 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 대만이 미국 관세에서 우대받고 있다는 긍정적 내용이지만, CAMEO 061 코드와 +6.4 점수는 \"협력/지원\"을 의미하고, 실제로는 미국의 관세 부과 및 제재 조치(Section "
+        "reason": "조건1: 예 — 기사는 대만 선거 결과에 대한 중국의 공식 입장과 대만 정부의 대응을 다루고 있으며, 양측이 통일/독립과 상호 관계에 대해 직접 맞서고 있는 국가급 행위자 간의 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 \"통일 추진 의지 재확인\", \"분리주의 세력 억압\" 위협, 대만의 민주주의와 주권 옹호 입장 대립으로, 갈등적이고 대치적인 성격이 뚜렷하므로 Goldstein"
       }
     },
-    "https://www.kathimerini.com.cy/gr/kosmos/apeiles-tramp-gia-neoys-dasmoys|061|pos": {
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585|032|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Απειλές Τραμπ για νέους δασμούς, Η ΚΑΘΗΜΕΡΙΝΗ, kathimerini.com.cy",
+      "title": "2026 Elections: DPP takes control of  Yilan County and Chiayi City - Taipei Times",
       "text_len": 2500,
-      "paragraph_1": "Η Βραζιλία ξεκαθάρισε ότι δεν πρόκειται να υποκύψει στη νέα «απειλή» των ΗΠΑ για επιβολή δασμών, ενώ η Κίνα κατηγόρησε την Ουάσιγκτον για «πολιτική χειραγώγηση», μετά την τελευταία κίνηση του Ντόναλντ Τραμπ στο μέτωπο του διεθνούς εμπορίου, η οποία αφορά 14 σημαντικούς εμπορικούς εταίρους των ΗΠΑ, μεταξύ των οποίων και Ευρωπαϊκή Ενωση.",
-      "paragraph_2": "Η κυβέρνηση της Βραζιλίας ανακοίνωσε χθες, Τετάρτη πως «η Βραζιλία δεν πρόκειται να υποκύψει σε αυτού του είδους τις απειλές».",
+      "paragraph_1": "The Democratic Progressive Party (DPP) wrested control of Yilan County and Chiayi City from the Chinese Nationalist Party (KMT) in yesterday’s election, defeating candidates jointly backed by the KMT and the Taiwan People’s Party (TPP).",
+      "paragraph_2": "Five candidates ran in the Yilan county commissioner race. The DPP nominated local lawyer Lin Kuo-chang (林國漳), who faced KMT Legislator Wu Tsung-hsien (吳宗憲), the joint KMT-TPP candidate. Three independents ran: Chen Hung-yi (陳宏毅), Liu Tsan-hui (劉燦輝) and Yang Yi-ting (楊鉯婷).",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거(이란현, 치아이시)를 다루고 있으며, 중국 국가/정부와 대만 국가/정부 간의 직접적인 상호작용(군사행동, 외교분쟁, 안보 위협 등)을 전혀 포함하지 않고 있습니다. 조건2: 해당 없음 — 조건1이 거짓이므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://news.ltn.com.tw/news/focus/breakingnews/5656990|032|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "《TAIPEI TIMES》2026 Elections: DPP takes control of Yilan County and Chiayi City - 焦點 - 自由時報電子報",
+      "text_len": 2500,
+      "paragraph_1": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。",
+      "paragraph_2": "Democratic Progressive Party （DPP） Yilan County councilor candidates celebrate at party headquarters in Yilan County yesterday. All 14 DPP candidates won their races in the 34-seat Yilan County Council election, making the party the largest bloc in the incoming council.\r\nPhoto: Wang Chun-chi, Taipei Times",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거(이란현·자이시 선거)를 다루고 있으며, 중국(국가 행위자)과 대만 간의 직접적인 상호작용, 군사행동, 안보 관련 행위가 전혀 없습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://news.ltn.com.tw/news/focus/breakingnews/5657803|026|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "《TAIPEI TIMES》 MAC urges China to respect elections - 焦點 - 自由時報電子報",
+      "text_len": 2500,
+      "paragraph_1": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。",
+      "paragraph_2": "Republic of China flags and a podium at the Mainland Affairs Council in Taipei are pictured in an undated photograph.\r\nPhoto: Chen Yu-fu, Taipei Times",
       "detail": {
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국의 관세 위협에 대한 브라질, 중국, EU 등의 반응을 다루고 있으며, 대만과 미국 간의 직접적인 사건이나 상호작용을 전혀 언급하지 않습니다. 조건2: 아니오 — 기사의 실제 내용은 미국의 관세 위협, 브라질의 강력한 반발, 보복 가능성 등 갈등적 성격을 띠고 있으나, GDELT가 +6.4의 협력적/긍정적 코드를 부여한 것과 불일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 대만 MAC의 성명과 중국의 입장 표명을 보도하는 것으로, 양측 간의 직접적인 군사 행동(미사일, 무력시위, 영공침범, 위협 등)이 없고 선거 결과에 대한 외교적 반응만 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 \"통일 추구\" 입장 반복, 양측 간의 긴장된 외교 메시지 교환으로, GoldsteinScale +4.0(협력적/긍정적)이라는 코드와 "
+      }
+    },
+    "https://www.arabtimesonline.com/news/us-takes-china-dispute-over-taiwan-flight-restrictions-to-un-aviation-body/|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US takes China dispute over Taiwan flight restrictions to UN aviation body | arabtimes",
+      "text_len": 2500,
+      "paragraph_1": "US takes China dispute over Taiwan flight restrictions to UN aviation body",
+      "paragraph_2": "WASHINGTON, Nov 26: The United States has asked the United Nations aviation agency to investigate the withdrawal of overflight permits that disrupted Taiwan President Lai Ching-te's planned visit to Eswatini in April, escalating diplomatic tensions with China over Taiwan's international engagement.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 사건은 미국과 중국 간의 분쟁이며, 대만-미국 간 직접적인 안보 행위(위협, 무력시위, 영공침범 등)가 아니라 대만의 국제활동을 둘러싼 미-중 외교 갈등입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 항공권 취소에 대한 미국의 항의와 국제기구 제소로, 갈등과 외교적 긴장을 다루고 있으나 긍정적 코드(+3.4)가 부여되어 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump to break ground on massive TSMC expansion in Arizona to Bolster US chipmaking push",
+      "text_len": 1350,
+      "paragraph_1": "United States President Donald Trump set to visit Phoenix on Dec. 4 to launch Phase 5 of TSMC’s $265 billion US chip push, expected to create 21,000 jobs for workers",
+      "paragraph_2": "United States President Donald Trump will travel to Phoenix on December 4, 2026, to headline the groundbreaking ceremony for the fifth phase of Taiwan Semiconductor Manufacturing Co.’s (TSMC) massive semiconductor expansion in Arizona.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 기업(TSMC)과 미국 간의 경제 협력 사건이며, 대만 정부와 미국 정부 간의 직접적인 국가급 행위(외교, 군사, 안보 관련 행동)를 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 TSMC의 미국 투자 확대, 일자리 창출, 경제 협력이라는 긍정적 내용으로, GoldsteinScale의 협력적/긍정적 분류와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.riotimesonline.com/un-agency-faces-us-push-over-taiwan-flight-to-eswatini/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "UN Agency Faces US Push Over Taiwan Flight",
+      "text_len": 2500,
+      "paragraph_1": "Washington says island states cannot use air traffic duties as a political tool. Beijing says the paper cites principles selectively, and Eswatini says it is waiting for the Council’s answer.",
+      "paragraph_2": "The United States has asked the governing council of the United Nations aviation agency to seek explanations from two Indian Ocean island states that pulled flight permissions for Taiwan’s president, who was heading to Eswatini. The agency is the International Civil Aviation Organization (ICAO), based in Montreal, which sets rules for civil flying.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 중심은 모리셔스와 세이셸이 대만 대통령 비행기의 영공통과 허가를 취소한 사건이며, 미국이 유엔 항공기구(ICAO)에서 이를 문제삼는 외교적 개입이 주된 내용으로, 대만과 미국 간의 직접적인 국가급 행위(군사행동, 위협, 안보 관련 직접 조치)가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적입니다(대만 대통령 비행 거부, 중국의 영토주권 개입, 미국의 항의"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868482|071|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan outlines US investment support - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan has secured preferential treatment for potential US semiconductor tariffs and is helping Taiwanese companies expanding there obtain tariff exemptions and investment support, Vice Premier Cheng Li-chiun (鄭麗君) said yesterday.",
+      "paragraph_2": "The vice premier made the remarks after Washington proposed to impose tariffs on 14 economies under an investigation into manufacturing overcapacity.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만과 미국 두 국가 간의 반도체 관세 협력, 투자 협약, 무역 협상 등 양자 관계를 직접 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 대만이 미국과 협력하여 관세 감면, 투자 지원, 쿼터 협상 등을 성공적으로 진행한 우호적이고 협력적인 내용으로, GoldsteinScale +7.4(협력적/긍정적)와 일치합니다. 최종: 예"
+      }
+    },
+    "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump faces rare GOP mutiny over Nvidia's Jensen Huang",
+      "text_len": 2500,
+      "paragraph_1": "President Trump’s rescue of Nvidia boss Jensen Huang has set off a GOP rebellion, with 13 congressional Republicans questioning — and several flatly opposing — the chip titan’s reinstatement ahead of his Capitol Hill grilling this week .",
+      "paragraph_2": "Rep. Michael McCaul of Texas blasted the president’s intervention, calling it “unprecedented,” on ABC’s “This Week.”",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 내 정치 논쟁(트럼프 대통령과 공화당 의원들 간의 갈등)을 다루고 있으며, 대만과 대만-미국 간의 직접적인 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 황젠센 복직 개입을 \"국가안보 위험\", \"전례 없는\" 행동, \"첩보 행위\" 의심 등으로 비판하는 부정적 내용이므로, GoldsteinScale +3.4(협력적/긍정"
+      }
+    },
+    "https://lamag.com/crimeinla/inside-admitted-chinese-agents-ca-pols-campaign-donations/|173|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chinese Agent Eileen Wang’s California Campaign Donations",
+      "text_len": 2500,
+      "paragraph_1": "Earlier this year the former longtime Arcadia pol Eileen Wang pleaded guilty to charges that she was acting as an unregistered foreign agent for Chinese handlers in her homeland",
+      "paragraph_2": "The May announcement from Arcadia Mayor Eileen Wang seemed to come out of nowhere. Effective immediately, the longtime politician for the city known as the “Chinese Beverly Hills” was giving up her top post in City Hall.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국 첩보원 개인이 미국 내에서 벌인 불법 활동(첩보 활동, 선거자금 기부)을 다루고 있으며, 대만 정부나 대만-미국 두 국가 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 위협 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 중국의 불법적인 대미 첩보 활동과 미국 내 영향력 행사를 비판하는 부정적 내용으로, 갈등적/부정적 코드와 일치합니다. "
+      }
+    },
+    "https://lamag.com/news-and-politics/jensen-huang-grilled-about-china-spy-ties-on-capitol-hill/|173|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia CEO Jensen Huang Grilled Over Alleged Chinese Spy Ties",
+      "text_len": 2500,
+      "paragraph_1": "The tech titan at the helm of Nvidia insists he did not give ‘sensitive or confidential information’ to alleged Chinese spy",
+      "paragraph_2": "Nvidia tech titan Jensen Huang was grilled by federal lawmakers about his relationship with a reputed Chinese spy on Capitol Hill in a closed-door session Tuesday, the first of two hearings where the nation’s security around AI chips were the focus.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국의 스파이 활동과 Nvidia CEO의 개인적 관계를 다루고 있으며, 대만과 미국 간의 국가급 행위나 상호작용을 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 중국의 첩보 활동, 불법적 정보 수집, 국가안보 위협 등 부정적·갈등적 내용이므로 부정적 코드와 일치합니다. 조건3: 해당 없음 — 조건1에서 이미 대만-미국 사건이 아니므로 조건3 검토의 전"
       }
     },
     "https://focustaiwan.tw/politics/202611260013|061|pos": {
@@ -1246,35 +882,7 @@
         "c1": false,
         "c2": true,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국의 관세 정책과 대만의 농산물 수출에 관한 것이며, 대만-중국 간 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 대만 농산물이 관세 면제를 받았다는 긍정적 내용으로, 협력적/우호적 성격과 일치합니다. 최종: 아니오"
-      }
-    },
-    "http://www.thejakartapost.com/world/2026/11/25/australia-solomon-islands-sign-sweeping-pact-stymieing-china|071|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Australia, Solomon Islands sign sweeping pact stymieing China - Asia & Pacific - The Jakarta Post",
-      "text_len": 2500,
-      "paragraph_1": "Please Update your browser",
-      "paragraph_2": "Your browser is out of date, and may not be compatible with our website. A list of the most popular web browsers can be found below. Just click on the icons to get to the download page.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 호주-솔로몬 제도 간 협정이며, 대만-중국 간의 직접적인 국가 행위(미사일, 위협, 군사행동 등)가 없고 대만이 2019년 솔로몬 제도와의 외교 관계 단절만 언급되어 있을 뿐 대만-중국 양국 간 주된 사건이 아닙니다. 조건2: 아니오 — Goldstein Scale +7.4(협력적/긍정적)로 분류되었으나, 기사의 실제 논조는 \"China를 견제·억제하는"
-      }
-    },
-    "https://www.dw.com/en/australia-solomon-islands-sign-sweeping-pact-seen-as-countering-china/a-80043646|071|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Australia, Solomons sign pact as China deal nears expiry",
-      "text_len": 2500,
-      "paragraph_1": "Australia and the Solomon Islands signed a security pact on Wednesday that makes Australia the archipelago's main defense partner.",
-      "paragraph_2": "This came four years after the Pacific islands country signed a similar deal with China .",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 호주-솔로몬 제도 간 안보협정이며, 대만-중국 간 직접적인 사건이 아니라 2019년 솔로몬 제도의 대만에서 중국으로의 외교 전환만 배경정보로 언급되고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 호주의 중국 견제, 솔로몬 제도의 중국과의 불확실성 해소, 중국의 영향력 제약 등 대중국 견제와 갈등 구도를 다루고 있어 \"협력적/긍정적\"과 불일치합니다."
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만과 미국 간의 관세 협상이며, 중국은 경쟁국으로서 비교 대상으로만 언급될 뿐 대만-중국 간의 직접적인 국가 간 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 대만이 미국과의 무역협상에서 긍정적 결과(관세 면제)를 얻은 협력적이고 우호적인 내용으로, 양수의 Goldstein Scale과 일치합니다. 최종: 아니오"
       }
     },
     "https://www.biobiochile.cl/noticias/internacional/radio-france-internationale/2026/11/27/taiwan-celebra-elecciones-locales-que-mediran-las-fuerzas-de-los-partidos-pro-y-anti-pekin.shtml|071|pos": {
@@ -1288,7 +896,7 @@
         "c1": false,
         "c2": true,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거를 다루고 있으며, 대만과 중국(베이징) 정부 간의 직접적인 국가급 행위(군사행동, 위협, 외교 조치 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 중립적 보도이지만, GDELT의 긍정적 코드(+7.4)는 이 사건이 두 국가 간 협력을 나타낸다는 의미인데, 기사는 국내 선거 보도일 뿐 양국 간 협력 내용이 없습니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거를 다루고 있으며, 대만과 베이징(중국) 정부 간의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 순수하게 대만의 민주적 선거 과정을 보도하는 중립적 내용으로, 협력이나 우호적 상호작용의 긍정적 내용과 맞지 않습니다. 최종: 아니오"
       }
     },
     "https://www.theepochtimes.com/china/4-taiwan-candidates-facing-china-related-criminal-charges-lose-elections-a-5th-wins-6130697|071|pos": {
@@ -1302,21 +910,413 @@
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만 국내 선거에서 중국의 정치 개입 혐의를 다루고 있으며, 국가 간 직접적인 군사행동, 영토침범, 공개 위협 등 국가급 행위자 간의 사건이 아니라 개인 후보자들에 대한 국내 형사 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 정치 개입, 뇌물, 스파이 활동, 위조 계정 조작 등 적대적이고 불법적인 내용으로 충돌/위협 성격인데, GDELT가 +7.4의 "
+        "reason": "조건1: 아니오 — 기사는 대만 국내 선거에서 중국의 정치 개입 혐의로 기소된 개별 후보자들에 관한 것이며, 대만 정부와 중국 정부 간의 국가급 행위(군사행동, 외교 조치, 국가 간 협력 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 선거 개입, 뇌물, 스파이 혐의 등 갈등적이고 부정적인 사안이지만, GDELT가 +7.4의 긍정적 코드를 붙였으므로 논조와 코드가"
       }
     },
-    "https://www.theglobeandmail.com/politics/article-taiwan-middle-power-pitch-belongs-carneys-trade-diversification-push/|061|pos": {
+    "https://english.aawsat.com/world/5346198-chinese-military-tests-new-taiwan-landing-tactics-coastal-drills|190|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
+      "text_len": 2500,
+      "paragraph_1": "China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
+      "paragraph_2": "China views democratically governed Taiwan as its own territory, despite Taipei's rejection of Beijing's sovereignty claims, and has never renounced the use of force to bring it under Chinese control.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국군이 대만을 겨냥한 상륙작전 훈련을 실시하고 있으며, 이는 대만의 안보에 직접 영향을 주는 군사위협 행위입니다. 조건2: 예 — 기사의 논조는 중국의 군사훈련, 대만 점령 시나리오 준비, 무력 사용 의사 등을 다루고 있어 명확히 갈등적/부정적입니다. 조건3: 예 — 부정적 논조는 중국군의 훈련 행위 자체에서 비롯되었으며, 기사는 이를 제3국의 비판이 아닌 사실 보도로 제시"
+      }
+    },
+    "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916|043|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Taiwan pitches itself as ‘middle power’ that belongs in Carney’s trade diversification push - The Globe and Mail",
+      "title": "Beijing's Reported Taiwan Invasion Rehearsal Has a New Trick Up Its Sleeve: Civilian Ships – RedState",
       "text_len": 2500,
-      "paragraph_1": "Cargo ships at a port in Kaohsiung, Taiwan. In 2024, the country was Canada’s 15th largest trading partner and its sixth largest in Asia. Ann Wang/Reuters",
-      "paragraph_2": "Listen to this article",
+      "paragraph_1": "A week-long amphibious landing exercise being carried out by China's military is making some people in Taiwan very nervous. Other people in places ranging from Japan to the Philippines are likely keeping an eye on this as well.",
+      "paragraph_2": "The exercise reportedly is introducing a new twist: Using civilian cargo ships to help bridge the 175-mile ocean gap between Taiwan and China.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 중국이 대만을 목표로 한 양륙 군사훈련을 실시하고 있으며, 이는 대만의 안보에 직접 영향을 주는 군사훈련으로서 대만-중국 두 국가 간의 직접적인 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 침략 연습(invasion rehearsal), 위협적 군사훈련, 그리고 대만에 대한 무력 위협으로 일관되어 있으나, GoldsteinScale +2.8은 이를 협력적/긍정적"
+      }
+    },
+    "https://www.aljazeera.net/politics/2026/12/1/%D9%87%D9%84-%D8%A8%D8%A7%D8%AA%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A3%D9%82%D8%B1%D8%A8|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "جبهات تتسع وردع يتآكل.. هل باتت الحرب العالمية الثالثة أقرب مما نظن؟ | سياسة | الجزيرة نت",
+      "text_len": 2500,
+      "paragraph_1": "وقت القراءة: 10 دقائق",
+      "paragraph_2": "جندي أوكراني يرفع قطعة من حطام طائرة مسيّرة، بينما تشتعل شاحنة عسكرية بعد استهدافها بطائرة مسيّرة روسية في مدينة كراماتورسك بمنطقة دونيتسك (أسوشيتدبرس)",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 우크라이나-러시아 전쟁, 미국-이스라엘 대 이란의 갈등, 예멘 후티 공격 등 제3국 분쟁들을 다루고 있으며, 대만과 중국 간의 직접적인 사건이나 행위를 전혀 다루지 않습니다. 조건2: 해당 없음 — 기사가 대만-중국 사이의 사건을 다루지 않으므로 평가 불가능합니다. 조건3: 해당 없음 — 기사가 대만-중국 사이의 사건을 다루지 않으므로 평가 불가능합니다. 최종: 아"
+      }
+    },
+    "https://www.laregione.ch/estero/estero/1965946/taiwan-cooperazione-scambi-portavoce-riunificazione-pechino-puo-fermata-essere|090|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Pechino afferma che la riunificazione con Taiwan non può essere fermata | laRegione.ch",
+      "text_len": 2134,
+      "paragraph_1": "La riunificazione della Cina con Taiwan è una tendenza storica che \"non può essere fermata\", indipendentemente dai cambiamenti del quadro politico sull'isola. Lo ha dichiarato Zhang Han, portavoce dell'Ufficio per gli affari di Taiwan del Consiglio di Stato cinese, commentando i risultati delle elezioni locali tenute sabato a Taiwan. Lo riferisce l'agenzia Xinhua.",
+      "paragraph_2": "Secondo Zhang, pace, sviluppo, scambi e cooperazione attraverso lo Stretto rappresentano le aspirazioni prevalenti nell'opinione pubblica taiwanese. La portavoce ha aggiunto che gli abitanti delle due sponde condividono il desiderio di rafforzare gli scambi e la cooperazione e salvaguardare la pace e la stabilità nello Stretto di Taiwan.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 예 — 기사는 중국의 재통일 주장, 중국 해안경비대의 대만 동쪽 수역 순찰, 대만의 이에 대한 비난과 모니터링을 다루고 있으며, 이는 대만과 중국 간의 직접적인 안보 관련 사건(영해 침범 성격의 순찰 활동)입니다. 조건2: 예 — 기사의 실제 논조는 갈등적이고 부정적입니다: 중국의 강압적 재통일 주장, 중국 해안경비대의 대만 수역 순찰, 대만의 이에 대한 비난과 \"안정성 저해\" 지적"
+      }
+    },
+    "https://www.aljazeera.net/news/2026/11/28/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B1%D8%B5%D8%AF-33-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%8812-%D8%B3%D9%81%D9%8A%D9%86%D8%A9-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84|090|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "تايوان ترصد تحركات عسكرية صينية مكثفة في محيطها | أخبار | الجزيرة نت",
+      "text_len": 1982,
+      "paragraph_1": "وقت القراءة: 3 دقائق",
+      "paragraph_2": "القوات المسلحة التايوانية أكدت أنها راقبت التحركات الصينية وتعاملت معها (غيتي)",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 중국의 항공기 33대와 해군 함선 8척이 대만 주변에서 벌인 군사활동(영공침범, 중선 횡단, 해상 활동)을 직접 다루고 있으며, 이는 대만의 안보에 직접 영향을 미치는 일방적 군사 행위입니다. 조건2: 예 — 기사의 실제 내용은 중국의 집중적 군사 움직임, 항공기 출격, 해군 순찰, 대규모 양륙훈련 준비 등 명확한 위협·충돌적 행위를 보도하고 있으며, 부여된 음수 코드"
+      }
+    },
+    "https://dominicanrepublicpost.com/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race/|195|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan opposition party wins re-election in Taipei mayoral race  - Dominican Republic Post – Caribbean News, Business, Travel & Culture",
+      "text_len": 2029,
+      "paragraph_1": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
+      "paragraph_2": "The candidate for Taiwan’s opposition Kuomintang party (KMT) has secured re-election in the mayoral race for the capital, Taipei, after his main rival conceded defeat.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만 국내 지방선거 결과이며, 중국의 행위(전투기 출격)는 선거와 무관한 배경 정보로만 언급되어 있고, 대만-중국 간의 직접적인 상호작용이나 대면 행위를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 대만 국내 정치(선거 결과, 후보자 평가)에 대한 중립적 보도이며, 대만-중국 관계의 갈등을 다루는 내용이 아닙니다. 조건3: 해당 없음 — 조"
+      }
+    },
+    "https://www.internazionale.it/ultime-notizie-reuters/2026/11/30/taiwan-condemns-post-election-chinese-coast-guard-patrol|111|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan condemns post-election Chinese coast guard patrol - Internazionale",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI, Nov 30 (Reuters) - Taiwan’s government on Monday condemned China’s latest coast guard patrol off the island’s east coast as a violation of international law that would not shake Taipei’s commitment to democracy despite coming shortly after key local elections.",
+      "paragraph_2": "China, which views Taiwan as its own territory, has stepped up activity off the island’s east coast since June with regular coast guard patrols, and has publicised at least seven in total to date.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국 해경의 대만 동쪽 해역 순찰은 대만의 주권과 안보에 직접 영향을 미치는 일방적 군사 행위로서, 대만과 중국 두 국가 간의 직접적인 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국의 해경 순찰을 \"국제법 위반\"으로 규정하고 대만이 이를 \"강력히 비난\"하는 내용으로, 명확하게 갈등적/부정적입니다. 조건3: 예 — 부정적 논조는 중국의 해경 순찰이라는 행위 자체와 이에 "
+      }
+    },
+    "https://www.asiaone.com:443/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol|111|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan condemns post-election Chinese coast guard patrol, Asia News - AsiaOne",
+      "text_len": 2239,
+      "paragraph_1": "TAIPEI — Taiwan's government on Monday (Nov 30) condemned China's latest coast guard patrol off the island's east coast as a violation of international law that would not shake Taipei's commitment to democracy despite coming shortly after key local elections.",
+      "paragraph_2": "China, which views Taiwan as its own territory, has stepped up activity off the island's east coast since June with regular coast guard patrols, and has publicised at least seven in total to date.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국 해경의 대만 동쪽 해역 순찰은 대만의 영해/관할권을 침범하는 일방적 군사력 과시 행위로서 대만의 안보에 직접 영향을 미치는 대만-중국 간 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국의 해경 순찰을 \"위반\", \"침범\", \"민주주의를 흔들려는 시도\"로 묘사하고 있으며, 이는 부정적(갈등적) 코드와 일치합니다. 조건3: 예 — 부정적 논조의 주체는 대만 정부(해양사무"
+      }
+    },
+    "https://news.ltn.com.tw/news/focus/breakingnews/5658862|111|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "《TAIPEI TIMES》 Government condemns China Coast Guard activity - 焦點 - 自由時報電子報",
+      "text_len": 2177,
+      "paragraph_1": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。",
+      "paragraph_2": "A Coast Guard Administration vessel, front, shadows a China Coast Guard ship in waters off eastern Taiwan yesterday.\r\n\bPhoto courtesy of the Ocean Affairs Council",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국 해경의 대만 동부 해역 순찰은 대만의 영해 주권을 직접 침범하는 행위로서 대만의 안보에 직접 영향을 미치는 양국 간 사건이다. 조건2: 예 — 기사는 중국 해경의 순찰을 \"국제법 위반\"이라 규정하고 대만 정부가 이를 \"비난\"하는 내용으로, 실제 논조가 갈등적·부정적 성격과 일치한다. 조건3: 예 — 부정적 논조의 주체는 대만 정부(해양사무위원회, 대륙사무위원회)로서 코딩"
+      }
+    },
+    "https://www.inquisitr.com/taiwan-local-elections-puma-shen/|195|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan voters cast ballots as Puma Shen challenges Taipei mayor",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거(Taipei 시장 선거)를 다루고 있으며, 중국의 행위는 선거 간섭(허위정보, 인지전, 초법적 억압)에 불과하고 대만-중국 사이의 군사·안보 충돌이나 직접 위협 행위가 아닙니다. 조건2: 예 — 기사는 중국의 선거 간섭, 허위정보, \"인지전\", 초법적 억압, 분리주의 혐의 고소 등을 보도하며 전반적으로 중국의 행위를 부정적으로 묘사하고 있습니다."
+      }
+    },
+    "https://www.thecattlesite.com/news/us-beef-exports-to-taiwan-jump-23-in-september|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US beef exports to Taiwan jump 23% in September\n\t\t\t\t\t\t | The Cattle Site",
+      "text_len": 1808,
+      "paragraph_1": "Korea and Caribbean also gain as Asian demand holds up",
+      "paragraph_2": "Beef exports to Taiwan totalled 5,416 tonnes in September, up 23% from a year ago, while value soared 38% to $65.2 million, according to the US Meat Export Federation (USMEF). The result followed a near-record performance in August. Through the first three quarters of the year, shipments to Taiwan were up 15% to 48,316 tonnes, while value climbed 20% to $580 million. With a strong finish, exports to Taiwan could reach new heights in 2026. The current full-year records for Taiwan are 64,818 tonnes valued at $748 million, both from 2022.",
       "detail": {
         "c1": false,
         "c2": true,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 캐나다-대만 간 무역협상을 중심으로 다루며, 대만과 중국 간의 직접적인 국가 간 사건(군사행동, 위협, 영토분쟁 등)을 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 무역 다각화, 경제협력, 대만의 민주주의 가치 강조 등 우호적이고 협력적인 내용으로, 양수의 GoldsteinScale (+6.4)과 일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 미국의 대만 향 소고기 수출 증가를 다루고 있으나, 이는 두 국가 정부 간의 직접적인 국가급 행위(외교, 군사, 안보 관련 행동)가 아니라 민간 무역·상업 거래일 뿐입니다. 조건2: 예 — 기사의 실제 논조는 수출 증가와 경제적 협력을 긍정적으로 보도하고 있으며, GoldsteinScale +6.4의 \"협력적/긍정적\" 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.kathimerini.gr/world/564614521/apeiles-tramp-gia-neoys-dasmoys-pos-antedrasan-kina-vrazilia-e-e-kai-dimokratikoi-stis-ipa/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Απειλές Τραμπ για νέους δασμούς – Πώς αντέδρασαν Κίνα, Βραζιλία, Ε.Ε. και Δημοκρατικοί στις ΗΠΑ | Η ΚΑΘΗΜΕΡΙΝΗ",
+      "text_len": 2500,
+      "paragraph_1": "Η Βραζιλία ξεκαθάρισε ότι δεν πρόκειται να υποκύψει στη νέα «απειλή» των ΗΠΑ για επιβολή δασμών, ενώ η Κίνα κατηγόρησε την Ουάσιγκτον για «πολιτική χειραγώγηση», μετά την τελευταία κίνηση του Ντόναλντ Τραμπ στο μέτωπο του διεθνούς εμπορίου που αφορά 14 σημαντικούς εμπορικούς εταίρους των ΗΠΑ, μεταξύ των οποίων και Ευρωπαϊκή Ενωση.",
+      "paragraph_2": "Η κυβέρνηση της Βραζιλίας ανακοίνωσε χθες, Τετάρτη, πως « η Βραζιλία δεν πρόκειται να υποκύψει σε αυτού του είδους τις απειλές ».",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 관세 정책과 브라질, 중국, EU 등 여러 국가의 반응을 다루고 있으며, 대만은 기사 본문에 전혀 언급되지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 관세 위협, 각국의 반발, 무역 갈등으로 충돌적이며, GoldsteinScale +6.4(협력적/긍정적)와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/11/27/2003868483|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "322 agricultural items still exempt from US tariffs - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan’s 322 agricultural products remain exempt from US tariffs, including 26 with additional exemptions, the Ministry of Agriculture Ministry said yesterday.",
+      "paragraph_2": "The US Trade Representative Office on Wednesday unveiled a report on 16 economies over potential structural excess capacity and production in manufacturing sectors that it identified as unfair or restrictive to US commerce under Section 301 of the US Trade Act.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국의 관세 정책이 대만 농산물에 미치는 직접적인 영향을 다루고 있으며, 양국 간 무역협상 결과를 중심으로 대만-미국 두 국가 간의 사건을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 Section 301 조사에 따른 관세 부과 위협과 제재적 성격의 내용(15% 관세 제안, 경쟁국 대비 차별적 고관세)을 다루고 있으며, 이는 갈등/위협의 요소를 포함"
+      }
+    },
+    "https://www.kathimerini.com.cy/gr/kosmos/apeiles-tramp-gia-neoys-dasmoys|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Απειλές Τραμπ για νέους δασμούς, Η ΚΑΘΗΜΕΡΙΝΗ, kathimerini.com.cy",
+      "text_len": 2500,
+      "paragraph_1": "Η Βραζιλία ξεκαθάρισε ότι δεν πρόκειται να υποκύψει στη νέα «απειλή» των ΗΠΑ για επιβολή δασμών, ενώ η Κίνα κατηγόρησε την Ουάσιγκτον για «πολιτική χειραγώγηση», μετά την τελευταία κίνηση του Ντόναλντ Τραμπ στο μέτωπο του διεθνούς εμπορίου, η οποία αφορά 14 σημαντικούς εμπορικούς εταίρους των ΗΠΑ, μεταξύ των οποίων και Ευρωπαϊκή Ενωση.",
+      "paragraph_2": "Η κυβέρνηση της Βραζιλίας ανακοίνωσε χθες, Τετάρτη πως «η Βραζιλία δεν πρόκειται να υποκύψει σε αυτού του είδους τις απειλές».",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 관세 위협에 대한 브라질, 중국, EU의 반응을 다루고 있으며, 대만과 미국 간의 직접적인 사건이나 상호작용을 전혀 언급하지 않습니다. 조건2: 아니오 — 기사의 실제 내용은 미국의 관세 위협, 보복 가능성, 무역 갈등 등 명백히 부정적/갈등적 내용인데, GDELT가 +6.4의 협력적/긍정적 코드를 부여했으므로 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://japantoday.com/category/world/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chinese military tests new Taiwan landing tactics in coastal drills",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 제목은 \"Chinese military tests new Taiwan landing tactics in coastal drills\"로 중국의 대만 상정 군사훈련을 다루고 있으나, 제공된 기사 본문이 네비게이션 메뉴만 포함되어 있어 실제 사건 내용을 확인할 수 없습니다. 조건2: 아니오 — 기사 제목 자체가 \"중국 군부의 대만 상정 상륙 작전 훈련\"으로 명백한 군사 위"
+      }
+    },
+    "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534|150|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwans progressieve regeringspartij wint bij lokale verkiezingen, maar grijpt naast hoofdstad Taipei - NRC",
+      "text_len": 2500,
+      "paragraph_1": "De progressieve regeringspartij DPP van president Lai Ching-te heeft zaterdag flink aan terrein gewonnen bij de lokale verkiezingen in Taiwan. Maar op de hoofdprijs, het burgemeesterschap van de hoofdstad Taipei, wist ze geen beslag te leggen.",
+      "paragraph_2": "Taiwan ging zaterdag naar de stembus voor zogenoemde 9-in-1-verkiezingen, waarbij lokale bestuurders werden gekozen op allerlei niveaus, variërend van burgemeesters tot dorps- en wijkhoofden. De progressieve regeringspartij DPP en de nationalistische Kuomintang (KMT) voerden vooral campagne rond lokale onderwerpen, zoals leefbaarheid, verkeer, of huisvesting.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거 결과를 다루고 있으며, 중국과 대만 간의 직접적인 국가급 행위(군사행동, 위협, 침범 등)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중립적 보도이며, 중국-대만 간 갈등적 행위를 보도하는 것이 아니라 대만 내 정당 간 선거 경쟁을 중심으로 다루고 있습니다. 조건3: 아니오 — 해당 조건을 판단할 필요가 없습니다(조건1과 2가"
+      }
+    },
+    "http://bworldonline.com/world/2026/11/27/797275/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chinese military tests new Taiwan landing tactics in coastal drills - BusinessWorld Online",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI/HONG KONG — China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
+      "paragraph_2": "China views democratically governed Taiwan as its own territory, despite Taipei’s rejection of Beijing’s sovereignty claims, and has never renounced the use of force to bring it under Chinese control.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 중국이 대만을 겨냥하여 상륙 작전 훈련을 실시하고 있으며, 이는 대만의 안보에 직접 영향을 주는 군사 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사 위협과 침략 준비를 다루고 있으나, GDELT가 부여한 GoldsteinScale +5.0(협력적/긍정적)은 명백한 불일치입니다. 최종: 아니오"
+      }
+    },
+    "https://www.unian.ua/world/kitay-proviv-masshtabni-navchannya-iz-visadki-desantu-na-tayvan-reuters-13573749.html|180|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Китай провів масштабні навчання із висадки десанту на Тайвань, - Reuters",
+      "text_len": 2500,
+      "paragraph_1": "Китайці вивчають можливість використання великої кількості цивільних суден.",
+      "paragraph_2": "Китайські військові проводять масштабні навчання з відпрацювання морського десанту в провінції Фуцзянь, розташованій навпроти Тайваню . Під час маневрів армія випробовує новий спосіб висадки військ на узбережжя – створення плавучого мосту з цивільних суден. Про це повідомляє Reuters із посиланням на супутникові знімки та аналітичний звіт компанії ingeniSPACE.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국군이 대만을 겨냥한 군사훈련(상륙작전 연습)을 실시하고 있으며, 이는 대만의 안보에 직접 영향을 주는 일방적 행위로서 중국-대만 간 국가급 사건에 해당합니다. 조건2: 예 — 기사는 중국의 대규모 군사훈련, 무력 전개, 대만 침공 시나리오 준비 등을 다루고 있으며, 이는 명백히 갈등적·부정적 성격의 내용입니다. 조건3: 예 — 부정적 논조의 주체는 제3자의 평가가 아니라 "
+      }
+    },
+    "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-trenuvavsya-vysadzhuvaty-desant-na-tayvan-cherez-800-metrovyy-mist-iz-tsyvilnykh-suden-u-reuters-rozkryly-podrobytsi-28-11-2026.html|180|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Китай тренувався висаджувати десант на Тайвань 800-метровим мостом із цивільних суден | OBOZ.UA",
+      "text_len": 2500,
+      "paragraph_1": "Китайські військові провели багатотижневі десантні навчання у провінції Фуцзянь, розташованій навпроти Тайваню , випробувавши нестандартний спосіб висадки військ . Народно-визвольна армія Китаю відпрацьовувала створення імпровізованого плавучого мосту з цивільних суден завдовжки близько 800 метрів.",
+      "paragraph_2": "Навчання відбулися в затоці Дачен, лише за 280 кілометрів від головного острова Тайваню . Про це повідомляє агентство Reuters з посиланням на супутникові знімки та звіт компанії геопросторових даних ingeniSPACE.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국이 대만을 상정하여 대만 해협 인근에서 대규모 상륙 군사훈련을 실시한 사건으로, 대만의 안보에 직접 영향을 주는 일방적 군사행동입니다. 조건2: 예 — 기사의 논조는 중국의 상륙작전 능력 강화, 대만 해협에서의 군사적 위협 증대를 다루고 있으며, 이는 \"갈등적/부정적\" 코드와 일치합니다. 조건3: 예 — 부정적 논조는 중국이 벌인 군사훈련 행위 자체에서 나온 것이며, 대만"
+      }
+    },
+    "https://zn.ua/ukr/china/kitaj-prijnjav-delehatsiju-opozitsiji-tajvanju-ta-povtoriv-zaklik-do-vozzjednannja.html|100|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "КНР проти Тайваню - представники опозиційної партії острова відвідали Пекін – ZN.ua",
+      "text_len": 2500,
+      "paragraph_1": "Високопоставлений китайський чиновник зустрівся з делегацією найбільшої опозиційної партії Тайваню — Гоміньдану — і повторив заклик до “возз’єднання” КНР з островом, пише Reuters .",
+      "paragraph_2": "Зокрема, очільник Управління у справах Тайваню при Держраді КНР Сун Тао зустрівся в Пекіні з делегацією на чолі із заступником лідера Гоміньдану Чжаном Жунгуном.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 중심은 중국 관료와 대만 야당의 외교적 접촉이며, 이는 정부-정부 간 공식 행위가 아니라 중국 정부와 대만 야당(비집권당)의 접촉이므로 국가 간 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 내용은 외교적 접촉과 대화의 시도이며, 중국 측의 \"재통일\" 주장과 대만 야당의 \"평화 추구\" 입장이 표현된 것으로, 이는 협력적 접촉의 성격이 강하므로 GoldsteinS"
+      }
+    },
+    "https://www.independent.co.uk/asia/china/china-taiwan-landing-drill-b3092537.html|150|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Satellite images reveal China testing new method to land troops ashore in Taiwan drill | The Independent",
+      "text_len": 2500,
+      "paragraph_1": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+      "paragraph_2": "Already a member? Log in",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국이 대만을 겨냥하여 상정한 양륙 작전 군사훈련을 실시하고 있으며, 이는 대만의 안보에 직접 영향을 주는 일방적 군사행동입니다. 조건2: 예 — 기사의 실제 논조는 중국의 대만 침공 시나리오 준비, 군사력 강화, 위협적 의도를 다루고 있어 \"갈등적/부정적\" 코드와 일치합니다. 조건3: 예 — 부정적 논조는 중국 자체의 위협적 군사행동(양륙훈련)에서 비롯되었으며, 제3국의 비"
+      }
+    },
+    "https://www.theepochtimes.com/china/china-tests-floating-bridge-made-of-civilian-ships-in-military-landing-drills-6130194|150|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "China Tests Floating Bridge Made of Civilian Ships in Military Landing Drills | The Epoch Times",
+      "text_len": 2500,
+      "paragraph_1": "China’s military has been testing a floating bridge made of civilian vessels during weeks of landing exercises off its southeastern coast, according to satellite imagery analysis released on Nov. 27 by Taiwanese intelligence company ingeniSPACE.",
+      "paragraph_2": "The company identified eight civilian vessels and four military landing craft in the exercise area in Fujian Province’s Dacheng Bay, about 174 miles from Taiwan, with Chinese navy ships nearby.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국이 대만을 겨냥한 상정 군사훈련(상륙작전 훈련)을 실시하고 있으며, 이는 대만의 안보에 직접 영향을 주는 일방적 행위입니다. 조건2: 예 — 기사의 논조는 중국의 군사적 준비와 위협 능력 강화를 다루고 있으며, 이는 부정적/갈등적 코드(GoldsteinScale: -7.2, CAMEO 150)와 일치합니다. 조건3: 예 — 부정적 논조는 중국 자체의 군사훈련 행위에서 나온"
+      }
+    },
+    "https://lufkindailynews.com/news_reuters/top_news/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/article_8e741ad5-0954-57c6-8062-fec432a55c67.html|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chinese military tests new Taiwan landing tactics in coastal drills | Top News | lufkindailynews.com",
+      "text_len": 2500,
+      "paragraph_1": "By Yimou Lee and Greg Torode",
+      "paragraph_2": "TAIPEI/HONG KONG, Nov 27 (Reuters) - China is staging a weeks-long amphibious landing drill in the province facing Taiwan, testing a new method to land troops ashore by linking civilian vessels into a makeshift floating bridge, satellite images and a research report showed.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 중국이 대만을 겨냥하여 상륙 작전 훈련을 실시하고 있으며, 이는 대만의 안보에 직접 영향을 주는 군사적 행위로서 두 국가(정부) 간의 직접적인 사건입니다. 조건2: 아니오 — 기사 내용은 중국의 대만 침공 시나리오를 상정한 군사훈련, 무력시위, 위협 행위를 다루고 있으나, GDELT가 부여한 GoldsteinScale +5.0(\"협력적/긍정적\")과는 명백히 불일치합니다. 최종"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868736|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "No sign yet of any major PLA drills: military - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "The military yesterday said it had detected no signs of the Chinese People’s Liberation Army (PLA) preparing large-scale military exercises around the country, a day after the China Coast Guard launched a new round of “law enforcement patrols” in waters to the east following Saturday’s local elections.",
+      "paragraph_2": "Colonel Pan Chun-kuang (潘俊光), deputy director of the Joint Intelligence Center in the Ministry of National Defense’s Deputy Chief of General Staff for Intelligence, said the ministry closely monitors PLA activities in the vicinity of the Taiwan Strait and along the First Island Chain at all times.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 중국 해경의 대만 동쪽 해역 순찰, 중국의 양서 상륙 훈련 등이 대만의 안보에 직접 영향을 주는 군사적 행위이므로 두 국가 간 사건에 해당합니다. 조건2: 아니오 — 기사의 실제 논조는 대만 군부가 \"현재까지 비상 징후를 감지하지 못했다\"는 안정적·진정적 메시지이며, 중국의 행위(순찰·훈련)를 단순 보도할 뿐 갈등을 고조시키지 않고 있어서, 음수의 갈등적 코드와 불일치합니다."
+      }
+    },
+    "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Donald Trump inaugurará una planta que entrega chips a Nvidia en una señal de respaldo a Jensen Huang como CEO de la empresa - Infobae",
+      "text_len": 2500,
+      "paragraph_1": "El presidente de Estados Unidos, Donald Trump , viajará el 4 de diciembre a Phoenix , Arizona , para encabezar la inauguración de una nueva ampliación de la planta de Taiwan Semiconductor Manufacturing Company ( TSMC ), fabricante de chips para Nvidia , Apple y otras compañías tecnológicas prestigiosas.",
+      "paragraph_2": "La expansión prevé la creación de 10.000 empleos directos y 11.000 indirectos en la región, de acuerdo con información de la Casa Blanca difundida por medios estadounidenses. La visita se inscribe en la estrategia de Trump para aumentar la producción tecnológica dentro de Estados Unidos y sumar respaldo para Jensen Huang , el recientemente restituido a CEO de la empresa.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 대통령이 미국 내 TSMC 공장 개장식에 참석하는 사건으로, 대만 정부나 국가급 행위자가 미국을 겨냥하거나 양국 간 직접적 상호작용이 아니라 미국 내 기업 활동 중심입니다. 조건2: 예 — 기사의 실제 논조는 TSMC의 미국 투자 확대, 일자리 창출, 경제협력이라는 우호적·협력적 내용으로 양수 점수와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://whbl.com/2026/12/01/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation/|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US says Taiwan must be able to exercise its democracy free from Chinese intimidation | 1330 & 101.5 WHBL",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI, Dec 2 (Reuters) – Taiwan’s people must be able to exercise their democratic rights free from Chinese intimidation and coercion, the US State Department said on Tuesday, offering its congratulations on last weekend’s election.",
+      "paragraph_2": "Taiwan’s ruling Democratic Progressive Party made gains in Saturday’s ​local elections, doubling the number of cities and counties it controls, while the opposition ‌Kuomintang (KMT), which favours close ties with Beijing, got a drubbing.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국 국무부의 대만에 대한 공식 성명과 중국의 대만에 대한 군사적·외교적 압박(해안경비대 순찰, 재통일 압박)을 직접 다루고 있으며, 이는 미국-대만 간의 양자 관계와 대만 해협의 안보 상황을 중심으로 전개되는 국가 간 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사적·외교적 압박, 위협, 강압에 대한 비판과 미국의 대만 지지 입장을 담고 있으나, GD"
+      }
+    },
+    "https://www.lrt.lt/naujienos/pozicija/679/3126112/dovydas-skarolskis-taivanas-ar-kinijos-komunistai-leisimes-nukirsdinami|112|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Dovydas Skarolskis. Taivanas ar Kinijos komunistai: leisimÄs nukirsdinami? - LRT",
+      "text_len": 2500,
+      "paragraph_1": "PrieÅ¡ keletÄ metÅ³ Lietuva pasaulinÄse naujienose buvo minima kaip didvyriÅ¡ka maÅ¾a Å¡alis. Tuometiniai UÅ¾sienio reikalÅ³ ministerijos (URM) ir Seimo UÅ¾sienio reikalÅ³ komiteto (URK) politikai su Taivano atveju kasdien traukÄ agresyvÄjaÄios Rusijos metu bÅ«tinÄ tarptautinÄ¯ dÄmesÄ¯. PraradÄ porÄ Å¡imtÅ³ milijonÅ³ eurÅ³ iÅ¡ Kinijos (labiau ne mes naudojome kinÅ³ rinkÄ, o jie pardavinÄjo Å¡lamÅ¡tÄ mums), su JAV administracijos pagalba Ä¯tvirtinome milijardines Ä¯plaukas iÅ¡ RytÅ³ ir PietryÄiÅ³ Azijos bei Okeanijos bei paÄiÅ³ JAV.Â",
+      "paragraph_2": "Bet Å¡iandien padÄtis apsivertinÄja: tarptautinÄje politikoje esame tik plÅ«duras, o prezidento politinÄ laikysena degraduoja greiÄiau nei veganiÅ¡kas maiÅ¡elis.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 리투아니아의 대만 정책과 중국과의 관계에 대한 논평이며, 미국-대만 간의 직접적인 국가 행위(군사행동, 위협, 영토침범 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 중국의 압력과 리투아니아의 외교적 어려움에 대한 비판적·부정적 내용으로, 갈등적 성격과 일치합니다. 조건3: 아니오 — 기사의 부정적 논조는 중국이 리투아니아에 대해 취한 경제적·외교적 "
+      }
+    },
+    "https://www.segye.com:443/newsView/20261127505562|012|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "다이빙 주한중국대사 “한·미동맹, 중국 겨냥해선 안돼” | 세계일보",
+      "text_len": 1495,
+      "paragraph_1": "다이빙 주한중국대사가 한·미 양국이 협력하기로 한 동맹 현대화와 전략적 유연성이 중국을 겨냥한 것으로 느껴진다며 우려를 표했다. 그러면서 한국이 한·중 관계와 한·미 관계 사이에서 균형 있게 관계를 관리해야 한다는 취지로 강조했다.",
+      "paragraph_2": "다이 대사는 26일 서울 중구의 한 호텔에서 열린 기자간담회에서 “최근 한국에 있는 미국 측 인사들의 발언을 보더라도 이른바 한·미동맹 현대화가 중국을 전략적 목표로 삼을 수 있다는 우리의 우려에는 근거가 있다”며 이 같이 언급했다. 그러면서 “중국은 한국에 미국과 중국 사이에서 어느 한쪽을 선택하라고 요구한 적 없다”며 “한·미동맹이 한·중 관계의 발전을 제약하는 요인이 되는 것도 바라지 않는다”고 했다.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 주된 내용은 한국(제3국)을 중심으로 한·미동맹과 중국의 관계이며, 대만-미국 간의 직접적인 국가급 행위(군사훈련, 무력시위, 위협 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(중국의 우려 표명, 긴장 관계, 대만 문제를 둘러싼 갈등 등). 조건3: 아니오 — 부정적 논조는 중국 대사의 비판과 우려에서 비롯된 것으로, 대만-"
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2026/11/27/2003868470|044|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Tariff terms with US solid, official says - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan is confident of preserving its tariff terms with the US of no more than 15 percent, Vice Premier Cheng Li-chiun (鄭麗君) said yesterday, after US Trade Representative Jamieson Greer on Wednesday proposed new duties on 14 major trading partners over alleged excess manufacturing capacity.",
+      "paragraph_2": "The US’ proposal would apply tariffs of up to 15 percent to Taiwanese goods, accounting for existing duties, while leaving open an alternative rate of up to 25 percent if Washington finds ongoing consultations and commitments unsatisfactory, the Office of the US Trade Representative (USTR) said.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국이 대만을 포함한 14개 주요 거래국에 관세를 제안한 사건을 다루고 있으나, 이는 미국의 일방적 통상 정책 발표이지 대만과 미국 간의 직접적인 양자 상호작용(협상, 협력, 대응 등)을 중심으로 하지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 관세 부과 제안(최대 25%)이라는 위협적/갈등적 내용이지만, GDELT는 +2.5의 협력적/긍정적 코드를 "
       }
     }
   }
