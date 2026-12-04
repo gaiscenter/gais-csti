@@ -1,130 +1,50 @@
 {
- "date": "2026-12-03",
- "generated_at": "2026-12-03T16:10:04.766220",
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T13:43:42.780684",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 18,
- "n_coded": 18,
- "n_relevant": 5,
+ "n_articles": 20,
+ "n_coded": 19,
+ "n_relevant": 4,
  "stats": {
-  "api_calls": 18,
+  "api_calls": 20,
   "api_failures": 0,
-  "unparseable": 0,
+  "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 187612,
-  "input_uncached": 5080,
+  "cache_read": 209684,
+  "input_uncached": 3460,
   "folded": 0
  },
  "articles": {
-  "https://lestimes.com/?p=92153": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 11,
-   "title": "Taiwan urges Africa to stand up to China – Lesotho Times"
-  },
-  "http://arabic.peopledaily.com.cn/n3/2026/1203/c31664-20525600.html": {
+  "http://www.bignewsnetwork.com/news/279482576/one-china-principle-an-overwhelming-consensus-in-intl-community-experts": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Ø§ÙØ¨Ø± Ø§ÙØ±Ø¦ÙØ³Ù Ø§ÙØµÙÙÙ: Ø§ÙØªØºÙØ±Ø§Øª ÙÙ Ø§ÙÙØ´ÙØ¯ Ø§ÙØ³ÙØ§Ø³Ù ÙÙ ØªØ§ÙÙØ§Ù ÙØ§ ÙÙÙÙ Ø£Ù ØªØ¹Ø±ÙÙ Ø¥Ø¹Ø§Ø¯Ø© ØªÙØ­ÙØ¯ Ø§ÙØµÙÙ"
+   "title": "One-China principle an overwhelming consensus in int'l community: experts"
   },
-  "https://aninews.in/news/world/asia/taiwan-accuses-beijing-of-using-fruit-trade-to-influence-domestic-politics20261203165836/": {
+  "http://www.bruneinews.net/news/279482576/one-china-principle-an-overwhelming-consensus-in-intl-community-experts": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
     "v3": "threat",
-    "v4": "economic",
+    "v4": "diplomatic",
     "v5": "010",
     "conf": "high"
    },
    "mentions": 10,
-   "title": "Taiwan accuses Beijing of using fruit trade to influence domestic politics"
+   "title": "One-China principle an overwhelming consensus in int'l community: experts"
   },
-  "https://www.nippon.com/en/articles/-/58363": {
+  "https://www.greaterbelize.com/us100m-taiwan-loan-debate-gets-tense/": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 8,
-   "title": "(Update 2) China Conducts Air Patrol to Counter Japan's \"Provocations\" | Nippon.com"
+   "mentions": 10,
+   "title": "US$100M Taiwan Loan Debate Gets Tense"
   },
-  "https://www.vecernji.hr/vijesti/xijev-inkvizitor-general-proveo-cistke-u-kineskoj-vojsci-pa-se-uspeo-na-vrh-2018033": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Čovjek kojeg se boji cijela kineska vojska: Za Xija je odrađivao prljavi posao, a onda se uspeo na vrh - Večernji.hr"
-  },
-  "https://www.abc.com.py/internacionales/2026/12/03/japon-desplego-cazas-al-detectar-aviones-militares-chinos-en-medio-de-acusaciones-cruzadas/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Japón desplegó cazas al detectar aviones militares chinos en medio de acusaciones cruzadas - Mundo - ABC Color"
-  },
-  "https://www.ipsnews.net/2026/12/takeaways-from-the-2026-apec-shenzhen-summit/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "Takeaways from the 2026 APEC Shenzhen Summit | Inter Press Service"
-  },
-  "https://www.gazetadopovo.com.br/mundo/japao-aciona-cacas-apos-detectar-bombardeiro-e-avioes-militares-da-china/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Japão aciona caças após detectar aviões militares da China"
-  },
-  "https://nypost.com/2026/12/03/business/nvidia-lawyer-says-alleged-chinese-spy-alice-huang-sought-job-contradicts-jensen-huang-on-key-issues/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Nvidia lawyer says alleged Chinese spy Alice Huang asked for job while Jensen Huang joined Trump in Beijing"
-  },
-  "https://www.foxnews.com/politics/foreign-businesswoman-nabbed-us-airport-accused-mining-washington-insiders-sensitive-intel": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Di Jin indicted in Michigan for acting as unregistered foreign agent | Fox News"
-  },
-  "https://focustaiwan.tw:443/politics/202612030018": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "economic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "MAC questions Beijing's motives behind Taitung fruit import measures - Focus Taiwan"
-  },
-  "https://www.lavanguardia.com/internacional/vanguardia-dossier/revista/20261203/11640060/como-convertir-rehen-china-todos-miran-estrecho-malaca.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "¿Cómo convertir en rehén a China? Todos miran al estrecho de Malaca"
-  },
-  "https://news.webindia123.com/news/Articles/World/20261203/4527799.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "100",
-    "conf": "high"
-   },
-   "mentions": 5,
-   "title": "US urges China to end military, diplomatic and economic pressure on Taiwan after local elections"
-  },
-  "https://aninews.in/news/world/asia/us-urges-china-to-end-military-diplomatic-and-economic-pressure-on-taiwan-after-local-elections20261203142722/": {
+  "https://www.shorouknews.com/news/view.aspx?cdate=04122026&id=b726a55c-6158-4ad1-84c2-e937212ddc10": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
@@ -133,41 +53,123 @@
     "v5": "150",
     "conf": "high"
    },
-   "mentions": 5,
-   "title": "US urges China to end military, diplomatic and economic pressure on Taiwan after local elections"
+   "mentions": 8,
+   "title": "تايوان ترصد 11 طائرة عسكرية و8 سفن تابعة للصين حول أراضيها - \r\n        بوابة الشروق"
   },
-  "https://thebulletin.org/2026/12/how-to-keep-china-off-a-hair-trigger-nuclear-posture/": {
+  "https://city.udn.com/2976/7291863?raid=7301248": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 2,
-   "title": "How to keep China off a hair-trigger nuclear posture"
+   "mentions": 8,
+   "title": "國際現勢 -- 開欄文  - 時事論壇 - udn城市"
   },
-  "https://focustaiwan.tw/politics/202612030018": {
+  "http://www.australiannews.net/news/279482576/one-china-principle-an-overwhelming-consensus-in-intl-community-experts": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
     "v3": "threat",
-    "v4": "economic",
+    "v4": "diplomatic",
     "v5": "010",
-    "conf": "high"
+    "conf": "low"
    },
-   "mentions": 1,
-   "title": "MAC questions Beijing's motives behind Taitung fruit import measures - Focus Taiwan"
+   "mentions": 8,
+   "title": "One-China principle an overwhelming consensus in int'l community: experts"
   },
-  "https://www.thestar.com.my/lifestyle/entertainment/2026/12/03/malaysian-born-actor-lawrence-wong-reunites-with-story-of-yanxi-palace-co-star-xu-kai-in-singapore": {
+  "http://www.asiabulletin.com/news/279482576/one-china-principle-an-overwhelming-consensus-in-intl-community-experts": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 7,
+   "title": "One-China principle an overwhelming consensus in int'l community: experts"
+  },
+  "https://www.eurasiareview.com/04122026-challenges-before-taiwan-to-navigate-geopolitical-currents-analysis/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Challenges Before Taiwan To Navigate Geopolitical Currents - Analysis - Eurasia Review"
+  },
+  "https://www.donga.com/news/Culture/article/all/20261204/135142690/2": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "미소 되찾은 김수현…20개월만에 취재진 앞에서 인사｜동아일보"
+  },
+  "https://www.hindustantimes.com/world-news/see-the-drone-hellscape-that-taiwan-hopes-will-stop-china-101796354900086.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "See the Drone ‘Hellscape’ That Taiwan Hopes Will Stop China | World News"
+  },
+  "https://www.jpost.com/international/article-917089": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Half of young Americans see Israel as an enemy, 60% oppose arming it | The Jerusalem Post"
+  },
+  "https://www.winnipegfreepress.com/opinion/analysis/2026/12/04/at-mercy-of-tech-bro-exceptionalism": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "At mercy of tech-bro exceptionalism – Winnipeg Free Press"
+  },
+  "https://www.abc15.com/news/region-west-valley/surprise/tsmc-expansion-could-bring-more-jobs-housing-growth-and-challenges-to-surprise": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "TSMC expansion could bring more jobs, housing growth and challenges to Surprise"
+  },
+  "https://indonesiatribune.com/indonesian-anti-dumping-committee-launches-review-of-polyester-staple-fiber-imports/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Indonesian Anti-Dumping Committee Launches Review of Polyester Staple Fiber Imports – Indonesia Tribune"
+  },
+  "https://www.realclearpolitics.com/foreign-policy-national-security/podcasts/r-2026-12-03": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "RCP Podcast: Losing Trust in the Military? Bernie's AI Emergency, Bipartisan Support For Taiwan - RealClearPolitics"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/04/2003868880": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "85% of ‘small three links’ trips used for tourism: MAC - Taipei Times"
+  },
+  "https://www.kbtx.com/2026/12/04/bryan-college-station-mayors-say-tsmc-contracts-arent-signed-yet/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Bryan, College Station mayors say TSMC contracts aren’t signed yet"
+  },
+  "https://www.theepochtimes.com/china/japan-rejects-chinas-claim-it-provoked-chinese-air-patrols-over-east-china-sea-6132575": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Japan Rejects China’s Claim It Provoked Chinese Air Patrols Over East China Sea | The Epoch Times"
+  },
+  "https://www.aol.co.uk/articles/nvidia-boss-jensen-huangs-five-060309000.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "Malaysian born actor Lawrence Wong reunites with Story Of Yanxi Palace co-star Xu Kai in Singapore | The Star"
-  },
-  "https://econotimes.com/Trump-to-Address-TSMC-s-Fifth-Phoenix-Expansion-Phase-Friday-1782814": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Trump to Address TSMC’s Fifth Phoenix Expansion Phase Friday | EconoTimes"
+   "title": "Nvidia boss Jensen Huang's five outrageous moments during intense Senate hearing - AOL"
   }
  }
 }
