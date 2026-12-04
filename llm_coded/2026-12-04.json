@@ -1,20 +1,20 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-04T13:43:42.780684",
+ "generated_at": "2026-12-04T21:42:02.346137",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 20,
- "n_coded": 19,
+ "n_articles": 38,
+ "n_coded": 37,
  "n_relevant": 4,
  "stats": {
-  "api_calls": 20,
+  "api_calls": 19,
   "api_failures": 0,
   "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 209684,
-  "input_uncached": 3460,
+  "cache_read": 198648,
+  "input_uncached": 2232,
   "folded": 0
  },
  "articles": {
@@ -170,6 +170,132 @@
    },
    "mentions": 1,
    "title": "Nvidia boss Jensen Huang's five outrageous moments during intense Senate hearing - AOL"
+  },
+  "https://veja.abril.com.br/mundo/trump-sai-em-defesa-de-ceo-da-nvidia-apos-audiencia-sobre-suspeita-de-espionagem/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Trump sai em defesa de CEO da Nvidia após audiência sobre suspeita de espionagem | VEJA"
+  },
+  "https://www.samaa.tv/2087361564-trump-says-he-wants-nvidia-chief-jensen-huang-to-remain-in-post": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Trump says he wants Nvidia chief Jensen Huang to remain in post | SAMAA TV"
+  },
+  "https://patriotpost.us/articles/1003297-senate-takes-a-huang-turn": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Senate Takes a Huang Turn | The Patriot Post"
+  },
+  "https://www.newindianexpress.com/world/2026/Dec/04/trump-defends-nvidias-huang-after-senate-bashing": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Trump defends Nvidia's Huang after Senate bashing"
+  },
+  "https://newsroomamerica.com/a/9dIUWcwUzef4f3xmfoj7CUml0cM/the_survey_also_shows_a_slight_downtick_in_support_for_allies_as_nato_presses_ahead_with_an_eastern_flank_kill_web_and_trump_is_expected_at_this_weekend_s_reagan_national_defense_forum.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Reagan Institute Poll Finds Americans' Confidence in Military Falls to 41 Percent — newsroomamerica.com"
+  },
+  "https://diario1.com/mundo/japon-desplegara-un-sistema-de-misiles-de-largo-alcance-en-hokkaido-la-proxima-semana/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Japón desplegará un sistema de misiles de largo alcance en Hokkaido la próxima semana - Diario1"
+  },
+  "https://indianewengland.com/trump-signals-willingness-to-work-with-democrats-on-immigration-health-care/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Trump Signals Willingness to Work With Democrats on Immigration, Health Care - INDIA New England News"
+  },
+  "https://www.globaltimes.cn/page/202612/1375628.shtml": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "US lawmakers making fools of themselves is not just a laughing matter: Global Times editorial - Global Times"
+  },
+  "https://www.channelnewsasia.com/world/trump-jensen-huang-nvidia-nothing-criminal-6605431": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Trump says 'saw nothing criminal' in Huang's actions - CNA"
+  },
+  "https://english.aawsat.com/world/5349071-trump-backs-nvidia%E2%80%99s-jensen-huang-despite-bipartisan-grilling": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Trump Backs Nvidia’s Jensen Huang Despite Bipartisan Grilling"
+  },
+  "https://newsroomamerica.com/a/BVTtCvO8WHGEq74dE8fOXvQp2vC/breaking_defense_reports_a_reagan_institute_survey_showing_americans_confidence_in_the_military_as_an_institution_has_fallen_to_41_percent_alongside_a_slight_dip_in_support_for_allies.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Media Monitor: Reagan Institute Poll Finds 'Dour' US Mood on Military Leadership, Declining Trust in Armed Forces — newsroomamerica.com"
+  },
+  "https://www.fox10phoenix.com/news/president-trump-phoenix-tsmc-expansion": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 10 Phoenix"
+  },
+  "https://www.fox26houston.com/news/president-trump-phoenix-tsmc-expansion": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 26 Houston"
+  },
+  "https://www.staradvertiser.com/2026/12/04/breaking-news/trump-backs-nvidias-jensen-huang-despite-bipartisan-grilling/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump backs Nvidia’s Jensen Huang despite bipartisan grilling | Honolulu Star-Advertiser"
+  },
+  "https://www.ibtimes.co.uk/trump-kaitlan-collins-nvidia-jensen-huang-clash-1836774": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "'Average Intelligence Like You': Trump Snaps at CNN's Kaitlan Collins Over Jensen Huang | IBTimes UK"
+  },
+  "https://www.koreatimes.co.kr/world/20261205/trump-backs-nvidias-jensen-huang-despite-bipartisan-grilling": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling - The Korea Times"
+  },
+  "https://www.theepochtimes.com/epochtv/replay-trump-departs-white-house-for-semiconductor-plant-groundbreaking-and-reagan-defense-forum-6132890": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump Departs White House for Semiconductor Plant Groundbreaking and Reagan Defense Forum | EpochTV"
+  },
+  "https://www.straitstimes.com/asia/east-asia/china-closes-military-gap-with-us-upsetting-asias-power-balance-and-raising-anxiety": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "China closes military gap with US, reshaping balance of power in Asia | The Straits Times"
   }
  }
 }

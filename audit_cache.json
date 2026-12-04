@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
   "prompt_version": 3,
-  "saved_at": "2026-12-04T13:42:26.979396",
+  "saved_at": "2026-12-04T21:40:56.664263",
   "entries": {
     "https://www.greaterbelize.com/us100m-taiwan-loan-debate-gets-tense/|071|pos": {
       "ok": false,
@@ -1233,6 +1233,328 @@
         "c2": false,
         "c3": null,
         "reason": "조건1: 예 — 기사는 중국의 해안경비대 순찰(Taiwan 동쪽 해역), 경제·외교·군사적 압박, 그리고 미국의 중국 압박 중단 촉구 등 중국과 대만 간 직접적인 안보 갈등(영해 침범, 무력시위, 위협)을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 \"군사·외교·경제적 압박\", \"위협과 강압\", \"해안경비대 순찰\" 등 대만에 대한 적대적·압박적 행위를 비판하는 갈등적 내용"
+      }
+    },
+    "https://patriotpost.us/articles/1003297-senate-takes-a-huang-turn|112|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Senate Takes a Huang Turn | The Patriot Post",
+      "text_len": 2500,
+      "paragraph_1": "While most senators clearly intended to create an entertainment spectacle, there are real consequences for Nvidia’s CEO’s actions.",
+      "paragraph_2": "By Nate Jackson · December 4, 2026 https://patriotpost.us /articles / 1003297-senate-takes-a-huang-turn",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 상원의 엔비디아 CEO 청문회를 다루고 있으며, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 영토분쟁 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 젠슨 황의 보안상 실수와 미국 국가안보에 대한 우려를 비판하는 갈등적/부정적 내용으로, 코드된 \"갈등적\" 방향과 일치합니다. 조건3: 해당 없음 — 조건1에서 이미 기사가 대만-중국 간 "
+      }
+    },
+    "http://www.australiannews.net/news/279482576/one-china-principle-an-overwhelming-consensus-in-intl-community-experts|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "One-China principle an overwhelming consensus in int'l community: experts",
+      "text_len": 2500,
+      "paragraph_1": "Xinhua 04 Dec 2026, 06:05 GMT+",
+      "paragraph_2": "XIAMEN, Dec. 4 (Xinhua) -- The international community has formed an overwhelming consensus on upholding the one-China principle, experts and scholars said at an international symposium held on Thursday in Xiamen, a coastal city in east China's Fujian Province.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국과 대만 간의 직접적인 군사행동, 위협, 침범, 충돌 등 구체적인 사건이 아니라, 국제 심포지엄에서의 학자들의 \"일중 원칙 지지\" 담론과 의견 교환만을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 중국과 국제 전문가들이 평화적 통일과 일중 원칙을 지지하는 담론으로, 우호적·협력적 성격이지만, 부정적 코드(GoldsteinScale: -2.0, CAM"
+      }
+    },
+    "http://www.bignewsnetwork.com/news/279482576/one-china-principle-an-overwhelming-consensus-in-intl-community-experts|090|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "One-China principle an overwhelming consensus in int'l community: experts",
+      "text_len": 2500,
+      "paragraph_1": "XIAMEN, Dec. 4 (Xinhua) -- The international community has formed an overwhelming consensus on upholding the one-China principle, experts and scholars said at an international symposium held on Thursday in Xiamen, a coastal city in east China's Fujian Province.",
+      "paragraph_2": "Opposing \"Taiwan independence\" and promoting China's reunification, they said, accords with the trend of history and the expectations of the international community.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 중국의 일방적 입장 표현(one-China principle 강조, 대만독립 반대)이지만, 대만과 대만-중국 간의 직접적인 군사행동, 위협, 침범, 훈련 같은 대면적 행위를 다루지 않고 있습니다. 중국 전문가 심포지엄에서의 정치적 주장일 뿐입니다. 조건2: 예 — 기사의 실제 논조는 부정적입니다. 대만독립 반대, 통일 주장, 현재 상태를 \"정치적 대면(politic"
+      }
+    },
+    "https://newsroomamerica.com/a/9dIUWcwUzef4f3xmfoj7CUml0cM/the_survey_also_shows_a_slight_downtick_in_support_for_allies_as_nato_presses_ahead_with_an_eastern_flank_kill_web_and_trump_is_expected_at_this_weekend_s_reagan_national_defense_forum.html|130|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Reagan Institute Poll Finds Americans' Confidence in Military Falls to 41 Percent — newsroomamerica.com",
+      "text_len": 2152,
+      "paragraph_1": "4 Dec 2026 9:03 a.m.",
+      "paragraph_2": "A Ronald Reagan Institute survey has found a \"dour\" American mood toward military leadership and a slight downtick in support for allies, with the share of Americans expressing a high level of trust and confidence in the military as an institution falling to 41 percent. Rachel Hoff, the institute's policy director, called that the most concerning decline in the survey.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 대만 외교부 차관의 경고 발언을 한 문단으로만 언급하고 있으며, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협 행위 등)를 다루고 있지 않고, 대신 미국 국방 정책과 NATO 동부 측면 등 제3국 사항이 주요 내용입니다. 조건2: 예 — 대만 외교부 차관의 발언 내용(\"중국이 주요 사항을 시작할 수 있음\", \"위험이 있음\")은 중국의 위협적 행동을 경고하는"
+      }
+    },
+    "https://www.jpost.com/international/article-917089|163|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Half of young Americans see Israel as an enemy, 60% oppose arming it | The Jerusalem Post",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 미국 내 여론조사를 다루고 있으며, 대만과 중국 간의 직접적인 군사행동, 위협, 영토분쟁 등 국가 간 사건을 다루지 않습니다. 조건2: 예 — 기사의 논조는 이스라엘에 대한 부정적 여론(적대시, 무기 지원 반대)을 다루고 있어 \"갈등적/부정적\" 방향과 일치합니다. 조건3: 아니오 — 조건1에서 이미 대만-중국 간 사건이 아니므로 적용 불가입니다. 최종: 아니오"
+      }
+    },
+    "https://newsroomamerica.com/a/BVTtCvO8WHGEq74dE8fOXvQp2vC/breaking_defense_reports_a_reagan_institute_survey_showing_americans_confidence_in_the_military_as_an_institution_has_fallen_to_41_percent_alongside_a_slight_dip_in_support_for_allies.html|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Media Monitor: Reagan Institute Poll Finds 'Dour' US Mood on Military Leadership, Declining Trust in Armed Forces — newsroomamerica.com",
+      "text_len": 1572,
+      "paragraph_1": "4 Dec 2026 9:03 a.m. · Source: Breaking Defense - Pentagon",
+      "paragraph_2": "Part of our coverage: Reagan Institute Poll Finds Americans' Confidence in Military Falls to 41 Percent",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국 Reagan Institute의 군부 지도력에 대한 여론조사이며, 대만-중국 사이의 직접적인 행위(위협, 무력시위, 침범 등)를 다루고 있지 않고, 대만 외교부 차관의 경고만 부수적으로 언급되어 있습니다. 조건2: 예 — 대만 관리의 \"중국이 2028년 선거 후 뭔가 큰 것을 시작할 수 있다\"는 경고와 \"위험이 있다\"는 발언은 위협적 성격으로서 부"
+      }
+    },
+    "https://www.newindianexpress.com/world/2026/Dec/04/trump-defends-nvidias-huang-after-senate-bashing|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump defends Nvidia's Huang after Senate bashing",
+      "text_len": 2500,
+      "paragraph_1": "WASHINGTON: US President Donald Trump sprung to Jensen Huang's defence a day after the Nvidia boss endured a Senate grilling, saying Friday that he saw \"nothing criminal\" in the chip magnate's actions.",
+      "paragraph_2": "Trump added that he wanted Congress to wrap up its hearings into Huang, who admitted that Nvidia's chips had been smuggled abroad and was quizzed over his affair with an alleged Chinese spy.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 Nvidia CEO Jensen Huang의 상원 청문회와 Trump의 개인적 방어를 다루며, Arizona 방문 중 TSMC 공장 준공식이 언급되지만 미-대만 국가 간 직접적인 행위(협력, 위협, 군사행동 등)를 다루지 않습니다. 조건2: 해당없음 — 조건1이 거짓이므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.globaltimes.cn/page/202612/1375628.shtml|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US lawmakers making fools of themselves is not just a laughing matter: Global Times editorial - Global Times",
+      "text_len": 508,
+      "paragraph_1": "Nvidia CEO Jensen Huang appears before the Senate Committee on Banking, Housing, and Urban Affairs on Capitol Hill in Washington on December 3, 2026. Photo: VCG",
+      "paragraph_2": "Nvidia founder Jensen Huangâs dramatic return as president, CEO, and board member â just 11 days after stepping ...",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Nvidia CEO Jensen Huang의 개인적 사건과 중국의 AI 산업에 관한 내용으로, 미국과 대만 정부 간의 직접적인 국가급 상호작용이나 안보 관련 행위를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 비판적이고 풍자적이며(\"US lawmakers making fools of themselves\"), Nvidia의 개인적 갈등과 중국의 AI 추격"
+      }
+    },
+    "https://veja.abril.com.br/mundo/trump-sai-em-defesa-de-ceo-da-nvidia-apos-audiencia-sobre-suspeita-de-espionagem/|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump sai em defesa de CEO da Nvidia após audiência sobre suspeita de espionagem | VEJA",
+      "text_len": 2500,
+      "paragraph_1": "O presidente dos Estados Unidos , Donald Trump , saiu em defesa de Jensen Huang , CEO da Nvidia , um dia depois de o executivo prestar depoimento a uma comissão do Senado americano e ser duramente questionado por parlamentares sobre sua relação com uma mulher acusada de manter vínculos com a inteligência chinesa. Nesta sexta-feira, 4, Trump afirmou que a fabricante de semicondutores poderia desaparecer em poucos anos sem a liderança de Huang e minimizou as suspeitas levantadas durante a audiência.",
+      "paragraph_2": "“Não vi nada de criminoso, certamente”, disse o presidente a jornalistas antes de embarcar para uma viagem ao Arizona. Trump afirmou que o executivo enfrentou perguntas difíceis, mas defendeu que ele retome suas atividades à frente da companhia. “Gostaria que as audiências terminassem para que ele pudesse voltar ao trabalho”, declarou.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 내 정치 인물(트럼프)이 미국 기업 CEO(젠슨 황)를 옹호하는 국내 정치 사건을 다루고 있으며, 대만은 본문에 전혀 등장하지 않고 중국과의 기술 경쟁이 배경으로만 언급될 뿐 대만-미국 간의 직접적인 국가급 상호작용이 없습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요 최종: 아니오"
+      }
+    },
+    "https://english.aawsat.com/world/5349071-trump-backs-nvidia%E2%80%99s-jensen-huang-despite-bipartisan-grilling|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Backs Nvidia’s Jensen Huang Despite Bipartisan Grilling",
+      "text_len": 2500,
+      "paragraph_1": "President Donald Trump stood firmly behind Nvidia CEO Jensen Huang on Friday despite a bruising congressional hearing that raised fresh questions about his relationship with a woman accused of ties to Chinese intelligence, saying the chipmaker could collapse without him.",
+      "paragraph_2": "Trump, who personally intervened to restore Huang's job, said he told Republicans to question the executive as they saw fit. At Thursday's hearing, lawmakers from both parties sharply criticized Huang's judgment and questioned whether the relationship had jeopardized national security.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 내 정치(트럼프와 Nvidia CEO 젠슨 황의 관계)를 주로 다루고 있으며, 대만과 미국 정부 간의 직접적인 국가급 상호작용이나 안보 사건을 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.donga.com/news/Culture/article/all/20261204/135142690/2|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "미소 되찾은 김수현…20개월만에 취재진 앞에서 인사｜동아일보",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 한국 배우 김수현이 대만으로 출국하여 아시아 아티스트 어워즈에 참석하는 개인 연예활동에 관한 것으로, 미국-대만 간 국가급 행위자의 정치·외교·군사 사건이 아닙니다. 조건2: 해당 없음 — 조건1이 거짓이므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump to break ground on massive TSMC expansion in Arizona to Bolster US chipmaking push",
+      "text_len": 1184,
+      "paragraph_1": "United States President Donald Trump will travel to Phoenix on December 4, 2026, to headline the groundbreaking ceremony for the fifth phase of Taiwan Semiconductor Manufacturing Co.’s (TSMC) massive semiconductor expansion in Arizona.",
+      "paragraph_2": "Joining TSMC chairman and CEO C.C. Wei, Trump will mark the launch of the chipmaker’s new 902-acre South Campus Project.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 정부와 대만 기업(TSMC) 간의 경제협력을 다루고 있으며, 대만 국가/정부가 미국을 상대로 하는 행위나 미국의 안보에 직접 영향을 주는 국가 간 행위가 아닙니다. 조건2: 예 — 기사의 실제 논조는 반도체 산업 협력, 대규모 투자, 일자리 창출 등 명백히 협력적이고 긍정적이며, GoldsteinScale +1.9의 긍정 점수와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.fox10phoenix.com/news/president-trump-phoenix-tsmc-expansion|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 10 Phoenix",
+      "text_len": 2310,
+      "paragraph_1": "PHOENIX - President Donald Trump traveled to Arizona on Friday to attend the groundbreaking for Taiwan Semiconductor Manufacturing Co.’s multibillion-dollar expansion.",
+      "paragraph_2": "TSMC is a major computer chip manufacturer, and Trump was expected to highlight the company's expansion in north Phoenix , touting the economic benefits of artificial intelligence.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 대통령이 미국 내 TSMC 공장 준공식에 참석한 사건으로, 대만 국가/정부 행위자가 미국을 겨냥하거나 양국 간 안보에 직접 영향을 주는 행위가 없으며, 순전히 미국 내 경제 활동에 관한 것입니다. 조건2: 예 — 기사의 논조는 TSMC의 미국 투자 확대, 고용 창출, 경제 성장이라는 긍정적 협력 내용으로 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.fox26houston.com/news/president-trump-phoenix-tsmc-expansion|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 26 Houston",
+      "text_len": 2310,
+      "paragraph_1": "PHOENIX - President Donald Trump traveled to Arizona on Friday to attend the groundbreaking for Taiwan Semiconductor Manufacturing Co.’s multibillion-dollar expansion.",
+      "paragraph_2": "TSMC is a major computer chip manufacturer, and Trump was expected to highlight the company's expansion in north Phoenix , touting the economic benefits of artificial intelligence.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 피닉스의 TSMC 공장 착공식 행사를 다루고 있으며, 대만 정부와 미국 정부 간의 직접적인 국가 간 사건(외교, 안보, 군사 행동 등)이 아니라 미국 내 기업 투자 행사에 대한 보도입니다. 조건2: 예 — 기사의 논조는 TSMC의 미국 투자 확대, 고용 창출, 경제 성장 등을 긍정적으로 다루고 있어 \"협력적/긍정적\" 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.theepochtimes.com/epochtv/replay-trump-departs-white-house-for-semiconductor-plant-groundbreaking-and-reagan-defense-forum-6132890|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Departs White House for Semiconductor Plant Groundbreaking and Reagan Defense Forum | EpochTV",
+      "text_len": 596,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 트럼프 대통령의 미국 내 행사 참석(반도체 공장 준공식, 국방 포럼)을 다루고 있으며, 대만-미국 간 국가급 행위자의 직접적인 상호작용이나 한쪽이 다른 쪽을 겨냥한 안보 관련 행위가 아니라 미국 국내 사건에 불과합니다. 조건2: 예 — 기사의 논조는 협력적이고 우호적이며(반도체 산업 협력 맥락), GDELT의 긍정적 코드(+1.9)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump faces rare GOP mutiny over Nvidia's Jensen Huang",
+      "text_len": 2500,
+      "paragraph_1": "President Trump’s rescue of Nvidia boss Jensen Huang has set off a GOP rebellion, with 13 congressional Republicans questioning — and several flatly opposing — the chip titan’s reinstatement ahead of his Capitol Hill grilling this week .",
+      "paragraph_2": "Rep. Michael McCaul of Texas blasted the president’s intervention, calling it “unprecedented,” on ABC’s “This Week.”",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 내 정당 간 정책 논쟁(트럼프의 엔비디아 CEO 복직 개입)을 다루고 있으며, 대만은 직접 행위자로 등장하지 않고 중국 스파이 혐의와 관련해 배경으로만 간접 언급될 뿐 대만-미국 간 직접적인 국가급 행위나 상호작용이 없습니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 개입을 비판하고 국가안보 위험을 우려하는 갈등적·부정적 내용이므로, GoldsteinS"
+      }
+    },
+    "https://www.samaa.tv/2087361564-trump-says-he-wants-nvidia-chief-jensen-huang-to-remain-in-post|014|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump says he wants Nvidia chief Jensen Huang to remain in post | SAMAA TV",
+      "text_len": 1296,
+      "paragraph_1": "US President Donald Trump has said he wants Nvidia chief executive Jensen Huang to remain at the helm of the technology company.",
+      "paragraph_2": "Speaking to the media, Trump said he had told Republican lawmakers to do what they wanted regarding the Nvidia issue. However, he said he personally did not want the United States to lose Huang.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 Nvidia CEO 젠슨 황에 대한 미국 의회 청문회이며, 대만은 TSMC의 텍사스 공장 설립 가능성이 부수적으로 언급될 뿐 대만-미국 두 국가 간의 직접적인 국가급 행위(협력, 갈등, 위협 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 Trump이 Huang의 계속 재임을 원한다는 긍정적 지지와 TSMC의 미국 진출 가능성 언급 등 우호"
+      }
+    },
+    "https://indianewengland.com/trump-signals-willingness-to-work-with-democrats-on-immigration-health-care/|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Signals Willingness to Work With Democrats on Immigration, Health Care - INDIA New England News",
+      "text_len": 2089,
+      "paragraph_1": "WASHINGTON– President Donald Trump on Friday expressed willingness to work with congressional Democrats on immigration, health care and agricultural legislation, signaling potential areas of bipartisan cooperation following a conversation with House Minority Leader Hakeem Jeffries.",
+      "paragraph_2": "Speaking to reporters before departing the White House, Trump described his conversation with Jeffries as productive and said he did not want to spend the next two years vetoing legislation, although he emphasized that he retained the authority to do so.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 트럼프 대통령과 민주당 지도자 간의 미국 국내 정치 협력이며, 대만-미국 간 국가급 사건이 아니라 TSMC 방문 계획이 단순 언급되었을 뿐입니다. 조건2: 예 — 기사의 논조는 협력과 양당 협의라는 긍정적 내용으로 GoldsteinScale +4.0과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.mk.ru/politics/2026/11/29/pravyashhaya-partiya-tayvanya-dobilas-luchshego-rezultata-za-poslednee-desyatiletie.html|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Правящая партия Тайваня добилась лучшего результата за последнее десятилетие - МК",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거 결과를 주로 다루고 있으며, 중국의 반응은 부수적 언급에 불과하고 양국 간의 직접적인 국가급 행위(군사행동, 위협, 협력)를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적/긴장적입니다(중국의 \"분노\" 예상, 분리주의자 대통령, 중국의 위협적 성명, 군사침략 대비 훈련 언급 등). GoldsteinScale +3.0(협력적/긍정적"
+      }
+    },
+    "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794|195|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Candidate criticised by China concedes Taipei mayoral race in Taiwan's local elections - ABC News",
+      "text_len": 2500,
+      "paragraph_1": "Puma Shen and Taiwan's President Lai Ching-te appear on stage. ( Reuters: Ann Wang )",
+      "paragraph_2": "Taiwan's ruling party candidate has conceded defeat in the Taipei mayoral election after local elections across the island's 22 cities and counties.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거 결과를 다루고 있으며, 대만과 중국 간 직접적인 군사행동·위협·제재 행위가 아닌 중국의 일방적 제재 언급만 포함하고 있어 국가 간 직접 충돌 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 중립적 선거 보도이며, 중국의 제재는 배경 정보로만 언급되었을 뿐 기사의 주요 내용(선거 결과)과 직접 연결되지 않아 갈등적 논조가 아닙니다. 조건3:"
+      }
+    },
+    "https://executivedigest.sapo.pt/taiwan-inicia-eleicoes-locais-sob-alertas-de-interferencia-chinesa/|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan inicia eleições locais sob alertas de interferência chinesa",
+      "text_len": 2500,
+      "paragraph_1": "As urnas abriram este sábado em Taiwan para umas eleições locais marcadas por uma disputa renhida na capital, Taipé, e por alertas de Taipei sobre alegadas tentativas de interferência da China no processo eleitoral.",
+      "paragraph_2": "As urnas abriram este sábado em Taiwan para umas eleições locais marcadas por uma disputa renhida na capital, Taipé, e por alertas de Taipei sobre alegadas tentativas de interferência da China no processo eleitoral.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만의 국내 지방선거를 다루고 있으며, 중국의 선거 간섭 혐의는 언급되지만 중국의 구체적인 행위(미사일 발사, 무력시위, 영공침범, 명시적 위협 등)가 아니라 \"alleged attempts(주장된 시도)\" 수준의 비구체적 언급일 뿐이므로, 양국 간의 직접적인 국가 행위 충돌 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 중국의 선거 간섭 혐의로 인한 우려와"
+      }
+    },
+    "https://news.ltn.com.tw/news/focus/breakingnews/5656990|032|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "《TAIPEI TIMES》2026 Elections: DPP takes control of Yilan County and Chiayi City - 焦點 - 自由時報電子報",
+      "text_len": 2500,
+      "paragraph_1": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。",
+      "paragraph_2": "Democratic Progressive Party （DPP） Yilan County councilor candidates celebrate at party headquarters in Yilan County yesterday. All 14 DPP candidates won their races in the 34-seat Yilan County Council election, making the party the largest bloc in the incoming council.\r\nPhoto: Wang Chun-chi, Taipei Times",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방선거(이란현, 가이시 시장선거)에 관한 것으로, 중국-대만 두 국가 간의 사건이 아니라 대만 내부 정당 간 정치 경쟁을 다루고 있습니다. 조건2: 아니오 — 기사 내용은 선거 결과와 정당 간 경쟁에 관한 것으로 협력적/우호적 성격이 아니며, GDELT의 \"협력적/긍정적\" 분류와 실제 논조가 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.mk.ru/politics/2026/11/30/kitay-zayavil-chto-vybory-na-tayvane-ne-pomeshayut-vossoedineniyu.html|163|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Китай заявил, что выборы на Тайване не помешают воссоединению - МК",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만 선거 결과에 대한 중국의 공식 입장, 대만 지도자에 대한 비난, 제재 조치, 그리고 대만 해협으로의 군사기구·항공기 파견이라는 중국의 일방적 행위를 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 국가 간 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 강경한 입장(통일 의지 재천명, 제재, 군사력 과시)을 보도하는 것으로 갈등적·부정적이지만, C"
       }
     }
   }
