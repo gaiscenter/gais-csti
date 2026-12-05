@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "prompt_version": 3,
-  "saved_at": "2026-12-05T09:51:03.489679",
+  "saved_at": "2026-12-05T21:29:19.090872",
   "entries": {
     "https://focustaiwan.tw:443/politics/202612050008|018|pos": {
       "ok": false,
@@ -1275,6 +1275,216 @@
         "c2": null,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 NVIDIA CEO Jensen Huang(대만계 미국인 개인)의 경영 스타일과 Silicon Valley 문화를 비판하는 내용이며, 대만 정부와 미국(또는 NVIDIA) 정부 간의 국가급 상호작용이나 안보 관련 행위를 다루지 않고 있습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/06/2003868950|141|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Voters are undeterred by Beijing - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "At Democratic Progressive Party (DPP) rallies ahead of the local elections last weekend, supporters waved banners reading: “Let’s vote DPP to annoy the Chinese Communist Party” (CCP).",
+      "paragraph_2": "It was a fitting backdrop for DPP Legislator Puma Shen’s (沈伯洋) Taipei mayoral bid, the first time a candidate personally sanctioned by Beijing has sought to lead Taiwan’s capital.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 대만 겨냥 행위(심박양 개인 및 그를 지지하는 대만 유권자에 대한 제재, 위협, 초국적 억압)를 직접 다루고 있으며, 이는 대만-중국 간 국가급 행위자 사이의 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적/우호적입니다(대만 유권자들이 중국의 압박과 위협에 \"흔들리지 않음\"을 강조하며, 현지 쟁점에 기초한 합리적 투표 선택을 긍정적으로 묘사). 이는 "
+      }
+    },
+    "https://www.24sata.hr/tech/ispitivali-ga-gotovo-12-sati-sef-nvidije-138-puta-rekao-da-se-ne-sjeca-a-jos-122-puta-da-ne-zna-1173541|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Ispitivali ga gotovo 12 sati: Šef Nvidije 138 puta rekao da se ne sjeća, a još 122 puta da ne zna | 24sata",
+      "text_len": 2500,
+      "paragraph_1": "Tijekom gotovo 12-satnog saslušanja direktor Nvidije odgovarao je na pitanja o kineskoj špijunaži, krijumčarenju čipova i nacionalnoj sigurnosti. Američki zastupnici izrazili su ozbiljnu zabrinutost njegovim odgovorima",
+      "paragraph_2": "Jensen Huang , direktor Nvidije, tijekom gotovo 12-satnog saslušanja u utorak rekao je da se ne sjeća 138 puta, a da ne zna 122 puta, objavili su u petak predsjednici dvaju kongresnih odbora. Zastupnici su ga ispitivali o mogućoj kineskoj špijunaži, izvozu čipova i njegovim vezama s Alice Huang, za koju se sumnja da je kineska obavještajna suradnica. Huang će idući tjedan ponovno svjedočiti pred Odborom za obavještajne poslove Zastupničkog doma, piše BBC .",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 하원이 엔비디아 CEO를 중국 스파이 활동과 칩 밀수출에 관해 심문한 사건으로, 대만과 중국(또는 대만-중국) 간의 직접적인 국가급 행위나 충돌을 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적이며, 중국의 스파이 활동 위협, 칩 밀수출, 국가안보 위험 등 부정적 내용을 담고 있어 음수 코드와 일치합니다. 조건3: 해당 없음 — 조건1"
+      }
+    },
+    "https://www.themarysue.com/nvidia-reveals-why-it-is-currently-delaying-its-sec-filing-and-what-investigators-are-looking-for-inside-the-company-senior-management-failed/|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia reveals why it is currently delaying its SEC filing and what investigators are looking for inside the company: ‘Senior management failed’",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Nvidia의 SEC 서류 지연과 경영진 조사에 관한 것으로, 대만과 중국(또는 중국-대만) 정부 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 위협 등)를 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 부정적이며(경영진의 실패, 조사, 정책 위반 혐의 등), 갈등적/부정적 코드와 일치합니다. 조건3: 예|아니오 — 적용 불가 (조건1에서 이미 불일치) "
+      }
+    },
+    "https://dentonrc.com/entertainment/book-talk-gifts-for-friends-and-family-to-pore-over-and-treasure/article_90b8cd28-746a-4e48-9abd-85f92b1ad030.html|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Book Talk: Gifts for friends and family to pore over and treasure | Entertainment | dentonrc.com",
+      "text_len": 2500,
+      "paragraph_1": "A Culinary Journey Through Texas History: A State Historic Sites Cookbook",
+      "paragraph_2": "Edited by Hal Simon, designed by Sara Nezamabadi, UNT Press, 2026, 172 pages, $39.95",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 텍사스 주의 역사 관련 도서 추천 콘텐츠일 뿐, 중국과 대만 간의 국가 간 사건(군사행동, 외교분쟁, 안보 관련 사항)을 다루고 있지 않습니다. 조건2: 해당 없음 — 기사가 중국-대만 사건을 다루지 않으므로 평가 불가. 최종: 아니오"
+      }
+    },
+    "https://economictimes.indiatimes.com/news/international/world-news/us-lawmakers-reach-bipartisan-deal-to-ban-china-linked-connected-vehicles-software-and-hardware/articleshow/136479994.cms|110|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US lawmakers reach bipartisan deal to ban China-linked connected vehicles, software and hardware",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 아니오 — 기사는 미국 의원들이 중국 연계 차량·소프트웨어·하드웨어 금지에 합의한 사건으로, 대만과 중국 사이의 직접적인 국가 간 행위가 아니라 미국이 중국을 대상으로 한 조치입니다. 조건2: 예 — 기사의 논조는 중국 관련 제품 금지라는 제한적·대립적 조치를 다루고 있어, GoldsteinScale -2.0의 갈등적/부정적 방향과 일치합니다. 조건3: 예 — 비록 주행위자가 미국이"
+      }
+    },
+    "https://primamedia.ru/news/2702945/|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Исторический визит Ким Чен Ына, российские туристы в Южной Корее и ядовитые шахты в Мьянме - PrimaMedia.ru",
+      "text_len": 2500,
+      "paragraph_1": "PrimaMedia, 5 декабря. Что произошло за последние две недели у соседей по местоположению — в традиционном международном брифинге ИА PrimaMedia.",
+      "paragraph_2": "Китай продлил безвизовый въезд для россиян ещё на год",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국-러시아, 중국-북한, 미국-중국 간 이벤트를 다루고 있으며, 대만과 대만-중국 간의 직접적인 양자 사건(군사행동, 위협, 무력시위 등)을 주요 내용으로 다루지 않습니다. 시진핑이 트럼프에게 \"대만 문제에 신중한 접근\"을 언급한 것은 제3국(미국)과의 대화에서 간접적으로 언급된 것일 뿐 중국-대만 간의 직접 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 "
+      }
+    },
+    "https://magyarhirlap.hu/kulfold/20261205-ujabb-katonai-konfliktus-korvonalazodik-azsiaban|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Újabb katonai konfliktus körvonalazódik Ázsiában? | Magyar Hírlap",
+      "text_len": 2500,
+      "paragraph_1": "Kína és Japán viszonyát évtizedek óta történelmi sérelmek, területi viták és gazdasági érdekellentétek terhelik, az utóbbi években azonban a katonai és biztonságpolitikai kérdések kerültek előtérbe. A két ázsiai gazdasági nagyhatalom közötti feszültséget tovább fokozza Tajvan helyzete, a kínai hadsereg fejlesztése és Japán növekvő katonai szerepvállalása. Egy esetleges konfliktus következményei messze túlmutatnának Ázsián, hiszen az Egyesült Államokat és a világgazdaságot is közvetlenül érintenék. De mi áll a kapcsolatok megromlásának hátterében, és meddig fajulhat a szembenállás?",
+      "paragraph_2": "A kínai–japán kapcsolatok megromlásában fordulópontot jelentett 2025. november 7-e, amikor Takaicsi Szanae japán miniszterelnök a parlamentben arról beszélt, hogy egy Tajvan elleni kínai katonai fellépés akár Japán létét fenyegető helyzetet is teremthet, amely indokolttá teheti a japán haderő beavatkozását.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주된 초점은 중국-일본 관계이며, 대만은 양국 간 긴장의 배경 요인으로만 언급되고 대만과 중국 사이의 직접적인 국가 간 행위(군사행동, 위협, 제재 등)는 구체적으로 다루지 않습니다. 조건2: 예 — 기사의 논조는 군사 충돌 가능성, 긴장 고조, 외교 악화 등 갈등적이고 부정적인 내용으로 일관되어 있습니다. 조건3: 해당 없음 — 조건1에서 이 기사가 대만-중국 간"
+      }
+    },
+    "https://www.albayan.ae/financial-times/1569729|1121|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "تأخر «إنفيديا» في تقديم إفصاحها يثير تساؤلات جديدة",
+      "text_len": 2500,
+      "paragraph_1": "تضمن البيان الذي أصدرته شركة «إنفيديا»، الذي أشارت فيه إلى حاجتها لمزيد من الوقت لإتمام تقريرها المالي، قدراً كبيراً، وغير معتاد من المعلومات الجديدة، وهو أمر غير مألوف في مثل هذه الإفصاحات التنظيمية، التي تتسم عادة بالطابع الجاف والمختصر، كما أثار البيان الكثير من التساؤلات الجديدة، فرغم تورطها في فضيحة علاقات شخصية وتهريب بدت مجموعة الرقائق واثقة بقدرتها على تقديم تقريرها ربع السنوي المعروف باسم «10-كيو» بحلول الموعد النهائي، أول من أمس، لكن ذلك كان قبل أيام من مثول الرئيس التنفيذي جينسن هوانغ، والمستشار العام تيم تيتر للإدلاء بشهادتيهما في مبنى الكابيتول.",
+      "paragraph_2": "وفي إفصاح الجمعة أكدت الشركة خلو تقاريرها المالية السابقة من أي أخطاء أو مغالطات، وهو تصريح قد يمنح المساهمين قدراً من الطمأنينة، إلا أنها أوضحت في الوقت ذاته أنها تقوم بـ«إعادة تقييم ومراجعة لإفصاحاتها في ضوء جلسات الاستماع الأخيرة أمام لجان الكونغرس الأمريكي»، ما يفسر سبب حاجتها إلى مزيد من الوقت.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 엔비디아의 재무 보고 지연과 내부 감시 문제를 다루고 있으며, 대만과 중국 정부(국가급 행위자) 간의 직접적인 사건이 아니라 미국 기업의 수출 규제 위반 혐의와 관련된 제3국 맥락의 사건입니다. 조건2: 예|아니오 — 기사의 실제 논조는 엔비디아의 내부 문제, 경영진의 개인적 비위, 감시 체계 실패에 대한 중립적·비판적 보도이며, 대만-중국 간 갈등/충돌을 다루지 "
+      }
+    },
+    "https://www.segye.com:443/newsView/20261205505041|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "트럼프 “김정은과 조만간 만날 것”…북중 정상회담 직후 또 러브콜 | 세계일보",
+      "text_len": 1219,
+      "paragraph_1": "도널드 트럼프 미국 대통령이 김정은 북한 국무위원장과 조만간 만나겠다는 뜻을 재차 밝혔다. 김 위원장이 시진핑 중국 국가주석과 정상회담을 한 지 사흘 만이다.",
+      "paragraph_2": "트럼프 대통령은 4일(현지시간) 보도된 폭스뉴스 인터뷰에서 집권 1기 당시 형성한 김 위원장과의 개인적 친분을 강조했다. 그는 “알다시피 나는 김정은과 아주 좋은 관계를 맺고 있다. 그와 두 번 만났다”며 “조만간, 어느 시점에는 만날 것이다. 정말 좋은 일이다”라고 말했다. 김 위원장이 버락 오바마·조 바이든 전 대통령과는 만나려 하지 않았다며 자신과의 관계를 부각하기도 했다.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-북한, 미국-중국, 북한-중국 간의 외교·핵협상 관계이며, 대만은 기사 본문에 전혀 언급되지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://timesofindia.indiatimes.com/technology/tech-news/what-nvidia-said-after-jensen-huang-misses-one-of-the-biggest-chip-events-in-america-attended-by-ceos-of-amd-apple-and-other-tech-companies/articleshow/136481464.cms|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "What Nvidia said after Jensen Huang ‘misses’ one of the biggest ‘chip events’ in America attended by CEOs of AMD, Apple and other tech companies",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Nvidia CEO Jensen Huang이 미국 내 칩 산업 행사에 불참한 사건을 다루고 있으며, 대만과 미국 간의 국가급 행위나 상호작용(안보, 외교, 군사 등)을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 내용은 기업 경영진의 행사 참석 여부에 관한 중립적 보도이며, 국가 간 협력이나 우호적 상호작용을 다루지 않으므로 긍정적 Goldstein 점수"
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "TSMC reiterates US$265 billion investment in US - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan Semiconductor Manufacturing Co (TSMC, 台積電) on Friday said that its planned US investment remained at US$265 billion after US President Donald Trump put the figure at US$365 billion at an expansion ceremony attended by the company’s major customers.",
+      "paragraph_2": "The clarification followed a groundbreaking for the company’s fifth fabrication plant in Phoenix, Arizona, attended by Trump, TSMC chairman and CEO C.C. Wei (魏哲家) and executives from leading US technology companies.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 TSMC(민간 기업)의 미국 투자 계획에 관한 것으로, 대만과 미국 정부 간 국가급 행위(군사행동, 외교 갈등, 안보 위협 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 TSMC의 대규모 투자, 미국 현지 일자리 창출, 양국 기업 간 협력으로 명확히 긍정적이며 GoldsteinScale +2.8의 협력적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.samaa.tv/2087361564-trump-says-he-wants-nvidia-chief-jensen-huang-to-remain-in-post|014|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump says he wants Nvidia chief Jensen Huang to remain in post | SAMAA TV",
+      "text_len": 1233,
+      "paragraph_1": "US President Donald Trump has said he wants Nvidia chief executive Jensen Huang to remain at the helm of the technology company.",
+      "paragraph_2": "Speaking to the media, Trump said he had told Republican lawmakers to do what they wanted regarding the Nvidia issue. However, he said he personally did not want the United States to lose Huang.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 Nvidia CEO 젠슨 황의 의회 증언과 미국 국내 정치(Trump의 입장, 의원들의 반응)이며, 대만-미국 간 국가급 행위(정부 차원의 직접적인 상호작용)를 다루지 않고 있습니다. TSMC의 텍사스 시설 설립 언급은 부수적이며 대만 정부의 행위가 아닙니다. 조건2: 예 — 기사의 실제 논조는 긍정적/협력적 방향(Trump이 Huang의 계속 근무를 "
+      }
+    },
+    "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan elections in focus: How China’s alleged AI campaign and military pressure are shaping the stakes- Moneycontrol.com",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 대만-중국 간 직접적인 국가급 행위(군사행동, 위협, 침범 등)를 다루고 있는지 확인할 수 없습니다. 조건2: 예|아니오 — 기사 제목은 \"중국의 AI 캠페인과 군사 압박\"을 언급하고 있어 부정적 논조가 명시되어 있으나, 본문 내용이 없어 실제 논조 일치 여부를 검증할 수 없습니다. 조건3: 아니오 — 기사 본문이 제공되지 않아 부정적 논조의 출"
+      }
+    },
+    "https://www.mk.ru/politics/2026/11/29/pravyashhaya-partiya-tayvanya-dobilas-luchshego-rezultata-za-poslednee-desyatiletie.html|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Правящая партия Тайваня добилась лучшего результата за последнее десятилетие - МК",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 국내 지방선거 결과를 보도하는 것으로, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 외교 조치, 협력 사업 등)가 아니라 대만 내부 정치 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이지 않습니다; 중국의 \"분노\" 예상, \"분리주의자\" 비판, 군사침략 대비 훈련 언급 등 긴장과 갈등 요소가 주를 이루므로 Goldstein 점수 +3.0(협력적"
+      }
+    },
+    "https://www.mk.ru/politics/2026/11/30/kitay-zayavil-chto-vybory-na-tayvane-ne-pomeshayut-vossoedineniyu.html|163|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Китай заявил, что выборы на Тайване не помешают воссоединению - МК",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 중국의 대만 통일 의지 표명, 대만 선거 결과에 대한 중국의 입장, 대만 독립파 인물에 대한 제재, 그리고 대만 방향 군사력 전개(28일 군용기·군함 파견)를 다루고 있어 양자 간의 직접적 사건입니다. 조건2: 예 — 기사의 실제 내용은 중국의 강경한 입장(통일 추구 의지 재확인, 제재 시행, 군사력 전개)으로서 갈등적·부정적 성격과 일치합니다. 조건3: 예 — 부정적"
       }
     }
   }

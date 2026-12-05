@@ -1,20 +1,20 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T09:52:18.822315",
+ "generated_at": "2026-12-05T21:30:04.595894",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 25,
- "n_coded": 25,
- "n_relevant": 1,
+ "n_articles": 40,
+ "n_coded": 39,
+ "n_relevant": 2,
  "stats": {
-  "api_calls": 25,
+  "api_calls": 15,
   "api_failures": 0,
-  "unparseable": 0,
+  "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 264864,
-  "input_uncached": 2828,
+  "cache_read": 154504,
+  "input_uncached": 2774,
   "folded": 0
  },
  "articles": {
@@ -32,12 +32,26 @@
    "mentions": 18,
    "title": "Nvidia reviews Taiwan chip shipments after advanced AI chips surface in China despite US curbs"
   },
-  "https://www.freemalaysiatoday.com/category/business/2026/12/05/tsmc-chief-announces-us-100bil-us-investment": {
+  "https://www.segye.com:443/newsView/20261205505041": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 16,
+   "title": "트럼프 “김정은과 조만간 만날 것”…북중 정상회담 직후 또 러브콜 | 세계일보"
+  },
+  "https://www.albayan.ae/financial-times/1569729": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "TSMC chief announces US$100bil US investment | FMT"
+   "title": "تأخر «إنفيديا» في تقديم إفصاحها يثير تساؤلات جديدة"
+  },
+  "https://magyarhirlap.hu/kulfold/20261205-ujabb-katonai-konfliktus-korvonalazodik-azsiaban": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Újabb katonai konfliktus körvonalazódik Ázsiában? | Magyar Hírlap"
   },
   "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos": {
    "tags": {
@@ -53,12 +67,19 @@
    "mentions": 10,
    "title": "Nvidia reconhece 'deficiências importantes' em controles financeiros - Jornal de Brasília"
   },
-  "https://www.deccanchronicle.com/world/americas/trump-backs-nvidias-jensen-huang-despite-bipartisan-grilling-2010982": {
+  "https://www.freemalaysiatoday.com/category/business/2026/12/05/tsmc-chief-announces-us-100bil-us-investment": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "TSMC chief announces US$100bil US investment | FMT"
+  },
+  "https://dentonrc.com/entertainment/book-talk-gifts-for-friends-and-family-to-pore-over-and-treasure/article_90b8cd28-746a-4e48-9abd-85f92b1ad030.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Trump Backs Nvidia's Jensen Huang Despite Bipartisan Grilling"
+   "title": "Book Talk: Gifts for friends and family to pore over and treasure | Entertainment | dentonrc.com"
   },
   "https://focustaiwan.tw/politics/202612050004": {
    "tags": {
@@ -72,19 +93,40 @@
    "mentions": 8,
    "title": "Trump says decision will be made on US$14 billion Taiwan arms sale - Focus Taiwan"
   },
-  "https://dentonrc.com/entertainment/book-talk-gifts-for-friends-and-family-to-pore-over-and-treasure/article_90b8cd28-746a-4e48-9abd-85f92b1ad030.html": {
+  "https://www.deccanchronicle.com/world/americas/trump-backs-nvidias-jensen-huang-despite-bipartisan-grilling-2010982": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Book Talk: Gifts for friends and family to pore over and treasure | Entertainment | dentonrc.com"
+   "title": "Trump Backs Nvidia's Jensen Huang Despite Bipartisan Grilling"
   },
-  "https://www.thedailybeast.com/donald-trumps-right-hand-draws-fresh-attention-in-new-photos": {
+  "https://www.24sata.hr/tech/ispitivali-ga-gotovo-12-sati-sef-nvidije-138-puta-rekao-da-se-ne-sjeca-a-jos-122-puta-da-ne-zna-1173541": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Ispitivali ga gotovo 12 sati: Šef Nvidije 138 puta rekao da se ne sjeća, a još 122 puta da ne zna | 24sata"
+  },
+  "https://www.themarysue.com/nvidia-reveals-why-it-is-currently-delaying-its-sec-filing-and-what-investigators-are-looking-for-inside-the-company-senior-management-failed/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Donald Trumpâs Right Hand Draws Fresh Attention in New Photos"
+   "title": "Nvidia reveals why it is currently delaying its SEC filing and what investigators are looking for inside the company: ‘Senior management failed’"
+  },
+  "https://www.tonyskansascity.com/2026/12/kansas-city-signs-local-housing-f-16.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Kansas City Signs: Local Housing, F-16 Drama & MAGA Loves Duke"
+  },
+  "https://www.theepochtimes.com/us/trump-breaks-ground-on-tsmc-arizona-plant-expansion-6133109": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Trump Breaks Ground on TSMC Arizona Plant Expansion | The Epoch Times"
   },
   "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne": {
    "tags": {
@@ -100,19 +142,12 @@
    "mentions": 6,
    "title": "Taiwan headline news - Focus Taiwan"
   },
-  "https://www.theepochtimes.com/us/trump-breaks-ground-on-tsmc-arizona-plant-expansion-6133109": {
+  "https://www.thedailybeast.com/donald-trumps-right-hand-draws-fresh-attention-in-new-photos": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Trump Breaks Ground on TSMC Arizona Plant Expansion | The Epoch Times"
-  },
-  "https://www.tonyskansascity.com/2026/12/kansas-city-signs-local-housing-f-16.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Kansas City Signs: Local Housing, F-16 Drama & MAGA Loves Duke"
+   "title": "Donald Trumpâs Right Hand Draws Fresh Attention in New Photos"
   },
   "https://www.livemint.com/global/the-nvidia-scandal-is-emboldening-china-hawks-and-testing-trump-s-truce-11796436198927.html": {
    "tags": {
@@ -120,20 +155,6 @@
    },
    "mentions": 5,
    "title": "The Nvidia scandal is emboldening China hawks—and testing Trump’s truce | Mint"
-  },
-  "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing | Fortune"
-  },
-  "https://www.e-flux.com/announcements/6788716/conclusion-of-taiwan-collateral-event-at-the-61st-venice-biennale-featured-artist-for-2028": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Conclusion of Taiwan Collateral Event at the 61st Venice Biennale / featured artist for 2028 - Announcements - e-flux"
   },
   "https://www.hazard-herald.com/news/national/president-trump-touts-technological-investment-in-phoenix/article_ce2b6485-33ba-53f1-8127-15ff39bf2c4f.html": {
    "tags": {
@@ -149,6 +170,34 @@
    "mentions": 4,
    "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 11 Los Angeles"
   },
+  "https://fortune.com/2026/12/04/nvidia-investigation-jay-puri-cenly-chen-jensen-alice-super-micro-computer/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Nvidia is probing ex-sales chief for relationship with Super Micro exec, delays 10-Q filing | Fortune"
+  },
+  "https://www.e-flux.com/announcements/6788716/conclusion-of-taiwan-collateral-event-at-the-61st-venice-biennale-featured-artist-for-2028": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Conclusion of Taiwan Collateral Event at the 61st Venice Biennale / featured artist for 2028 - Announcements - e-flux"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/06/2003868950": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Voters are undeterred by Beijing - Taipei Times"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5664268": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "《TAIPEI TIMES》TSMC reiterates US$265 billion investment in US - 焦點 - 自由時報電子報"
+  },
   "https://www.emirates247.com/world/trump-appoints-michael-waltz-as-white-house-press-secretary/8495": {
    "tags": {
     "v1": "no"
@@ -162,6 +211,46 @@
    },
    "mentions": 3,
    "title": "TSMC says it has not increased investment in Arizona factory | The Star"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868971": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "US’ Trump gives no timeline for arms sale - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "TSMC reiterates US$265 billion investment in US - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868969": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China exploiting gaps in allies’ links, report says - Taipei Times"
+  },
+  "https://primamedia.ru/news/2702945/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Исторический визит Ким Чен Ына, российские туристы в Южной Корее и ядовитые шахты в Мьянме - PrimaMedia.ru"
+  },
+  "https://timesofindia.indiatimes.com/technology/tech-news/what-nvidia-said-after-jensen-huang-misses-one-of-the-biggest-chip-events-in-america-attended-by-ceos-of-amd-apple-and-other-tech-companies/articleshow/136481464.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "What Nvidia said after Jensen Huang ‘misses’ one of the biggest ‘chip events’ in America attended by CEOs of AMD, Apple and other tech companies"
   },
   "https://www.adn.com/nation-world/2026/12/04/nvidia-reveals-management-failures-as-it-investigates-ceo-jensen-huang-shipments-in-taiwan/": {
    "tags": {
@@ -177,6 +266,20 @@
    "mentions": 2,
    "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines | wkyc.com"
   },
+  "https://www.alternet.org/trumps-hand/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump’s battered hand draws fresh scrutiny - Alternet.org"
+  },
+  "https://www.rawstory.com/trump-hand-2678630487/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "New health questions fly as mystery bandage appears on Trump's bruised hand - Raw Story"
+  },
   "https://www.digitimes.com/news/a20261205VL201.html": {
    "tags": {
     "v1": "no"
@@ -184,19 +287,19 @@
    "mentions": 1,
    "title": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline"
   },
-  "https://www.fox35orlando.com/news/president-trump-phoenix-tsmc-expansion": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 35 Orlando"
-  },
   "https://www.fox5atlanta.com/news/president-trump-phoenix-tsmc-expansion": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
    "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 5 Atlanta"
+  },
+  "https://www.fox35orlando.com/news/president-trump-phoenix-tsmc-expansion": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 35 Orlando"
   }
  }
 }

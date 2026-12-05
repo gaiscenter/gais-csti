@@ -1,20 +1,20 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T09:52:18.822315",
+ "generated_at": "2026-12-05T21:30:04.595894",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 25,
- "n_coded": 25,
- "n_relevant": 1,
+ "n_articles": 40,
+ "n_coded": 39,
+ "n_relevant": 2,
  "stats": {
-  "api_calls": 25,
+  "api_calls": 15,
   "api_failures": 0,
-  "unparseable": 0,
+  "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 264864,
-  "input_uncached": 2828,
+  "cache_read": 154504,
+  "input_uncached": 2774,
   "folded": 0
  },
  "articles": {
@@ -197,6 +197,109 @@
    },
    "mentions": 1,
    "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 5 Atlanta"
+  },
+  "https://www.segye.com:443/newsView/20261205505041": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 16,
+   "title": "트럼프 “김정은과 조만간 만날 것”…북중 정상회담 직후 또 러브콜 | 세계일보"
+  },
+  "https://www.albayan.ae/financial-times/1569729": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "تأخر «إنفيديا» في تقديم إفصاحها يثير تساؤلات جديدة"
+  },
+  "https://magyarhirlap.hu/kulfold/20261205-ujabb-katonai-konfliktus-korvonalazodik-azsiaban": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Újabb katonai konfliktus körvonalazódik Ázsiában? | Magyar Hírlap"
+  },
+  "https://www.24sata.hr/tech/ispitivali-ga-gotovo-12-sati-sef-nvidije-138-puta-rekao-da-se-ne-sjeca-a-jos-122-puta-da-ne-zna-1173541": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Ispitivali ga gotovo 12 sati: Šef Nvidije 138 puta rekao da se ne sjeća, a još 122 puta da ne zna | 24sata"
+  },
+  "https://www.themarysue.com/nvidia-reveals-why-it-is-currently-delaying-its-sec-filing-and-what-investigators-are-looking-for-inside-the-company-senior-management-failed/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Nvidia reveals why it is currently delaying its SEC filing and what investigators are looking for inside the company: ‘Senior management failed’"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/06/2003868950": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Voters are undeterred by Beijing - Taipei Times"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5664268": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "《TAIPEI TIMES》TSMC reiterates US$265 billion investment in US - 焦點 - 自由時報電子報"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868971": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "US’ Trump gives no timeline for arms sale - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "TSMC reiterates US$265 billion investment in US - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868969": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China exploiting gaps in allies’ links, report says - Taipei Times"
+  },
+  "https://primamedia.ru/news/2702945/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Исторический визит Ким Чен Ына, российские туристы в Южной Корее и ядовитые шахты в Мьянме - PrimaMedia.ru"
+  },
+  "https://timesofindia.indiatimes.com/technology/tech-news/what-nvidia-said-after-jensen-huang-misses-one-of-the-biggest-chip-events-in-america-attended-by-ceos-of-amd-apple-and-other-tech-companies/articleshow/136481464.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "What Nvidia said after Jensen Huang ‘misses’ one of the biggest ‘chip events’ in America attended by CEOs of AMD, Apple and other tech companies"
+  },
+  "https://www.alternet.org/trumps-hand/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump’s battered hand draws fresh scrutiny - Alternet.org"
+  },
+  "https://www.rawstory.com/trump-hand-2678630487/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "New health questions fly as mystery bandage appears on Trump's bruised hand - Raw Story"
   }
  }
 }

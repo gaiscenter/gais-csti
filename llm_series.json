@@ -47,7 +47,7 @@
   "generated_at": "2026-11-12T10:28:28"
  },
  "_meta": {
-  "updated_at": "2026-12-05T09:52:18.823793",
+  "updated_at": "2026-12-05T21:30:04.598113",
   "note": "날짜별 LLM 코딩 지수. llm_index.json 은 그날치만 담고 매 실행 덮이므로, 전환 후 그래프가 쓸 과거는 이 파일에만 있다. 날짜마다 codebook_fingerprint 를 적어 방법론 전환일을 남긴다."
  },
  "2026-08-14": {
@@ -5373,6 +5373,12 @@
     "raw": -4.0,
     "e": 1,
     "mentions": 8
+   },
+   "USA_response": {
+    "value": -0.0,
+    "raw": -0.0,
+    "e": 1,
+    "mentions": 2
    }
   },
   "channels": {
@@ -5382,15 +5388,21 @@
      "raw": -4.0,
      "e": 1,
      "mentions": 8
+    },
+    "USA_response": {
+     "value": -0.0,
+     "raw": -0.0,
+     "e": 1,
+     "mentions": 2
     }
    }
   },
-  "n_articles": 25,
-  "n_coded": 25,
-  "n_relevant": 1,
+  "n_articles": 40,
+  "n_coded": 39,
+  "n_relevant": 2,
   "codebook_fingerprint": "c7f5b2daf3d781e5",
   "model": "claude-haiku-4-5-20251001",
   "mode": "shadow",
-  "generated_at": "2026-12-05T09:52:18.822315"
+  "generated_at": "2026-12-05T21:30:04.595894"
  }
 }

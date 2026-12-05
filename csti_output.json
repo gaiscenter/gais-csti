@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:45:49.564796",
+  "generated_at": "2026-12-05T21:28:12.023003",
   "query_date": "2026-12-05",
   "total_rows": 124,
   "dates": [
@@ -133,7 +133,7 @@
       0.5714,
       1.3202,
       0.0109,
-      -0.4286
+      -0.4705
     ],
     "USA_threat": [
       -2.3731,
@@ -166,7 +166,7 @@
       -0.9692,
       -0.9477,
       0.5646,
-      0.5933
+      -0.5665
     ],
     "USA_response": [
       -0.5803,
@@ -199,14 +199,14 @@
       -1.1591,
       0.7342,
       -0.4769,
-      -0.498
+      -1.3468
     ]
   },
   "current": {
     "CHN_threat": -0.1163,
-    "CHN_response": -0.4286,
-    "USA_threat": 0.5933,
-    "USA_response": -0.498
+    "CHN_response": -0.4705,
+    "USA_threat": -0.5665,
+    "USA_response": -1.3468
   },
   "level": {
     "CHN_threat": "mod",
@@ -281,7 +281,7 @@
           0.5714,
           1.3202,
           0.0109,
-          -0.4286
+          -0.4705
         ],
         "USA_threat": [
           -2.3731,
@@ -314,7 +314,7 @@
           -0.9692,
           -0.9477,
           0.5646,
-          0.5933
+          -0.5665
         ],
         "USA_response": [
           -0.5803,
@@ -347,14 +347,14 @@
           -1.1591,
           0.7342,
           -0.4769,
-          -0.498
+          -1.3468
         ]
       },
       "current": {
         "CHN_threat": -0.1163,
-        "CHN_response": -0.4286,
-        "USA_threat": 0.5933,
-        "USA_response": -0.498
+        "CHN_response": -0.4705,
+        "USA_threat": -0.5665,
+        "USA_response": -1.3468
       },
       "level": {
         "CHN_threat": "mod",
@@ -528,7 +528,7 @@
           -1.9801,
           2.1901,
           -0.2325,
-          0.6955
+          1.4365
         ],
         "CHN_response": [
           -0.7992,
@@ -560,8 +560,8 @@
           -0.2559,
           -0.28,
           -0.7415,
-          -0.8573,
-          -1.1332
+          -0.941,
+          -0.5189
         ],
         "USA_threat": [
           -2.3731,
@@ -594,7 +594,7 @@
           -1.8954,
           -0.3976,
           -0.7877,
-          -1.6917
+          -1.9932
         ],
         "USA_response": [
           -0.5803,
@@ -627,12 +627,12 @@
           1.4685,
           -1.7419,
           -2.5623,
-          -2.3254
+          -2.4852
         ]
       },
       "carried_forward": {
-        "CHN_response": true,
-        "CHN_threat": true
+        "CHN_threat": true,
+        "CHN_response": true
       }
     },
     "military": {
@@ -1540,7 +1540,7 @@
           1.3615,
           0.9443,
           0.8277,
-          0.5039
+          0.5284
         ],
         "USA_threat": [
           -0.4667,
@@ -1573,7 +1573,7 @@
           -0.1692,
           -0.2833,
           -0.2054,
-          -0.0
+          -0.4058
         ],
         "USA_response": [
           -0.3167,
@@ -1611,8 +1611,8 @@
       },
       "current": {
         "CHN_threat": 0.0317,
-        "CHN_response": 0.5039,
-        "USA_threat": -0.0,
+        "CHN_response": 0.5284,
+        "USA_threat": -0.4058,
         "USA_response": -0.6654
       },
       "level": {
@@ -1853,7 +1853,7 @@
           -0.5667,
           -0.4109,
           -0.8116,
-          -0.9778
+          -1.28
         ],
         "USA_response": [
           -0.3167,
@@ -1886,10 +1886,11 @@
           1.6364,
           -0.9714,
           -1.3309,
-          -1.6362
+          -1.8982
         ]
       },
       "carried_forward": {
+        "USA_threat": true,
         "USA_response": true
       }
     },
@@ -2040,26 +2041,26 @@
     "window_days": 30,
     "run_date": "2026-12-05",
     "events": {
-      "total_events_matched": 5105,
-      "total_mentions_matched": 20551,
+      "total_events_matched": 5163,
+      "total_mentions_matched": 20708,
       "military_events": 93,
       "military_mentions": 407,
       "supply_events": 124,
       "supply_mentions": 520,
-      "diplomatic_events": 607,
-      "diplomatic_mentions": 2252,
+      "diplomatic_events": 611,
+      "diplomatic_mentions": 2256,
       "by_partner": {
         "CHN": {
-          "events_all": 3410,
+          "events_all": 3433,
           "events_military": 90,
           "events_supply": 98,
           "events_diplomatic": 445
         },
         "USA": {
-          "events_all": 1695,
+          "events_all": 1730,
           "events_military": 3,
           "events_supply": 26,
-          "events_diplomatic": 162
+          "events_diplomatic": 166
         }
       }
     },
@@ -2073,103 +2074,116 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-05",
-      "checked": 94,
-      "flagged": 71,
+      "checked": 104,
+      "flagged": 83,
       "flagged_urls": [
-        "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/nvidia-reconhece-deficiencias-importantes-em-controles-financeiros/",
-        "https://www.e-flux.com/announcements/6788716/conclusion-of-taiwan-collateral-event-at-the-61st-venice-biennale-featured-artist-for-2028",
-        "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne",
-        "http://www.dailyadvance.com/news/world/candidate-criticized-by-china-concedes-taipei-mayoral-race-in-taiwan-s-local-elections/article_4e2be8b7-b4ed-5be1-b25e-2fbb12f5826e.html",
-        "https://www.inquisitr.com/chiang-wan-wins-taipei-puma-shen/",
-        "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/",
-        "https://www.greaterbelize.com/us100m-taiwan-loan-debate-gets-tense/",
-        "https://www.theepochtimes.com/us/trump-breaks-ground-on-tsmc-arizona-plant-expansion-6133109",
-        "https://lamag.com/news-and-politics/jensen-huang-grilled-about-china-spy-ties-on-capitol-hill/",
-        "https://www.smh.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
         "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
-        "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/",
-        "http://www.goskagit.com/news/world/taiwan-awaits-local-election-results-as-china-watches/article_0202ae38-cc57-5239-b77d-bc979e4353d7.html",
-        "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/",
-        "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
-        "https://focustaiwan.tw:443/politics/202612030018",
-        "https://dentonrc.com/entertainment/book-talk-gifts-for-friends-and-family-to-pore-over-and-treasure/article_90b8cd28-746a-4e48-9abd-85f92b1ad030.html",
-        "https://www.emirates247.com/world/trump-appoints-michael-waltz-as-white-house-press-secretary/8495",
-        "https://news.webindia123.com/news/Articles/World/20261203/4527799.html",
-        "https://lamag.com/crimeinla/inside-admitted-chinese-agents-ca-pols-campaign-donations/",
-        "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868787",
-        "https://www.nile.eg/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%84%D8%AD%D8%B2%D8%A8-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85",
-        "https://focustaiwan.tw/politics/202612050004",
-        "https://www.thedailybeast.com/donald-trumps-right-hand-draws-fresh-attention-in-new-photos",
-        "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
-        "https://anbaaonline.com/news/350459",
-        "https://www.fox35orlando.com/news/president-trump-phoenix-tsmc-expansion",
-        "https://www.telegraf.rs/vesti/svet/4443121-kina-ne-odustaje-od-tajvana-posle-lokalnih-izbora-ponovo-najavila-ujedinjenje-pominje-se-i-upotreba-sile",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
-        "https://www.foxnews.com/politics/foreign-businesswoman-nabbed-us-airport-accused-mining-washington-insiders-sensitive-intel",
-        "https://focustaiwan.tw/politics/202611290007",
+        "https://www.segye.com:443/newsView/20261205505041",
+        "https://www.hindustantimes.com/world-news/taiwan-heads-for-local-elections-ahead-of-2028-presidential-race-china-keeps-a-close-eye-101795827184750.html",
+        "http://www.dailyadvance.com/news/world/candidate-criticized-by-china-concedes-taipei-mayoral-race-in-taiwan-s-local-elections/article_4e2be8b7-b4ed-5be1-b25e-2fbb12f5826e.html",
+        "https://timesofindia.indiatimes.com/technology/tech-news/what-nvidia-said-after-jensen-huang-misses-one-of-the-biggest-chip-events-in-america-attended-by-ceos-of-amd-apple-and-other-tech-companies/articleshow/136481464.cms",
         "https://www.foxla.com/news/president-trump-phoenix-tsmc-expansion",
-        "https://executivedigest.sapo.pt/taiwan-inicia-eleicoes-locais-sob-alertas-de-interferencia-chinesa/",
-        "https://www.publico.pt/2026/11/29/mundo/noticia/china-reage-eleicoes-locais-taiwan-novo-apelo-reunificacao-inevitavel-2196700",
-        "https://lestimes.com/?p=92153",
-        "https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%AE%D8%B1%D9%8A%D8%B7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9",
-        "https://www.livemint.com/global/the-nvidia-scandal-is-emboldening-china-hawks-and-testing-trump-s-truce-11796436198927.html",
-        "https://www.businesstimes.com.sg/international/taiwan-goes-polls-tight-local-elections-china-watches",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5656990",
-        "https://focustaiwan.tw/politics/202612020004",
+        "https://focustaiwan.tw/politics/202612050004",
+        "https://lamag.com/crimeinla/inside-admitted-chinese-agents-ca-pols-campaign-donations/",
+        "https://focustaiwan.tw/politics/202611290007",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/06/2003868950",
         "https://www.theage.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
+        "https://www.publico.pt/2026/11/29/mundo/noticia/china-reage-eleicoes-locais-taiwan-novo-apelo-reunificacao-inevitavel-2196700",
         "https://www.moneycontrol.com/world/taiwan-elections-in-focus-how-china-s-alleged-ai-campaign-and-military-pressure-are-shaping-the-stakes-article-14090899.html",
-        "https://dominicanrepublicpost.com/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race/",
-        "https://whbl.com/2026/12/01/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation/",
-        "https://www.winnipegfreepress.com/opinion/analysis/2026/12/04/at-mercy-of-tech-bro-exceptionalism",
-        "https://www.fox10phoenix.com/news/president-trump-phoenix-tsmc-expansion",
-        "https://focustaiwan.tw:443/politics/202612050008",
-        "https://www.theepochtimes.com/epochtv/replay-trump-departs-white-house-for-semiconductor-plant-groundbreaking-and-reagan-defense-forum-6132890",
+        "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push",
+        "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne",
+        "https://orf.at/stories/3449504/",
         "https://focustaiwan.tw:443/society/202612050003",
-        "https://www.independent.co.uk/asia/east-asia/taiwan-election-taipei-mayor-puma-shen-results-china-b3093668.html",
+        "https://www.aljazeera.net/news/2026/11/29/%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85-%D8%AE%D8%B1%D9%8A%D8%B7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%8A%D8%A9",
+        "https://www.24sata.hr/tech/ispitivali-ga-gotovo-12-sati-sef-nvidije-138-puta-rekao-da-se-ne-sjeca-a-jos-122-puta-da-ne-zna-1173541",
+        "https://magyarhirlap.hu/kulfold/20261205-ujabb-katonai-konfliktus-korvonalazodik-azsiaban",
+        "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us/",
+        "https://www.latimes.com/world-nation/story/2026-11-28/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+        "https://nypost.com/2026/11/29/us-news/trump-faces-rare-gop-mutiny-over-nvidias-jensen-huang/",
+        "https://aninews.in/news/world/asia/us-urges-china-to-end-military-diplomatic-and-economic-pressure-on-taiwan-after-local-elections20261203142722/",
+        "https://lestimes.com/?p=92153",
+        "https://www.infobae.com/america/mundo/2026/11/28/donald-trump-inaugurara-una-planta-que-entrega-chips-a-nvidia-en-una-senal-de-respaldo-a-jensen-huang-como-ceo-de-la-empresa/",
+        "https://www.e-flux.com/announcements/6788716/conclusion-of-taiwan-collateral-event-at-the-61st-venice-biennale-featured-artist-for-2028",
+        "https://focustaiwan.tw/politics/202612020004",
         "https://www.jpost.com/international/article-917089",
         "https://www.deccanchronicle.com/world/americas/trump-backs-nvidias-jensen-huang-despite-bipartisan-grilling-2010982",
-        "https://wccftech.com/tsmc-ceo-c-c-wei-jokes-every-meeting-with-trump-costs-another-100-billion-as-trump-says-first-advanced-1-4-nanometer-chips-will-be-made-in-us/",
-        "http://bworldonline.com/world/2026/11/27/797275/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/",
-        "https://indonesiatribune.com/indonesian-anti-dumping-committee-launches-review-of-polyester-staple-fiber-imports/",
+        "https://dominicanrepublicpost.com/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race/",
+        "https://www.mk.ru/politics/2026/11/29/pravyashhaya-partiya-tayvanya-dobilas-luchshego-rezultata-za-poslednee-desyatiletie.html",
+        "https://executivedigest.sapo.pt/taiwan-inicia-eleicoes-locais-sob-alertas-de-interferencia-chinesa/",
         "https://news.ltn.com.tw/news/focus/breakingnews/5657803",
-        "https://www.freemalaysiatoday.com/category/business/2026/12/05/tsmc-chief-announces-us-100bil-us-investment",
-        "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916",
+        "https://lamag.com/news-and-politics/jensen-huang-grilled-about-china-spy-ties-on-capitol-hill/",
+        "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/nvidia-reconhece-deficiencias-importantes-em-controles-financeiros/",
+        "https://economictimes.indiatimes.com/news/international/world-news/us-lawmakers-reach-bipartisan-deal-to-ban-china-linked-connected-vehicles-software-and-hardware/articleshow/136479994.cms",
+        "https://www.theepochtimes.com/us/trump-breaks-ground-on-tsmc-arizona-plant-expansion-6133109",
+        "https://www.businesstimes.com.sg/international/taiwan-goes-polls-tight-local-elections-china-watches",
+        "https://primamedia.ru/news/2702945/",
+        "https://www.fox26houston.com/news/president-trump-phoenix-tsmc-expansion",
+        "https://www.independent.co.uk/asia/east-asia/taiwan-election-taipei-mayor-puma-shen-results-china-b3093668.html",
         "https://www.aljazeera.net/politics/2026/12/1/%D9%87%D9%84-%D8%A8%D8%A7%D8%AA%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D8%A3%D9%82%D8%B1%D8%A8",
-        "https://aninews.in/news/world/asia/us-urges-china-to-end-military-diplomatic-and-economic-pressure-on-taiwan-after-local-elections20261203142722/",
-        "https://orf.at/stories/3449504/",
+        "https://www.themarysue.com/nvidia-reveals-why-it-is-currently-delaying-its-sec-filing-and-what-investigators-are-looking-for-inside-the-company-senior-management-failed/",
+        "https://news.webindia123.com/news/Articles/World/20261203/4527799.html",
+        "https://www.thedailybeast.com/donald-trumps-right-hand-draws-fresh-attention-in-new-photos",
+        "https://focustaiwan.tw:443/politics/202612050008",
         "https://www.tonyskansascity.com/2026/12/kansas-city-signs-local-housing-f-16.html",
         "https://www.wkyc.com/article/syndication/associatedpress/trump-heads-to-arizona-to-highlight-jobs-tied-to-ai-boom-after-a-week-of-bruising-nvidia-headlines/616-02ec6358-7f3d-4c87-859a-a6003b1adfdb",
-        "https://www.thenews.com.pk/latest/1425620-trump-to-break-ground-on-massive-tsmc-expansion-in-arizona-to-bolster-us-chipmaking-push",
-        "https://www.fox26houston.com/news/president-trump-phoenix-tsmc-expansion",
+        "https://www.smh.com.au/world/asia/china-sanctioned-candidate-fails-to-win-taipei-mayoral-race-20261129-p61i4z.html",
+        "https://www.livemint.com/global/the-nvidia-scandal-is-emboldening-china-hawks-and-testing-trump-s-truce-11796436198927.html",
+        "https://www.greaterbelize.com/us100m-taiwan-loan-debate-gets-tense/",
+        "https://www.telegraf.rs/vesti/svet/4443121-kina-ne-odustaje-od-tajvana-posle-lokalnih-izbora-ponovo-najavila-ujedinjenje-pominje-se-i-upotreba-sile",
         "https://www.merimbulanewsweekly.com.au/story/9399903/china-says-reunification-with-taiwan-cannot-be-stopped/",
-        "https://www.theepochtimes.com/china/4-taiwan-candidates-facing-china-related-criminal-charges-lose-elections-a-5th-wins-6130697",
-        "https://www.hindustantimes.com/world-news/taiwan-heads-for-local-elections-ahead-of-2028-presidential-race-china-keeps-a-close-eye-101795827184750.html",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5656990",
+        "https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868612",
         "https://www.el-balad.com/17070688",
+        "https://www.nile.eg/%D9%85%D9%83%D8%A7%D8%B3%D8%A8-%D9%84%D8%AD%D8%B2%D8%A8-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85",
+        "https://anbaaonline.com/news/350459",
+        "https://redstate.com/wardclark/2026/11/29/beijings-taiwan-invasion-rehearsal-has-a-new-trick-up-its-sleeve-civilian-ships-n2209916",
+        "https://www.fox35orlando.com/news/president-trump-phoenix-tsmc-expansion",
+        "http://www.goskagit.com/news/world/taiwan-awaits-local-election-results-as-china-watches/article_0202ae38-cc57-5239-b77d-bc979e4353d7.html",
         "https://www.nrc.nl/nieuws/2026/11/29/taiwans-regeringspartij-wint-bij-lokale-verkiezingen-maar-grijpt-naast-hoofdstad-taipei-a4942534",
-        "https://www.latimes.com/world-nation/story/2026-11-28/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china"
+        "https://www.theepochtimes.com/china/4-taiwan-candidates-facing-china-related-criminal-charges-lose-elections-a-5th-wins-6130697",
+        "https://www.emirates247.com/world/trump-appoints-michael-waltz-as-white-house-press-secretary/8495",
+        "https://www.foxnews.com/politics/foreign-businesswoman-nabbed-us-airport-accused-mining-washington-insiders-sensitive-intel",
+        "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868787",
+        "https://www.infobae.com/america/mundo/2026/11/29/tras-las-elecciones-en-taiwan-el-regimen-chino-advirtio-que-la-reunificacion-con-la-isla-es-inevitable/",
+        "https://focustaiwan.tw:443/politics/202612030018",
+        "https://www.abc.net.au/news/2026-11-29/taiwan-election-results-chiang-wan-an/107438794",
+        "https://whbl.com/2026/12/01/us-says-taiwan-must-be-able-to-exercise-its-democracy-free-from-chinese-intimidation/",
+        "https://www.fox10phoenix.com/news/president-trump-phoenix-tsmc-expansion",
+        "https://www.inquisitr.com/chiang-wan-wins-taipei-puma-shen/",
+        "https://www.samaa.tv/2087361564-trump-says-he-wants-nvidia-chief-jensen-huang-to-remain-in-post",
+        "https://dentonrc.com/entertainment/book-talk-gifts-for-friends-and-family-to-pore-over-and-treasure/article_90b8cd28-746a-4e48-9abd-85f92b1ad030.html",
+        "https://www.theepochtimes.com/epochtv/replay-trump-departs-white-house-for-semiconductor-plant-groundbreaking-and-reagan-defense-forum-6132890",
+        "https://indonesiatribune.com/indonesian-anti-dumping-committee-launches-review-of-polyester-staple-fiber-imports/",
+        "https://www.albayan.ae/financial-times/1569729",
+        "https://www.freemalaysiatoday.com/category/business/2026/12/05/tsmc-chief-announces-us-100bil-us-investment",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868585",
+        "https://www.taipeitimes.com/News/front/archives/2026/12/06/2003868958",
+        "https://www.winnipegfreepress.com/opinion/analysis/2026/12/04/at-mercy-of-tech-bro-exceptionalism",
+        "http://bworldonline.com/world/2026/11/27/797275/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/"
       ],
       "corrections_applied": 14,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 91,
+      "api_calls": 15,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 175276,
-        "output_tokens": 24075,
+        "input_tokens": 32902,
+        "output_tokens": 3825,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 0,
+      "cache_hits": 89,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.USA_response",
+        "diplomatic.USA_threat",
         "military.USA_response",
         "overall.CHN_response",
         "overall.CHN_threat",
         "supply.CHN_response",
         "supply.USA_response"
       ],
-      "carried_forward_count": 6
+      "carried_forward_count": 7
     }
   },
   "partner_names": {
@@ -2179,6 +2193,7 @@
   "note": "CSTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
     "overall": {
+      "CHN_threat": [],
       "CHN_response": [],
       "USA_threat": [
         {
@@ -2192,51 +2207,62 @@
           "days_ago": 0
         },
         {
-          "url": "https://www.hazard-herald.com/news/national/president-trump-touts-technological-investment-in-phoenix/article_ce2b6485-33ba-53f1-8127-15ff39bf2c4f.html",
+          "url": "https://news.ltn.com.tw/news/focus/breakingnews/5664268",
           "goldstein": 2.8,
-          "mentions": 2,
+          "mentions": 3,
           "actor1": "PHOENIX",
-          "actor2": "TAIWAN",
+          "actor2": "TAIWAN SEMICONDUCTOR MANUFACTURING CO",
           "event_code": "043",
           "title": null,
           "days_ago": 0
         }
       ],
-      "CHN_threat": [],
       "USA_response": [
         {
-          "url": "https://www.adn.com/nation-world/2026/12/04/nvidia-reveals-management-failures-as-it-investigates-ceo-jensen-huang-shipments-in-taiwan/",
-          "goldstein": -2.0,
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868969",
+          "goldstein": 3.5,
           "mentions": 2,
           "actor1": "TAIWAN",
-          "actor2": "NVIDIA",
-          "event_code": "112",
+          "actor2": "THE US",
+          "event_code": "050",
           "title": null,
           "days_ago": 0
         },
         {
-          "url": "https://www.hazard-herald.com/news/national/president-trump-touts-technological-investment-in-phoenix/article_ce2b6485-33ba-53f1-8127-15ff39bf2c4f.html",
-          "goldstein": 1.9,
-          "mentions": 2,
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868971",
+          "goldstein": 7.0,
+          "mentions": 1,
           "actor1": "TAIWAN",
-          "actor2": "PHOENIX",
-          "event_code": "042",
+          "actor2": "UNITED STATES",
+          "event_code": "046",
           "title": null,
           "days_ago": 0
         }
       ]
     },
     "diplomatic": {
-      "USA_threat": [
+      "USA_threat": [],
+      "USA_response": [],
+      "CHN_response": [
         {
-          "url": "https://www.samaa.tv/2087361564-trump-says-he-wants-nvidia-chief-jensen-huang-to-remain-in-post",
-          "goldstein": 0.0,
-          "mentions": 10,
-          "actor1": "THE US",
-          "actor2": "TAIWAN",
-          "event_code": "014",
+          "url": "https://www.sentinelassam.com/more-news/international/taiwan-accuses-beijing-of-using-fruit-trade-to-influence-domestic-politics",
+          "goldstein": -2.0,
+          "mentions": 3,
+          "actor1": "TAIWAN",
+          "actor2": "BEIJING",
+          "event_code": "111",
           "title": null,
           "days_ago": 1
+        },
+        {
+          "url": "https://aninews.in/news/world/asia/taiwan-accuses-beijing-of-using-fruit-trade-to-influence-domestic-politics20261203165836/",
+          "goldstein": -2.0,
+          "mentions": 3,
+          "actor1": "TAIWAN",
+          "actor2": "BEIJING",
+          "event_code": "111",
+          "title": null,
+          "days_ago": 2
         }
       ],
       "CHN_threat": [
@@ -2259,29 +2285,6 @@
           "event_code": "125",
           "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
           "days_ago": 6
-        }
-      ],
-      "USA_response": [],
-      "CHN_response": [
-        {
-          "url": "https://www.sentinelassam.com/more-news/international/taiwan-accuses-beijing-of-using-fruit-trade-to-influence-domestic-politics",
-          "goldstein": -2.0,
-          "mentions": 3,
-          "actor1": "TAIWAN",
-          "actor2": "BEIJING",
-          "event_code": "111",
-          "title": null,
-          "days_ago": 1
-        },
-        {
-          "url": "https://aninews.in/news/world/asia/taiwan-accuses-beijing-of-using-fruit-trade-to-influence-domestic-politics20261203165836/",
-          "goldstein": -2.0,
-          "mentions": 3,
-          "actor1": "TAIWAN",
-          "actor2": "BEIJING",
-          "event_code": "111",
-          "title": null,
-          "days_ago": 2
         }
       ]
     },
@@ -2333,6 +2336,8 @@
       "USA_response": []
     },
     "supply": {
+      "CHN_response": [],
+      "USA_response": [],
       "CHN_threat": [
         {
           "url": "https://www.mk.ru/politics/2026/11/30/kitay-zayavil-chto-vybory-na-tayvane-ne-pomeshayut-vossoedineniyu.html",
@@ -2341,23 +2346,27 @@
           "actor1": "BEIJING",
           "actor2": "TAIPEI",
           "event_code": "163",
-          "title": null,
+          "title": "Китай заявил, что выборы на Тайване не помешают воссоединению - МК",
           "days_ago": 5
         }
-      ],
-      "CHN_response": [],
-      "USA_response": []
+      ]
     }
   },
   "commentary": {
-    "ko": "중국에서 대만으로의 긴장 지수는 군사 채널에서 +0.14로 측정되었습니다. 7일 전 중국의 전투기 출격 관련 보도와 4일 전 중국 야당 인사의 베이징 방문 보도가 군사 채널 긴장도를 올렸습니다. 중국에서 대만으로의 외교 채널은 +0.03으로, 선거 이후 통일 주장 관련 보도가 영향을 미쳤습니다. 대만에서 미국으로의 관계는 협력 쪽으로 흐르고 있으며, 미국에서 대만으로는 평온한 상태입니다.",
-    "en": "The military channel from China to Taiwan stands at +0.14, influenced by reports from seven days ago regarding Chinese warplane operations and an opposition party visit to Beijing four days prior. The diplomatic channel from China to Taiwan measures +0.03, following post-election statements about reunification. Taiwan-US relations show cooperative signals, while US-Taiwan interactions remain stable.",
-    "zh": "中國對臺灣的軍事管道為+0.14，受到7日前戰機出動報導及4日前野黨訪京消息影響。中國對臺灣外交管道為+0.03，與選後統一主張相關報導有關。臺灣與美國關係呈現協力態勢，美國對臺灣互動保持平穩。",
+    "ko": "중국 → 대만 공급망 채널이 +0.93으로 측정되었습니다. 중국이 대만 선거가 통일을 막지 못할 것이라고 주장한 보도와 중국이 민간 선박으로 상륙작전 훈련을 했다는 보도가 긴장을 높였습니다. 대만 → 미국 전체 채널은 -1.35로 협력 쪽으로 움직였는데, 대만 기업의 반도체 수출을 두고 미국이 검토에 나섰다는 보도가 작용했습니다. 대만 → 중국 외교 채널은 +0.53으로 측정되었으나 어제보다는 하락했습니다.",
+    "en": "China-to-Taiwan supply chain tension measured +0.93. Reports of China's claim that Taiwan elections cannot prevent reunification and China's amphibious landing exercises using civilian vessels contributed to heightened tensions. Taiwan-to-US overall relations shifted toward cooperation at -1.35, driven by reports of US review of Taiwan chip shipments following an advanced AI chip leak to China. Taiwan-to-China diplomatic channel measured +0.53 but declined from yesterday.",
+    "zh": "中國→臺灣供應鏈管道測得+0.93。中國聲稱臺灣選舉無法阻止統一的報導，以及中國以民用船隻進行登陸作戰演訓的報導，均推升了緊張程度。臺灣→美國整體管道朝協力方向移動至-1.35，因美國在臺灣晶片出口中國遭管制後啟動審查的報導而驅動。臺灣→中國外交管道測得+0.53，但較昨日有所下降。",
     "sources": [
       {
-        "url": "https://www.independent.co.uk/asia/east-asia/taiwan-vote-election-result-china-warplanes-b3093124.html",
-        "title": "Taiwan heads to polls in key test for ruling party as China sends warplanes around island | The Independent",
-        "actor1": "CHINESE",
+        "url": "https://www.mk.ru/politics/2026/11/30/kitay-zayavil-chto-vybory-na-tayvane-ne-pomeshayut-vossoedineniyu.html",
+        "title": "Китай заявил, что выборы на Тайване не помешают воссоединению - МК",
+        "actor1": "BEIJING",
+        "actor2": "TAIPEI"
+      },
+      {
+        "url": "https://www.moneycontrol.com/news/business/nvidia-reviews-taiwan-chip-shipments-after-advanced-ai-chips-surface-in-china-despite-us-curbs-14096691.html",
+        "title": "Nvidia reviews Taiwan chip shipments after advanced AI chips surface in China despite US curbs",
+        "actor1": "NVIDIA",
         "actor2": "TAIPEI"
       },
       {
@@ -2367,32 +2376,14 @@
         "actor2": "TAIWAN"
       },
       {
-        "url": "https://zn.ua/ukr/china/kitaj-prijnjav-delehatsiju-opozitsiji-tajvanju-ta-povtoriv-zaklik-do-vozzjednannja.html",
-        "title": "КНР проти Тайваню - представники опозиційної партії острова відвідали Пекін – ZN.ua",
-        "actor1": "CHINESE",
-        "actor2": "TAIWAN"
-      },
-      {
         "url": "https://www.jpost.com/international/article-916411",
         "title": "China responds to Taiwan election with new call for 'reunification' | The Jerusalem Post",
         "actor1": "CHINA",
         "actor2": "TAIWANESE"
-      },
-      {
-        "url": "https://www.laregione.ch/estero/estero/1965946/taiwan-cooperazione-scambi-portavoce-riunificazione-pechino-puo-fermata-essere",
-        "title": "Pechino afferma che la riunificazione con Taiwan non può essere fermata | laRegione.ch",
-        "actor1": "TAIWAN",
-        "actor2": "CHINESE"
-      },
-      {
-        "url": "https://www.asiaone.com:443/asia/taiwan-condemns-post-election-chinese-coast-guard-patrol",
-        "title": "Taiwan condemns post-election Chinese coast guard patrol, Asia News - AsiaOne",
-        "actor1": "TAIWAN",
-        "actor2": "CHINESE"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-05T09:52:23.825244",
+    "generated_at": "2026-12-05T21:30:10.794319",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }
