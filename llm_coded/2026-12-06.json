@@ -1,20 +1,20 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-06T09:31:47.243608",
+ "generated_at": "2026-12-06T21:30:50.520260",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 6,
- "n_coded": 6,
- "n_relevant": 1,
+ "n_articles": 21,
+ "n_coded": 21,
+ "n_relevant": 3,
  "stats": {
-  "api_calls": 6,
+  "api_calls": 15,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 55180,
-  "input_uncached": 2395,
+  "cache_read": 154504,
+  "input_uncached": 1883,
   "folded": 0
  },
  "articles": {
@@ -64,6 +64,121 @@
    },
    "mentions": 2,
    "title": "Trump’s 300% tariff threat piles pressure on Samsung, SK hynix - The Korea Herald"
+  },
+  "https://focustaiwan.tw/society/202612060009": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 16,
+   "title": "Taipei mayor welcomes mountain bongo, vows closer U.S. city ties - Focus Taiwan"
+  },
+  "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "No evidence Huang, Nvidia committed crime but probe continues: Blanche"
+  },
+  "https://www.bankingnews.gr/diethni/articles/915241/geopolitical-tsunami-how-sanchez-s-fall-in-spain-upends-china-s-plans-in-europe": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Geopolitical tsunami: How Sánchez's fall in Spain upends China's plans in Europe"
+  },
+  "https://www.aljazeera.net/ebusiness/2026/12/6/%D8%B4%D8%B1%D9%83%D8%AA%D8%A7%D9%86-%D8%B1%D8%A7%D8%A6%D8%AF%D8%AA%D8%A7%D9%86-%D9%84%D9%84%D8%B1%D9%82%D8%A7%D8%A6%D9%82-%D9%81%D9%8A-%D8%A2%D8%B3%D9%8A%D8%A7-%D8%AA%D8%B3%D8%B9%D9%8A%D8%A7%D9%86": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "شركتان رائدتان للرقائق في آسيا تسعيان لتقليل الاعتماد على إنفيديا | اقتصاد | الجزيرة نت"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/07/2003869000": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Making arms holdup costly for US - Taipei Times"
+  },
+  "https://www.armscontrolwonk.com/archive/1214090/war-in-modern-society/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "War in Modern Society"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869028": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Tech competition heats up - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869025": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "China ramping up unification agenda - Taipei Times"
+  },
+  "https://www.fox4news.com/news/president-trump-phoenix-tsmc-expansion": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix | FOX 4 Dallas-Fort Worth"
+  },
+  "https://www.dailykos.com/stories/2026/12/6/800138502/community/lyin-lindy-li/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Lyin’ Lindy Li thinks squeezing Nvidia for selling chips to commies is–a commie plot - Daily Kos"
+  },
+  "https://www.fool.com/coverage/better-buy/2026/12/06/apple-vs-asml-which-stock-is-a-better-buy-for-2027/?source=iedfolrf0000001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027? | The Motley Fool"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/07/2003869027": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Odds of conflict in Taiwan Strait low but present - Taipei Times"
+  },
+  "https://www.ibtimes.co.uk/donald-trump-bruised-hand-photos-health-questions-1836965": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "New Photos of Donald Trump's Bruised, Bandaged Right Hand Renew Questions Over 80-Year-Old's Health | IBTimes UK"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/07/2003868999": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Michael Mazza On Taiwan: Taiwan’s freedom under Trump - Taipei Times"
+  },
+  "https://www.globaltimes.cn/page/202612/1375711.shtml": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Xiamen-Kinmen âMini Three Linksâ annual traffic tops 2 million for the first time - Global Times"
   }
  }
 }
