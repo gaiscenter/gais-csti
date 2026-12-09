@@ -1,23 +1,156 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-08T03:13:37.993057",
+ "generated_at": "2026-12-09T00:21:27.912040",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 2,
- "n_coded": 2,
- "n_relevant": 0,
+ "n_articles": 37,
+ "n_coded": 34,
+ "n_relevant": 8,
  "stats": {
-  "api_calls": 2,
+  "api_calls": 35,
   "api_failures": 0,
-  "unparseable": 0,
+  "unparseable": 3,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 11036,
-  "input_uncached": 180,
+  "cache_read": 375224,
+  "input_uncached": 5635,
   "folded": 0
  },
  "articles": {
+  "https://www.huffingtonpost.gr/diethnes/anemoi-polemou-eirhnikos/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "«Άνεμοι πολέμου» στον Ειρηνικό: Οι ΗΠΑ βλέπουν αυξανόμενη κινεζική αυτοπεποίθηση για επίθεση στην Ταϊβάν- Ένταση μεταξύ Ρωσίας και Ιαπωνίας"
+  },
+  "http://arabic.news.cn/20261208/8545b1608de3453ab237e2940a303c14/c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "رواد أعمال من جانبي مضيق تايوان يناقشون تعزيز التنمية الرقمية والذكية للصناعات"
+  },
+  "https://www.shfanews.net/post/342094": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "الصين تحث الولايات المتحدة على التعامل مع مسألة تايوان بأقصى درجات الحذر - شبكة فلسطين للأنباء - شفا"
+  },
+  "https://english.news.cn/20261208/a128a93b6ecf43a49a74c32d806488de/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China urges U.S. to handle Taiwan question with utmost caution-Xinhua"
+  },
+  "http://www.bignewsnetwork.com/news/279490388/1st-ld-writethru-china-urges-us-to-handle-taiwan-question-with-utmost-caution": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "1st LD-Writethru: China urges U.S. to handle Taiwan question with utmost caution"
+  },
+  "http://arabic.news.cn/20261208/e26c1ebaa93c4ca18be27560ace4ac4e/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "الصين تحث الولايات المتحدة على التعامل مع مسألة تايوان بأقصى درجات الحذر"
+  },
+  "http://en.people.cn/n3/2026/1208/c90000-20527315.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China urges U.S. to handle Taiwan question with utmost caution - People's Daily Online"
+  },
+  "https://globemagazine.com/california-man-pleads-guilty-to-smuggling-hundreds-of-illegally-captured-turtles-to-taiwan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "California Man Guilty of Smuggling Hundreds of Illegal Turtles to Taiw"
+  },
+  "https://focustaiwan.tw/politics/202612080005": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Already excluded, Taiwan's inclusion in Interpol backed by 9 allies - Focus Taiwan"
+  },
+  "https://econotimes.com/US-and-Taiwan-Have-Opportunity-to-Expand-Latin-America-Manufacturing-and-AI-Cooperation-1784639": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "US and Taiwan Have Opportunity to Expand Latin America Manufacturing and AI Cooperation | EconoTimes"
+  },
+  "https://nypost.com/2026/12/08/business/nvidia-investor-sues-board-for-financial-damage-caused-by-rehiring-jensen-huang/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Nvidia investor sues board for financial damage caused by rehiring Jensen Huang"
+  },
+  "https://english.news.cn/20261208/958afd8883fb4993bb5c554af90fc096/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China urges U.S. to handle Taiwan question with utmost caution-Xinhua"
+  },
+  "https://english.news.cn/20261208/f1f1958bb1984ec3b286e5d740123208/c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Cross-Strait entrepreneurs discuss promoting digital, intelligent development of industries-Xinhua"
+  },
+  "http://www.bignewsnetwork.com/news/279490389/cross-strait-entrepreneurs-discuss-promoting-digital-intelligent-development-of-industries": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Cross-Strait entrepreneurs discuss promoting digital, intelligent development of industries"
+  },
   "https://www.eurasiareview.com/08122026-the-taiwan-imbroglio-continues-analysis/": {
    "tags": {
     "v1": "no"
@@ -25,12 +158,143 @@
    "mentions": 8,
    "title": "The Taiwan Imbroglio Continues - Analysis - Eurasia Review"
   },
+  "https://www.mediafax.ro/politic/surpriza-in-topul-celor-mai-puternice-femei-din-lume-premierul-japonez-sanae-takaichi-pe-primul-loc-23856118": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Surpriză în topul celor mai puternice femei din lume. Premierul japonez Sanae Takaichi pe primul loc"
+  },
+  "https://www.rp.pl/biznes/art45605231-te-kobiety-maja-najwiekszy-wplyw-na-swiat-forbes-opublikowal-ranking-na-2026-rok": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Kobiety u steru światowych potęg. „Forbes” przedstawia ranking najbardziej wpływowych - rp.pl"
+  },
+  "https://www.dailykos.com/stories/2026/12/8/800139246/elections/trump-orders-audit-of-his-own-super-pac/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Trump orders audit of his own super PAC - Daily Kos"
+  },
+  "https://newsroomamerica.com/a/2q9r1a4bq0zTapHQIFfaTozhRyp/a_pentagon_spokesperson_confirmed_the_defense_department_was_aware_of_the_space_weapons_test_but_gave_no_further_details.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Pentagon Says It Is Aware of Chinese Space-Based Interceptor Test — newsroomamerica.com"
+  },
+  "https://www.azernews.az/region/268843.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "US public split over military support for Taiwan in potential conflict with China"
+  },
+  "https://townhall.com/news/frank-camp/2026/12/07/i-dont-care-if-hes-12-years-old-trump-calls-for-retribution-after-liang-murder-n2687691": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "'I Don't Care If He's 12 Years Old': Trump Calls for 'Retribution' After Liang Murder"
+  },
+  "https://www.vqronline.org/fall-2026/essays/secrets-dragon-inn": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "The Secrets of Dragon Inn | VQR"
+  },
+  "https://ipc.digital/A-primeira-ministra-japonesa-Takaichi-lidera-a-lista-da-Forbes-das-mulheres-mais-poderosas-do-mundo./": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "A primeira-ministra japonesa Takaichi lidera a lista da Forbes das mulheres mais poderosas do mundo - IPC Digital"
+  },
+  "https://www.eurasiareview.com/08122026-global-exports-to-reach-a-hew-high-of-41-trillion-in-2026-oped/": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 4,
+   "title": "Just a moment..."
+  },
+  "https://timesofindia.indiatimes.com/world/us/democratic-senator-flags-nvidias-25-million-trump-ballroom-donation-weeks-before-china-chip-sale-approval/articleshow/136556850.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Democratic senator flags Nvidia's $25 million Trump ballroom donation weeks before China chip sale approval - The Times of India"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5667093": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "《TAIPEI TIMES》China travel bill blocked by KMT - 焦點 - 自由時報電子報"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869143": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Foreign agent registry not ideal: MAC - Taipei Times"
+  },
+  "https://kenya-today.com/report-nvidia-shares-tumble-as-sec-filing-delayed-amid-ceo-scandal-39672/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Nvidia shares tumble as SEC filing delayed amid CEO scandal"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869146": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Culture agency eyeballed over bullying allegations - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869145": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China travel bill blocked by KMT - Taipei Times"
+  },
   "https://www.nippon.com/en/articles/-/58536": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
    "title": "Japan PM Takaichi Tops Forbes' 2026 Most Powerful Women List | Nippon.com"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869126": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Puma Shen and Maslow’s pyramid - Taipei Times"
+  },
+  "https://focustaiwan.tw:443/politics/202612080011": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "MAC head opposes foreign agent registration plan floated by Cabinet - Focus Taiwan"
+  },
+  "https://observer.com/2026/12/jensen-huang-nvidia-megaspeed-chip-sales-cutoff/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Jensen Huang and the Four-Month Gap in Nvidia’s Megaspeed Timeline | Observer"
   }
  }
 }
