@@ -1,300 +1,158 @@
 {
- "date": "2026-12-08",
- "generated_at": "2026-12-09T00:21:27.912040",
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T13:39:35.186186",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 37,
- "n_coded": 34,
- "n_relevant": 8,
+ "n_articles": 20,
+ "n_coded": 18,
+ "n_relevant": 2,
  "stats": {
-  "api_calls": 35,
+  "api_calls": 20,
   "api_failures": 0,
-  "unparseable": 3,
+  "unparseable": 2,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 375224,
-  "input_uncached": 5635,
+  "cache_read": 209684,
+  "input_uncached": 4727,
   "folded": 0
  },
  "articles": {
-  "https://www.huffingtonpost.gr/diethnes/anemoi-polemou-eirhnikos/": {
+  "https://english.news.cn/20261209/cb654b34b18f407a880c493d3efd9abc/c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 15,
+   "title": "Annual Shanghai-Taipei City Forum set for December -Xinhua"
+  },
+  "http://www.bignewsnetwork.com/news/279492521/1st-ld-shanghai-to-send-delegation-to-annual-city-forum-in-taipei": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 12,
+   "title": "1st LD: Shanghai to send delegation to annual city forum in Taipei"
+  },
+  "https://www.syri.net/kulture/935164/pse-pema-bodhi-konsiderohet-simboli-i-gjalle-i-budes/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "«Άνεμοι πολέμου» στον Ειρηνικό: Οι ΗΠΑ βλέπουν αυξανόμενη κινεζική αυτοπεποίθηση για επίθεση στην Ταϊβάν- Ένταση μεταξύ Ρωσίας και Ιαπωνίας"
+   "title": "Pse pema Bodhi konsiderohet simboli i gjallë i Bu - Syri | Lajmi i fundit"
   },
-  "http://arabic.news.cn/20261208/8545b1608de3453ab237e2940a303c14/c.html": {
+  "http://arabic.peopledaily.com.cn/n3/2026/1209/c31664-20527442.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "رواد أعمال من جانبي مضيق تايوان يناقشون تعزيز التنمية الرقمية والذكية للصناعات"
+   "title": "Ø§ÙØµÙÙ ØªØ­Ø« Ø§ÙÙÙØ§ÙØ§Øª Ø§ÙÙØªØ­Ø¯Ø© Ø¹ÙÙ Ø§ÙØªØ¹Ø§ÙÙ ÙØ¹ ÙØ³Ø£ÙØ© ØªØ§ÙÙØ§Ù Ø¨Ø£ÙØµÙ Ø¯Ø±Ø¬Ø§Øª Ø§ÙØ­Ø°Ø±"
   },
-  "https://www.shfanews.net/post/342094": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "الصين تحث الولايات المتحدة على التعامل مع مسألة تايوان بأقصى درجات الحذر - شبكة فلسطين للأنباء - شفا"
-  },
-  "https://english.news.cn/20261208/a128a93b6ecf43a49a74c32d806488de/c.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "China urges U.S. to handle Taiwan question with utmost caution-Xinhua"
-  },
-  "http://www.bignewsnetwork.com/news/279490388/1st-ld-writethru-china-urges-us-to-handle-taiwan-question-with-utmost-caution": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "1st LD-Writethru: China urges U.S. to handle Taiwan question with utmost caution"
-  },
-  "http://arabic.news.cn/20261208/e26c1ebaa93c4ca18be27560ace4ac4e/c.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "الصين تحث الولايات المتحدة على التعامل مع مسألة تايوان بأقصى درجات الحذر"
-  },
-  "http://en.people.cn/n3/2026/1208/c90000-20527315.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "China urges U.S. to handle Taiwan question with utmost caution - People's Daily Online"
-  },
-  "https://globemagazine.com/california-man-pleads-guilty-to-smuggling-hundreds-of-illegally-captured-turtles-to-taiwan/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "California Man Guilty of Smuggling Hundreds of Illegal Turtles to Taiw"
-  },
-  "https://focustaiwan.tw/politics/202612080005": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Already excluded, Taiwan's inclusion in Interpol backed by 9 allies - Focus Taiwan"
-  },
-  "https://econotimes.com/US-and-Taiwan-Have-Opportunity-to-Expand-Latin-America-Manufacturing-and-AI-Cooperation-1784639": {
+  "https://city.udn.com/2976/7247294?raid=7301372": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "US and Taiwan Have Opportunity to Expand Latin America Manufacturing and AI Cooperation | EconoTimes"
+   "title": "中國軍事力量篇 -- 開欄文：中國第四艘航母將使用核能為動力 --- A. Mendelson - 時事論壇 - udn城市"
   },
-  "https://nypost.com/2026/12/08/business/nvidia-investor-sues-board-for-financial-damage-caused-by-rehiring-jensen-huang/": {
+  "https://www.munhwa.com:443/article/11637376": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Nvidia investor sues board for financial damage caused by rehiring Jensen Huang"
+   "title": "전문성 없고 신뢰 리스크 큰 康후보자[포럼] | 문화일보"
   },
-  "https://english.news.cn/20261208/958afd8883fb4993bb5c554af90fc096/c.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "China urges U.S. to handle Taiwan question with utmost caution-Xinhua"
-  },
-  "https://english.news.cn/20261208/f1f1958bb1984ec3b286e5d740123208/c.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Cross-Strait entrepreneurs discuss promoting digital, intelligent development of industries-Xinhua"
-  },
-  "http://www.bignewsnetwork.com/news/279490389/cross-strait-entrepreneurs-discuss-promoting-digital-intelligent-development-of-industries": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Cross-Strait entrepreneurs discuss promoting digital, intelligent development of industries"
-  },
-  "https://www.eurasiareview.com/08122026-the-taiwan-imbroglio-continues-analysis/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "The Taiwan Imbroglio Continues - Analysis - Eurasia Review"
-  },
-  "https://www.mediafax.ro/politic/surpriza-in-topul-celor-mai-puternice-femei-din-lume-premierul-japonez-sanae-takaichi-pe-primul-loc-23856118": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Surpriză în topul celor mai puternice femei din lume. Premierul japonez Sanae Takaichi pe primul loc"
-  },
-  "https://www.rp.pl/biznes/art45605231-te-kobiety-maja-najwiekszy-wplyw-na-swiat-forbes-opublikowal-ranking-na-2026-rok": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "Kobiety u steru światowych potęg. „Forbes” przedstawia ranking najbardziej wpływowych - rp.pl"
-  },
-  "https://www.dailykos.com/stories/2026/12/8/800139246/elections/trump-orders-audit-of-his-own-super-pac/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Trump orders audit of his own super PAC - Daily Kos"
-  },
-  "https://newsroomamerica.com/a/2q9r1a4bq0zTapHQIFfaTozhRyp/a_pentagon_spokesperson_confirmed_the_defense_department_was_aware_of_the_space_weapons_test_but_gave_no_further_details.html": {
+  "https://www.wikitree.co.kr/articles/1181732": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
     "v3": "threat",
     "v4": "military",
-    "v5": "150",
+    "v5": "130",
     "conf": "high"
    },
-   "mentions": 6,
-   "title": "Pentagon Says It Is Aware of Chinese Space-Based Interceptor Test — newsroomamerica.com"
+   "mentions": 8,
+   "title": "미 태평양사령관 “중국, 대만 무력점령 자신감 커졌다”…2027년 시한설엔 신중했다 | 위키트리"
   },
-  "https://www.azernews.az/region/268843.html": {
+  "https://executivedigest.sapo.pt/china-expulsa-barco-de-pesca-japones-de-aguas-junto-as-disputadas-ilhas-senkaku/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "China expulsa barco de pesca japonês de águas junto às disputadas ilhas Senkaku"
+  },
+  "https://www.eurasiareview.com/09122026-the-taiwan-dilemma-why-washington-not-beijing-is-racing-against-time-analysis/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "US public split over military support for Taiwan in potential conflict with China"
+   "title": "The Taiwan Dilemma: Why Washington, Not Beijing, Is Racing Against Time - Analysis - Eurasia Review"
   },
-  "https://townhall.com/news/frank-camp/2026/12/07/i-dont-care-if-hes-12-years-old-trump-calls-for-retribution-after-liang-murder-n2687691": {
+  "https://wccftech.com/chinese-ceo-linked-with-chinese-military-charged-by-us-in-fresh-nvidia-chip-smuggling-case-that-also-involves-alice-huangs-megaspeed/": {
    "tags": {
     "v1": "no"
-   },
-   "mentions": 6,
-   "title": "'I Don't Care If He's 12 Years Old': Trump Calls for 'Retribution' After Liang Murder"
-  },
-  "https://www.vqronline.org/fall-2026/essays/secrets-dragon-inn": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "The Secrets of Dragon Inn | VQR"
-  },
-  "https://ipc.digital/A-primeira-ministra-japonesa-Takaichi-lidera-a-lista-da-Forbes-das-mulheres-mais-poderosas-do-mundo./": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "A primeira-ministra japonesa Takaichi lidera a lista da Forbes das mulheres mais poderosas do mundo - IPC Digital"
-  },
-  "https://www.eurasiareview.com/08122026-global-exports-to-reach-a-hew-high-of-41-trillion-in-2026-oped/": {
-   "tags": {
-    "v1": "unjudgeable"
    },
    "mentions": 4,
-   "title": "Just a moment..."
+   "title": "Chinese CEO Linked With Chinese Military Charged By US In Fresh NVIDIA Chip Smuggling Case That Also Involves Alice Huang's Megaspeed"
   },
-  "https://timesofindia.indiatimes.com/world/us/democratic-senator-flags-nvidias-25-million-trump-ballroom-donation-weeks-before-china-chip-sale-approval/articleshow/136556850.cms": {
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869169": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "030",
+    "conf": "high"
    },
-   "mentions": 3,
-   "title": "Democratic senator flags Nvidia's $25 million Trump ballroom donation weeks before China chip sale approval - The Times of India"
+   "mentions": 4,
+   "title": "US senators press administration on Taiwan arms, security funding - Taipei Times"
   },
-  "https://news.ltn.com.tw/news/focus/breakingnews/5667093": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "《TAIPEI TIMES》China travel bill blocked by KMT - 焦點 - 自由時報電子報"
-  },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869143": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Foreign agent registry not ideal: MAC - Taipei Times"
-  },
-  "https://kenya-today.com/report-nvidia-shares-tumble-as-sec-filing-delayed-amid-ceo-scandal-39672/": {
+  "http://en.people.cn/n3/2026/1209/c90000-20527650.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Nvidia shares tumble as SEC filing delayed amid CEO scandal"
+   "title": "Shanghai to send delegation to annual city forum in Taipei - People's Daily Online"
   },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869146": {
+  "https://www.rawstory.com/huang-chinese-missile-supplier/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Culture agency eyeballed over bullying allegations - Taipei Times"
+   "title": "Bombshell Chinese missile parts revelation emerges in Jensen Huang affair scandal - Raw Story"
   },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869145": {
+  "https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "China travel bill blocked by KMT - Taipei Times"
+   "title": "Jensen Huang’s Geopolitical Ignorance Is Implausible – Foreign Policy"
   },
-  "https://www.nippon.com/en/articles/-/58536": {
+  "https://radaronline.com/p/trump-response-violent-subway-murder-of-jacky-liang-retribution/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Japan PM Takaichi Tops Forbes' 2026 Most Powerful Women List | Nippon.com"
+   "title": "Trump Calls Accused Teen in Jacky Liang Subway Murder an 'Animal'"
   },
-  "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869126": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Puma Shen and Maslow’s pyramid - Taipei Times"
-  },
-  "https://focustaiwan.tw:443/politics/202612080011": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "MAC head opposes foreign agent registration plan floated by Cabinet - Focus Taiwan"
-  },
-  "https://observer.com/2026/12/jensen-huang-nvidia-megaspeed-chip-sales-cutoff/": {
+  "https://www.oyetimes.com/business/markets/415503-nvidia-stock-price-drop": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "Jensen Huang and the Four-Month Gap in Nvidia’s Megaspeed Timeline | Observer"
+   "title": "Nvidia Stock Price Drop: 3 Incredible Points Behind the Story"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869167": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Taipei-Shanghai forum set for Dec. 16 - Taipei Times"
+  },
+  "https://asianews.network/more-countries-raise-concern-after-chinas-water-cannon-attacks-against-philippine-vessel/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "More countries raise concern after China’s water cannon attacks against Philippine vessel – Asia News Network"
   }
  }
 }
