@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T04:38:36.661047",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 9,
+ "n_coded": 9,
+ "n_relevant": 1,
+ "stats": {
+  "api_calls": 9,
+  "api_failures": 0,
+  "unparseable": 0,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 88288,
+  "input_uncached": 1158,
+  "folded": 0
+ },
+ "articles": {
+  "https://www.smh.com.au/business/companies/nvidia-ceo-s-salary-cut-to-1-50-a-year-20261210-p61lcf.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 20,
+   "title": "Nvidia CEO Jensen Huang’s salary cut to $US1 a year and no bonus"
+  },
+  "https://www.theepochtimes.com/us/nvidia-cuts-ceo-jensen-huangs-salary-to-1-outlines-new-business-risks-6134986": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Nvidia Cuts CEO Jensen Huang’s Salary to $1, Outlines New Business Risks | The Epoch Times"
+  },
+  "https://www.wgauradio.com/news/business/nvidia-faces-new/3TZUFA3JEU3KBL3EY5OAUA4EFM/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Nvidia says it may owe large fines related to Taiwan deliveries - WGAU"
+  },
+  "https://www.elpais.com.co/opinion/columnistas/yo-tambien-soy-taiwanes-0943.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Yo también soy taiwanés - El País"
+  },
+  "https://www.aol.com/articles/nvidia-faces-filing-deadline-requesting-193234000.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance - AOL"
+  },
+  "https://www.thedailybeast.com/sex-mad-ceo-jensen-huangs-hair-evolution-in-photos": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Sex-Mad CEO Jensen Huangâs Hair Evolution in Photos"
+  },
+  "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US | China | The Guardian"
+  },
+  "https://www.moneycontrol.com/news/business/nvidia-s-china-chip-troubles-deepen-ai-giant-warns-of-potentially-hefty-fines-over-taiwan-shipments-14100278.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Nvidia's China chip troubles deepen: AI giant warns of potentially hefty fines over Taiwan shipments"
+  },
+  "https://www.techradar.com/computing/gpu/schrodingers-ceo-why-jensen-huangs-claims-about-being-both-an-all-seeing-genius-and-bumbling-idiot-is-bad-news-for-nvidia": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Schrödinger's CEO: why Jensen Huang’s claims about being both an all-seeing genius and bumbling idiot is bad news for Nvidia | TechRadar"
+  }
+ }
+}

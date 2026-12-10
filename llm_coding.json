@@ -1,158 +1,90 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-09T13:39:35.186186",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T04:38:36.661047",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 20,
- "n_coded": 18,
- "n_relevant": 2,
+ "n_articles": 9,
+ "n_coded": 9,
+ "n_relevant": 1,
  "stats": {
-  "api_calls": 20,
+  "api_calls": 9,
   "api_failures": 0,
-  "unparseable": 2,
+  "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 209684,
-  "input_uncached": 4727,
+  "cache_read": 88288,
+  "input_uncached": 1158,
   "folded": 0
  },
  "articles": {
-  "https://english.news.cn/20261209/cb654b34b18f407a880c493d3efd9abc/c.html": {
+  "https://www.smh.com.au/business/companies/nvidia-ceo-s-salary-cut-to-1-50-a-year-20261210-p61lcf.html": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 15,
-   "title": "Annual Shanghai-Taipei City Forum set for December -Xinhua"
+   "mentions": 20,
+   "title": "Nvidia CEO Jensen Huang’s salary cut to $US1 a year and no bonus"
   },
-  "http://www.bignewsnetwork.com/news/279492521/1st-ld-shanghai-to-send-delegation-to-annual-city-forum-in-taipei": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 12,
-   "title": "1st LD: Shanghai to send delegation to annual city forum in Taipei"
-  },
-  "https://www.syri.net/kulture/935164/pse-pema-bodhi-konsiderohet-simboli-i-gjalle-i-budes/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Pse pema Bodhi konsiderohet simboli i gjallë i Bu - Syri | Lajmi i fundit"
-  },
-  "http://arabic.peopledaily.com.cn/n3/2026/1209/c31664-20527442.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Ø§ÙØµÙÙ ØªØ­Ø« Ø§ÙÙÙØ§ÙØ§Øª Ø§ÙÙØªØ­Ø¯Ø© Ø¹ÙÙ Ø§ÙØªØ¹Ø§ÙÙ ÙØ¹ ÙØ³Ø£ÙØ© ØªØ§ÙÙØ§Ù Ø¨Ø£ÙØµÙ Ø¯Ø±Ø¬Ø§Øª Ø§ÙØ­Ø°Ø±"
-  },
-  "https://city.udn.com/2976/7247294?raid=7301372": {
+  "https://www.theepochtimes.com/us/nvidia-cuts-ceo-jensen-huangs-salary-to-1-outlines-new-business-risks-6134986": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "中國軍事力量篇 -- 開欄文：中國第四艘航母將使用核能為動力 --- A. Mendelson - 時事論壇 - udn城市"
+   "title": "Nvidia Cuts CEO Jensen Huang’s Salary to $1, Outlines New Business Risks | The Epoch Times"
   },
-  "https://www.munhwa.com:443/article/11637376": {
+  "https://www.wgauradio.com/news/business/nvidia-faces-new/3TZUFA3JEU3KBL3EY5OAUA4EFM/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "전문성 없고 신뢰 리스크 큰 康후보자[포럼] | 문화일보"
+   "title": "Nvidia says it may owe large fines related to Taiwan deliveries - WGAU"
   },
-  "https://www.wikitree.co.kr/articles/1181732": {
+  "https://www.elpais.com.co/opinion/columnistas/yo-tambien-soy-taiwanes-0943.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Yo también soy taiwanés - El País"
+  },
+  "https://www.aol.com/articles/nvidia-faces-filing-deadline-requesting-193234000.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance - AOL"
+  },
+  "https://www.thedailybeast.com/sex-mad-ceo-jensen-huangs-hair-evolution-in-photos": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Sex-Mad CEO Jensen Huangâs Hair Evolution in Photos"
+  },
+  "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
     "v3": "threat",
     "v4": "military",
-    "v5": "130",
+    "v5": "150",
     "conf": "high"
    },
-   "mentions": 8,
-   "title": "미 태평양사령관 “중국, 대만 무력점령 자신감 커졌다”…2027년 시한설엔 신중했다 | 위키트리"
+   "mentions": 5,
+   "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US | China | The Guardian"
   },
-  "https://executivedigest.sapo.pt/china-expulsa-barco-de-pesca-japones-de-aguas-junto-as-disputadas-ilhas-senkaku/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "China expulsa barco de pesca japonês de águas junto às disputadas ilhas Senkaku"
-  },
-  "https://www.eurasiareview.com/09122026-the-taiwan-dilemma-why-washington-not-beijing-is-racing-against-time-analysis/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "The Taiwan Dilemma: Why Washington, Not Beijing, Is Racing Against Time - Analysis - Eurasia Review"
-  },
-  "https://wccftech.com/chinese-ceo-linked-with-chinese-military-charged-by-us-in-fresh-nvidia-chip-smuggling-case-that-also-involves-alice-huangs-megaspeed/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Chinese CEO Linked With Chinese Military Charged By US In Fresh NVIDIA Chip Smuggling Case That Also Involves Alice Huang's Megaspeed"
-  },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869169": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "military",
-    "v5": "030",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "US senators press administration on Taiwan arms, security funding - Taipei Times"
-  },
-  "http://en.people.cn/n3/2026/1209/c90000-20527650.html": {
+  "https://www.moneycontrol.com/news/business/nvidia-s-china-chip-troubles-deepen-ai-giant-warns-of-potentially-hefty-fines-over-taiwan-shipments-14100278.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Shanghai to send delegation to annual city forum in Taipei - People's Daily Online"
+   "title": "Nvidia's China chip troubles deepen: AI giant warns of potentially hefty fines over Taiwan shipments"
   },
-  "https://www.rawstory.com/huang-chinese-missile-supplier/": {
+  "https://www.techradar.com/computing/gpu/schrodingers-ceo-why-jensen-huangs-claims-about-being-both-an-all-seeing-genius-and-bumbling-idiot-is-bad-news-for-nvidia": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Bombshell Chinese missile parts revelation emerges in Jensen Huang affair scandal - Raw Story"
-  },
-  "https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Jensen Huang’s Geopolitical Ignorance Is Implausible – Foreign Policy"
-  },
-  "https://radaronline.com/p/trump-response-violent-subway-murder-of-jacky-liang-retribution/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Trump Calls Accused Teen in Jacky Liang Subway Murder an 'Animal'"
-  },
-  "https://www.oyetimes.com/business/markets/415503-nvidia-stock-price-drop": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Nvidia Stock Price Drop: 3 Incredible Points Behind the Story"
-  },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869167": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Taipei-Shanghai forum set for Dec. 16 - Taipei Times"
-  },
-  "https://asianews.network/more-countries-raise-concern-after-chinas-water-cannon-attacks-against-philippine-vessel/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "More countries raise concern after China’s water cannon attacks against Philippine vessel – Asia News Network"
+   "title": "Schrödinger's CEO: why Jensen Huang’s claims about being both an all-seeing genius and bumbling idiot is bad news for Nvidia | TechRadar"
   }
  }
 }
