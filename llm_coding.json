@@ -1,50 +1,36 @@
 {
- "date": "2026-12-11",
- "generated_at": "2026-12-11T06:50:39.854403",
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T06:47:21.248821",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 4,
- "n_coded": 4,
+ "n_articles": 2,
+ "n_coded": 2,
  "n_relevant": 0,
  "stats": {
-  "api_calls": 4,
+  "api_calls": 2,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 33108,
-  "input_uncached": 485,
+  "cache_read": 11036,
+  "input_uncached": 261,
   "folded": 0
  },
  "articles": {
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/autonomous-drone-race-accelerates-as-year-draws-to-a-close/articleshow/136641408.cms": {
+  "https://www.koreatimes.co.kr/foreignaffairs/20261212/over-half-of-americans-back-defense-of-s-korea-in-simultaneous-conflicts-involving-taiwan-survey": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 6,
-   "title": "Autonomous drone race accelerates as year draws to a close"
+   "mentions": 10,
+   "title": "Over half of Americans back defense of S. Korea in simultaneous conflicts involving Taiwan: survey - The Korea Times"
   },
-  "https://www.news24.com/business/companies/pep-ackermans-clothes-still-made-in-sweatshops-20261211/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Pep, Ackermans clothes still made in ‘sweatshops’  – news24"
-  },
-  "https://www.ddaily.co.kr:443/page/view/2026121108442286846": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "美 수출 통제 강화에 중국 AI 업계 우회 총력…엔비디아 칩 암시장 30% 급등 - 디지털데일리"
-  },
-  "https://foreignpolicy.com/2026/12/10/jensen-huang-nvidia-affair-sex-spies-long-watch/?tpcc=recirc_trending062921": {
+  "https://www.asiaone.com:443/asia/japan-sets-532b-defence-plan-us-presses-allies-more": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Chinese TV Helps Explain Huang Spy Sex Scandal"
+   "title": "Japan sets $532b defence plan as US presses allies for more, Asia News - AsiaOne"
   }
  }
 }
