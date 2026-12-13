@@ -1,36 +1,50 @@
 {
- "date": "2026-12-12",
- "generated_at": "2026-12-12T06:47:21.248821",
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T05:24:28.637632",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 2,
- "n_coded": 2,
+ "n_articles": 4,
+ "n_coded": 4,
  "n_relevant": 0,
  "stats": {
-  "api_calls": 2,
+  "api_calls": 4,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 11036,
-  "input_uncached": 261,
+  "cache_read": 33108,
+  "input_uncached": 808,
   "folded": 0
  },
  "articles": {
-  "https://www.koreatimes.co.kr/foreignaffairs/20261212/over-half-of-americans-back-defense-of-s-korea-in-simultaneous-conflicts-involving-taiwan-survey": {
+  "https://executivedigest.sapo.pt/pyongyang-ameaca-transformar-em-alvos-bases-japonesas-com-misseis-de-longo-alcance/": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 10,
-   "title": "Over half of Americans back defense of S. Korea in simultaneous conflicts involving Taiwan: survey - The Korea Times"
+   "mentions": 8,
+   "title": "Pyongyang ameaça transformar em \"alvos\" bases japonesas com mísseis de longo alcance"
   },
-  "https://www.asiaone.com:443/asia/japan-sets-532b-defence-plan-us-presses-allies-more": {
+  "https://www.theepochtimes.com/world/scholar-warns-of-ccp-efforts-to-sway-2028-election-in-taiwan-6136118": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Scholar Warns of CCP Efforts to Sway 2028 Election in Taiwan | The Epoch Times"
+  },
+  "https://www.eurasiareview.com/13122026-kim-jong-un-in-beijing-strengthening-the-communist-alliance-and-poking-america-in-the-eye-analysis/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Kim Jong-Un In Beijing: Strengthening The Communist Alliance And Poking America In The Eye - Analysis - Eurasia Review"
+  },
+  "https://www.interest.co.nz/public-policy/141512/beijing-based-xianbai-ji-says-there-compelling-case-closer-china-new-zealand": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Japan sets $532b defence plan as US presses allies for more, Asia News - AsiaOne"
+   "title": "The upcoming Miami G20 Summit and the unravelling of the global economic order | interest.co.nz"
   }
  }
 }
