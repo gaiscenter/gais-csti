@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-14T04:34:32.395257",
-  "query_date": "2026-12-14",
-  "total_rows": 122,
+  "generated_at": "2026-12-15T10:58:39.881795",
+  "query_date": "2026-12-15",
+  "total_rows": 124,
   "dates": [
-    "11-14",
     "11-15",
     "11-16",
     "11-17",
@@ -33,10 +32,10 @@
     "12-11",
     "12-12",
     "12-13",
-    "12-14"
+    "12-14",
+    "12-15"
   ],
   "full_dates": [
-    "2026-11-14",
     "2026-11-15",
     "2026-11-16",
     "2026-11-17",
@@ -66,11 +65,11 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "series": {
     "CHN_threat": [
-      1.7967,
       0.7646,
       0.1801,
       -0.5844,
@@ -100,10 +99,10 @@
       -1.5115,
       -0.1532,
       1.5348,
-      0.3938
+      0.3938,
+      0.101
     ],
     "CHN_response": [
-      1.5222,
       0.1541,
       -0.2516,
       -0.915,
@@ -133,10 +132,10 @@
       -0.8112,
       -0.1106,
       -0.5025,
-      -0.1315
+      -0.1315,
+      -0.6714
     ],
     "USA_threat": [
-      -0.8773,
       0.6158,
       1.1611,
       -0.3098,
@@ -166,10 +165,10 @@
       -1.0994,
       -1.0614,
       -0.295,
-      -0.7714
+      -0.7714,
+      -0.6307
     ],
     "USA_response": [
-      0.1933,
       0.0047,
       -0.8207,
       -0.5489,
@@ -199,14 +198,15 @@
       -2.2512,
       -0.805,
       -0.2785,
-      -0.97
+      -0.97,
+      -1.9301
     ]
   },
   "current": {
-    "CHN_threat": 0.3938,
-    "CHN_response": -0.1315,
-    "USA_threat": -0.7714,
-    "USA_response": -0.97
+    "CHN_threat": 0.101,
+    "CHN_response": -0.6714,
+    "USA_threat": -0.6307,
+    "USA_response": -1.9301
   },
   "level": {
     "CHN_threat": "mod",
@@ -218,7 +218,6 @@
     "overall": {
       "series": {
         "CHN_threat": [
-          1.7967,
           0.7646,
           0.1801,
           -0.5844,
@@ -248,10 +247,10 @@
           -1.5115,
           -0.1532,
           1.5348,
-          0.3938
+          0.3938,
+          0.101
         ],
         "CHN_response": [
-          1.5222,
           0.1541,
           -0.2516,
           -0.915,
@@ -281,10 +280,10 @@
           -0.8112,
           -0.1106,
           -0.5025,
-          -0.1315
+          -0.1315,
+          -0.6714
         ],
         "USA_threat": [
-          -0.8773,
           0.6158,
           1.1611,
           -0.3098,
@@ -314,10 +313,10 @@
           -1.0994,
           -1.0614,
           -0.295,
-          -0.7714
+          -0.7714,
+          -0.6307
         ],
         "USA_response": [
-          0.1933,
           0.0047,
           -0.8207,
           -0.5489,
@@ -347,14 +346,15 @@
           -2.2512,
           -0.805,
           -0.2785,
-          -0.97
+          -0.97,
+          -1.9301
         ]
       },
       "current": {
-        "CHN_threat": 0.3938,
-        "CHN_response": -0.1315,
-        "USA_threat": -0.7714,
-        "USA_response": -0.97
+        "CHN_threat": 0.101,
+        "CHN_response": -0.6714,
+        "USA_threat": -0.6307,
+        "USA_response": -1.9301
       },
       "level": {
         "CHN_threat": "mod",
@@ -498,7 +498,6 @@
       },
       "series_raw": {
         "CHN_threat": [
-          1.7967,
           0.7646,
           0.0164,
           0.7416,
@@ -528,10 +527,10 @@
           -0.3063,
           3.0696,
           0.6253,
-          0.3938
+          -1.4872,
+          -0.2519
         ],
         "CHN_response": [
-          1.5222,
           0.1541,
           -0.9087,
           -0.8328,
@@ -561,10 +560,10 @@
           -0.1014,
           -1.005,
           -0.1379,
-          -0.1315
+          -1.1344,
+          -0.6095
         ],
         "USA_threat": [
-          -0.8773,
           0.6158,
           -3.2807,
           -1.8659,
@@ -594,10 +593,10 @@
           -1.0673,
           -0.5901,
           -1.5429,
-          -1.1667
+          -1.2614,
+          1.2778
         ],
         "USA_response": [
-          0.1933,
           0.0047,
           -3.3369,
           -2.1641,
@@ -627,18 +626,18 @@
           -1.61,
           -0.557,
           -1.94,
-          -1.1667
+          -3.8601,
+          0.3175
         ]
       },
       "carried_forward": {
-        "USA_threat": true,
-        "USA_response": true
+        "USA_response": true,
+        "USA_threat": true
       }
     },
     "military": {
       "series": {
         "CHN_threat": [
-          0.0,
           0.0,
           -0.1254,
           -0.0671,
@@ -668,11 +667,11 @@
           0.0247,
           0.0124,
           0.0062,
+          0.0,
           0.0
         ],
         "CHN_response": [
-          1.6667,
-          0.9091,
+          0.0,
           1.1963,
           0.9049,
           0.5501,
@@ -701,7 +700,8 @@
           0.15,
           0.075,
           0.0382,
-          0.0191
+          0.0191,
+          0.0
         ],
         "USA_threat": [
           0.0,
@@ -737,7 +737,6 @@
           0.0
         ],
         "USA_response": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -767,12 +766,13 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "current": {
         "CHN_threat": 0.0,
-        "CHN_response": 0.0191,
+        "CHN_response": 0.0,
         "USA_threat": 0.0,
         "USA_response": 0.0
       },
@@ -786,6 +786,38 @@
         "CHN_threat": [
           false,
           false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "CHN_response": [
+          false,
           false,
           true,
           true,
@@ -814,39 +846,7 @@
           true,
           true,
           true,
-          false
-        ],
-        "CHN_response": [
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
+          false,
           false
         ],
         "USA_threat": [
@@ -901,14 +901,14 @@
           false,
           false,
           false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
           false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
           false,
           false,
           false,
@@ -918,7 +918,6 @@
       },
       "series_raw": {
         "CHN_threat": [
-          0.0,
           0.0,
           0.0,
           1.4286,
@@ -948,16 +947,16 @@
           0.0368,
           0.0186,
           0.0062,
+          0.0,
           0.0
         ],
         "CHN_response": [
-          1.6667,
-          0.9091,
-          0.4762,
+          0.0,
+          0.0,
           -0.0667,
           -0.5,
           -1.2364,
-          -0.8643,
+          -0.9027,
           -0.5652,
           -0.3234,
           -0.1743,
@@ -981,6 +980,7 @@
           0.15,
           0.0759,
           0.0382,
+          0.0,
           0.0
         ],
         "USA_threat": [
@@ -1017,7 +1017,6 @@
           0.0
         ],
         "USA_response": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -1047,17 +1046,14 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
-      },
-      "carried_forward": {
-        "CHN_response": true
       }
     },
     "supply": {
       "series": {
         "CHN_threat": [
-          0.0,
           0.0,
           -1.866,
           -0.7417,
@@ -1087,11 +1083,11 @@
           -2.1343,
           -1.8458,
           -1.5791,
-          -1.3375
+          -1.3375,
+          -1.1228
         ],
         "CHN_response": [
-          -2.8444,
-          -2.4976,
+          0.0,
           0.7431,
           0.7545,
           0.2329,
@@ -1120,10 +1116,10 @@
           -2.4674,
           -0.8698,
           -1.8178,
-          -1.2252
+          -1.2252,
+          0.0
         ],
         "USA_threat": [
-          0.0,
           0.0,
           -0.8703,
           -0.3936,
@@ -1153,10 +1149,10 @@
           -1.4629,
           -2.8029,
           -2.5146,
-          -2.2281
+          -2.2281,
+          -1.6568
         ],
         "USA_response": [
-          0.0,
           0.0,
           -1.2159,
           -1.5421,
@@ -1186,25 +1182,26 @@
           -0.5945,
           -0.4846,
           -0.3936,
-          -0.3188
+          -0.3188,
+          -0.2576
         ]
       },
       "current": {
-        "CHN_threat": -1.3375,
-        "CHN_response": -1.2252,
-        "USA_threat": -2.2281,
-        "USA_response": -0.3188
+        "CHN_threat": -1.1228,
+        "CHN_response": 0.0,
+        "USA_threat": -1.6568,
+        "USA_response": -0.2576
       },
       "level": {
         "CHN_threat": "mod",
         "CHN_response": "mod",
-        "USA_threat": "low",
+        "USA_threat": "mod",
         "USA_response": "mod"
       },
       "measured": {
         "CHN_threat": [
           false,
-          false,
+          true,
           true,
           true,
           true,
@@ -1236,6 +1233,7 @@
           true
         ],
         "CHN_response": [
+          false,
           true,
           true,
           true,
@@ -1264,13 +1262,11 @@
           true,
           true,
           true,
-          true,
-          true,
+          false,
           false
         ],
         "USA_threat": [
           false,
-          false,
           true,
           true,
           true,
@@ -1292,6 +1288,7 @@
           false,
           false,
           false,
+          true,
           true,
           true,
           true,
@@ -1303,7 +1300,7 @@
         ],
         "USA_response": [
           false,
-          false,
+          true,
           true,
           true,
           true,
@@ -1338,7 +1335,6 @@
       "series_raw": {
         "CHN_threat": [
           0.0,
-          0.0,
           -2.8444,
           -1.8286,
           -2.9066,
@@ -1367,14 +1363,14 @@
           -2.3073,
           -1.9739,
           -1.6719,
-          -1.4035
+          -1.4035,
+          -1.1689
         ],
         "CHN_response": [
+          0.0,
           -2.8444,
           -2.4976,
-          -2.8444,
-          -3.2774,
-          -2.9211,
+          -2.1672,
           -2.8444,
           -1.0667,
           -2.4,
@@ -1400,10 +1396,10 @@
           -2.6088,
           -2.2723,
           -1.5315,
+          0.0,
           0.0
         ],
         "USA_threat": [
-          0.0,
           0.0,
           -1.0667,
           -0.8828,
@@ -1433,10 +1429,10 @@
           -3.5036,
           -3.1432,
           -2.7851,
-          -2.071
+          -2.071,
+          -0.7417
         ],
         "USA_response": [
-          0.0,
           0.0,
           -1.8286,
           -1.5515,
@@ -1466,19 +1462,18 @@
           -1.5805,
           -1.3301,
           -0.9202,
-          -0.758
+          -0.758,
+          -0.3936
         ]
       },
       "carried_forward": {
-        "CHN_response": true,
-        "USA_threat": true,
-        "CHN_threat": true
+        "CHN_threat": true,
+        "USA_threat": true
       }
     },
     "diplomatic": {
       "series": {
         "CHN_threat": [
-          -1.3899,
           -1.1556,
           -1.572,
           -1.8749,
@@ -1508,11 +1503,11 @@
           -0.0379,
           -0.0463,
           -0.01,
-          -0.0118
+          -0.0118,
+          -0.0059
         ],
         "CHN_response": [
-          0.675,
-          0.4154,
+          0.0,
           0.7356,
           -0.1423,
           -0.5933,
@@ -1541,10 +1536,10 @@
           0.3182,
           0.1888,
           0.1044,
-          0.0186
+          0.0186,
+          0.0093
         ],
         "USA_threat": [
-          0.0,
           0.0,
           -0.0988,
           -0.0497,
@@ -1574,11 +1569,11 @@
           -0.0017,
           -0.0016,
           -0.0634,
-          -0.0177
+          -0.0177,
+          -0.0029
         ],
         "USA_response": [
-          -0.0,
-          -0.0,
+          0.0,
           -0.1283,
           -0.0661,
           -0.5121,
@@ -1607,14 +1602,15 @@
           -0.0031,
           -0.0016,
           -0.3994,
-          -0.2091
+          -0.2091,
+          -0.1041
         ]
       },
       "current": {
-        "CHN_threat": -0.0118,
-        "CHN_response": 0.0186,
-        "USA_threat": -0.0177,
-        "USA_response": -0.2091
+        "CHN_threat": -0.0059,
+        "CHN_response": 0.0093,
+        "USA_threat": -0.0029,
+        "USA_response": -0.1041
       },
       "level": {
         "CHN_threat": "mod",
@@ -1657,8 +1653,8 @@
           true
         ],
         "CHN_response": [
-          true,
-          true,
+          false,
+          false,
           true,
           true,
           true,
@@ -1691,7 +1687,6 @@
         ],
         "USA_threat": [
           false,
-          false,
           true,
           true,
           true,
@@ -1720,10 +1715,11 @@
           true,
           true,
           true,
-          true
+          true,
+          false
         ],
         "USA_response": [
-          true,
+          false,
           true,
           true,
           true,
@@ -1758,7 +1754,6 @@
       },
       "series_raw": {
         "CHN_threat": [
-          -1.3899,
           -1.1556,
           -0.7454,
           -0.1833,
@@ -1788,12 +1783,12 @@
           -0.9794,
           1.1429,
           -0.1106,
-          -0.0277
+          -0.0277,
+          -0.0147
         ],
         "CHN_response": [
-          0.675,
-          0.4154,
-          0.2348,
+          0.0,
+          0.0,
           -0.7763,
           -0.0315,
           -0.487,
@@ -1821,10 +1816,10 @@
           0.3775,
           0.2088,
           0.1065,
-          0.0547
+          -0.2737,
+          -0.1777
         ],
         "USA_threat": [
-          0.0,
           0.0,
           -1.7778,
           -0.9375,
@@ -1854,11 +1849,11 @@
           -0.3275,
           -0.1267,
           -0.0354,
-          -0.0059
+          -0.0059,
+          0.0
         ],
         "USA_response": [
-          -0.0,
-          -0.0,
+          0.0,
           -2.281,
           -1.3111,
           -0.5,
@@ -1887,7 +1882,8 @@
           -1.3921,
           -0.7988,
           -0.4182,
-          -0.2081
+          -0.2081,
+          -0.1037
         ]
       },
       "carried_forward": {
@@ -1898,8 +1894,7 @@
     "cyber": {
       "series": {
         "CHN": [
-          0.1151,
-          0.1423,
+          0.1538,
           0.1699,
           0.2057,
           0.2017,
@@ -1928,11 +1923,11 @@
           0.135,
           0.0787,
           0.0819,
-          0.0811
+          0.0811,
+          0.1421
         ],
         "USA": [
-          0.276,
-          0.2868,
+          0.268,
           0.2344,
           0.2906,
           0.2864,
@@ -1961,22 +1956,22 @@
           0.1736,
           0.1137,
           0.1113,
-          0.0989
+          0.0989,
+          0.1704
         ]
       },
       "current": {
-        "CHN": 0.0811,
-        "USA": 0.0989
+        "CHN": 0.1421,
+        "USA": 0.1704
       },
       "series_raw": {
         "CHN": [
-          0.1151,
-          0.1423,
-          0.177,
-          0.195,
-          0.1447,
-          0.1471,
-          0.1485,
+          0.1538,
+          0.1984,
+          0.2132,
+          0.146,
+          0.1484,
+          0.1498,
           0.1538,
           0.1541,
           0.1509,
@@ -2000,16 +1995,16 @@
           0.088,
           0.0861,
           0.0794,
-          0.0811
+          0.1311,
+          0.1421
         ],
         "USA": [
-          0.276,
-          0.2868,
-          0.3096,
-          0.3072,
-          0.2,
-          0.1971,
-          0.2016,
+          0.268,
+          0.3155,
+          0.3099,
+          0.1861,
+          0.1841,
+          0.1916,
           0.1939,
           0.1865,
           0.1685,
@@ -2033,86 +2028,91 @@
           0.1232,
           0.1127,
           0.1074,
-          0.0989
+          0.1465,
+          0.1704
         ]
       }
     }
   },
   "stats": {
     "window_days": 30,
-    "run_date": "2026-12-14",
+    "run_date": "2026-12-15",
     "events": {
-      "total_events_matched": 4097,
-      "total_mentions_matched": 16746,
-      "military_events": 69,
-      "military_mentions": 304,
-      "supply_events": 99,
-      "supply_mentions": 416,
-      "diplomatic_events": 444,
-      "diplomatic_mentions": 1644,
+      "total_events_matched": 4103,
+      "total_mentions_matched": 16958,
+      "military_events": 68,
+      "military_mentions": 298,
+      "supply_events": 95,
+      "supply_mentions": 406,
+      "diplomatic_events": 441,
+      "diplomatic_mentions": 1655,
       "by_partner": {
         "CHN": {
-          "events_all": 2673,
-          "events_military": 67,
-          "events_supply": 71,
-          "events_diplomatic": 305
+          "events_all": 2699,
+          "events_military": 66,
+          "events_supply": 67,
+          "events_diplomatic": 303
         },
         "USA": {
-          "events_all": 1424,
+          "events_all": 1404,
           "events_military": 2,
           "events_supply": 28,
-          "events_diplomatic": 139
+          "events_diplomatic": 138
         }
       }
     },
     "gkg_cyber": {
-      "total_documents_matched": 2266,
+      "total_documents_matched": 2322,
       "by_partner": {
-        "CHN": 1225,
-        "USA": 1221
+        "CHN": 1292,
+        "USA": 1271
       }
     },
     "audit": {
       "enabled": true,
-      "date_audited": "2026-12-14",
-      "checked": 30,
-      "flagged": 26,
+      "date_audited": "2026-12-15",
+      "checked": 33,
+      "flagged": 30,
       "flagged_urls": [
-        "https://www.thehindubusinessline.com/news/world/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71785873.ece",
-        "https://timesofindia.indiatimes.com/world/us/democratic-senator-flags-nvidias-25-million-trump-ballroom-donation-weeks-before-china-chip-sale-approval/articleshow/136556850.cms",
-        "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-        "https://www.samaa.tv/2087361656-taiwan-us-probe-ai-server-exports-to-china",
-        "https://slguardian.org/the-blockade-has-already-begun/",
-        "https://www.techcentral.ie/nvidia-cuts-ceo-jensen-huangs-base-salary-to-1/",
         "https://globemagazine.com/california-man-pleads-guilty-to-smuggling-hundreds-of-illegally-captured-turtles-to-taiwan/",
-        "https://www.brnow.org/news/jensen-huangs-sbc-roots-among-the-ironies-of-history/",
-        "https://www.techtimes.com/articles/332275/20261207/nvidia-10-q-delay-quarterly-report-late-company-withdraws-reliance-pwc-controls-report.htm",
-        "https://city.udn.com/2976/7247294?raid=7301372",
-        "https://dailypioneer.com/world/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china",
-        "https://www.eurasiareview.com/08122026-global-exports-to-reach-a-hew-high-of-41-trillion-in-2026-oped/",
-        "https://lestimes.com/?p=92188",
-        "https://larazon.pe/allen-lien-ceo-de-acer-medical-la-inteligencia-artificial-puede-cubrir-el-deficit-mundial-de-medicos-y-enfermeras/",
-        "https://bdnews24.com/world/asia-pacific/sxvmbayvtx",
-        "https://www.bursahakimiyet.com.tr/dunya/nvidia-ceo-sunun-maasi-1-dolara-dusuruldu-jensen-huang-icin-dikkat-ceken-karar-1769852",
+        "https://www.index.hr/vijesti/clanak/zamjenik-gradonacelnika-sangaja-stigao-na-tajvan-docekali-ga-prosvjednici/2868750.aspx?index_tid=1257581&index_ref=naslovnica_vijesti_najnovije_d",
+        "https://www.techcentral.ie/nvidia-cuts-ceo-jensen-huangs-base-salary-to-1/",
+        "http://www.strategypage.com/%5Chtmw%5Chtlead%5Carticles%5C20261212100717.aspx",
+        "https://www.straitstimes.com/asia/shanghai-vice-mayor-arrives-in-taipei-for-only-remaining-high-level-china-taiwan-dialogue",
         "https://www.taipeitimes.com/News/editorials/archives/2026/12/11/2003869250",
-        "https://www.eurasiareview.com/09122026-the-taiwan-dilemma-why-washington-not-beijing-is-racing-against-time-analysis/",
-        "https://www.rfa.org/english/china/2026/12/13/china-tibet-g20-trump-xi-talk/",
-        "https://www.independent.co.uk/asia/east-asia/china-philippine-coast-guard-water-b3097476.html",
-        "https://www.lrt.lt/naujienos/lietuvoje/2/3137351/budrys-apie-dialoga-su-baltarusija-kalbetis-galime-nepolitiniu-lygiu",
+        "https://timesofindia.indiatimes.com/world/us/democratic-senator-flags-nvidias-25-million-trump-ballroom-donation-weeks-before-china-chip-sale-approval/articleshow/136556850.cms",
+        "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing/",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869517",
+        "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869515",
+        "https://city.udn.com/2976/7247294?raid=7301372",
+        "https://biz.chosun.com/international/international_general/2026/12/15/UKSTHXN3JVAPNLWKE33O6TLW3Y/",
         "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html",
-        "https://www.freemalaysiatoday.com/category/world/2026/12/07/taiwan-expects-even-greater-chinese-pressure-in-xi-jinping-s-fourth-term",
-        "https://www.thehindu.com/news/international/taiwan-mulls-tighter-chip-export-controls-amid-us-efforts-to-curb-shipments-to-china/article71786466.ece",
-        "https://www.winnipegfreepress.com/world/2026/12/07/trump-spent-almost-his-entire-campaign-war-chest-on-midterms-but-could-not-stave-off-historic-losses",
-        "https://ksevradio.com/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/"
+        "https://www.moneycontrol.com/news/business/india-us-trade-deal-puts-india-in-second-lowest-us-tariff-band-in-asia-14103998.html",
+        "https://www.express.co.uk/news/world/2273445/baba-vanga-s-chilling-2027-predictions-ww3-putin-exit-mysterious-disease",
+        "https://www.eurasiareview.com/09122026-the-taiwan-dilemma-why-washington-not-beijing-is-racing-against-time-analysis/",
+        "https://www.lalibre.be/dernieres-depeches/2026/12/15/une-delegation-chinoise-effectue-une-rare-visite-a-taiwan-X4JFXYSTSZCOXP7VEXUGWCNL5Y/",
+        "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
+        "https://www.straitstimes.com/asia/east-asia/chinese-delegation-makes-rare-trip-to-taiwan",
+        "https://www.timeslive.co.za/opinion/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close/",
+        "https://lestimes.com/?p=92188",
+        "https://www.prokerala.com/news/articles/a1849168.html",
+        "https://focustaiwan.tw/politics/202612140009",
+        "https://www.asiaone.com:443/world/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace",
+        "https://www.eurasiareview.com/15122026-taipeis-strategic-calibration-implications-of-taiwans-local-elections-analysis/",
+        "https://english.news.cn/20261215/d99ecab102334aa4a68b38e6bd0660af/c.html",
+        "https://ksevradio.com/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/",
+        "https://www.bursahakimiyet.com.tr/dunya/nvidia-ceo-sunun-maasi-1-dolara-dusuruldu-jensen-huang-icin-dikkat-ceken-karar-1769852",
+        "https://www.eurasiareview.com/08122026-global-exports-to-reach-a-hew-high-of-41-trillion-in-2026-oped/"
       ],
       "corrections_applied": 11,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 29,
+      "api_calls": 32,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 47619,
-        "output_tokens": 6690,
+        "input_tokens": 56247,
+        "output_tokens": 7472,
         "cache_write": 0,
         "cache_read": 0
       },
@@ -2121,14 +2121,12 @@
       "carried_forward_fields": [
         "diplomatic.USA_response",
         "diplomatic.USA_threat",
-        "military.CHN_response",
         "overall.USA_response",
         "overall.USA_threat",
-        "supply.CHN_response",
         "supply.CHN_threat",
         "supply.USA_threat"
       ],
-      "carried_forward_count": 8
+      "carried_forward_count": 6
     }
   },
   "partner_names": {
@@ -2137,6 +2135,54 @@
   },
   "note": "CSTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
+    "overall": {
+      "USA_response": [],
+      "CHN_threat": [
+        {
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869513",
+          "goldstein": -2.0,
+          "mentions": 8,
+          "actor1": "CHINA",
+          "actor2": "TAIPEI",
+          "event_code": "090",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/chinese-delegation-makes-rare-trip-to-taiwan",
+          "goldstein": 1.9,
+          "mentions": 8,
+          "actor1": "CHINESE",
+          "actor2": "TAIWAN",
+          "event_code": "042",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "USA_threat": [],
+      "CHN_response": [
+        {
+          "url": "https://www.index.hr/vijesti/clanak/zamjenik-gradonacelnika-sangaja-stigao-na-tajvan-docekali-ga-prosvjednici/2868750.aspx",
+          "goldstein": 2.8,
+          "mentions": 2,
+          "actor1": "TAIWAN",
+          "actor2": "CHINA",
+          "event_code": "043",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/chinese-delegation-makes-rare-trip-to-taiwan",
+          "goldstein": 1.9,
+          "mentions": 2,
+          "actor1": "TAIPEI",
+          "actor2": "BEIJING",
+          "event_code": "042",
+          "title": null,
+          "days_ago": 0
+        }
+      ]
+    },
     "diplomatic": {
       "CHN_threat": [
         {
@@ -2147,11 +2193,9 @@
           "actor2": "TAIPEI",
           "event_code": "042",
           "title": "Taipei-Shanghai forum set for Dec. 16 - Taipei Times",
-          "days_ago": 5
+          "days_ago": 6
         }
       ],
-      "USA_response": [],
-      "USA_threat": [],
       "CHN_response": [
         {
           "url": "https://ksevradio.com/taiwans-first-new-us-made-skyguardian-drones-enter-service/",
@@ -2161,16 +2205,14 @@
           "actor2": "BEIJING",
           "event_code": "016",
           "title": "Taiwan’s first new US-made ‘SkyGuardian’ drones enter service - KSEV Radio 700",
-          "days_ago": 6
+          "days_ago": 7
         }
-      ]
-    },
-    "overall": {
-      "USA_threat": [],
-      "USA_response": []
+      ],
+      "USA_response": [],
+      "USA_threat": []
     },
     "supply": {
-      "CHN_response": [],
+      "CHN_threat": [],
       "USA_threat": [],
       "USA_response": [
         {
@@ -2181,53 +2223,9 @@
           "actor2": "AMERICAN",
           "event_code": "061",
           "title": null,
-          "days_ago": 6
-        }
-      ],
-      "CHN_threat": []
-    },
-    "military": {
-      "CHN_threat": [
-        {
-          "url": "https://news.webindia123.com/news/Articles/World/20261207/4529244.html",
-          "goldstein": -2.0,
-          "mentions": 2,
-          "actor1": "CHINA",
-          "actor2": "TAIWAN",
-          "event_code": "090",
-          "title": "Taiwan detects 3 PLA aircraft sorties, 6 PLAN vessels near its territory",
           "days_ago": 7
         }
-      ],
-      "CHN_response": []
+      ]
     }
-  },
-  "commentary": {
-    "ko": "중국에서 대만으로의 외교 채널이 하락했다. 타이베이-상하이 포럼 개최 예정 보도가 협력 신호로 작용했다. 대만에서 중국으로의 전체 관계는 소폭 상승했는데, 이는 미국산 드론 도입 보도의 영향으로 보인다. 한편 중국의 군사 활동 감지 보도에도 불구하고 중국에서 대만으로의 군사 채널은 보합을 유지했다. 대만-미국 관계는 전반적으로 협력 기조를 나타냈다.",
-    "en": "The diplomatic channel from China to Taiwan moved downward, as the reported Taipei-Shanghai forum set for December 16 signaled cooperation. Taiwan's overall stance toward China edged upward, apparently reflecting coverage of Taiwan's new US-made SkyGuardian drone deployment. Despite reports of Chinese military aircraft and vessel activity near Taiwan, the military channel from China to Taiwan remained flat. Taiwan-US relations overall maintained a cooperative tone.",
-    "zh": "中國對臺灣的外交管道下降，臺北-上海論壇預定於12月16日舉辦的報導顯示合作信號。臺灣對中國的整體關係小幅上升，似乎受到臺灣部署美國製造無人機報導的影響。儘管有中國軍機及軍艦在臺灣周邊活動的報導，中國對臺灣的軍事管道仍保持平穩。臺灣與美國的關係整體維持合作基調。",
-    "sources": [
-      {
-        "url": "https://ksevradio.com/taiwans-first-new-us-made-skyguardian-drones-enter-service/",
-        "title": "Taiwan’s first new US-made ‘SkyGuardian’ drones enter service - KSEV Radio 700",
-        "actor1": "TAIWAN",
-        "actor2": "BEIJING"
-      },
-      {
-        "url": "https://news.webindia123.com/news/Articles/World/20261207/4529244.html",
-        "title": "Taiwan detects 3 PLA aircraft sorties, 6 PLAN vessels near its territory",
-        "actor1": "CHINA",
-        "actor2": "TAIWAN"
-      },
-      {
-        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869167",
-        "title": "Taipei-Shanghai forum set for Dec. 16 - Taipei Times",
-        "actor1": "CHINA",
-        "actor2": "TAIPEI"
-      }
-    ],
-    "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-14T04:36:21.304730",
-    "basis": "index values and the audited records listed in sources; no external search"
   }
 }
