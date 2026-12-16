@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "prompt_version": 3,
-  "saved_at": "2026-12-16T06:49:31.540561",
+  "saved_at": "2026-12-16T21:57:14.584699",
   "entries": {
     "https://ianslive.in/trump-says-nvidias-huang-could-work-for-china-if-treated-badly-enough-in-us--20261216073002|020|pos": {
       "ok": false,
@@ -477,6 +477,524 @@
         "c2": true,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 TSMC의 매출 증가와 미국 애리조나 공장 착공식을 다루고 있으며, 이는 대만 기업의 경제 활동이지 대만 정부와 미국 정부 간의 직접적인 국가급 행위(외교, 군사, 안보 관련 상호작용)가 아닙니다. 조건2: 예 — 기사의 논조는 경제 성장, 국제 협력, 투자 확대 등 긍정적이고 우호적인 내용으로 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.minuto30.com/trump-y-xi-acordaron-cooperar-en-semiconductores-y-trump-dijo-que-no-respalda-a-taiwan/464649/|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump y Xi acordaron cooperar en semiconductores y Trump dijo que no respalda a Taiwán | Minuto30",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 반도체 협력 협의이며, 대만은 Trump이 \"대만 총통을 지지하지 않는다\"는 발언 맥락에서만 언급되어 있어 미국-대만 간의 직접적인 국가급 행위나 상호작용이 아닙니다. 조건2: 해당 없음 — 조건1이 충족되지 않음. 최종: 아니오"
+      }
+    },
+    "https://www.laprensa.com.ar/Trump-pacta-con-Xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-578794.note.aspx|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés - El mundo | Diario La Prensa",
+      "text_len": 2500,
+      "paragraph_1": "Los presidentes de China y Estados Unidos, Xi Jinping y Donald Trump, acordaron cooperar en el sector de los semiconductores durante su encuentro en Miami, en el que el mandatario estadounidense aseguró que Washington no respalda las actuaciones del presidente taiwanés, Lai Ching-te, según la Cancillería china.",
+      "paragraph_2": "De acuerdo con un comunicado en la página web del Ministerio de Exteriores chino, Trump expresó su disposición a que Estados Unidos exporte más chips al país asiático y ambos dirigentes acordaron cooperar en este ámbito para lograr \"beneficios mutuos\", sin precisar más detalles.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간의 반도체·AI 협력이며, 대만은 Trump의 \"대만 지도자를 지지하지 않는다\"는 발언 맥락에서만 언급되어 미국과 대만 사이의 직접적인 국가 간 사건(군사행동, 위협, 갈등)을 다루지 않습니다. 조건2: 예 — 기사 내용(반도체 협력 합의, AI 협력 메커니즘, 대만 문제에서 미국이 중국 입장 수용)은 미국-중국 간 우호적·협력적 성격과 일"
+      }
+    },
+    "https://www.geo.tv/latest/695289-nvidia-ceo-huang-acknowledges-more-affairs-with-foreigners|112|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia CEO Huang 'acknowledges' more affairs with foreigners",
+      "text_len": 2500,
+      "paragraph_1": "Published December 16, 2026",
+      "paragraph_2": "Nvidia CEO Jensen Huang admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week, two sources familiar with his testimony told Reuters.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Nvidia CEO의 개인적 비리(부정행위, 외국인과의 불륜)를 다루고 있으며, 대만은 Huang이 대만 여성과 관계를 가졌다는 곁언급만 있을 뿐 미국-대만 간 국가급 행위나 상호작용이 아닙니다. 조건2: 예 — 기사의 논조는 Huang의 비리, 도덕적 문제, 경영 적합성 의문 등으로 부정적이며, 이는 갈등적/부정적 코딩과 일치합니다. 조건3: 해당 없음 — 조건1"
+      }
+    },
+    "https://www.ibtimes.co.uk/nvidia-ceo-jensen-huang-faces-foreign-relationship-scrutiny-1839080|112|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Jensen Huang's New Sex Scandal: More Foreign Affairs Trigger Fresh US Security Fears for NVIDIA Again | IBTimes UK",
+      "text_len": 2500,
+      "paragraph_1": "NVIDIA chief executive Jensen Huang is facing fresh scrutiny after reportedly acknowledging sexual relationships with women from Taiwan and Slovenia during classified congressional testimony, deepening a scandal that has put his judgement, corporate oversight and America's AI security under the spotlight.",
+      "paragraph_2": "The revelations, reported by Reuters, The New York Times and CNBC on 15 and 16 December, follow Huang's earlier admission of an affair with Alice Huang , a former chief executive of Singapore-based Megaspeed. US officials have alleged that Alice Huang had links to Chinese intelligence, an allegation Beijing denies.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 NVIDIA CEO 개인의 사생활 스캔들과 미국 의회의 보안 심문을 다루고 있으며, 대만 정부와 미국 정부 간의 직접적 행위(위협, 무력시위, 영공·영해 침범, 공식 성명 등)가 없습니다. 조건2: 예 — 기사의 실제 논조는 보안 우려, 스캔들, 의회의 엄격한 질문 등으로 일관되게 부정적이며, GoldsteinScale -2.0과 일치합니다. 조건3: 해당없음 — "
+      }
+    },
+    "http://www.bignewsnetwork.com/news/279507229/texas-governor-abbott-announces-tsmc-expansion-in-brazos-county-with-usd-226-billion-investment|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Texas Governor Abbott announces TSMC expansion in Brazos County with USD 22.6 billion investment",
+      "text_len": 2500,
+      "paragraph_1": "New Delhi [India], December 16 (ANI): Taiwan Semiconductor Manufacturing Corporation (TSMC) selected Brazos County for a new semiconductor manufacturing campus, representing a USD 22.6 billion investment that will create 2,099 jobs in the first phase, according to the Office of the c.",
+      "paragraph_2": "Texas' outgoing Governor Greg Abbott announced the development on Tuesday.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 미국 텍사스주와 대만 반도체 기업(TSMC) 간의 경제투자 협력으로, 대만 국가/정부와 미국 국가/정부 간의 직접적인 국가급 행위를 다루지 않으며, 국방·안보·군사 관련 일방적 행위(위협, 무력시위, 영토침범 등)도 없습니다. 조건2: 예|아니오 — 기사 논조는 경제협력·투자·일자리 창출로 명확히 협력적이고, GoldsteinScale +2.8의 긍정적 분류와 "
+      }
+    },
+    "https://www.ibtimes.co.uk/jensen-huang-additional-affairs-congressional-testimony-1839156|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "NVIDIA CEO Jensen Huang Reportedly Told House Panel He Had Affairs With More Women Abroad and in Taiwan | IBTimes UK",
+      "text_len": 2500,
+      "paragraph_1": "NVIDIA chief executive Jensen Huang reportedly disclosed further extramarital relationships with foreign women during closed-door congressional testimony last week. The reported relationships involved a woman in Taiwan and at least one other foreign national, but their timing remains unclear.",
+      "paragraph_2": "The disclosures followed public testimony before the Senate Banking Committee earlier this month, when Huang acknowledged affairs with Alice Huang and an NVIDIA employee. His relationship with Alice Huang has drawn scrutiny because of allegations about her connections to Chinese intelligence services .",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 NVIDIA CEO의 개인적 외도 관계에 관한 것으로, 대만과 미국 정부/국가 간의 사건이 아니라 개인의 사생활 문제입니다. 조건2: 아니오 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 대만 침략 야욕, 중국의 해상 군사 작전(6-7월 특별 해양집행 작전), 대만의 군사훈련(한광 연습) 등 중국과 대만 사이의 직접적인 안보 갈등과 군사 대립을 주요 내용으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 \"강한 침략 야욕\", 중국의 압박 작전, 대만의 침략 대비 군사훈련 등 갈등적이고 위협적인 내용이 주를 이루므로, +7.0의 "
+      }
+    },
+    "https://aa.com.tr/en/opinion/opinion-constrained-at-home-unbound-abroad-trumps-final-two-years/4160931|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Constrained at home, unbound abroad: Trump's final two years",
+      "text_len": 2500,
+      "paragraph_1": "Peter Trubowitz is Professor of International Relations and Director of the Phelan US Centre at the London School of Economics and Political Science, and Associate Fellow at Chatham House Royal Institute of International Affairs.",
+      "paragraph_2": "After a sweeping midterm defeat, the central question in Washington, and in capitals around the world, is how much the results actually box US President Donald Trump in. Specifically, how much room does he still have to make foreign policy decisions over the next two years? The short answer is a great deal.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 트럼프의 국내외 정책 자유도에 관한 일반적인 논의일 뿐, 시진핑과 대만 간의 직접적인 국가급 상호작용(군사행동, 외교회담, 갈등 등)을 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - KSEV Radio 700",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI, Dec 16 (Reuters) – Taipei Mayor Chiang Wan-an called on Wednesday for less confrontation with China during a forum attended by a deputy Shanghai mayor, the only remaining high-level official talks mechanism between the two sides.",
+      "paragraph_2": "China views democratically governed Taiwan as its own territory and refuses to speak with President Lai Ching-te, whom it calls a “separatist”. China’s military operates around Taiwan on a daily basis.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만과 중국 간의 직접적인 국가급 상호작용을 다루고 있으며, 중국의 일방적 군사활동(전함 7척 운용, 드론 비행)이 대만의 안보에 직접 영향을 미치는 사건이 포함되어 있습니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적이고 긴장된 상황입니다. 겉으로는 대화와 협력을 호소하는 내용이지만, 중국의 계속된 군사활동, \"분리주의자\" 비난, \"독립과 평화는 양립불가능\"이라는"
+      }
+    },
+    "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taipei and Shanghai hold annual forum amid rgional tensions | News.az",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 타이베이와 상하이 간의 구체적인 사건 내용을 확인할 수 없습니다. 조건2: 아니오 — 기사 본문 내용이 없어 실제 논조가 협력적/긍정적인지 검증할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump reportedly says US willing to export more chips to China, during dinner with Xi at end of G20 summit - ABC News",
+      "text_len": 2500,
+      "paragraph_1": "Topic: World Politics",
+      "paragraph_2": "Donald Trump and Xi Jinping had dinner at the Trump National Doral golf club in Miami. ( Reuters: Jonathan Ernst )",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 정상회담과 반도체 수출 협력이며, 대만은 중국의 언급(\"대만 독립과 평화는 양립 불가\")과 트럼프의 대만 정책 불변 언급으로만 곁가지로 등장하고 대만-중국 간의 직접적인 행위나 상호작용이 주가 되지 않습니다. 조건2: 예 — 기사의 실제 논조는 미국-중국 간 협력과 대화(칩 수출 의사, 상호 이익 추구)로 우호적이므로, 갈등적/부정적 코드"
+      }
+    },
+    "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia CEO Jensen Huang admitted to more affairs with foreign women during closed-door congressional grilling: report",
+      "text_len": 2500,
+      "paragraph_1": "Jensen Huang reportedly acknowledged last week during close-door congressional testimony that he had sex with more foreign women than just his alleged spy mistress Alice Huang.",
+      "paragraph_2": "The embattled Nvidia CEO revealed that he had affairs with a woman in Taiwan and at least one other foreign national, the New York Times reported on Tuesday.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Nvidia CEO의 개인적인 외도 스캔들을 다루고 있으며, 대만과 중국 정부 간의 국가급 행위(군사행동, 외교관계, 안보 위협 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 CEO의 도덕적 문제와 국가안보 위험(중국 정보기관과의 연계 의심)을 비판적으로 보도하고 있으므로 부정적 내용이지만, GDELT는 이를 긍정적 코드(+2.8)로 분류했습"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869579|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "NSB flags Chinese student over fake ROC passport video - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "A woman who claimed on Douyin (抖音) to be a Taiwanese university student holding both a Republic of China (ROC) passport and a Chinese identification card is actually a Chinese exchange student who displayed a counterfeit ROC passport after returning to China, National Security Bureau (NSB) Director-General Tsai Ming-yen (蔡明彥) said today.",
+      "paragraph_2": "Tsai made the remarks while attending a meeting of the Legislative Yuan’s Foreign Affairs and National Defense Committee, which was reviewing the bureau’s budget for next year.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 개별 중국 유학생의 위조 여권 사건과 대만 내 조직범죄 모집 의혹을 다루고 있으며, 중국 정부의 국가급 행위나 대만에 대한 직접적 안보 위협(군사행동, 영공침범 등)이 아닌 비국가행위자 수준의 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국 측의 위조 여권 사용, 조직범죄 네트워크 모집, 주민 대출 사기 등 적대적·위협적 행위를 비판하고 있으나, GDELT"
+      }
+    },
+    "https://www.taipeitimes.com/News/feat/archives/2026/12/17/2003869601|192|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Notes from Central Taiwan: Cheng Li-wun: 2015 redux? - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "The presidential election is just a year or so away. The Chinese Nationalist Party (KMT) has taken a grievous blow in recent local elections. Still, it controls the legislature. Who will be the presidential candidate for the KMT? Will it be the radical pro-China female who attacks the US, wants to move Taiwan into the orbit of the People’s Republic of China (PRC) and hates on the Democratic Progressive Party (DPP)? Will it be the mayor of an important city? Will it be some currently unknown local politician with unrestrained ambitions? A longtime party hack widely despised? Infighting in the KMT is displaying its structural rifts as it searches for an alternative to the female radical with fringe views.",
+      "paragraph_2": "Yes, it is the spring of 2015. Again. History doesn’t repeat, but it does rhyme fairly prettily.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 국내 정치(KMT 당내 대선 후보 경선)를 다루고 있으며, 중국 정부나 국가급 행위자의 대만을 겨냥한 직접적인 행위(군사위협, 무력시위, 영공침범 등)가 전혀 없습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 조건3: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 최종: 아니오"
+      }
+    },
+    "https://cyprusnews.eu/strategist/taipei-kai-sagkai-ypegrapsan-dyo-mnimonia-kai-kratoun-anoichto-ton-dialogo-sta-stena-tis-taivan/|057|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Ταϊπέι και Σαγκάη υπέγραψαν δύο μνημόνια και κρατούν ανοιχτό τον διάλογο στα Στενά της Ταϊβάν - CyprusNews.eu",
+      "text_len": 460,
+      "paragraph_1": "Strategist Ai | AI Takeaways",
+      "paragraph_2": "Η Ταϊπέι φιλοξένησε τη 17η συνάντηση των δύο πόλεων, παρουσία του αντιδημάρχου της Σαγκάης Λου Σαν. Ο δήμαρχος της Ταϊπέι δεσμεύτηκε ότι οι ανταλλαγές θα συνεχιστούν για τα επόμενα τέσσερα χρόνια. Οι δύο συμφωνίες καλύπτουν συνεργασία ανάμεσα σε δημοτικές υπηρεσίες.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 상하이와 타이페이 시(市) 간의 지방정부 차원 협력(운송, 패션산업)을 다루고 있으며, 국가 간 또는 국가를 겨냥한 군사/안보 행위가 아닙니다. 조건2: 예 — 기사의 실제 논조는 두 도시 간 대화 유지, 협력 협약 체결 등 우호적·협력적 내용으로, GoldsteinScale +8.0(협력/긍정)과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://city.udn.com/2976/7240019?raid=7301545|173|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "日本國會選舉--S. Khalil/K. Ng - 時事論壇 - udn城市",
+      "text_len": 2500,
+      "paragraph_1": "下文標題顯示 ： 作者缺乏宏觀視野外，對 國際現勢 一無所知 ( 該欄 2026/02/08 第二篇 ) 。 日本大選 自民黨獨拿 2/3 席次創戰後紀錄 ，亞洲進入高市早苗時代！為何能壓倒性獲勝？給足日人「三感」 今周刊， 2026-02-09",
+      "paragraph_2": "The real reason behind China’s fury toward Japan’s Takaichi Analysis by Simone McCarthy, CNN, 11/21/25 Weeks into the job, Japan ’s new leader has come face-to-face with what it means to cross China ’s red line on Taiwan. In the days since Sanae Takaichi suggested her country could respond militarily if China were to move to take control of Taiwan by force, Beijing has pulled out its economic pressure playbook: warning its citizens against travel and study there, suggesting there’ll be no market in China for Japan’s seafood exports, and unleashing a wave of wall-to-wall nationalist fervor pointed at the prime minister. The furor appears carefully calibrated to send a warning to Japan – and other countries in the region – of what could happen if they even consider taking a stance at odds with China on Taiwan, the self-ruled democratic island that Beijing claims as its own territory. But the spat, which shows no sign of abating roughly two weeks on, also reveals something else: Beijing’s deep-seated concerns about the potential for changing military postures in Asia – as US allies ramp up defense spending and coordination in the face of its own rising military might . No other country piques those concerns like Japan, whose Imperial Army in the 20th century invaded, occupied and waged atrocities on China and, decades earlier, colonized Taiwan – key pain points in China’s so-called “century of humiliation” at the hands of foreign powers. Anti-Japanese sentiment has simmered in the country since that time – flaring up and gaining traction in recent years with nationalist hardliners’ voices becoming increasingly mainstream in China under strongman leader Xi Jinping. Reinforcing the ruling Communist Party’s longstanding determination to ensure history can never repeat itself, Xi has rapidly modernized China’s military and grown its global influence. Now, in Beijing’s eyes, Takaichi’s comments reveal that Japan does not respect the vast rebalancing of power that’s positioned China as an ascendant superpower – and that it has military ambitions that could threaten China’s rise. “For the first time, a Japanese leader has expressed ambitions for armed intervention in Taiwan and issued a military threat against China,” a commentary in the Communist Party mouthpiece People’s Daily said earlier this week. “Behind this lies the dangerous attempt by Japan’s right-wing forces to break free from the constraints of the pacifist constitution and seek the status of a ‘military power.’” Japan’s ‘militarism’ Japan has made a sweeping shift in its security posture in recent years, veering away from the pacifist constitution imposed on it by the United States in the aftermath of World War II, to boost its defense budget and acquire counterstrike capabilities. That’s come as Beijing has ramped up its military activities in the region, including around Taiwan – and as the US has pushed its allies for more burden-sharing on defense spending. Previous Japanese leaders avoided discussing Taiwan in the context of a military response, but politicians – particularly among right wingers in Takaichi’s party – are increasingly wary of the implications for Tokyo if Beijing attacks Taiwan, which sits strategically to Japan’s south. This sentiment has resulted in a growing impetus to further expand Japan’s defense spending and even change the constitution. Now Takaichi, a hawkish figure who has previously drawn Beijing’s ire for questioning some of the narratives around imperial Japan’s culpability for its war atrocities, has taken the step of speaking plainly on the Taiwan issue. In the first days of her term, she also called for closer security ties with the US and is moving to accelerate the country’s defense build-up. In Beijing’s eyes, according to a social media account linked to the Chinese military, such efforts run the risk of seeing “the ‘ghost’ of militarism” reemerge “to wreak havoc in the world.” And that’s why some on the Japanese side feel that Beijing is lashing out now “to box Takaichi in and put her on the back foot early on – so she will be more reluctant to push forward on Japan’s investment in defense,” according to Chong Ja Ian, an associate professor at the National University of Singapore. Japanese troops killed more than 200,000 unarmed civilians during its occupation, and raped and tortured tens of thousands of women and girls, in what is known as the Nanjing Massacre, one of the most notorious wartime atrocities of the 20th century. Japan has repeatedly apologized and expressed remorse for its wartime atrocities. That era, however, has been front and center in China this year as Beijing marks the 80th anniversary of the end of the World War II, when Japan’s surrender to Allied Forces freed China from its occupation and saw Taiwan handed over to the Nationalist-run Chinese government. The Chinese Communist Party established the People’s Republic of China in 1949 after emerging victorious from a civil war, while the defeated Nationalists retreated to Taiwan. Beijing has used the anniversary to justify its claim to the island – and broadcast concern about what it sees as Japan’s turn toward militarism. China sees taking control of Taiwan as a core piece of the “national rejuvenation” that it must complete by mid-century – a goal that, if Beijing decides must be achieved by force, could be heavily complicated by a stronger Japan.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 아니오 — 기사의 실질적 내용은 일본의 고시 다카이치 총리의 대만 발언에 대한 중국의 반발이며, 중국-대만 간의 직접적인 행위(군사행동, 위협, 침범 등)를 다루지 않고 있다. 조건2: 예 — 기사의 논조는 중국의 경제적·외교적 압박 조치(여행 금지 경고, 수산물 수출 제한 위협, 민족주의 여론 조성)와 일본에 대한 비난으로 일관되어 있으며, 이는 \"갈등적/부정적\" 성격과 일치한다."
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869581|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Beijing cites ‘one China’ in blocking SEF visits - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "China’s Taiwan Affairs Office (TAO) today said Beijing has denied entry to Straits Exchange Foundation (SEF) officials over the past two years because Taipei refuses to recognize the “1992 consensus,” which embodies the “one China” principle.",
+      "paragraph_2": "The so-called “1992 consensus” refers to a tacit understanding between the Chinese Nationalist Party (KMT) and the Chinese Communist Party that both sides of the Strait acknowledge there is “one China,” with each side having its own interpretation of what “China” means.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 핵심은 중국이 대만 SEF 관계자의 방문 신청을 거부한 일방적 제한 조치이며, 이는 양측 간 정부급 행위자의 직접적 충돌/갈등에 해당합니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 입장 관철을 위한 방문 차단, 대화 채널 중단, 조건부 요구 등 갈등적이고 제한적인 내용인데, GoldsteinScale +3.4는 협력적/긍정적 상호작용을 의미하므로 명백한 불일"
+      }
+    },
+    "https://news.ltn.com.tw/news/focus/breakingnews/5675055|037|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "《TAIPEI TIMES》 Consensus reached on Xiamen airport: CAA - 焦點 - 自由時報電子報",
+      "text_len": 2500,
+      "paragraph_1": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。",
+      "paragraph_2": "The Kinmen Airport is pictured in this photograph in 2022.\r\nPhoto: CNA",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 새로운 공항 개장이 대만의 금문 공항 운영과 항공안전에 직접 영향을 미치는 사안으로, 대만-중국 두 정부 간의 직접적인 양자 이슈를 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 항공안전 우려, 투명성 부족에 대한 대만의 항의, 국가 주권 및 안보 문제 등 갈등과 우려 사항을 중심으로 다루고 있으며, \"협력적/긍정적\" 성격보다는 양측 간의 긴장과 보호"
+      }
+    },
+    "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Pekín propone compartir polémico nuevo aeropuerto de Xiamen con islas taiwanesas de Kinmen - Mundo - ABC Color",
+      "text_len": 2500,
+      "paragraph_1": "En una rueda de prensa, el portavoz de la Oficina de Asuntos de Taiwán del Consejo de Estado (Ejecutivo chino) Chen Binhua indicó que el aeropuerto de Xiang'an sustituirá el próximo 21 de enero al de Gaoqi, operativo desde hace 43 años, y tendrá capacidad para gestionar 45 millones de pasajeros y 750.000 toneladas de carga anuales.",
+      "paragraph_2": "En una rueda de prensa, el portavoz de la Oficina de Asuntos de Taiwán del Consejo de Estado (Ejecutivo chino) Chen Binhua indicó que el aeropuerto de Xiang'an sustituirá el próximo 21 de enero al de Gaoqi, operativo desde hace 43 años, y tendrá capacidad para gestionar 45 millones de pasajeros y 750.000 toneladas de carga anuales.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 중국의 새로운 공항 건설 프로젝트이며, 대만(킨먼)과의 관계는 경제협력 제안의 대상일 뿐 중국이 대만을 직접 겨냥한 군사적·안보적 행위(미사일, 무력시위, 영공침범, 위협 등)를 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 중국이 제안한 공항 공유를 통한 경제협력으로, 긍정적 코드(GoldsteinScale +3.0, CAMEO 020)와 일치"
+      }
+    },
+    "https://www.933thedrive.com/2026/12/16/taiwan-says-it-has-signed-economic-framework-agreement-with-japan/|138|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan says it has signed economic framework agreement with Japan | 93.3 The Drive",
+      "text_len": 1000,
+      "paragraph_1": "TAIPEI, Dec 16 (Reuters) – Taiwan’s government said on Wednesday that it had signed ​an economic framework agreement ‌with Japan, aiming to deepen the partnership between Taipei and Tokyo.",
+      "paragraph_2": "• Taiwan’s Office of Trade Negotiations said ‌in ​a statement ⁠that the deal ⁠covers five areas, including economic resilience, trade facilitation and disaster risk management",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만-일본 간 경제협력 협정이며, 중국-대만 간의 직접적인 행위(위협, 무력시위, 영공침범 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 대만-일본 간의 경제협력으로 우호적이나, GDELT가 부정적 코드(GoldsteinScale: -7.0)를 부여했으므로 불일치합니다. 조건3: 아니오 — 기사의 부정적 논조(중국의 불만)는 제3"
+      }
+    },
+    "https://www.gazetadopovo.com.br/mundo/china-propoe-dividir-novo-aeroporto-de-xiamen-com-kinmen-em-taiwan-neve-cancela-225-voos/|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "China quer dividir aeroporto de Xiamen com Kinmen, em Taiwan",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 중국이 샤먼 신공항의 금문섬(대만 영토) 공동 사용을 제안하는 것으로, 대만의 안보와 영토주권에 직접 영향을 미치는 중국의 일방적 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 협력 제안(경제발전, 주민복지 개선)이고, 대만 측의 보안 우려만 제기할 뿐 갈등적·충돌적 행위를 보도하지 않습니다. 조건3: 해당 없음 — 조건2가 불만족되어 평가 불필요 최종: 아니오"
+      }
+    },
+    "http://arabic.news.cn/20261216/0a7fa9798f154d63bb166ffc9cb57953/c.html|130|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "البر الرئيسي الصيني يحذر من اتخاذ إجراءات حازمة إذا تجاوز دعاة \"استقلال تايوان\" الخط الأحمر",
+      "text_len": 1115,
+      "paragraph_1": "بكين 16 ديسمبر 2026 (شينخوا) حذر تشن بين هوا المتحدث باسم مكتب شؤون تايوان التابع لمجلس الدولة اليوم الأربعاء من أن البر الرئيسي الصيني سيتخذ إجراءات حازمة ويوجه ضربة ساحقة للقوى الانفصالية الساعية لـ\"استقلال تايوان\" إذا تجرأت على تجاوز الخط الأحمر لسيادة الدولة وسلامة أراضيها.",
+      "paragraph_2": "وأدلى تشن بهذه التصريحات في مؤتمر صحفي دوري، ردا على تصريح أدلى به زعيم تايوان لاي تشينغ-ته مؤخرا زعم فيه أن تايوان لا بد أن تسعى إلى السلام من خلال القوة وتعزيز قدراتها العسكرية.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국 정부 대변인이 대만 지도자의 군사력 강화 발언에 직접 대응하여 무력 사용을 명시적으로 위협하는 것으로, 대만과 중국 두 국가 간의 직접적인 안보 갈등 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국의 명확한 군사적 위협(\"강경한 조치\", \"압도적 타격\")과 대만 지도자에 대한 비난으로, 부정적/갈등적 성격의 GoldsteinScale -4.4와 완전히 일치합니다. "
+      }
+    },
+    "https://www.index.hr/vijesti/clanak/gradonacelnik-taipeija-pozvao-na-smirivanje-napetosti-s-kinom/2869223.aspx?index_tid=1259090&index_ref=naslovnica_vijesti_ostalo_d_2|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Gradonačelnik Taipeija pozvao na mir s Kinom tijekom rijetkog susreta dužnosnika - Index.hr",
+      "text_len": 2500,
+      "paragraph_1": "GRADONAČELNIK Taipeija Chiang Wan-an pozvao je na smanjenje konfrontacije s Kinom. Učinio je to na gradskom forumu sa Šangajem, kojem je prisustvovao i zamjenik gradonačelnika tog kineskog grada. Taj je forum jedini preostali kanal za službene razgovore na visokoj razini između dviju strana, piše Reuters .",
+      "paragraph_2": "Kina, koja demokratski Tajvan smatra svojim teritorijem, odbija komunikaciju s predsjednikom Lai Ching-teom i naziva ga \"separatistom\". Kineska vojska svakodnevno provodi operacije u blizini otoka. \"Samo dijalog može promicati zajedničko dobro, a samo mir omogućuje bolji život\", izjavio je Chiang na završetku godišnjeg foruma gradova Taipeija i Šangaja, koji se ove godine održava u glavnom gradu Tajvana.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만(타이페이)과 중국(상하이) 간의 공식 대화 채널인 도시 포럼을 중심으로 다루고 있으며, 중국의 군사활동(전함, 드론 운영)과 대만 해협 긴장이라는 양국 간 직접적인 안보 문제를 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적입니다. 중국의 연일 군사작전, 대만 해협에서의 비행기·군함으로 인한 긴장 증가, 중국 정부의 \"독립과 평화는 양립불가능\"이라"
+      }
+    },
+    "https://www.slashgear.com/2340833/harbor-freight-tools-made-in-america/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Does Harbor Freight Sell Any American-Made Tools?",
+      "text_len": 2500,
+      "paragraph_1": "You know the song and dance by now: Tools are being manufactured and assembled elsewhere to lower production costs and take advantage of the massive global supply chain. In fact, most of the tools and products available at Harbor Freight are imported from places like China, Taiwan, and Vietnam. But what if you're interested in supporting domestic brands? Are there any American-made tools available at Harbor Freight, and what are they? The short answer is yes, there is a small selection of domestically manufactured products, including some tools. But to find them, let's just say it's going to be a bit more challenging than simply grabbing the first item you see off the shelf.",
+      "paragraph_2": "Harbor Freight's selection of house brands — which includes Pittsburgh, ICON, Bauer, Hercules, Chicago Electric, and Central Machinery — are primarily manufactured elsewhere; that's part of what makes them so affordable. The company cuts out the middle man and buys directly from the manufacturer. For instance, ICON products are generally adorned with a \"Made in Taiwan\" label . However, you may be able to find a handful of tools from those brands with a \"Made in USA\" label.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Harbor Freight 도구의 제조 국가를 다루는 소비자 정보 기사일 뿐, 대만과 중국 정부 간의 외교·군사·안보 행위나 사건을 전혀 다루지 않습니다. 조건2: 아니오 — 조건1이 거짓이므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://ianslive.in/taiwan-raises-alarm-over-chinese-linked-navigation-devices-warns-of-security-risks--20261216165343|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan raises alarm over Chinese-linked navigation devices, warns of security risks",
+      "text_len": 2500,
+      "paragraph_1": "New Delhi, Dec 16 (IANS) China could potentially use satellite navigation stations installed across Taiwan to improve the accuracy of missile and drone attacks during wartime, raising serious national security concerns, according to a report.",
+      "paragraph_2": "A report by Taipei Times -- citing a Taiwanese Minister -- said that the large-scale deployment of Global Navigation Satellite System (GNSS) reference stations could help China obtain precise positioning correction data for specific locations, potentially enhancing the effectiveness of weapons guided by its BeiDou satellite navigation system.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국이 대만에 설치한 항법 위성국 장비를 통해 미사일과 드론 공격 정확도를 향상시킬 수 있다는 대만의 보안 우려를 다루고 있으며, 이는 중국의 군사 행위가 대만의 안보에 직접 영향을 주는 대만-중국 간 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 보안 위협, 군사적 위험성, 사이버 해킹 가능성 등 갈등적이고 부정적인 내용이지만, GDELT 코드 Golds"
+      }
+    },
+    "http://arabic.peopledaily.com.cn/n3/2026/1216/c31664-20530173.html|130|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Ø§ÙØ¨Ø± Ø§ÙØ±Ø¦ÙØ³Ù Ø§ÙØµÙÙÙ ÙØ­Ø°Ø± ÙÙ Ø§ØªØ®Ø§Ø° Ø¥Ø¬Ø±Ø§Ø¡Ø§Øª Ø­Ø§Ø²ÙØ© Ø¥Ø°Ø§ ØªØ¬Ø§ÙØ² Ø¯Ø¹Ø§Ø© \"Ø§Ø³ØªÙÙØ§Ù ØªØ§ÙÙØ§Ù\" Ø§ÙØ®Ø· Ø§ÙØ£Ø­ÙØ±",
+      "text_len": 1790,
+      "paragraph_1": "Ø¨ÙÙÙ 16 Ø¯ÙØ³ÙØ¨Ø± 2026 (Ø´ÙÙØ®ÙØ§) Ø­Ø°Ø± ØªØ´Ù Ø¨ÙÙ ÙÙØ§ Ø§ÙÙØªØ­Ø¯Ø« Ø¨Ø§Ø³Ù ÙÙØªØ¨ Ø´Ø¤ÙÙ ØªØ§ÙÙØ§Ù Ø§ÙØªØ§Ø¨Ø¹ ÙÙØ¬ÙØ³ Ø§ÙØ¯ÙÙØ© Ø§ÙÙÙÙ Ø§ÙØ£Ø±Ø¨Ø¹Ø§Ø¡ ÙÙ Ø£Ù Ø§ÙØ¨Ø± Ø§ÙØ±Ø¦ÙØ³Ù Ø§ÙØµÙÙÙ Ø³ÙØªØ®Ø° Ø¥Ø¬Ø±Ø§Ø¡Ø§Øª Ø­Ø§Ø²ÙØ© ÙÙÙØ¬Ù Ø¶Ø±Ø¨Ø© Ø³Ø§Ø­ÙØ© ÙÙÙÙÙ Ø§ÙØ§ÙÙØµØ§ÙÙØ© Ø§ÙØ³Ø§Ø¹ÙØ© ÙÙ\"Ø§Ø³ØªÙÙØ§Ù ØªØ§ÙÙØ§Ù\" Ø¥Ø°Ø§ ØªØ¬Ø±Ø£Øª Ø¹ÙÙ ØªØ¬Ø§ÙØ² Ø§ÙØ®Ø· Ø§ÙØ£Ø­ÙØ± ÙØ³ÙØ§Ø¯Ø© Ø§ÙØ¯ÙÙØ© ÙØ³ÙØ§ÙØ© Ø£Ø±Ø§Ø¶ÙÙØ§.",
+      "paragraph_2": "ÙØ£Ø¯ÙÙ ØªØ´Ù Ø¨ÙØ°Ù Ø§ÙØªØµØ±ÙØ­Ø§Øª ÙÙ ÙØ¤ØªÙØ± ØµØ­ÙÙ Ø¯ÙØ±ÙØ Ø±Ø¯Ø§ Ø¹ÙÙ ØªØµØ±ÙØ­ Ø£Ø¯ÙÙ Ø¨Ù Ø²Ø¹ÙÙ ØªØ§ÙÙØ§Ù ÙØ§Ù ØªØ´ÙÙØº-ØªÙ ÙØ¤Ø®Ø±Ø§ Ø²Ø¹Ù ÙÙÙ Ø£Ù ØªØ§ÙÙØ§Ù ÙØ§ Ø¨Ø¯ Ø£Ù ØªØ³Ø¹Ù Ø¥ÙÙ Ø§ÙØ³ÙØ§Ù ÙÙ Ø®ÙØ§Ù Ø§ÙÙÙØ© ÙØªØ¹Ø²ÙØ² ÙØ¯Ø±Ø§ØªÙØ§ Ø§ÙØ¹Ø³ÙØ±ÙØ©.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "기사 텍스트가 아랍어로 인코딩 오류가 있어 완전히 판독할 수 없습니다. 그러나 제목과 가용 텍스트 조각으로부터: 제목의 주요 내용: \"대만 총통이 '대만 독립' 슬로건을 넘으면 조치를 취할 것\"이라는 중국 위협 기사 본문의 가용 정보: - 2026년 대만 총통에 대한 경고 - \"대만 독립\" 슬로건 관련 - 중국의 경고/위협 내용 - 양안 관계 긴장 관련 논의 조건1: 예 — 기사는 대만과 중"
+      }
+    },
+    "https://www.lesaffaires.com/secteurs/techno-et-ia/semi-conducteurs-et-ia-taiwan-et-le-japon-renforcent-leurs-liens-economiques/|057|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Semi-conducteurs et IA: TaÃ¯wan et le Japon renforcent leurs liens Ã©conomiques - Les Affaires",
+      "text_len": 2500,
+      "paragraph_1": "La premiÃ¨re ministre japonaise, Sanae Takaichi, lors du sommet du G20 en Floride, le 15 dÃ©cembre 2026. Le Japon et TaÃ¯wan ont signÃ© un accord visant Ã  renforcer leur coopÃ©ration dans les secteurs des semi-conducteurs et de lâintelligence artificielle. (Photo: Mandel Ngan / AFP via Getty Images)",
+      "paragraph_2": "Taipei â TaÃ¯wan et le Japon ont convenu mercredi de renforcer leur coopÃ©ration dans des secteurs allant des semi-conducteurs Ã  lâintelligence artificielle, a annoncÃ© Taipei, les deux parties cherchant Ã  approfondir leurs liens Ã©conomiques.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만-일본 간 반도체·AI 협력 협정을 주요 내용으로 다루고 있으며, 대만-미국 사이의 직접적인 사건이나 행위를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 경제협력과 우호적 관계 강화로 긍정적이며, 이는 GoldsteinScale +8.0(협력적/긍정적)과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://focustaiwan.tw/culture/202612160016|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Pixar exhibition to open in Kaohsiung with 13 life-size film sets - Focus Taiwan",
+      "text_len": 2075,
+      "paragraph_1": "Kaohsiung, Dec. 16 (CNA) The touring \"Mundo Pixar Experience\" held an opening ceremony in Kaohsiung on Wednesday ahead of its official public debut Friday, inviting visitors to step inside life-size recreations of scenes from 10 beloved Disney and Pixar animated films.",
+      "paragraph_2": "The exhibition features 13 immersive themed zones built to full-scale, allowing visitors to walk through iconic settings from films including \"Up,\"\"Coco,\" \"Toy Story\" and \"Finding Nemo,\" with sound, lighting, scents and interactive elements designed to recreate the atmosphere of the movies.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 고하이숑과 디즈니/픽사 간의 문화 전시회 개최에 관한 것으로, 대만 정부와 미국 정부(또는 미국 국가) 사이의 국가급 행위를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 문화 전시회의 성공적 개최와 국제 협력에 관한 긍정적 내용으로, 양수 점수(+2.8)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "http://www.taiwansun.com/news/279506480/mainland-warns-secessionists-americans-will-not-fight-for-taiwan|190|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Mainland warns secessionists: Americans 'will not fight for Taiwan'",
+      "text_len": 2500,
+      "paragraph_1": "CGTN 15 Dec 2026, 13:58 GMT+10",
+      "paragraph_2": "File photo of Jiang Bin, spokesperson for China's Ministry of National Defense. /VCG",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국 국방부 대변인이 미국이 대만을 위해 싸우지 않을 것이라고 공개적으로 경고하는 행위는 대만-미국 안보 동맹을 직접 겨냥한 일방적 위협·경고로서 두 국가 간 사건에 해당합니다. 조건2: 예 — 기사의 실제 논조는 중국의 위협·경고·비난으로 일관되어 있으며, GoldsteinScale -10.0(갈등적/부정적)과 일치합니다. 조건3: 예 — 부정적 논조를 만든 주체는 중국(T"
+      }
+    },
+    "https://echo.msk.ru/istoriya/plen-dlinoyu-v-34-goda-chto-sluchilos-s-ekipazhem-sovetskogo-tankera-tuapse-zahvachennogo-u-beregov-tayvanya-3/|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Плен длиною в 34 года: что случилось с экипажем советского танкера «Туапсе», захваченного у берегов Тайваня - Эхо мира",
+      "text_len": 2500,
+      "paragraph_1": "Плен длиной в 34 года: что произошло с экипажем советского танкера «Туапсе», захваченного у берегов Тайваня",
+      "paragraph_2": "В июне 1954 года советский танкер «Туапсе» Черноморского пароходства следовал через Южно-Китайское море с грузом авиационного керосина для Китайской Народной Республики. До Шанхая оставалось всего несколько дней. Судно являлось гражданским, на борту находились 49 человек под командованием капитана Василия Калинина. В ночь на 23 июня к танкеру подошёл военный корабль, и для экипажа началась история, которая для одних завершилась через год, а для других растянулась на долгие десятилетия.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 1954년 소련 탱커 나포 사건을 다루며, 대만-미국 간의 직접적 국가급 행위(협력, 무력시위, 영해침범 등)가 아니라 대만의 중국 본토 봉쇄 정책 맥락에서의 소련 선박 나포 사건이 주요 내용입니다. 조건2: 아니오 — 기사의 실제 내용은 군사적 나포, 무력 개입, 국제법 위반 등으로 갈등적이고 부정적인데, GDELT가 +3.5(협력적/긍정적)로 분류한 것과 불일치"
+      }
+    },
+    "https://www.gazetadopovo.com.br/mundo/trump-e-xi-acertam-cooperacao-em-chips-e-americano-diz-nao-apoiar-ideias-do-presidente-de-taiwan/|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump e Xi acertam cooperação em chips e falam de Taiwan",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 반도체 협력에 관한 것이며, 대만은 Trump이 \"대만 대통령의 행동을 지지하지 않는다\"고 발언한 것으로만 곁가지로 언급되어 있고, 대만-미국 또는 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 도발 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 Trump과 Xi의 반도체 협력 합의, 무역 휴전 논의 등 협력적"
+      }
+    },
+    "http://eng.chinamil.com.cn/2025xb/O_251451/16506365.html|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump's rare direct criticism of Lai Ching-te deals a heavy blow to 'Taiwan independence' separatist forces - China Military",
+      "text_len": 2500,
+      "paragraph_1": "Illustration: Liu Rui/GT",
+      "paragraph_2": "On the evening of Tuesday, local time, Chinese President Xi Jinping attended the dinner US President Donald Trump hosted for him at the Trump National Doral in Miami. The two heads of state had an in-depth exchange of views on China-US relations and issues of common concern, and reached important consensus. The Chinese leader elaborated on the position on the Taiwan question. Trump said that the US policy on Taiwan has not changed, adding that the US does not support the views and actions of the leader of the Taiwan region. This not only sends yet another clear signal from the Chinese and US leaders on the Taiwan question, but also marks an unprecedented instance of a US president publicly singling out the Taiwan regional leader for criticism. The weight of this warning speaks for itself.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 정상회담이며, 대만은 제3자로서 트럼프 대통령의 비판 대상으로만 언급되고 있어 대만과 미국 간의 직접적인 국가급 행위(협력, 갈등, 위협 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 대만 지도자에 대한 \"공개 비판\", \"경고\", \"불만\" 등으로 나타나며, 이는 갈등적·부정적 성격이므로 GoldsteinScal"
+      }
+    },
+    "https://www.finanznachrichten.de/nachrichten-2026-12/70403884-chunghwa-telecom-receives-frost-sullivan-s-2026-taiwanese-data-center-colocation-services-company-of-the-year-recognition-for-excellence-in-digital-008.htm|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chunghwa Telecom Receives Frost & Sullivan's 2026 Taiwanese Data Center Colocation Services Company of the Year Recognition for Excellence in Digital Infrastructure Leadership",
+      "text_len": 2500,
+      "paragraph_1": "Chunghwa Telecom Receives Frost & Sullivan's 2026 Taiwanese Data Center Colocation Services Company of the Year Recognition for Excellence in Digital Infrastructure Leadership",
+      "paragraph_2": "The company is advancing Taiwan's digital infrastructure through market-leading enterprise colocation services, an integrated ICT ecosystem, and AI-ready capabilities that support secure, resilient, and sustainable enterprise transformation.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 기업(Chunghwa Telecom)이 미국 분석사 회사(Frost & Sullivan, 본사 샌안토니오)로부터 수상한 것으로, 두 국가 정부/국가급 행위자 간의 사건이 아니라 민간 기업과 컨설팅 회사 간의 상업적 인정 사건입니다. 조건2: 예 — 기사의 실제 논조는 긍정적이며(기업 성과 인정, 협력적 비즈니스), GoldsteinScale +3.4(협력적/긍"
+      }
+    },
+    "https://econotimes.com/Trump-Raises-Prospect-of-More-U-S-Chip-Exports-to-China-After-Dinner-With-Xi-1787228|030|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Raises Prospect of More U.S. Chip Exports to China After Dinner With Xi | EconoTimes",
+      "text_len": 1877,
+      "paragraph_1": "An account of a private dinner said President Donald Trump raised the prospect of increased U.S. chip exports to China with Chinese President Xi Jinping, putting semiconductor trade policy back in focus.",
+      "paragraph_2": "The account described cooperation in the chip sector but left the scope of any trade and the status of current U.S. controls unstated. The account named no product category and did not say whether the current export regime would change.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주된 내용은 미국-중국 간 칩 수출 협력이며, 대만은 Trump이 \"워싱턴의 정책이 불변이며 대만 지도자의 견해나 행동을 지지하지 않는다\"고 언급한 부수적 언급에 불과하여 미국-대만 간의 직접적인 국가급 행위(협력, 갈등, 위협, 군사행동 등)를 다루고 있지 않습니다. 조건2: 예 — 기사 내용은 칩 수출 협력 논의, 무역 협상, 일반적인 외교 회담으로서 협력적이고"
+      }
+    },
+    "https://www.infobae.com/america/mundo/2026/12/16/el-regimen-de-xi-jinping-mas-alla-de-sus-fronteras-espionaje-intimidacion-y-control-politico/|160|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "El régimen de Xi Jinping más allá de sus fronteras: espionaje, intimidación y control político - Infobae",
+      "text_len": 2500,
+      "paragraph_1": "El aparato represivo y de vigilancia de China es tan amplio que llega a cada rincón del mundo. Pretende no dejar esquina global sin cubrir. Y cada ciudadano chino en el exterior sabe que, si se lo requiere, deberá acceder a informar sobre aquello que el régimen considere de su interés. Desde quiénes son sus vecinos y qué actividades realizan, hasta de qué habla con determinado cliente o “ amigo ”.",
+      "paragraph_2": "Es el alcance de un sistema legal, político y de seguridad que contempla la cooperación de ciudadanos y organizaciones con las tareas de inteligencia del Estado . La Ley de Inteligencia Nacional de 2017 establece esa obligación y exige, además, mantener en secreto la información sobre las actividades de inteligencia en las que se participe.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 중국의 해외 감시·첩보 체계 전반을 다루고 있으며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 위협, 충돌)를 다루지 않고, 대만은 단지 중국이 감시 대상으로 간주하는 사례 중 하나로만 언급되어 있습니다. 조건2: 예 — 기사의 실제 논조는 중국의 감시·통제·억압 체계에 대한 비판으로, 부정적 성격이 명확하며 GoldsteinScale -4.0과 일치합"
+      }
+    },
+    "https://article.wn.com/view/2026/12/16/Taipei_mayor_calls_for_less_confrontation_with_China_at_Shan_g/|020|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - Worldnews.com",
+      "text_len": 406,
+      "paragraph_1": "TAIPEI: Taipei Mayor Chiang Wan-an called on Wednesday for less confrontation with China during a forum attended by a deputy Shanghai mayor, the only remaining high-level official talks mechanism between the two sides.  China views democratically governed Taiwan as its own territory and refuses to speak with President ... read full story",
+      "paragraph_2": "Answer for your question of the article will be displayed here ...",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 대만 타이페이 시장과 중국 상하이 부시장 간의 고위급 공식 대화 메커니즘으로서 양측 정부 행위자 간의 직접적인 양자 사건입니다. 조건2: 예 — 기사의 실제 논조는 \"대면 갈등 감소 촉구\"라는 우호적이고 협력적인 메시지로 GoldsteinScale +3.0(협력/우호)과 일치합니다. 최종: 예"
+      }
+    },
+    "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Tells Xi He Doesn't Back Taiwan Leader, Beijing Says",
+      "text_len": 2500,
+      "paragraph_1": "President Donald Trump told Chinese President Xi Jinping that U.S. policy on Taiwan \"has not changed\" and that Washington \"does not support the views and actions of the leader of the Taiwan region,\" according to China's official account of a private dinner the two leaders held Tuesday night to close the Group of 20 summit in Florida. The readout from the state news agency Xinhua also said Trump told Xi the United States was \"willing to export more chips to China.\" The White House had not confirmed either statement by Wednesday morning, and neither side announced an extension of the trade truce that expires on Jan. 10.",
+      "paragraph_2": "The dinner at Trump National Doral Miami lasted a little over two and a half hours, from about 6:24 p.m. to 9 p.m. Eastern time, according to a White House official. It was closed to the press, and neither leader made opening remarks or took questions. Trump greeted Xi at the clubhouse entrance, called him \"my friend,\" and posed with him on a red carpet before they went inside. Xi was the only foreign leader Trump hosted for a private dinner during the two-day summit. It was their fourth in-person meeting this year, after Trump's state visit to Beijing in May, Xi's visit to Washington in September and the Asia-Pacific Economic Cooperation summit in Shenzhen in November.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프-시진핑 양자회담에서의 미국의 대만 정책 입장 표명이며, 대만과 중국 사이의 직접적인 행위(군사행동, 위협, 충돌 등)가 아니라 미국이 중국에게 한 외교적 발언입니다. 조건2: 예 — 기사의 실제 논조는 트럼프가 대만 지도자의 \"견해와 행동\"을 지지하지 않는다고 중국에 전달했다는 내용으로, 대만에 부정적이고 중국에 유리한 방향이므로 갈등적/부정적 코드와"
       }
     }
   }

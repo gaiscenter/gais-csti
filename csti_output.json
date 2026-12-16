@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:47:25.408150",
+  "generated_at": "2026-12-16T21:55:04.477590",
   "query_date": "2026-12-16",
   "total_rows": 124,
   "dates": [
@@ -100,7 +100,7 @@
       1.5348,
       0.3938,
       0.101,
-      -2.0848
+      -0.196
     ],
     "CHN_response": [
       -0.2516,
@@ -133,7 +133,7 @@
       -0.5025,
       -0.1315,
       -0.6714,
-      -1.6344
+      -0.3045
     ],
     "USA_threat": [
       1.1611,
@@ -166,7 +166,7 @@
       -0.295,
       -0.7714,
       -0.6307,
-      -0.0556
+      1.2436
     ],
     "USA_response": [
       -0.8207,
@@ -199,17 +199,17 @@
       -0.2785,
       -0.97,
       -1.9301,
-      -0.3896
+      1.5648
     ]
   },
   "current": {
-    "CHN_threat": -2.0848,
-    "CHN_response": -1.6344,
-    "USA_threat": -0.0556,
-    "USA_response": -0.3896
+    "CHN_threat": -0.196,
+    "CHN_response": -0.3045,
+    "USA_threat": 1.2436,
+    "USA_response": 1.5648
   },
   "level": {
-    "CHN_threat": "low",
+    "CHN_threat": "mod",
     "CHN_response": "mod",
     "USA_threat": "mod",
     "USA_response": "mod"
@@ -248,7 +248,7 @@
           1.5348,
           0.3938,
           0.101,
-          -2.0848
+          -0.196
         ],
         "CHN_response": [
           -0.2516,
@@ -281,7 +281,7 @@
           -0.5025,
           -0.1315,
           -0.6714,
-          -1.6344
+          -0.3045
         ],
         "USA_threat": [
           1.1611,
@@ -314,7 +314,7 @@
           -0.295,
           -0.7714,
           -0.6307,
-          -0.0556
+          1.2436
         ],
         "USA_response": [
           -0.8207,
@@ -347,17 +347,17 @@
           -0.2785,
           -0.97,
           -1.9301,
-          -0.3896
+          1.5648
         ]
       },
       "current": {
-        "CHN_threat": -2.0848,
-        "CHN_response": -1.6344,
-        "USA_threat": -0.0556,
-        "USA_response": -0.3896
+        "CHN_threat": -0.196,
+        "CHN_response": -0.3045,
+        "USA_threat": 1.2436,
+        "USA_response": 1.5648
       },
       "level": {
-        "CHN_threat": "low",
+        "CHN_threat": "mod",
         "CHN_response": "mod",
         "USA_threat": "mod",
         "USA_response": "mod"
@@ -528,7 +528,7 @@
           0.6253,
           -1.6699,
           -0.4442,
-          -2.0748
+          -0.4153
         ],
         "CHN_response": [
           -1.0687,
@@ -561,7 +561,7 @@
           -0.1379,
           -1.2822,
           0.0558,
-          -0.1864
+          -0.4998
         ],
         "USA_threat": [
           -3.2807,
@@ -587,14 +587,14 @@
           -1.3007,
           -2.0949,
           0.88,
-          -0.2889,
+          -0.2444,
           -1.2193,
           -1.0673,
           -0.5901,
           -1.5429,
           -1.2614,
-          2.5011,
-          -0.9841
+          2.1077,
+          -0.79
         ],
         "USA_response": [
           -3.3369,
@@ -620,18 +620,15 @@
           -2.6787,
           -1.2545,
           -2.2074,
-          -0.6386,
+          -0.5968,
           -2.4468,
           -1.61,
           -0.557,
           -1.94,
           -3.8601,
-          -0.7791,
-          0.1286
+          -0.9873,
+          -0.57
         ]
-      },
-      "carried_forward": {
-        "USA_response": true
       }
     },
     "military": {
@@ -813,7 +810,7 @@
           true,
           false,
           false,
-          false
+          true
         ],
         "CHN_response": [
           false,
@@ -947,7 +944,7 @@
           0.0062,
           0.0,
           0.0,
-          0.0
+          0.5714
         ],
         "CHN_response": [
           0.0,
@@ -1048,6 +1045,9 @@
           0.0,
           0.0
         ]
+      },
+      "carried_forward": {
+        "CHN_threat": true
       }
     },
     "supply": {
@@ -1262,7 +1262,7 @@
           true,
           false,
           false,
-          false
+          true
         ],
         "USA_threat": [
           true,
@@ -1396,7 +1396,7 @@
           -1.5315,
           0.0,
           0.0,
-          0.0
+          -1.0667
         ],
         "USA_threat": [
           -1.0667,
@@ -1467,6 +1467,7 @@
       },
       "carried_forward": {
         "CHN_threat": true,
+        "CHN_response": true,
         "USA_threat": true,
         "USA_response": true
       }
@@ -1504,7 +1505,7 @@
           -0.01,
           -0.0118,
           -0.0059,
-          -2.0037
+          -0.003
         ],
         "CHN_response": [
           0.7356,
@@ -1537,7 +1538,7 @@
           0.1044,
           0.0186,
           0.0093,
-          -2.0
+          -0.5
         ],
         "USA_threat": [
           -0.0988,
@@ -1570,7 +1571,7 @@
           -0.0634,
           -0.0177,
           -0.0029,
-          0.0
+          -0.0
         ],
         "USA_response": [
           -0.1283,
@@ -1607,14 +1608,14 @@
         ]
       },
       "current": {
-        "CHN_threat": -2.0037,
-        "CHN_response": -2.0,
-        "USA_threat": 0.0,
+        "CHN_threat": -0.003,
+        "CHN_response": -0.5,
+        "USA_threat": -0.0,
         "USA_response": -0.0519
       },
       "level": {
-        "CHN_threat": "low",
-        "CHN_response": "low",
+        "CHN_threat": "mod",
+        "CHN_response": "mod",
         "USA_threat": "mod",
         "USA_response": "mod"
       },
@@ -1715,7 +1716,7 @@
           true,
           true,
           true,
-          false,
+          true,
           true
         ],
         "USA_response": [
@@ -1784,7 +1785,7 @@
           -0.1106,
           -0.0277,
           0.75,
-          -2.0741
+          -2.1012
         ],
         "CHN_response": [
           0.0,
@@ -1817,7 +1818,7 @@
           0.1065,
           -0.2737,
           1.5,
-          0.6322
+          0.6418
         ],
         "USA_threat": [
           -1.7778,
@@ -1843,14 +1844,14 @@
           -1.7511,
           -0.8635,
           -0.3167,
-          -0.9578,
-          -0.5885,
-          -0.3275,
-          -0.1267,
-          -0.0354,
-          -0.0059,
-          0.0,
-          -0.3868
+          -0.0,
+          -0.5629,
+          -0.3296,
+          -0.1359,
+          -0.0361,
+          -0.008,
+          -0.0,
+          -1.073
         ],
         "USA_response": [
           -2.281,
@@ -1883,7 +1884,7 @@
           -0.4182,
           -0.2081,
           -0.1037,
-          -0.0
+          -0.1425
         ]
       },
       "carried_forward": {
@@ -2038,26 +2039,26 @@
     "window_days": 30,
     "run_date": "2026-12-16",
     "events": {
-      "total_events_matched": 4187,
-      "total_mentions_matched": 17279,
-      "military_events": 68,
-      "military_mentions": 298,
-      "supply_events": 95,
-      "supply_mentions": 406,
-      "diplomatic_events": 482,
-      "diplomatic_mentions": 1795,
+      "total_events_matched": 4367,
+      "total_mentions_matched": 18052,
+      "military_events": 70,
+      "military_mentions": 308,
+      "supply_events": 96,
+      "supply_mentions": 416,
+      "diplomatic_events": 501,
+      "diplomatic_mentions": 1861,
       "by_partner": {
         "CHN": {
-          "events_all": 2753,
-          "events_military": 66,
-          "events_supply": 67,
-          "events_diplomatic": 334
+          "events_all": 2854,
+          "events_military": 68,
+          "events_supply": 68,
+          "events_diplomatic": 345
         },
         "USA": {
-          "events_all": 1434,
+          "events_all": 1513,
           "events_military": 2,
           "events_supply": 28,
-          "events_diplomatic": 148
+          "events_diplomatic": 156
         }
       }
     },
@@ -2071,64 +2072,89 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-16",
-      "checked": 35,
-      "flagged": 32,
+      "checked": 60,
+      "flagged": 56,
       "flagged_urls": [
-        "https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county",
-        "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/",
-        "https://www.diariodepernambuco.com.br/mundo/2026/12/11731621-trump-e-xi-dominam-g20-enquanto-tregua-comercial-se-aproxima-do-fim.html",
-        "https://www.techcentral.ie/nvidia-cuts-ceo-jensen-huangs-base-salary-to-1/",
-        "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-        "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions",
-        "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998",
-        "https://www.khaama.com/jensen-huang-foreign-relationships-congressional-hearing/",
-        "https://focustaiwan.tw/politics/202612150018",
-        "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/",
-        "https://www.wral.com/news/ap/politics-nvidia-chief-affairs-testimony/",
-        "https://aif.ru/politics/stalo-izvestno-o-chem-govorili-za-uzhinom-v-mayami-tramp-i-si-czinpin",
-        "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html",
-        "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/",
-        "https://focustaiwan.tw/politics/202612140009",
-        "https://news.webindia123.com/news/Articles/Business/20261216/4533328.html",
-        "https://www.hani.co.kr/arti/international/america/1292262.html",
         "https://www.asiaone.com:443/world/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace",
+        "https://ianslive.in/taiwan-raises-alarm-over-chinese-linked-navigation-devices-warns-of-security-risks--20261216165343",
+        "https://cyprusnews.eu/strategist/taipei-kai-sagkai-ypegrapsan-dyo-mnimonia-kai-kratoun-anoichto-ton-dialogo-sta-stena-tis-taivan/",
+        "https://www.finanznachrichten.de/nachrichten-2026-12/70403884-chunghwa-telecom-receives-frost-sullivan-s-2026-taiwanese-data-center-colocation-services-company-of-the-year-recognition-for-excellence-in-digital-008.htm",
+        "https://focustaiwan.tw/politics/202612140009",
+        "https://www.hani.co.kr/arti/international/america/1292262.html",
+        "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+        "https://city.udn.com/2976/7240019?raid=7301545",
         "https://city.udn.com/2976/7247294?raid=7301372",
-        "https://www.bursahakimiyet.com.tr/dunya/nvidia-ceo-sunun-maasi-1-dolara-dusuruldu-jensen-huang-icin-dikkat-ceken-karar-1769852",
-        "https://lestimes.com/?p=92188",
-        "https://www.thestar.com.my/tech/tech-news/2026/12/16/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports",
+        "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm",
+        "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+        "http://eng.chinamil.com.cn/2025xb/O_251451/16506365.html",
+        "https://www.lesaffaires.com/secteurs/techno-et-ia/semi-conducteurs-et-ia-taiwan-et-le-japon-renforcent-leurs-liens-economiques/",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5675055",
+        "https://www.index.hr/vijesti/clanak/gradonacelnik-taipeija-pozvao-na-smirivanje-napetosti-s-kinom/2869223.aspx?index_tid=1259090&index_ref=naslovnica_vijesti_ostalo_d_2",
+        "https://www.infobae.com/america/mundo/2026/12/16/el-regimen-de-xi-jinping-mas-alla-de-sus-fronteras-espionaje-intimidacion-y-control-politico/",
         "https://www.taipeitimes.com/News/editorials/archives/2026/12/11/2003869250",
+        "https://www.bursahakimiyet.com.tr/dunya/nvidia-ceo-sunun-maasi-1-dolara-dusuruldu-jensen-huang-icin-dikkat-ceken-karar-1769852",
+        "https://www.933thedrive.com/2026/12/16/taiwan-says-it-has-signed-economic-framework-agreement-with-japan/",
         "https://www.freepressjournal.in/tech/nvidia-ceo-jensen-huang-admits-to-having-sex-with-more-foreign-women-list-includes-one-woman-in-taiwan",
-        "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-admitted-to-having-sex-with-more-foreign-women-prompting-concerns",
-        "https://www.prokerala.com/news/articles/a1849563.html",
-        "https://www.eurasiareview.com/09122026-the-taiwan-dilemma-why-washington-not-beijing-is-racing-against-time-analysis/",
+        "https://www.gazetadopovo.com.br/mundo/trump-e-xi-acertam-cooperacao-em-chips-e-americano-diz-nao-apoiar-ideias-do-presidente-de-taiwan/",
+        "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/",
         "https://ianslive.in/trump-says-nvidias-huang-could-work-for-china-if-treated-badly-enough-in-us--20261216073002",
-        "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/",
+        "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions",
+        "https://focustaiwan.tw/politics/202612150018",
+        "https://www.diariodepernambuco.com.br/mundo/2026/12/11731621-trump-e-xi-dominam-g20-enquanto-tregua-comercial-se-aproxima-do-fim.html",
+        "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998",
+        "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
+        "https://www.techcentral.ie/nvidia-cuts-ceo-jensen-huangs-base-salary-to-1/",
+        "https://www.wral.com/news/ap/politics-nvidia-chief-affairs-testimony/",
+        "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/",
+        "https://echo.msk.ru/istoriya/plen-dlinoyu-v-34-goda-chto-sluchilos-s-ekipazhem-sovetskogo-tankera-tuapse-zahvachennogo-u-beregov-tayvanya-3/",
+        "http://www.bignewsnetwork.com/news/279507229/texas-governor-abbott-announces-tsmc-expansion-in-brazos-county-with-usd-226-billion-investment",
+        "https://www.eurasiareview.com/09122026-the-taiwan-dilemma-why-washington-not-beijing-is-racing-against-time-analysis/",
+        "https://www.geo.tv/latest/695289-nvidia-ceo-huang-acknowledges-more-affairs-with-foreigners",
+        "https://www.ibtimes.co.uk/nvidia-ceo-jensen-huang-faces-foreign-relationship-scrutiny-1839080",
+        "https://www.gazetadopovo.com.br/mundo/china-propoe-dividir-novo-aeroporto-de-xiamen-com-kinmen-em-taiwan-neve-cancela-225-voos/",
+        "https://focustaiwan.tw/culture/202612160016",
+        "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html",
+        "https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county",
         "https://ksevradio.com/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/",
+        "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-admitted-to-having-sex-with-more-foreign-women-prompting-concerns",
+        "https://www.laprensa.com.ar/Trump-pacta-con-Xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-578794.note.aspx",
+        "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/",
+        "https://aa.com.tr/en/opinion/opinion-constrained-at-home-unbound-abroad-trumps-final-two-years/4160931",
+        "https://www.minuto30.com/trump-y-xi-acordaron-cooperar-en-semiconductores-y-trump-dijo-que-no-respalda-a-taiwan/464649/",
+        "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/",
+        "https://lestimes.com/?p=92188",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869581",
+        "https://econotimes.com/Trump-Raises-Prospect-of-More-U-S-Chip-Exports-to-China-After-Dinner-With-Xi-1787228",
+        "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/",
+        "https://www.taipeitimes.com/News/feat/archives/2026/12/17/2003869601",
+        "https://www.ibtimes.co.uk/jensen-huang-additional-affairs-congressional-testimony-1839156",
+        "https://www.slashgear.com/2340833/harbor-freight-tools-made-in-america/",
         "https://www.vloranews.com/trump-dhe-xi-jinping-ne-takim-koke-me-koke-darke-private-ne-florida-armepushimi-tregtar-ne-qender-te-bisedimeve-mes-dy-fuqive-boterore/",
-        "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/"
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869579"
       ],
-      "corrections_applied": 11,
+      "corrections_applied": 13,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 34,
+      "api_calls": 37,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 61838,
-        "output_tokens": 8647,
+        "input_tokens": 66354,
+        "output_tokens": 8947,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 0,
+      "cache_hits": 23,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.USA_response",
         "diplomatic.USA_threat",
-        "overall.USA_response",
+        "military.CHN_threat",
+        "supply.CHN_response",
         "supply.CHN_threat",
         "supply.USA_response",
         "supply.USA_threat"
       ],
-      "carried_forward_count": 6
+      "carried_forward_count": 7
     }
   },
   "partner_names": {
@@ -2137,100 +2163,9 @@
   },
   "note": "CSTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
-    "overall": {
-      "USA_threat": [
-        {
-          "url": "https://www.rawstory.com/trump-nvidia-2678743967/",
-          "goldstein": 1.0,
-          "mentions": 2,
-          "actor1": "NVIDIA",
-          "actor2": "TAIWAN",
-          "event_code": "040",
-          "title": "'Going to look worse': GOP strategist warns report pushed Trump scandal to new heights - Raw Story",
-          "days_ago": 0
-        },
-        {
-          "url": "https://wiky.com/2026/12/15/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports/",
-          "goldstein": 0.0,
-          "mentions": 5,
-          "actor1": "REUTERS",
-          "actor2": "TAIWAN",
-          "event_code": "010",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "CHN_response": [
-        {
-          "url": "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
-          "goldstein": -7.2,
-          "mentions": 8,
-          "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "150",
-          "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.businesstoday.in/world/us/story/jensen-huang-admits-to-physical-relationships-with-more-foreign-nationals-report-573589-2026-12-16",
-          "goldstein": 7.0,
-          "mentions": 2,
-          "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "046",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "CHN_threat": [
-        {
-          "url": "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
-          "goldstein": 7.0,
-          "mentions": 4,
-          "actor1": "CHINA",
-          "actor2": "TAIWANESE",
-          "event_code": "046",
-          "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen",
-          "days_ago": 0
-        },
-        {
-          "url": "https://english.news.cn/20261216/8e67a8a029044d71b71d407843999781/c.html",
-          "goldstein": 3.4,
-          "mentions": 1,
-          "actor1": "CHINA",
-          "actor2": "TAIWAN",
-          "event_code": "051",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "USA_response": []
-    },
     "diplomatic": {
       "USA_threat": [],
-      "CHN_response": [
-        {
-          "url": "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
-          "goldstein": 7.0,
-          "mentions": 4,
-          "actor1": "TAIWANESE",
-          "actor2": "CHINA",
-          "event_code": "046",
-          "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen",
-          "days_ago": 0
-        }
-      ],
       "CHN_threat": [
-        {
-          "url": "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
-          "goldstein": 7.0,
-          "mentions": 4,
-          "actor1": "CHINA",
-          "actor2": "TAIWANESE",
-          "event_code": "046",
-          "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen",
-          "days_ago": 0
-        },
         {
           "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869167",
           "goldstein": 1.9,
@@ -2238,38 +2173,156 @@
           "actor1": "CHINA",
           "actor2": "TAIPEI",
           "event_code": "042",
-          "title": "Taipei-Shanghai forum set for Dec. 16 - Taipei Times",
+          "title": null,
           "days_ago": 7
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "https://article.wn.com/view/2026/12/16/Taipei_mayor_calls_for_less_confrontation_with_China_at_Shan_g/",
+          "goldstein": 3.0,
+          "mentions": 6,
+          "actor1": "TAIPEI",
+          "actor2": "CHINA",
+          "event_code": "020",
+          "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - Worldnews.com",
+          "days_ago": 0
         }
       ],
       "USA_response": []
     },
+    "overall": {
+      "CHN_threat": [
+        {
+          "url": "https://english.news.cn/20261216/16aa8e46fe954e199b46a4a361dfe0eb/c.html",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "CHINA",
+          "actor2": "TAIWAN",
+          "event_code": "090",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "http://www.taiwansun.com/news/279506480/mainland-warns-secessionists-americans-will-not-fight-for-taiwan",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "CHINA",
+          "actor2": "TAIWAN",
+          "event_code": "090",
+          "title": "Mainland warns secessionists: Americans 'will not fight for Taiwan'",
+          "days_ago": 0
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "http://arabic.news.cn/20261216/0a7fa9798f154d63bb166ffc9cb57953/c.html",
+          "goldstein": -4.4,
+          "mentions": 20,
+          "actor1": "TAIWAN",
+          "actor2": "CHINESE",
+          "event_code": "130",
+          "title": "البر الرئيسي الصيني يحذر من اتخاذ إجراءات حازمة إذا تجاوز دعاة \"استقلال تايوان\" الخط الأحمر",
+          "days_ago": 0
+        },
+        {
+          "url": "http://arabic.peopledaily.com.cn/n3/2026/1216/c31664-20530173.html",
+          "goldstein": -4.4,
+          "mentions": 10,
+          "actor1": "TAIWAN",
+          "actor2": "CHINESE",
+          "event_code": "130",
+          "title": "Ø§ÙØ¨Ø± Ø§ÙØ±Ø¦ÙØ³Ù Ø§ÙØµÙÙÙ ÙØ­Ø°Ø± ÙÙ Ø§ØªØ®Ø§Ø° Ø¥Ø¬Ø±Ø§Ø¡Ø§Øª Ø­Ø§Ø²ÙØ© Ø¥Ø°Ø§ ØªØ¬Ø§ÙØ² Ø¯Ø¹Ø§Ø© \"Ø§Ø³ØªÙÙØ§Ù ØªØ§ÙÙØ§Ù\" Ø§ÙØ®Ø· Ø§ÙØ£Ø­ÙØ±",
+          "days_ago": 0
+        }
+      ],
+      "USA_response": [
+        {
+          "url": "http://www.taiwansun.com/news/279506480/mainland-warns-secessionists-americans-will-not-fight-for-taiwan",
+          "goldstein": -10.0,
+          "mentions": 4,
+          "actor1": "TAIWAN",
+          "actor2": "AMERICAN",
+          "event_code": "190",
+          "title": "Mainland warns secessionists: Americans 'will not fight for Taiwan'",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.breitbart.com/tech/2026/12/16/nvidia-boss-jensen-huang-admits-to-more-affairs-with-foreign-women/",
+          "goldstein": 3.5,
+          "mentions": 2,
+          "actor1": "TAIWAN",
+          "actor2": "UNITED STATES",
+          "event_code": "050",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "USA_threat": [
+        {
+          "url": "http://www.taiwansun.com/news/279506480/mainland-warns-secessionists-americans-will-not-fight-for-taiwan",
+          "goldstein": -10.0,
+          "mentions": 6,
+          "actor1": "AMERICAN",
+          "actor2": "TAIWAN",
+          "event_code": "190",
+          "title": "Mainland warns secessionists: Americans 'will not fight for Taiwan'",
+          "days_ago": 0
+        },
+        {
+          "url": "http://www.taiwansun.com/news/279507779/key-takeaways-xi-trump-meet-on-bilateral-ties-taiwan-and-more",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "UNITED STATES",
+          "actor2": "TAIWAN",
+          "event_code": "110",
+          "title": null,
+          "days_ago": 0
+        }
+      ]
+    },
     "supply": {
       "CHN_threat": [],
+      "CHN_response": [],
       "USA_threat": [],
       "USA_response": []
+    },
+    "military": {
+      "CHN_threat": []
     }
   },
   "commentary": {
-    "ko": "대만→중국 외교 채널이 -2.00으로 하락하며 협력 신호를 보였다. 대만이 우크라이나 침공으로부터 배운 교훈을 남아프리카공화국과 공유하며 중국에 대한 대비 필요성을 논의한 보도가 긴장을 높였으나, 중국→대만 외교 채널은 -2.00으로 더욱 큰 협력 신호를 나타냈다. 타이페이-상하이 포럼이 예정된 것으로 보도되며 양측 간 대화 채널 유지가 반영된 것으로 보인다. 대만→중국 전체 채널도 -1.63으로 하락해 협력 방향으로 움직였고, 미국→대만 전체 채널은 +0.00 근처의 낮은 긴장 수준을 유지 중이다.",
-    "en": "The Taiwan→China diplomatic channel fell to -2.00, signaling cooperation. Taiwan's discussion with South Africa regarding lessons learned from Russia's invasion of Ukraine and defense considerations against China increased tension, while the China→Taiwan diplomatic channel showed stronger cooperative movement at -2.00, with reporting of the scheduled Taipei-Shanghai forum reflecting maintained dialogue channels between the two sides. The Taiwan→China overall channel also declined to -1.63 toward cooperation, while the US→Taiwan overall channel remains at minimal tension near +0.00.",
-    "zh": "臺灣→中國外交頻道下降至-2.00，顯示合作信號。臺灣與南非分享烏克蘭遭侵略的經驗教訓及對中國防備必要性的討論報導推高緊張，而中國→臺灣外交頻道則呈現更強的合作信號-2.00，臺北-上海論壇預定舉辦的報導反映雙方維持對話管道。臺灣→中國整體頻道亦下降至-1.63，朝合作方向移動；美國→臺灣整體頻道維持在+0.00附近的低緊張水準。",
+    "ko": "대만-미국 관계의 전체 지수가 어제 대비 큰 폭으로 상승하며 긴장이 높아졌다. 미국 -> 대만 방향에서 +1.87 상승한 것으로, 중국 대륙이 미국이 대만을 위해 싸우지 않을 것이라고 경고했다는 보도가 긴장 기여도 +10.0으로 가장 큰 영향을 미쳤다. 대만 -> 미국 방향도 +3.49 상승하여 +1.56에 도달했으며, 중국이 독립 주장자들에게 선을 넘지 말라고 경고했다는 보도가 긴장을 고조시켰다. 대만-중국 관계의 전체 지수는 중국 -> 대만 방향에서 -0.30 하락하며 협력 쪽으로 움직였으나, 대만 -> 중국의 외교 채널에서는 대만 시장이 중국과의 대립 완화를 촉구했다는 보도로 -0.51 하락하며 협력이 진전되었다.",
+    "en": "Taiwan-US relations saw overall tension rise sharply, with the US→Taiwan direction climbing +1.87. Mainland China's warning that Americans will not fight for Taiwan drove the largest tension contribution at +10.0. The Taiwan→US direction also surged +3.49 to reach +1.56, with reports of China cautioning independence advocates against crossing red lines adding to tensions. In Taiwan-China relations, the China→Taiwan direction declined -0.30 toward cooperation, while the Taiwan→China diplomatic channel fell -0.51 as reporting on Taipei's mayor calling for less confrontation with China at a Shanghai forum supported further cooperation.",
+    "zh": "臺灣與美國關係的整體指數大幅上升，緊張局勢加劇。美國→臺灣方向上升 +1.87，中國大陸警告美國不會為臺灣作戰的報導造成最大緊張貢獻 +10.0。臺灣→美國方向亦急升 +3.49 至 +1.56，中國警告獨立主張者勿踰越紅線的報導進一步推升緊張。臺灣與中國關係方面，中國→臺灣方向下降 -0.30 趨向合作，臺灣→中國外交頻道下降 -0.51，臺北市長呼籲在上海論壇減少與中國對抗的報導促進合作進展。",
     "sources": [
       {
-        "url": "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
-        "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen",
+        "url": "http://arabic.news.cn/20261216/0a7fa9798f154d63bb166ffc9cb57953/c.html",
+        "title": "البر الرئيسي الصيني يحذر من اتخاذ إجراءات حازمة إذا تجاوز دعاة \"استقلال تايوان\" الخط الأحمر",
         "actor1": "TAIWAN",
         "actor2": "CHINESE"
       },
       {
-        "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869167",
-        "title": "Taipei-Shanghai forum set for Dec. 16 - Taipei Times",
-        "actor1": "CHINA",
-        "actor2": "TAIPEI"
+        "url": "http://www.taiwansun.com/news/279506480/mainland-warns-secessionists-americans-will-not-fight-for-taiwan",
+        "title": "Mainland warns secessionists: Americans 'will not fight for Taiwan'",
+        "actor1": "AMERICAN",
+        "actor2": "TAIWAN"
+      },
+      {
+        "url": "http://arabic.peopledaily.com.cn/n3/2026/1216/c31664-20530173.html",
+        "title": "Ø§ÙØ¨Ø± Ø§ÙØ±Ø¦ÙØ³Ù Ø§ÙØµÙÙÙ ÙØ­Ø°Ø± ÙÙ Ø§ØªØ®Ø§Ø° Ø¥Ø¬Ø±Ø§Ø¡Ø§Øª Ø­Ø§Ø²ÙØ© Ø¥Ø°Ø§ ØªØ¬Ø§ÙØ² Ø¯Ø¹Ø§Ø© \"Ø§Ø³ØªÙÙØ§Ù ØªØ§ÙÙØ§Ù\" Ø§ÙØ®Ø· Ø§ÙØ£Ø­ÙØ±",
+        "actor1": "TAIWAN",
+        "actor2": "CHINESE"
+      },
+      {
+        "url": "https://article.wn.com/view/2026/12/16/Taipei_mayor_calls_for_less_confrontation_with_China_at_Shan_g/",
+        "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - Worldnews.com",
+        "actor1": "TAIPEI",
+        "actor2": "CHINA"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-16T06:51:27.677250",
+    "generated_at": "2026-12-16T22:01:23.662366",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }
