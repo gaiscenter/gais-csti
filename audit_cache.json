@@ -1,286 +1,216 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "prompt_version": 3,
-  "saved_at": "2026-12-15T11:00:32.079971",
+  "saved_at": "2026-12-16T06:49:31.540561",
   "entries": {
-    "https://english.news.cn/20261215/d99ecab102334aa4a68b38e6bd0660af/c.html|190|neg": {
+    "https://ianslive.in/trump-says-nvidias-huang-could-work-for-china-if-treated-badly-enough-in-us--20261216073002|020|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "U.S. not to fight for Taiwan: defense spokesperson-Xinhua",
-      "text_len": 1788,
-      "paragraph_1": "BEIJING, Dec. 15 (Xinhua) -- A Chinese defense spokesperson said on Tuesday the United States will not sacrifice its own interests or fight for Taiwan, accusing Taiwan secessionists of willingly serving as pawns for external forces.",
-      "paragraph_2": "Jiang Bin, a spokesperson for the Ministry of National Defense, made the remarks in response to a question about U.S. public opinion polls showing declining support for deploying U.S. troops to Taiwan in the event of a cross-Strait conflict.",
+      "title": "Trump says Nvidia's Huang could work for China if treated 'badly enough' in US",
+      "text_len": 2500,
+      "paragraph_1": "Miami, Dec 16 (IANS) US President Donald Trump has defended the reinstatement of Jensen Huang as chief executive of semiconductor giant Nvidia, suggesting that the Taiwanese-born American entrepreneur could take his expertise to China if he were treated badly in the United States.",
+      "paragraph_2": "\"They say that Jensen Huang will never go to work for China. I mean, if you treat him badly enough, I guess he's got the right to go to work for China, doesn't he?\" Trump told reporters on Tuesday.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 미국 대통령이 개인 기업인(Jensen Huang)에 대해 발언한 것으로, 대만 국가/정부와 미국 국가/정부 간의 직접적인 사건이 아니라 미국 내 개인 사업가에 대한 언급일 뿐입니다. 조건2: 아니오 — 기사의 실제 논조는 중국으로의 기술 유출 가능성을 암시하는 위협적/갈등적 내용이나, GDELT는 이를 긍정적(+3.0)으로 분류했으므로 논조와 코드가 불일치합니"
+      }
+    },
+    "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés",
+      "text_len": 2500,
+      "paragraph_1": "Los presidentes de China y Estados Unidos, Xi Jinping y Donald Trump, acordaron cooperar en el sector de los semiconductores durante su encuentro en Miami, en el que el mandatario estadounidense aseguró que Washington no respalda las actuaciones del presidente taiwanés, Lai Ching-te, según la Cancillería china.",
+      "paragraph_2": "De acuerdo con un comunicado en la página web del Ministerio de Exteriores chino, Trump expresó su disposición a que Estados Unidos exporte más chips al país asiático y ambos dirigentes acordaron cooperar en este ámbito para lograr \"beneficios mutuos\", sin precisar más detalles.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 반도체 협력이며, 대만은 트럼프가 대만 총통을 지지하지 않는다는 발언의 맥락에서만 언급되어 미국-대만 간의 직접적인 국가급 행위(군사행동, 위협, 무력시위 등)가 아닙니다. 조건2: 예 — 기사의 실제 논조는 미국-중국 간 반도체·AI 협력에 초점을 맞추고 있으며, 이는 협력적/긍정적 성격의 내용으로 Goldstein Scale +3.4와"
+      }
+    },
+    "https://www.prokerala.com/news/articles/a1849563.html|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump says Nvidia's Huang could work for China if treated 'badly enough' in US",
+      "text_len": 2500,
+      "paragraph_1": "Miami, Dec 16 : US President Donald Trump has defended the reinstatement of Jensen Huang as chief executive of semiconductor giant Nvidia, suggesting that the Taiwanese-born American entrepreneur could take his expertise to China if he were treated badly in the United States.",
+      "paragraph_2": "\"They say that Jensen Huang will never go to work for China. I mean, if you treat him badly enough, I guess he's got the right to go to work for China, doesn't he?\" Trump told reporters on Tuesday.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 Trump과 Jensen Huang(개인 기업인)의 관계에 관한 것이며, 대만 국가/정부와 미국 국가/정부 간의 직접적인 국가급 행위(군사행동, 외교 조치, 정부 간 정책 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 Huang을 \"나쁘게 대우하면 중국으로 갈 수 있다\"는 협박적/위협적 맥락을 담고 있으며, 이는 긍정적 협력 내용"
+      }
+    },
+    "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/|112|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia CEO Admits to Affairs During Hearing – Chennaionline",
+      "text_len": 2331,
+      "paragraph_1": "Nvidia CEO Jensen Huang has reportedly admitted to having relationships with multiple foreign women during a secret hearing with US lawmakers last week. The information was reported by sources familiar with the hearing, according to Reuters.",
+      "paragraph_2": "A report published by The New York Times on December 15, 2026, stated that Huang acknowledged having a sexual relationship with a woman in Taiwan and at least one other foreign woman during his testimony. However, people familiar with the hearing did not reveal when these relationships took place. They described the relationships as possibly short-term.",
       "detail": {
         "c1": false,
         "c2": true,
         "c3": false,
-        "reason": "조건1: 아니오 — 기사는 중국 국방부 대변인의 공개 발언을 보도한 것으로, 대만과 미국 간의 직접적인 행위(미사일 발사, 무력시위, 영공침범, 군사훈련 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 미국이 대만을 위해 싸우지 않을 것이라는 위협적·부정적 주장과 대만 독립파에 대한 강한 비판으로 일관되어 있으며, GoldsteinScale -10.0(갈등적)과 일치합니다. 조건"
+        "reason": "조건1: 아니오 — 기사의 중심은 Nvidia CEO의 개인적 비리(부정행위)이며, 대만은 단지 그가 관계를 가진 여성의 국적으로만 언급될 뿐 대만 정부나 국가 행위자가 미국을 대상으로 한 행위가 없습니다. 조건2: 예 — 기사의 실제 논조는 CEO의 거짓 증언, 신뢰성 훼손, 국가안보 관련 감시 부족 등 부정적 내용으로 일치합니다. 조건3: 아니오 — 부정적 논조는 Nvidia와 미국 의원"
       }
     },
-    "https://www.moneycontrol.com/news/business/india-us-trade-deal-puts-india-in-second-lowest-us-tariff-band-in-asia-14103998.html|020|pos": {
+    "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/|042|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "India-US trade deal puts India in second-lowest US tariff band in Asia",
+      "title": "Nvidia CEO Jensen Huang admitted to more affairs with foreign women during closed-door congressional grilling: report",
       "text_len": 2500,
-      "paragraph_1": "The India-US trade deal has pushed India into the second-lowest US tariff band among major Asian exporters, handing Indian companies a modest tariff advantage over manufacturing competitors including Vietnam, Bangladesh, Indonesia and Thailand.",
-      "paragraph_2": "At 17 percent, the tariff proposed for India under the trade agreement is lower than the 20 percent rate facing Vietnam and the 18 percent applicable to Bangladesh, Cambodia, Indonesia, Malaysia and Thailand.",
+      "paragraph_1": "Jensen Huang reportedly acknowledged last week during close-door congressional testimony that he had sex with more foreign women than just his alleged spy mistress Alice Huang.",
+      "paragraph_2": "The embattled Nvidia CEO revealed that he had affairs with a woman in Taiwan and at least one other foreign national, the New York Times reported on Tuesday.",
       "detail": {
         "c1": false,
-        "c2": true,
+        "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 인도-미국 무역협정이며, 대만은 아시아 국가들과의 관세율 비교 맥락에서만 부수적으로 언급되어 있고, 대만-미국 간의 직접적인 사건이나 상호작용을 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 무역협정 체결과 관세 인하라는 경제협력의 긍정적 내용으로, GoldsteinScale +3.0(협력적/긍정적)과 일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 개인(Nvidia CEO Jensen Huang)의 사적인 외도 스캔들을 다루고 있으며, 미국과 대만 정부/국가 간의 공식적 행위나 국가 안보에 직접 영향을 주는 국가급 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 부정적(CEO의 외도, 첩보 의혹, 보안 위험)이지만, GDELT가 긍정적 코드(+1.9, 협력적)를 부여했으므로 불일치합니다. 최종: 아니"
       }
     },
-    "https://www.prokerala.com/news/articles/a1849168.html|020|pos": {
+    "https://www.khaama.com/jensen-huang-foreign-relationships-congressional-hearing/|040|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "India's exporters to pay 2nd lowest tariff among Asian peers after trade deal with US",
-      "text_len": 2031,
-      "paragraph_1": "New Delhi, Dec 15 : India has secured the second-lowest tariff band among major Asian exporters in the trade deal with the US, which gives Indian companies a comparative advantage over rivals, such as including Vietnam, Bangladesh, Indonesia and Thailand, with which they have to compete with in the export of garments, textiles and footwear.",
-      "paragraph_2": "The 17 per cent tariff proposed for India is lower than the 20 per cent rate that will have to be paid by exporters from Vietnam and the 18 per cent applicable to Bangladesh, Cambodia, Indonesia, Malaysia and Thailand.",
-      "detail": {
-        "c1": false,
-        "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주제는 인도-미국 무역협상이며, 대만은 다른 아시아 국가들과의 비교 대상으로만 부수적으로 언급되었을 뿐 대만-미국 간의 직접적인 양자 사건이 아닙니다. 조건2: 예 — 기사는 무역협상을 통한 경제협력으로 인한 긍정적 결과를 다루고 있어 협력적/긍정적 성격과 일치합니다. 최종: 아니오"
-      }
-    },
-    "https://www.express.co.uk/news/world/2273445/baba-vanga-s-chilling-2027-predictions-ww3-putin-exit-mysterious-disease|192|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Baba Vanga's chilling 2027 predictions - World War Three and mysterious disease",
+      "title": "Nvidia CEO Disclosed Affairs with Foreign Women During Secret Congressional Hearing",
       "text_len": 2500,
       "paragraph_1": null,
       "paragraph_2": null,
       "detail": {
         "c1": false,
-        "c2": null,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 Baba Vanga의 미래 예언(제3차 세계대전, 신비로운 질병 등)에 관한 추측 기사일 뿐, 중국과 대만 간의 실제 사건이나 행위를 다루지 않습니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오"
-      }
-    },
-    "http://www.strategypage.com/%5Chtmw%5Chtlead%5Carticles%5C20261212100717.aspx|138|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Leadership: Cutting NYC Taxes in Half",
-      "text_len": 2500,
-      "paragraph_1": "Infantry Armor Artillery Support Paramilitary Reserves",
-      "paragraph_2": "Warplanes Air Weapons Air Defense",
-      "detail": {
-        "c1": false,
-        "c2": null,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 뉴욕시 세금 정책과 미국 국내 정치·부패에 관한 내용이며, 중국과 대만 간의 직접적인 사건(군사행동, 위협, 영토분쟁 등)을 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1에서 이미 부적격. 조건3: 해당 없음 — 조건1에서 이미 부적격. 최종: 아니오"
-      }
-    },
-    "https://www.index.hr/vijesti/clanak/zamjenik-gradonacelnika-sangaja-stigao-na-tajvan-docekali-ga-prosvjednici/2868750.aspx?index_tid=1257581&index_ref=naslovnica_vijesti_najnovije_d|042|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Kina odbija razgovarati s tajvanskim predsjednikom, ali šalje izaslanstvo u Taipei - Index.hr",
-      "text_len": 2345,
-      "paragraph_1": "KINESKO izaslanstvo na čelu sa zamjenikom gradonačelnika Šangaja doputovalo je u Taipei radi sudjelovanja na godišnjem gradskom forumu. Taj susret predstavlja jedini preostali službeni dijalog na visokoj razini između Kine i Tajvana, piše Reuters .",
-      "paragraph_2": "Kina, koja demokratski Tajvan smatra svojim teritorijem, odbija komunikaciju s predsjednikom Lai Ching-teom i naziva ga \"separatistom\". Zamjenik šangajskog gradonačelnika Lu Shan sletio je u zračnu luku Songshan u središtu Taipeija, gdje će sutra sudjelovati na forumu.",
-      "detail": {
-        "c1": true,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 예 — 기사는 중국 상하이 부시장 특사의 대만 타이베이 방문이라는 중국-대만 간 국가급 행위자 간의 공식 외교 활동을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 대만 대통령과의 대화 거부, \"분리주의자\" 비난, 무력 사용 미포기, 그리고 대만 정부의 반발 등 갈등과 긴장 관계를 중심으로 다루고 있으며, 단순히 도시 간 교류 행사만으로는 전체 맥락이 대립적이므로 "
+        "reason": "조건1: 아니오 — 기사는 개인(Nvidia CEO Jensen Huang)의 사적인 관계에 관한 것으로, 미국과 대만 국가(정부/국가급 행위자) 간의 직접적인 사건이 아니며, 한쪽이 다른 쪽을 겨냥한 국가급 행위(군사행동, 외교적 조치 등)도 없습니다. 조건2: 아니오 — 기사의 논조는 개인의 비윤리적 행위, 국가안보 우려, 잠재적 보안 위험을 다루는 부정적/갈등적 내용이므로, \"+1.0 "
       }
     },
-    "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/|030|pos": {
+    "https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county|111|neg": {
       "ok": false,
       "article_fetched": true,
-      "title": "PACOM, state of Hawaii using AI to detect potential biothreats - Defense One",
-      "text_len": 2500,
-      "paragraph_1": "KO OLINA, Hawaii —U.S. Pacific Command and the Hawaii governor’s office are piloting a biodefense program that uses artificial intelligence tools “to monitor air quality and wastewater for pathogens,” Adm. Samuel Paparo said Friday.",
-      "paragraph_2": "“The intelligence record is really quite clear on our adversary’s pursuit of bioweapons, as well as chemical agents and nuclear threats, and that, coupled with penetration of supply chains…all of them are critical vulnerabilities to the United States of America,” PACOM’s Paparo said during a panel discussion as part of a meeting of the Western Governors Association.",
-      "detail": {
-        "c1": false,
-        "c2": null,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국(PACOM, 하와이)의 생물 위협 감시 프로그램과 중국에 대한 일반적인 억지 전략을 다루고 있으며, 대만과 대만-중국 간의 직접적인 사건이나 상호작용을 구체적으로 다루지 않습니다. 조건2: 해당없음 — 조건1이 충족되지 않아 평가 불필요합니다. 최종: 아니오"
-      }
-    },
-    "https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing/|020|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Under Prabowo, Indonesia’s Foreign Policy is Failing",
-      "text_len": 2500,
-      "paragraph_1": "Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.",
-      "paragraph_2": "Mohammad Hatta, Indonesia’s first vice president, described his country’s foreign policy during the Cold War as “rowing between two reefs.” Successive leaders, including President Prabowo Subianto, have repeated Hatta’s guiding mantra of a “free and active” ( bebas aktif ) Indonesia as the country navigates a new era of great power competition between the United States and China. But under Prabowo’s leadership, Jakarta’s foreign policy can better be described as “unfree and reactive.” Since taking office in 2024, Prabowo has centralized political power and taken a more active role in Jakarta’s foreign affairs. He recently appointed a career diplomat to the role of foreign minister, replacing political loyalist Sugiono, who retains the position of Coordinating Minister for Human Development and Cultural Affairs. While the appointment of Arrmanatha Nasir, a career diplomat, instilled confidence among Indonesia’s diplomatic community, it remains to be seen how much authority the new foreign minister will wield in practice. Prabowo is simultaneously responding to multiple domestic political crises, including the recent resignation of Vice President Gibran Rakabuming Raka , a currency crisis, a contracting stock market, and MSCI’s recent threat to downgrade Indonesia’s market rating . For the past two years there has been a common refrain in Jakarta that Prabowo is the foreign minister. Unlike his predecessor Joko Widodo, Prabowo relishes overseas travel and sees himself as a visionary dealmaker. However, far from tactful hedging, his overactive diplomacy has eroded Indonesia’s freedom to maneuver by rushing to secure imbalanced or shortsighted agreements with the great powers. With each instance that Jakarta grants some seemingly minor concession to one of the two superpowers, the other comes to expect something in return to restore balance. As a result, Indonesia is gradually ceding autonomy over its foreign affairs and now finds itself reacting to external pressures instead of crafting a proactive and independent foreign policy to navigate a turbulent world. This reactive and conciliatory cycle holds lessons for other middle powers navigating great power competition . According to new data from the Lowy Institute’s 2026 Asia Power Index , a project I lead, Indonesia’s diplomatic influence dropped by the largest margin of any Southeast Asian country. Experts surveyed about leaders’ foreign policy effectiveness at both a regional and global level were critical of Prabowo’s handling of foreign policy, which they saw as incoherent and undermining Indonesia’s nonaligned status. As a result, among 27 countries, Indonesia fell two places to seventh , below Australia, India, and South Korea. While perceptions are subject to change year to year and do not reflect hard power, they influence the way other states behave and therefore shape the balance of power. Several recent examples underscore the deleterious impact that Prabowo’s efforts to woo the great powers have had on Indonesia’s nonaligned foreign policy. In January, Prabowo signed onto the Trump administration’s proposed Board of Peace during a trip to Davos. In the following month, he offered up to 8,000 Indonesian peacekeeping forces to assist with stabilization efforts in Gaza. While Prabowo secured deputy command of the Gaza stabilization force, it came at a cost to his political standing. The gesture quickly drew domestic backlash, given Indonesians’ longtime support for Palestinian statehood and vehement opposition to U.S. support for Israel . As a result, Cabinet Secretary Teddy Indra Wijaya publicly insisted that Jakarta’s membership in the Board of Peace was non-permanent and could be withdrawn at any time. During Prabowo’s first trip to China in November 2024, the two sides released a joint statement acknowledging “overlapping claims” in the South China Sea and endorsing Beijing’s vision of a “community with a shared future.” Jakarta had previously refused to acknowledge any overlapping claims for fear of conferring legitimacy on Beijing’s nine-dash line claim in the South China Sea, which overlaps with Indonesia’s 200-nautical-mile exclusive economic zone. In 2016, an arbitral tribunal administered by the Permanent Court of Arbitration in The Hague ruled that China’s claim to historic rights within the nine-dash line had no legal basis . Following the joint statement which came out of Prabowo’s trip to Beijing, Indonesia’s foreign ministry (or Kemlu as it is commonly known in Indonesia’s national language) issued its own statement to assert that it did not recognize China’s claims to waters in the North Natuna Sea . The episode exposed diverging views within the government and sowed confusion about Jakarta’s official position. Prabowo subsequently reiterated his position on Indonesia and China’s “overlapping claims” in remarks to an investor forum in Bali in December 2026. He also revealed that the two sides had recently “signed an agreement” covering joint development of resources in the North Natunas. Prabowo has effectively created a territorial dispute where previously there was none — an unnecessary concession which gives the impression that the president may be willing to sacrifice Indonesia’s territorial integrity for Chinese investment. Another example is the trade deal which Indonesia signed with the United States in February. The Agreement on Reciprocal Trade set a tariff rate of 19 percent on Indonesian goods exported to the United States, well below the 32 percent rate which Washington had threatened. However, the U.S. Supreme Court struck down the legality of the administration’s tariffs less than 24 hours later, effectively replacing the 19 percent rate with a new set of 10 percent tariffs under Section 122 of the 1974 Trade Act , which grants the president authority to impose temporary tariffs for 150 days. When those tariffs expired in July, Washington slapped a further round of tariffs on Indonesia (along with 59 other trade partners) under Section 301, which covers provisions on forced labor. Indonesia was among 17 countries which received the lower 10 percent rate. Economies that Washington deemed were not enforcing bans on imports that relied on forced labor received a 12.5 percent rate. Yet there is no evidence that the lower rate assigned to Indonesia reflected any favoritism toward Jakarta. After all, Australia, a key U.S. ally with which Washington is sharing closely guarded nuclear submarine technology under the AUKUS pact, received the higher rate of 12.5 percent. Rushing to secure a lopsided agreement did not increase Jakarta’s leverage. Instead, it revealed a weak hand. The Agreement on Reciprocal Trade included significant concessions for Jakarta , requiring it to align with U.S. export controls on sensitive technologies and to avoid trade agreements with other nations that could compromise “essential U.S. interests.” Worse still, it created expectations that the great powers might be able to extract further concessions from Prabowo’s administration. In April, a leaked letter revealed that the United States had submitted a proposal requesting blanket overflight access for U.S. military aircraft to enter Indonesia’s airspace, a commitment that critics claimed would jeopardize the country’s non-aligned policy. Indonesia’s Minister of Defense Sjafrie Sjamsoeddin emphasized that he had only signed a letter of intent and acknowledged that Jakarta would consider the U.S. request. The Foreign Ministry scrambled to explain that Jakarta had no policy of granting unrestricted access to its airspace to any foreign party and that the proposal remained non-binding. The day after leaked reports of the U.S. request emerged, Sjafrie met with his American counterpart, U.S. Secretary of Defense Pete Hegseth, at the Pentagon, where the two announced a Major Defense Cooperation Partnership . Some analysts therefore viewed the MDCP as an attempt to placate the United States in the hopes of avoiding further political pressure. Speaking directly to Indonesian Defense Minister Sjafrie, Secretary Hegseth also suggested that the United States would establish a regional hub for the repair and maintenance of C-130 Hercules military transport aircraft . Sjafrie reportedly relayed the request directly to President Prabowo, who instructed the defense minister to “Give him [Hegseth] Kertajati,” an underused regional airport in West Java. The decision, which bypassed the interagency review process, fits a wider pattern of foreign policy decision-making under Prabowo whereby the president is willing to strike deals with the great powers that cede Indonesia’s sovereignty. War on the Rocks Membership Newsletters . Podcasts . Analysis . Exclusive members-only dispatches, premium shows like The Russia Contingency with Michael Kofman, and expert analysis of the conflicts shaping national security. Become a member → See what’s inside Military, government, and students 33% off with a .mil or .gov email 50% off with a .edu email Choose annual, then sign up with that email address. No code needed. Not eligible? Try everything free for 14 days. In August, Indonesia’s navy conducted a passing exercise with the People’s Liberation Army navy about 75 miles off the east coast of Taiwan, as it transited back from exercises with the Russian navy in Vladivostok. Taiwan swiftly condemned the exercises , which took place within waters Taiwan considers to be its exclusive economic zone. Beijing was quick to play up what it termed a “navigation exercise,” and Chinese media suggested that the joint maneuver reflected both sides’ recognition of Chinese claims over Taiwan. Indonesia’s navy spokesperson First Admiral Tunggul insisted that the routine exercises were “not warfighting in nature” and that such exchanges “are commonly conducted by navies around the world as an expression of naval brotherhood and the maritime diplomacy associated with warships.” However, the damage was already done, and it became apparent — once again — that the Indonesian Navy had not consulted with the foreign ministry, which struggled to articulate a coherent defense of the exercises after the fact. Yvonne Mewengkang, the spokesperson for Indonesia’s foreign ministry, emphasized the “limited” nature of the exercises, though she acknowledged the “sensitive” location in which they were held. In each of these instances, a familiar pattern emerges: big decisions, viewed as insignificant or incremental on their own, are made at the cabinet level and escalated directly to the president, bypassing the typical interagency review process which previously included the foreign ministry. In doing so, they frequently produce confusion, leaving the rest of the government to hastily cobble together an official response to explain the rationale underlying major policy choices. Prabowo has repeatedly sought to leverage Indonesia’s territory and resources to strike deals with the United States and China that are on balance quite unfavorable to Jakarta. While each instance might seem modest when examined in isolation, the cumulative result is a pattern of risky choices that have gradually eroded Indonesia’s bargaining position. Early in his term in office, Prabowo made the decision to join the BRICS economic bloc, comprised of Brazil, Russia, India, China, and South Africa, a move his predecessor Joko Widodo declined to take to avoid being perceived as aligning with an “anti-Western” bloc. Cabinet Secretary Teddy Wijaya has acknowledged that the decision to join BRICS was Prabowo’s initiative . Prabowo’s defenders might argue that the decision to join BRICS and the Gaza stabilization force expanded Indonesia’s diplomatic influence or that military exercises with Russia and China reinforce the country’s nonalignment. Likewise, Prabowo’s offer to conduct joint development with China in previously undisputed territory in the North Natunas could unlock lucrative oil reserves and spur greater Chinese investment in Indonesia. However, these more charitable renderings of events put the intended goal before the outcome. The counterargument also overlooks the domestic backlash which Prabowo’s decision to join the U.S. Board of Peace provoked and the volatility that such decisions inject into Indonesia’s political bureaucracy. Each time the cabinet secretary or foreign ministry is forced to walk back a commitment which the president has made, it undermines Jakarta’s credibility and leaves it playing with a weaker hand. That invites great powers to take advantage of Indonesia’s more vulnerable position. The centralization of power presents opportunities for transactionally minded great powers, which are happy to engage in personalistic horse trading. Prabowo seems happy to deal with senior Trump officials directly and has even sought out members of the Trump family to discuss business deals one-on-one . The C-130 discussions show that Secretary Hegseth’s dealings with his Indonesian counterpart Sjafrie have been effective in yielding tangible gains for Washington. However, such agreements may be brittle given the personalistic basis on which they are made. Worse, they risk undermining the long-term strength of the bilateral partnership by exploiting the weaknesses of Indonesia’s policy process. Recent U.S. gains such as the new defense agreement are reversible if a new Indonesian leader — or Prabowo — decides to scrap them. The U.S. Supreme Court ruling in February showed how easily trade agreements struck with the Trump administration can unravel. Washington would therefore be well advised to invest in institutions and official pacts which lock in some of the advances it has made in the partnership with Jakarta. The MDCP is a step in the right direction, though it remains a framework for an agreement with few details available to the public. The two sides should operationalize the commitments it made regarding joint training and operational readiness, particularly at sea. This could include the fast-tracking of licenses for the United States to export advanced and emerging technologies such as underwater autonomous vehicles to Indonesia. At the same time, U.S. policymakers should remain vigilant of Indonesia’s expanding security cooperation with China and Russia and ensure that U.S. military doctrine and technological secrets do not slip into the hands of these rivals. The United States should also prioritize policy outcomes that strengthen Indonesia’s autonomy and capacity for choices at the same time as advancing American interests in the region. Instead of prioritizing short-term goals such as securing overflight access for U.S. military aircraft, Washington should identify institutional forms of cooperation, such as technology agreements and defense partnerships, which enhance the security of both parties. The C-130 repair facility already under discussion offers a useful case in point. The United States could guarantee that Indonesia retains full ownership over the center and that U.S. funding supports the training and employment of Indonesian technicians. That will be more politically salable within Indonesia and offer Washington all of the same access benefits of an additional resupply and repair facility in the region. For Indonesia to reverse recent losses and restore a free and active foreign policy, Prabowo should include cabinet and related ministries — notably Kemlu , defense, and finance — in consequential policy decisions so that they can read from the same page. That could start with a review of the interagency process and appointing more independent advisers. The current Coordinating Minister for Public and Security Affairs, Dudung Abdurachman , is a former general and Prabowo loyalist. Without genuinely independent counsel, Prabowo is unlikely to receive objective information or to change course. Prabowo has nearly three years left in office. With no signs of reversing his centralization of power, wild vacillations in Indonesian foreign policy look set to continue for the foreseeable future. Recalling Hatta’s metaphor of “rowing between two reefs,” if Jakarta continues lurching from one side to the other, it might run aground on one of them soon. BECOME A MEMBER Hunter Marston, Ph.D., is the director of the Lowy Institute’s Southeast Asia Program and the lead of the Asia Power Index. He holds a Ph.D. in international relations from the Australian National University. Image: Bureau of Press, Media, and Information of the Presidential Secretariat of the Republic of Indonesia via Wikimedia Commons",
+      "title": "Abbott approves $22.6B TSMC chip campus for Brazos County",
+      "text_len": 1602,
+      "paragraph_1": "We're following through keeping you up to date on the proposed semiconductor facility proposed for Brazos County.",
+      "paragraph_2": "Gov. Greg Abbott announced that Taiwan Semiconductor Manufacturing Corporation has his approval to build a new manufacturing campus in Brazos County.",
       "detail": {
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 인도네시아의 전반적 외교정책을 다루고 있으며, 대만과 중국 간의 직접적 사건이나 양자 관계를 주요 주제로 하지 않고 있다. 조건2: 아니오 — 기사의 논조는 프라보워 정부의 외교정책 실패와 자율성 상실을 비판하는 부정적 내용이므로, GoldsteinScale +3.0(협력적/긍정적)과 불일치한다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 대만 기업(TSMC)이 미국 텍사스주에서 반도체 공장을 건설하는 경제협력 사안을 다루고 있으며, 대만 정부와 대만-미국 정부 간의 직접적인 갈등 행위(위협, 무력시위, 영공·영해 침범, 공개 위협 등)가 없습니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이고 우호적입니다(대규모 투자, 일자리 창출, 국가안보 강화, \"변혁적 투자\"라는 표현 등). 이는 \"부정적"
       }
     },
-    "https://www.straitstimes.com/asia/east-asia/chinese-delegation-makes-rare-trip-to-taiwan|043|pos": {
+    "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/|112|neg": {
       "ok": false,
       "article_fetched": true,
-      "title": "Chinese delegation makes rare trip to Taiwan | The Straits Times",
-      "text_len": 2339,
-      "paragraph_1": "Sign up now: Get insights on Asia's fast-moving developments",
-      "paragraph_2": "Shanghai Vice-Mayor Lu Shan and other Chinese officials are set to attend an annual forum hosted by the Taipei city government.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 중국 상하이 부시장과 관리들의 대만 방문, 양측 간 도시 포럼 개최, 협력 협약 체결 등이 중국과 대만 두 정치체 사이의 직접적인 국가급 상호작용을 명확히 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 \"양측 간 긴장과 갈등\"을 강조하고 있습니다. 중국의 비난(\"의도적으로 장애물 배치\"), 대만의 입장 제한(상하이 담당자 입국 거부), 대선 개입 의혹 등이 주요 내"
-      }
-    },
-    "https://biz.chosun.com/international/international_general/2026/12/15/UKSTHXN3JVAPNLWKE33O6TLW3Y/|020|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "시진핑에 먼저 악수 청한 日 다카이치… 본회의선 中 핵심광물 규제 비판 - 조선비즈",
-      "text_len": 1721,
-      "paragraph_1": "다카이치 사나에 일본 총리가 주요 20개국(G20) 정상회의에서 시진핑 중국 국가주석에게 먼저 악수를 청하며 얼어 붙은 중일(中日) 관계를 녹이려는 제스처를 보였다. 그러나 직후 열린 본회의에서는 미국과 보조를 맞춰 중국 핵심광물 수출 규제와 과잉생산 문제를 정면으로 비판했다. 최대 교역국인 중국과 관계 개선을 모색하면서도 경제 압박에는 굴복하지 않겠다는 이중 행보로 풀이된다.",
-      "paragraph_2": "14일(현지시각) 니혼게이자이신문(닛케이), 산케이신문 등 외신을 종합하면 다카이치 총리는 이날 미국 플로리다주 마이애미에서 열린 G20 정상회의 첫 세션 직전 시 주석에게 다가가 악수를 나눴다. 의장인 도널드 트럼프 미국 대통령 오른쪽으로 시 주석, 앤디 버넘 영국 총리, 다카이치 총리 순으로 자리한 가운데 다카이치 총리가 먼저 몸을 기울여 말을 건네자 시 주석은 손을 내밀어 화답했다. TV아사히는 \"두 정상이 지난달 중국 선전 아시아태평양경제협력체(APEC) 정상회의 이후 재회 인사를 나눴다\"며 \"다카이치 총리가 중국 간쑤성 지진 피해에 위로 뜻을 전했다\"고 보도했다.",
+      "title": "Jensen Huang admitted sex with more foreign women",
+      "text_len": 2500,
+      "paragraph_1": "SAN FRANCISCO -- Jensen Huang, the CEO of Nvidia, admitted at a closed-door congressional hearing last week to having sex with more foreign nationals than he had previously acknowledged, including at least one woman who was in Taiwan, according to people familiar with his presentation.",
+      "paragraph_2": "Members of Congress are now scrutinizing Huang’s testimony in a classified session with the House Intelligence Committee and asking additional questions about whether his conduct opened him up to potential blackmail or left him even more vulnerable to foreign intelligence agencies.",
       "detail": {
         "c1": false,
         "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 일본-중국 간 G20 정상회의에서의 외교적 상호작용이며, 대만은 일본 총리의 과거 발언 맥락으로만 언급되고 대만-중국 간 직접적인 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 내용은 일본이 중국의 핵심광물 수출 규제를 \"정면으로 비판\"하고 \"경제 압박에 굴복하지 않겠다\"는 등 갈등적·대립적 성격을 보이고 있으나, GDELT가 부여한 Goldstei"
-      }
-    },
-    "https://www.eurasiareview.com/15122026-taipeis-strategic-calibration-implications-of-taiwans-local-elections-analysis/|051|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Taipei’s Strategic Calibration: Implications Of Taiwan’s Local Elections - Analysis - Eurasia Review",
-      "text_len": 2500,
-      "paragraph_1": "Taipei, Taiwan Photo: Jimmy Liao / Pexels",
-      "paragraph_2": "By Published by the Foreign Policy Research Institute",
-      "detail": {
-        "c1": false,
-        "c2": null,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만의 국내 선거 결과와 정치 분석을 다루고 있으며, 미국-대만 간 국가급 행위(군사행동, 외교사건, 안보 직접 영향)를 다루지 않습니다. 조건2: 해당 없음 — 조건1이 거짓이므로 평가 불필요합니다. 최종: 아니오"
-      }
-    },
-    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869515|173|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "US congressional report warns of China’s expanding election interference - Taipei Times",
-      "text_len": 2500,
-      "paragraph_1": "China’s efforts to influence voters and silence critics reportedly increased ahead of the local elections on Nov. 28, with the use of disinformation, illicit campaign funding surveillance and violence to threaten Taiwan’s democratic freedom, the US Congressional-Executive Commission on China (CECC) said in a report published yesterday.",
-      "paragraph_2": "The use of such tactics threaten the Taiwanese people’s ability to choose their leaders and their right to criticize the Chinese Communist Party (CCP) without fear of retaliation, the commission said in China Monitor .",
-      "detail": {
-        "c1": true,
-        "c2": true,
         "c3": false,
-        "reason": "조건1: 예 — 기사는 중국이 대만 선거에 개입하고, 비평가를 위협·폭력으로 억압하며, 미국에서도 대만 지도자의 가족을 감시하는 등 대만의 안보에 직접 영향을 미치는 중국의 행위를 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 중국의 선거 개입, 허위정보 확산, 사이버공격, 폭력 위협 등을 비판하는 명확히 부정적·갈등적 내용으로, GoldsteinScale -5.0과 일치합니다. 조건"
+        "reason": "조건1: 아니오 — 기사는 미국 내 개인(Jensen Huang)의 사생활 문제를 다루고 있으며, 대만과 대만-미국 정부 간의 국가급 행위나 상호작용이 아니라 제3국(중국)과 관련된 미국 내 정보보안 우려를 중심으로 하고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국 내 한 개인의 도덕적 문제와 국가안보 취약성에 관한 것이지, 미국-대만 간의 갈등이나 부정적 상호작용이 아닙니다. 조"
       }
     },
-    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/15/2003869517|036|pos": {
+    "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-admitted-to-having-sex-with-more-foreign-women-prompting-concerns|112|neg": {
       "ok": false,
       "article_fetched": true,
-      "title": "MAC says city leaders decide rank of Twin City Forum delegates - Taipei Times",
+      "title": "Jensen Huang faces scrutiny over more affairs | The Straits Times",
       "text_len": 2500,
-      "paragraph_1": "The Taipei-Shanghai Twin City Forum is a local government exchange and whether visiting officials from Shanghai hold an equivalent rank to their Taipei counterparts is for local government heads to determine, the Mainland Affairs Council (MAC) said in a statement today.",
-      "paragraph_2": "Shanghai Vice Mayor Lu Shan (盧山) is scheduled to arrive in Taiwan this afternoon leading a delegation for the forum, which is scheduled to take place tomorrow.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만-중국 간 국가급 행위(미사일, 군사위협, 영공침범 등)가 아니라 타이베이와 상하이 간의 지방정부 교류 포럼에 관한 사건으로, 국가 간 직접적 안보 행위가 아닙니다. 조건2: 아니오 — 기사의 논조는 협력적이지 않으며, 대만의 독립 옹호 단체들의 항의, 외교적 위상 문제 제기, 중국 관리 입국 거부, 국가 주권 행사 등 갈등과 불신의 내용으로 가득 차 있어 긍정"
-      }
-    },
-    "https://www.straitstimes.com/asia/shanghai-vice-mayor-arrives-in-taipei-for-only-remaining-high-level-china-taiwan-dialogue|043|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Taipei-Shanghai city forum amid Taiwan-China tensions | The Straits Times",
-      "text_len": 2194,
-      "paragraph_1": "Sign up now: Get insights on Asia's fast-moving developments",
-      "paragraph_2": "Published Dec 15, 2026, 03:13 PM",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 예 — 상하이 부시장의 타이베이 방문과 양도시 포럼은 대만과 중국 간의 공식 대화 채널이며, 기사는 양국 간의 긴장 상황 속에서 진행되는 고위급 관계사건을 직접 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 \"협력적/긍정적\"과 불일치합니다. 중국의 위협·무력 미사용 거부, \"분리주의자\" 낙인, 대만 독립파의 항의, 중국의 \"적대적 의도\"에 대한 비판 등 갈등과 긴장의 내용"
-      }
-    },
-    "https://www.lalibre.be/dernieres-depeches/2026/12/15/une-delegation-chinoise-effectue-une-rare-visite-a-taiwan-X4JFXYSTSZCOXP7VEXUGWCNL5Y/|111|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Une délégation chinoise effectue une rare visite à Taïwan - La Libre",
-      "text_len": 2295,
-      "paragraph_1": "Lu Shan, maire adjoint de Shanghai, a atterri à Taipei, accueilli à l'extérieur de l'aéroport par des dizaines de manifestants et de sympathisants scandant des slogans antagonistes. Durant cette visite de deux jours, le responsable participera mercredi à un forum annuel organisé en alternance entre Shanghai et Taipei. Selon la municipalité taïwanaise, cet événement constitue l'unique plateforme encore existante permettant des échanges directs entre responsables chinois et taïwanais, Pékin ayant rompu ses relations à haut niveau en 2016 après l'élection du Parti démocrate progressiste (PDP), opposé aux revendications de souveraineté de la Chine.",
-      "paragraph_2": "La tenue de cette rencontre a toutefois suscité une controverse après que Taïwan a interdit d'accès Jin Mei et Li Xiaodong, respectivement chef et chef adjoint du Bureau des affaires taïwanaises de Shanghai, une première depuis la création du forum en 2010.",
-      "detail": {
-        "c1": true,
-        "c2": false,
-        "c3": true,
-        "reason": "조건1: 예 — 상하이 부시장의 대만 방문은 중국-대만 양국 정부 간의 직접적인 고위급 접촉 사건이며, 양측의 정책 입장과 대응(입국 금지 등)이 명확히 드러나 있습니다. 조건2: 아니오 — 기사의 실제 내용은 양측 간의 대화 플랫폼 유지, 협력 협정 체결(패션·운수 부문), 고위급 만남 등 협력적·우호적 성격을 담고 있으나, GoldsteinScale -2.0은 갈등적/부정적 평가를 의미하"
-      }
-    },
-    "https://www.timeslive.co.za/opinion/2026-12-15-analysis-autonomous-drone-race-accelerates-as-year-draws-to-a-close/|016|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "ANALYSIS | Autonomous drone race accelerates as year draws to a close",
-      "text_len": 2500,
-      "paragraph_1": "Story audio is generated using AI",
-      "paragraph_2": "Last month, the Australian-built Boeing Ghost Bat, designed to be launched and operated autonomously alongside manned aircraft, dropped a GBU-39/B guided bomb on a training area near the US Pacific coast.",
-      "detail": {
-        "c1": false,
-        "c2": null,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국, 호주, 우크라이나, 러시아 등 제3국의 무인항공기 개발·시험을 다루고 있으며, 대만과 중국 간의 직접적인 군사행동, 위협, 충돌, 훈련 등을 전혀 언급하지 않습니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오"
-      }
-    },
-    "https://www.eurasiareview.com/09122026-the-taiwan-dilemma-why-washington-not-beijing-is-racing-against-time-analysis/|020|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "The Taiwan Dilemma: Why Washington, Not Beijing, Is Racing Against Time - Analysis - Eurasia Review",
-      "text_len": 2500,
-      "paragraph_1": "Photo Credit: Aristal, Pixabay",
-      "paragraph_2": "By Dr. Peter T. C. Chang",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 주로 미국의 전략적 딜레마, 반도체 공급망, 말레이시아 등 제3국 이슈를 다루고 있으며, 중국-대만 간의 직접적인 국가급 행위(군사행동, 위협, 무력시위 등)를 구체적으로 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 갈등과 긴장(미중 경쟁, 전략적 모호성 비판, 전쟁 가능성 논의, 대만 현안)을 다루고 있으며, 이는 \"협력적/긍정적\"(+3.0)이라"
-      }
-    },
-    "https://ksevradio.com/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/|061|pos": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "US lawmakers to grill Nvidia CEO in classified intelligence briefing - KSEV Radio 700",
-      "text_len": 2500,
-      "paragraph_1": "WASHINGTON, Dec 10 (Reuters) – Nvidia CEO Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chips to China.",
-      "paragraph_2": "Jensen Huang has been at the center of a scandal engulfing the chipmaker, following revelations he had an affair with Alice Huang, an executive at Megaspeed who is alleged to have ties to Chinese intelligence by some US officials.",
-      "detail": {
-        "c1": false,
-        "c2": false,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 미국 의원들의 Nvidia CEO 소환 청문회를 다루고 있으며, 중국으로의 칩 밀반출 의혹이 언급되지만, 이는 대만과 중국 간의 직접적인 국가 간 행위(군사행동, 외교적 상호작용, 안보 위협 등)가 아니라 미국의 국내 의회 활동과 미국-중국 간 기술 통제 문제입니다. 조건2: 아니오 — 기사의 실제 논조는 국가안보 위협, 첩보 활동 의혹, 수출규제 위반 조사 등 갈"
-      }
-    },
-    "https://lestimes.com/?p=92188|120|neg": {
-      "ok": false,
-      "article_fetched": true,
-      "title": "Chinese embassy demands retraction of Taiwan articles – Lesotho Times",
-      "text_len": 2500,
-      "paragraph_1": "…insists Taiwan is an inalienable part of China",
-      "paragraph_2": "…accuses journalists of advancing Taiwan’s separatist agenda",
+      "paragraph_1": "Sign up now: Get ST's newsletters delivered to your inbox",
+      "paragraph_2": "Huang did not identify the women he had sex with, and government officials appear to know little about them.",
       "detail": {
         "c1": false,
         "c2": true,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사의 중심은 중국 대사관이 레소토 언론에 대해 기사 철회를 요구한 사건이며, 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)가 아니라 제3국(레소토)의 미디어를 둘러싼 외교적 항의입니다. 조건2: 예 — 기사의 실제 논조는 중국의 항의, 비난, 압력 행사로서 갈등적·부정적 성격을 띠고 있으며, 부정적 코드와 일치합니다. 조건3: 해당 없음 — 조건1"
+        "reason": "조건1: 아니오 — 기사는 미국의 개인 기업인 Nvidia CEO의 개인적 비위(외도)에 관한 것이며, 대만과 미국 정부/국가 간의 국가급 행위나 상호작용이 아니다. 조건2: 예 — 기사의 논조는 의회 조사, 보안 위험 우려, 거짓 증언 가능성 등으로 부정적이며, 이는 갈등적/비판적이다. 조건3: 해당 없음 — 조건1이 충족되지 않으므로 조건3을 평가할 대상이 없다. 최종: 아니오"
       }
     },
-    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869167|042|pos": {
+    "https://www.wral.com/news/ap/politics-nvidia-chief-affairs-testimony/|015|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Jensen Huang admitted sex with more foreign women, prompting concerns :: WRAL.com",
+      "text_len": 2500,
+      "paragraph_1": "SAN FRANCISCO — Jensen Huang, the CEO of Nvidia, admitted at a closed-door congressional hearing last week to having sex with more foreign nationals than he had previously acknowledged, including at least one woman who was in Taiwan, according to people familiar with his presentation.",
+      "paragraph_2": "Members of Congress are now scrutinizing Huang’s testimony in a classified session with the House Intelligence Committee and asking additional questions about whether his conduct opened him up to potential blackmail or left him even more vulnerable to foreign intelligence agencies.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 NVIDIA CEO의 개인적 성적 관계(대만의 여성과의 관계)를 다루고 있으며, 대만과 미국 정부/국가 간의 정부급 행위나 국가 안보에 직접 영향을 주는 국가 차원의 사건이 아니다. 조건2: 아니오 — 기사의 실제 논조는 CEO의 비윤리적 행동, 국가안보 위험성, 거짓 증언 가능성 등 부정적 내용이므로 긍정적 코드(GoldsteinScale: +0.0)와 불일치"
+      }
+    },
+    "https://www.freepressjournal.in/tech/nvidia-ceo-jensen-huang-admits-to-having-sex-with-more-foreign-women-list-includes-one-woman-in-taiwan|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia CEO Jensen Huang Admits To Sexual Relationships With More Foreign Women, Including One In Taiwan",
+      "text_len": 2500,
+      "paragraph_1": "Nvidia chief executive Jensen Huang has told a classified congressional hearing that he had sexual relationships with more foreign nationals than he had previously disclosed, including at least one woman in Taiwan. The disclosure has prompted lawmakers to re-examine his earlier statements to Congress.",
+      "paragraph_2": "The New York Times reported, citing people briefed on the closed-door session, that Huang made the admission to the House Intelligence Committee last week. The sources did not say when the encounters took place, but said Huang gave the impression they were short-lived. He reportedly offered few details and did not name the women, and US officials appear to know little about them. The Times said the sources spoke on condition of anonymity because the hearing was classified.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 개인(Jensen Huang CEO)의 사생활 문제를 다루고 있으며, 대만과 미국 정부 간의 국가급 행위나 상호작용(군사행동, 외교분쟁, 안보위협 등)을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 CEO의 개인적 성관계 미공개와 의회 증언의 모순성을 지적하는 부정적·논쟁적 내용인데, GDELT가 긍정적 점수(+0.0, 협력적)를 부여한 것과 불일"
+      }
+    },
+    "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Pekín propone compartir polémico nuevo aeropuerto de Xiamen con islas taiwanesas de Kinmen - Mundo - ABC Color",
+      "text_len": 2500,
+      "paragraph_1": "En una rueda de prensa, el portavoz de la Oficina de Asuntos de Taiwán del Consejo de Estado (Ejecutivo chino) Chen Binhua indicó que el aeropuerto de Xiang'an sustituirá el próximo 21 de enero al de Gaoqi, operativo desde hace 43 años, y tendrá capacidad para gestionar 45 millones de pasajeros y 750.000 toneladas de carga anuales.",
+      "paragraph_2": "En una rueda de prensa, el portavoz de la Oficina de Asuntos de Taiwán del Consejo de Estado (Ejecutivo chino) Chen Binhua indicó que el aeropuerto de Xiang'an sustituirá el próximo 21 de enero al de Gaoqi, operativo desde hace 43 años, y tendrá capacidad para gestionar 45 millones de pasajeros y 750.000 toneladas de carga anuales.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 중국의 일방적인 제안(샤먼 공항 공유 제안)을 다루고 있으며, 대만의 대응은 기술적·안전 협의에 그쳐 있어 대만이 중국을 겨냥한 직접적 행위(위협, 제재, 군사행동 등)를 취하지 않았습니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 경제협력 제안(공항 공유, 다리 건설, 경제 발전)이며, 부정적 논조는 대만의 \"안보 우려\"에만 제한되어 있어, 전체적으로는 협력"
+      }
+    },
+    "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/|150|neg": {
       "ok": true,
       "article_fetched": true,
-      "title": "Taipei-Shanghai forum set for Dec. 16 - Taipei Times",
+      "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen",
       "text_len": 2500,
-      "paragraph_1": "The Taipei-Shanghai Twin-City Forum is to be held on Wednesday next week, the Taipei City Government announced today, after a review committee approved a visit by a delegation led by Shanghai Vice Mayor Lu Shan (盧山).",
-      "paragraph_2": "At the event, the cities are to sign two memoranda of understanding (MOUs), one on cooperation in the fashion industry and the other on exchanging their experience in the transportation field, the city government said.",
+      "paragraph_1": null,
+      "paragraph_2": null,
       "detail": {
         "c1": true,
         "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 중국의 대만 침략 야욕, 중국의 해상 순찰 작전, 중국의 전투기 출격 등 중국이 대만을 겨냥한 군사적 위협과 압박 행위를 직접 다루고 있습니다. 조건2: 예 — 기사의 논조는 중국의 대만 침략 야욕, 군사적 압박, 영토 주권 주장 등을 부정적으로 묘사하고 있으며, 이는 갈등적/부정적 코드와 일치합니다. 조건3: 예 — 부정적 논조는 중국(Xi Jinping의 야욕, 중"
+      }
+    },
+    "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions|173|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taipei and Shanghai hold annual forum amid rgional tensions | News.az",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 충돌 등)가 실제로 다루어지고 있는지 확인할 수 없습니다. 조건2: 아니오 — 제목의 \"annual forum\"(연례 포럼)은 대면과 대화의 장을 의미하며, 이는 본질적으로 협력적·우호적 성격인데, 부정적 코드(GoldsteinScale: -5.0, CAMEO 173)가 부여되어 불일치합니다"
+      }
+    },
+    "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/|030|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - KSEV Radio 700",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI, Dec 16 (Reuters) – Taipei Mayor Chiang Wan-an called on Wednesday for less confrontation with China during a forum attended by a deputy Shanghai mayor, the only remaining high-level official talks mechanism between the two sides.",
+      "paragraph_2": "China views democratically governed Taiwan as its own territory and refuses to speak with President Lai Ching-te, whom it calls a “separatist”. China’s military operates around Taiwan on a daily basis.",
+      "detail": {
+        "c1": true,
+        "c2": false,
         "c3": null,
-        "reason": "조건1: 예 — 이 기사는 타이베이와 상하이 간의 공식 도시 간 포럼 개최와 관련된 대만-중국 간의 정부급 교류 사건을 중심으로 다루고 있습니다. 조건2: 예 — 기사의 실제 내용은 양측 도시 간의 협력(패션산업, 운수분야 MOU 체결) 및 공식 교류를 다루고 있으며, 긍정적인 톤의 Goldstein Scale +1.9와 일치합니다. 최종: 예"
+        "reason": "조건1: 예 — 기사는 대만(타이베이시)과 중국(상하이시) 간의 양자 관계, 특히 양안 군사 긴장(중국 함정/항공기의 대만 주변 운영, 무인기 탐지)과 정치적 대립을 직접 다루고 있으며, 중국의 군사 활동은 대만의 안보에 직접 영향을 주는 행위입니다. 조건2: 아니오 — 기사의 실제 내용은 군사 긴장(중국 함정 7척 운영, 무인기 탐지), 중국의 \"독립과 평화는 양립 불가능\"이라는 위협적 발"
       }
     },
     "https://focustaiwan.tw/politics/202612140009|018|pos": {
@@ -294,35 +224,35 @@
         "c1": false,
         "c2": true,
         "c3": null,
-        "reason": "조건1: 아니오 — 이 기사는 중국 감수성 지진이라는 제3국 자연재해 사건을 다루고 있으며, 대만-중국 간의 직접적인 국가 행위(군사행동, 위협, 영토분쟁 등)를 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 대만 정부의 위로와 인도적 지원 의사 표현으로, 긍정적 코드(+3.4)와 일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 중국 간쑤성 지진이라는 제3국(중국 내부) 자연재해 사건을 다루고 있으며, 대만-중국 간 직접적인 국가 행위(군사행동, 위협, 영토분쟁 등)가 아닌 인도적 차원의 조문에 관한 것입니다. 조건2: 예 — 기사의 실제 논조(조문, 안부 확인, 구조 협력 희망)는 긍정적/협력적 방향과 일치합니다. 최종: 아니오"
       }
     },
-    "https://www.asiaone.com:443/world/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace|016|neg": {
+    "https://www.diariodepernambuco.com.br/mundo/2026/12/11731621-trump-e-xi-dominam-g20-enquanto-tregua-comercial-se-aproxima-do-fim.html|120|neg": {
       "ok": false,
       "article_fetched": true,
-      "title": "Taiwan says US military exchanges form 'cornerstone' of regional peace, World News - AsiaOne",
-      "text_len": 2049,
-      "paragraph_1": "TAIPEI — Taiwan-US military exchanges are a \"cornerstone\" of efforts to maintain regional peace and boosting Taiwan's ability to defend itself serves the strategic interests of both parties, Defence Minister Wellington Koo said on Monday (Dec 14) ahead of the Group of Twenty (G20) summit.",
-      "paragraph_2": "Chinese President Xi Jinping arrived in Florida on Sunday for the summit, which is also expected to include his fourth meeting this year with US President Donald Trump.",
+      "title": "Trump e Xi dominam G20 enquanto trÃ©gua comercial se aproxima do fim | Diario de Pernambuco - Conectando geraÃ§Ãµes desde 1825",
+      "text_len": 2500,
+      "paragraph_1": "O presidente dos Estados Unidos, Donald Trump, recebe nesta terça-feira (15) o presidente da China, Xi Jinping, para um jantar privado durante o último dia da Cúpula do G20, na Flórida. O encontro é considerado o principal momento da reunião entre as maiores economias do mundo e ocorre enquanto uma trégua na guerra comercial entre Washington e Pequim se aproxima do fim.",
+      "paragraph_2": "Apesar da expectativa de um encontro marcado pela cordialidade, assessores da Casa Branca reduziram as expectativas de grandes avanços. Trump, porém, tem tratado Xi como convidado de honra durante a cúpula.",
       "detail": {
         "c1": false,
         "c2": true,
-        "c3": false,
-        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만-미국 간의 군사교류와 무기판매에 관한 것이며, 대만과 중국 간의 직접적인 행위(위협, 무력시위, 침범 등)를 다루고 있지 않습니다. 조건2: 예 — 기사는 중국의 주권 주장 반발, 무기판매 중단 요구, 그리고 미국의 의결 불확실성 등을 보도하며 대만-중국 관계에서 갈등적·부정적 논조를 나타냅니다. 조건3: 아니오 — 기사의 부정적 논조는 대만과 중"
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 미국-중국 간 통상 분쟁과 G20 정상회담을 다루고 있으며, 대만은 Trump이 연기 중인 무기 판매 패키지와 중국의 영토 주장에 대한 언급으로만 곁가지 형태로 등장합니다. 조건2: 예 — 기사의 실제 논조는 갈등적입니다. 미국-중국 간 무역 긴장, 기술 분쟁, 대만 문제 등을 부정적으로 묘사하고 있으며 이는 GoldsteinScale -4.0과 일치합니다. "
       }
     },
-    "https://ksevradio.com/taiwans-first-new-us-made-skyguardian-drones-enter-service/|016|neg": {
-      "ok": true,
+    "https://www.vloranews.com/trump-dhe-xi-jinping-ne-takim-koke-me-koke-darke-private-ne-florida-armepushimi-tregtar-ne-qender-te-bisedimeve-mes-dy-fuqive-boterore/|120|neg": {
+      "ok": false,
       "article_fetched": true,
-      "title": "Taiwan’s first new US-made ‘SkyGuardian’ drones enter service - KSEV Radio 700",
-      "text_len": 1545,
-      "paragraph_1": "TAIPEI, Dec 8 (Reuters) – Taiwan’s first two new MQ-9B “SkyGuardian” drones formally entered service on Tuesday, which its air force said would enhance its unmanned aerial combat capability.",
-      "paragraph_2": "Taiwan is bolstering its drone forces as part of a modernisation programme to better deter China, which views the island as its own territory.",
+      "title": "Trump dhe Xi Jinping në takim kokë më kokë, darkë private në Florida! Armëpushimi tregtar në qendër të bisedimeve mes dy fuqive botërore",
+      "text_len": 2500,
+      "paragraph_1": "Presidenti amerikan Donald Trump do të zhvillojë një takim me homologun kinez Xi Jinping, të shoqëruar me një darkë private, në përmbyllje të samitit të G20-s në Florida. Bisedimet pritet të përqendrohen te marrëdhëniet tregtare mes dy ekonomive më të mëdha në botë, ndërsa në sfond mbeten tensionet për teknologjinë, kontrollet e eksporteve dhe sigurinë kombëtare. Ky do të jetë takimi i katërt mes dy udhëheqësve gjatë këtij viti. Edhe pse zyrtarët e Shtëpisë së Bardhë kanë ulur pritshmëritë për ndonjë zhvillim të madh, Trump e ka cilësuar Xi-në si të ftuarin e nderit në këtë samit. Presidenti amerikan shpreson që takimi të sjellë një zgjatje të armëpushimit tregtar, i cili ndihmoi në shmangien e një përplasjeje të re ekonomike mes dy vendeve.",
+      "paragraph_2": "Trump ka shprehur besimin se të dyja palët do të bien dakord për vazhdimin e armëpushimit përtej afatit të 10 janarit. Josh Lipsky, nënkryetar për ekonominë ndërkombëtare në Këshillin Atlantik, paralajmëroi se rikthimi i tarifave në nivelet e arritura gjatë kulmit të luftës tregtare do të shkaktonte tronditje në tregje. Sipas tij, bizneset amerikane kërkojnë gjithashtu garanci nga Kina për furnizimin me minerale kritike, të domosdoshme për disa sektorë industrialë.",
       "detail": {
-        "c1": true,
-        "c2": true,
-        "c3": true,
-        "reason": "조건1: 예 — 대만이 중국을 겨냥하여 무인항공기 전력을 강화하고 군사능력을 과시하는 행위로, 대만과 중국 간 직접적인 안보 관련 사건입니다. 조건2: 예 — 기사의 실제 논조는 대만의 군사력 강화와 중국 견제 의도를 보도하는 내용으로, 갈등적/부정적 코드와 일치합니다. 조건3: 예 — 부정적 논조는 대만이 중국을 의식하여 무인항공기 전력을 확충하는 행위 자체에서 비롯된 것으로, 제3자의 반"
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국(Trump)과 중국(Xi Jinping) 간의 정상회담을 다루고 있으며, 대만은 기사 본문에 전혀 등장하지 않습니다. 조건2: 해당 없음 — 조건1 불만족으로 평가 불필요. 조건3: 해당 없음 — 조건1 불만족으로 평가 불필요. 최종: 아니오"
       }
     },
     "https://city.udn.com/2976/7247294?raid=7301372|016|neg": {
@@ -335,78 +265,148 @@
       "detail": {
         "c1": false,
         "c2": true,
-        "c3": null,
-        "reason": "조건1: 아니오 — 기사는 중국의 핵동력 항모 개발을 다루고 있으나, 대만을 직접 언급하지 않으며 중국-대만 간의 직접적인 군사 행위나 상호작용이 아니라 중국과 미국 간의 군사력 비교가 주요 내용입니다. 조건2: 예 — 기사의 논조는 중국의 항모 개발을 경쟁적·위협적 맥락(\"to rival US\", \"in an attempt to keep pace with the US navy\")으로 묘사하"
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 중국의 핵동력 항모 개발을 다루고 있으나, 대만을 직접 언급하지 않으며 대만-중국 간의 직접적인 군사행동이나 상호작용이 아니라 중국이 미국 해군에 대응하기 위한 단독 군사력 개발에 관한 내용입니다. 조건2: 예 — 기사의 논조는 중국의 군사력 증강을 보도하고 있으며, GoldsteinScale -2.0(갈등적/부정적)이 적절히 반영되어 있습니다. 조건3: 아니오 —"
       }
     },
-    "https://www.taipeitimes.com/News/editorials/archives/2026/12/11/2003869250|071|pos": {
+    "https://www.asiaone.com:443/world/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace|016|neg": {
       "ok": false,
       "article_fetched": true,
-      "title": "Elections expose West’s betrayal - Taipei Times",
-      "text_len": 2500,
-      "paragraph_1": "Last month’s local elections were widely framed abroad as another predictable referendum on cross-strait tensions: a binary contest between Beijing’s preferred posture and Taipei’s resistance. Yet what unfolded on the ground was far more instructive. Voters moved beneath the surface like deep ocean currents, looking past entrenched partisan labels, weighing competence and character, and delivering a democratic verdict that demanded humility from winners and losers alike.",
-      "paragraph_2": "As a registered voter in Taichung, I did not cast a ballot in the Taipei race, although I eagerly cast mine at home. On election day, I joined a popular local tradition on Facebook by posting a photo of my household registration stamped to confirm that I had voted — a small, proud ritual of civic ownership. Watching my own city go to the polls and the fierce, civilized debate in the capital reinforced a profound conviction: Over more than 30 years, Taiwan has turned democracy from an imported aspiration into a living, self-correcting civic habit. It has done so not in a sheltered vacuum, but under the constant shadow of an authoritarian superpower — absorbing the heaviest consequences of a historic strategic miscalculation made thousands of miles away in Western capitals.",
+      "title": "Taiwan says US military exchanges form 'cornerstone' of regional peace, World News - AsiaOne",
+      "text_len": 2049,
+      "paragraph_1": "TAIPEI — Taiwan-US military exchanges are a \"cornerstone\" of efforts to maintain regional peace and boosting Taiwan's ability to defend itself serves the strategic interests of both parties, Defence Minister Wellington Koo said on Monday (Dec 14) ahead of the Group of Twenty (G20) summit.",
+      "paragraph_2": "Chinese President Xi Jinping arrived in Florida on Sunday for the summit, which is also expected to include his fourth meeting this year with US President Donald Trump.",
       "detail": {
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 대만의 민주주의 선거 과정 자체와 서방의 대중국 정책 비판을 다루고 있으며, 중국과 대만 간의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)를 구체적으로 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 서방의 \"배신적 정책\"을 비판하고 중국의 \"공격성\"을 지적하는 부정적·갈등적 내용이므로, \"+7.4\"의 긍정적 점수와 불일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만-미국 간 군사교류와 무기판매이며, 중국은 대만의 주장에 대한 배경/맥락으로만 언급되어 있고 대만을 직접 겨냥한 행위가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 대만-미국 군사관계의 중요성과 정당성을 주장하는 우호적·협력적 내용이지만, GDELT 코드(-2.0)는 갈등적/부정적으로 분류되어 불일치합니다. 조건3: 해당 없음 — 조건1과 조건"
       }
     },
-    "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html|061|pos": {
+    "https://aif.ru/politics/stalo-izvestno-o-chem-govorili-za-uzhinom-v-mayami-tramp-i-si-czinpin|040|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Nvidia just put a giant warning label on its own stock",
-      "text_len": 2417,
-      "paragraph_1": "Nvidia ( NVDA ) bulls may want to read the new fine print.",
-      "paragraph_2": "Stifel analyst Ruben Roy has a message for investors after Nvidia dropped its delayed 10-Q late Wednesday: The company's operating story hasn't changed. The risks attached to owning its stock have.",
+      "title": "Стало известно, о чем говорили за ужином в Майами Трамп и Си Цзиньпин | Аргументы и Факты",
+      "text_len": 2147,
+      "paragraph_1": "Председатель Китая Си Цзиньпин и президент Соединенных Штатов Дональд Трамп обсудили Тайвань и обстановку на Корейском полуострове во время ужина в Майами. Об этом сообщило Центральное телевидение Китая.",
+      "paragraph_2": "Си Цзиньпин изложил американскому лидеру позицию Пекина по тайваньскому вопросу. Трамп подтвердил, что политика Вашингтона в отношении острова остается неизменной, и заявил, что США не поддерживают идеи и действия Тайбэя.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 Trump-Xi 정상회담에서 대만 문제를 직접 논의한 내용을 다루고 있으며, Xi가 베이징의 대만 입장을 제시하고 Trump이 미국의 대만 정책을 확인한 국가 간 직접적인 상호작용입니다. 조건2: 아니오 — 기사의 실제 내용은 양국 지도자 간의 대면 외교 협의(정상회담)로서 협력적 성격을 띠고 있지만, 대만 문제의 본질적 성격상 중국의 \"일방적 입장 표현\"과 미국의 \""
+      }
+    },
+    "https://news.webindia123.com/news/Articles/Business/20261216/4533328.html|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Jensen Huang admitted to more affairs with foreign women says NYT report even as Trump warns of 'not treating him well'",
+      "text_len": 2500,
+      "paragraph_1": "Citing people familiar with his presentation, NYT reported that Huang's testimony is now being scrutinized by member of the committee who could request further testimony from him. Earlier in his testimony before theSenate Banking Committee Jensen Huang admitted to having affairs with a subordinate at his company and with Alice Huang, the alleged Chinese intel asset. This revelation comes even as US President Donald Trump continued his unabashed support for Huang describing him as a genius who could be poached by China if not treated right. \"Look, he's a very unique person and a genius with a chip. That's most of it. I don't say he's a genius with other things because certain things weren't handled too well... He's far advanced over anybody else, over any other living soul, when it comes to a chip. And a chip today is our modern day machine gun, it's our modern day weapon. It's the most powerful weapon there is. Doesn't spew bullets, but it can do far worse than bullets. And, and well, China wished they had that brainpower because he's way ahead, he's 10 years ahead. And not only that, if you read the stories, and if you knew what was going on, he's close to coming up with two more chips that will make Blackwell look like it's obsolete,\" Trump told reporters. \"I'd rather have him have that, that brain, you know, he could be hired by somebody else ...They say that Jensen Huang will never go to work for China. I mean, if you treat him badly enough, I guess he's got the right to go to work for China, doesn't he? I guess he can go over there and bring everything that's in his brain, which is more than any other brain. Maybe you hope they'll open a company, they'll give billions of dollars to the company and he'll have the two best chips in history. So, you know, things like that can happen, but it would be great if it can all be stopped. Let him go back. I think he's learned a, a, a very strong, very hard lesson, the hard way. Let him go back to making his chips and create another $5 trillion in value,\" Trump added. Huang's previous testimonies before House Committees and the Senate Banking Committee have been less than convincing with lawmakers accusing him of \"wilful blindness\". Meanwhile, Huang who resigned on November 11 before being reinstated was reported to have forfeited $189 million in unvested stock awards on resignation and then agreed to take an annual base salary of $1 when he returned. (ANI)",
+      "paragraph_2": "Citing people familiar with his presentation, NYT reported that Huang's testimony is now being scrutinized by member of the committee who could request further testimony from him.",
       "detail": {
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 NVIDIA의 내부통제 약점, 정부 조사, 수출통제 위반 가능성 등 기업의 재무·법적 문제를 다루고 있으며, 대만-미국 두 국가 간의 직접적인 국가급 행위(군사행동, 외교관계, 정부 간 협상 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 NVIDIA에 대한 경고, 위험 프리미엄 증가, 부정적 전망을 담고 있으며, 이는 \"협력적/긍정적(+6.4"
+        "reason": "조건1: 아니오 — 이 기사는 NVIDIA CEO 젠슨 황의 개인적 스캔들과 미국 내 의회 증언을 다루고 있으며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 외교 활동, 안보 위협 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사 내용은 개인 비리 적발, 의회 의심, 국가안보 우려 등 부정적 논조를 담고 있으나, GDELT가 \"협력적/긍정적\"(+4.0)으로 분류했으므로 실제"
       }
     },
-    "https://www.bursahakimiyet.com.tr/dunya/nvidia-ceo-sunun-maasi-1-dolara-dusuruldu-jensen-huang-icin-dikkat-ceken-karar-1769852|061|pos": {
+    "https://www.eurasiareview.com/09122026-the-taiwan-dilemma-why-washington-not-beijing-is-racing-against-time-analysis/|020|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Nvidia CEO'sunun maaÅÄ± 1 dolara dÃ¼ÅÃ¼rÃ¼ldÃ¼! Jensen Huang iÃ§in dikkat Ã§eken karar - Bursa Hakimiyet",
+      "title": "The Taiwan Dilemma: Why Washington, Not Beijing, Is Racing Against Time - Analysis - Eurasia Review",
       "text_len": 2500,
-      "paragraph_1": "Nvidia, 25 Ekim'de sona eren Ã¼Ã§ aylÄ±k dÃ¶neme iliÅkin finansal raporunu ek sÃ¼re talebinin ardÄ±ndan ABD Menkul KÄ±ymetler ve Borsa Komisyonuna (SEC) sundu.",
-      "paragraph_2": "Raporda, Nvidia CEO'su Jensen Huang'Ä±n Megaspeed'in eski bir yÃ¶neticisiyle yaÅadÄ±ÄÄ± iliÅki ve bunun ABD yasalarÄ±nÄ± ya da Åirket politikalarÄ±nÄ± ihlal edip etmediÄi konusunda baÄÄ±msÄ±z soruÅturma baÅlatÄ±ldÄ±ÄÄ± hatÄ±rlatÄ±ldÄ±.",
+      "paragraph_1": "Photo Credit: Aristal, Pixabay",
+      "paragraph_2": "By Dr. Peter T. C. Chang",
       "detail": {
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 Nvidia CEO의 급여 감축, 내부 조사, 소송 등 기업 내부 문제와 수출통제 준수 검토를 다루고 있으며, 미국-대만 간 국가급 행위나 직접적 상호작용(군사행동, 외교적 갈등, 공개 위협 등)을 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 조사, 소송, 수출통제 위반 가능성, 제재 우려 등 부정적이며, +6.4의 \"협력적/긍정적\" 코드와 불일치합니다"
+        "reason": "조건1: 아니오 — 기사는 주로 미국의 전략적 딜레마, 반도체 산업, 말레이시아의 정책 변화 등을 다루고 있으며, 중국-대만 간의 직접적인 국가 간 행위(군사행동, 위협, 무력시위 등)를 구체적으로 다루지 않고 있고, 대만이 말레이시아와의 투자협상을 중단한 것은 말레이시아를 상대로 한 조치일 뿐 중국을 직접 겨냥한 행위가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 긴장·갈등·전략적 불"
       }
     },
-    "https://globemagazine.com/california-man-pleads-guilty-to-smuggling-hundreds-of-illegally-captured-turtles-to-taiwan/|061|pos": {
+    "https://focustaiwan.tw/politics/202612150018|016|neg": {
       "ok": false,
       "article_fetched": true,
-      "title": "California Man Guilty of Smuggling Hundreds of Illegal Turtles to Taiw",
-      "text_len": 2500,
-      "paragraph_1": "A California man pleaded guilty to illegally taking hundreds of turtles out of their natural habitat and exporting them to Taiwan for sale.",
-      "paragraph_2": "According to a press release from the Department of Justice, Thomas Hunter , of Richmond, California, and his company, Wonderful World Pet Suppliers Inc., pleaded guilty in federal court in San Francisco on Friday, December 4, to shipping turtles out of the country that had been illegally obtained in the wild, ultimately lying to the U.S. Fish and Wildlife Service (USFWS) to obtain permits to export the creatures.",
+      "title": "Shanghai vice mayor arrives in Taipei for Twin-City Forum - Focus Taiwan",
+      "text_len": 2354,
+      "paragraph_1": "Taipei, Dec. 15 (CNA) Shanghai Vice Mayor Lu Shan (盧山) arrived in Taipei Tuesday with a delegation ahead of the annual Taipei-Shanghai Twin-City Forum, which is scheduled to open Wednesday.",
+      "paragraph_2": "Lu and his delegation landed at Taipei Songshan Airport, where they were greeted by Taipei Deputy Mayor Lin Yi-hua (林奕華) and Wang Chiu-tung (王秋冬), commissioner of the Taipei City Department of Labor.",
       "detail": {
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 이 기사는 미국 캘리포니아의 개인 범죄자가 불법으로 거북이를 밀수출한 사건이며, 대만과 미국 정부 간의 국가급 행위나 안보에 직접 영향을 주는 행위가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 불법 밀수출, 거짓 허가 신청, 연방 범죄에 관한 부정적인 내용이지만, GoldsteinScale은 +6.4의 협력적/긍정적 점수를 부여했으므로 심각한 불일치가 있습니다. 최"
+        "reason": "조건1: 아니오 — 기사는 상하이 부시장의 타이베이 방문 및 양도시 포럼 참석이라는 공식 교류 행사를 다루고 있으며, 한쪽이 다른 쪽을 겨냥한 군사위협·영토침범·무력시위 등 안보를 직접 위협하는 행위가 없습니다. 조건2: 아니오 — 기사의 실제 내용은 양도시 간 공식 교류, 문화·관광 협력(팬더 교환, 동물원 방문, 연회 참석)으로 본질적으로 우호적·협력적이나, GoldsteinScale -"
       }
     },
-    "https://www.eurasiareview.com/08122026-global-exports-to-reach-a-hew-high-of-41-trillion-in-2026-oped/|061|pos": {
+    "https://ksevradio.com/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/|061|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Global Exports To Reach A Hew High Of $41 Trillion In 2026 - OpEd - Eurasia Review",
+      "title": "US lawmakers to grill Nvidia CEO in classified intelligence briefing - KSEV Radio 700",
       "text_len": 2500,
-      "paragraph_1": "Photo by A P via Pexels (Pexels License, cropped)",
-      "paragraph_2": "By Veeramalla Anjaiah",
+      "paragraph_1": "WASHINGTON, Dec 10 (Reuters) – Nvidia CEO Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chips to China.",
+      "paragraph_2": "Jensen Huang has been at the center of a scandal engulfing the chipmaker, following revelations he had an affair with Alice Huang, an executive at Megaspeed who is alleged to have ties to Chinese intelligence by some US officials.",
       "detail": {
         "c1": false,
-        "c2": null,
+        "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 전 세계 무역 추세를 다루며, 대만은 단지 \"동아시아의 제조업 강국\" 중 하나로 경제 통계에 언급될 뿐 미국-대만 간의 정부급 상호작용이나 안보 관련 사건을 다루지 않습니다. 조건2: 해당없음 — 조건1이 거짓이므로 평가 불필요합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 미국 의회의 Nvidia CEO 소환 청문회를 다루고 있으며, 중국으로의 칩 밀반출 의혹이 언급되지만 대만과 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 영토분쟁 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 국가안보 위협, 첩보활동 의혹, 수출규제 위반 등 부정적/갈등적 내용이지만, GDELT가 부여한 GoldsteinScale "
+      }
+    },
+    "https://lestimes.com/?p=92188|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chinese embassy demands retraction of Taiwan articles – Lesotho Times",
+      "text_len": 2500,
+      "paragraph_1": "…insists Taiwan is an inalienable part of China",
+      "paragraph_2": "…accuses journalists of advancing Taiwan’s separatist agenda",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 중국 대사관이 레소토 언론에 대해 기사 철회를 요구한 사건이며, 대만-중국 간의 직접적 행위(위협, 무력시위, 영토침범 등)가 아니라 제3국(레소토) 매체를 통한 간접적 갈등입니다. 조건2: 예 — 기사의 실제 논조는 중국의 항의, 대만의 \"분리주의 의제\" 비판, 대만의 주권 주장 거부 등으로 명확히 갈등적이며, GoldsteinScale -4.0과 일치합니"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/09/2003869167|042|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taipei-Shanghai forum set for Dec. 16 - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "The Taipei-Shanghai Twin-City Forum is to be held on Wednesday next week, the Taipei City Government announced today, after a review committee approved a visit by a delegation led by Shanghai Vice Mayor Lu Shan (盧山).",
+      "paragraph_2": "At the event, the cities are to sign two memoranda of understanding (MOUs), one on cooperation in the fashion industry and the other on exchanging their experience in the transportation field, the city government said.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 기사의 주요 내용은 중국 상하이와 대만 타이베이 간의 공식 양자 도시 포럼 개최와 관련된 대만-중국 간 교류 사건입니다. 조건2: 예 — 기사는 두 도시 간 MOU 체결, 패션산업과 교통 분야 협력, 공식 교류 방문 승인 등 실제 협력적이고 우호적인 내용을 다루고 있으며, 이는 긍정적 GoldsteinScale 점수(+1.9)와 일치합니다. 최종: 예"
+      }
+    },
+    "https://www.hani.co.kr/arti/international/america/1292262.html|110|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "미·중 정상 올 네번째 회담…중 “미, 반도체 수출 확대 의향”",
+      "text_len": 1668,
+      "paragraph_1": "도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 15일(현지시각) 미국 플로리다주 마이애미 인근 도럴에서 올해 들어 네 번째 대면 정상회담을 했다. 중국 관영 신화통신은 트럼프 대통령이 중국에 더 많은 반도체를 수출할 의향을 밝혔으며, 두 정상이 대만과 일본, 한반도 문제에 대해서도 의견을 교환했다고 전했다. 내년 1월10일 만료되는 미·중 무역 휴전 연장과 인공지능(AI) 안전장치에 관한 합의 여부는 공개되지 않았다.",
+      "paragraph_2": "신화통신은 이날 주요 20개국(G20) 정상회의 폐막 직후 마련된 만찬 회동에서 양국 정상이 미·중 관계와 공동 관심사에 대해 심도 있게 의견을 교환하고 중요한 공감대에 도달했다고 보도했다. 신화통신에 따르면 시 주석은 회담에서 “올해는 미·중 관계에서 역사적이고 상징적인 한 해였다”며 “트럼프 대통령과 네 차례 만나 두 대국이 올바른 공존의 길을 모색할 수 있도록 함께 노력해 왔다”고 말했다. 그는 양국이 존중과 공정, 상호주의에 기반한 건설적 전략적 안정 관계라는 새로운 관계 설정을 확립했다며 “이를 흔들림 없이 견지하고 서로의 핵심 이익과 중대한 관심사를 존중해야 한다”고 강조했다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미-중 정상회담이며, 대만은 회담에서 논의된 주제 중 하나일 뿐 대만과 미국 사이의 직접적인 행위(군사행동, 위협, 제재 등)가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 미-중 간의 우호적 정상회담, 협력 합의(반도체 협력), 긴밀한 교류 등으로 긍정적이며, GoldsteinScale -2.0의 \"갈등적/부정적\" 코딩과 불일치합니다. 조건3: "
+      }
+    },
+    "https://www.thestar.com.my/tech/tech-news/2026/12/16/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports | The Star",
+      "text_len": 484,
+      "paragraph_1": "Dec ⁠15 (Reuters) - Nvidia ⁠CEO Jensen Huang ‌acknowledged having sexual encounters with more ​foreign nationals ⁠than previously ⁠disclosed during a ⁠closed-door ‌congressional hearing ⁠last week, including at ​least ‌one woman ⁠in ​Taiwan, the New York ⁠Times reported on ​Tuesday, citing people familiar with ⁠his testimony.",
+      "paragraph_2": "Reuters could not immediately verify the ​report.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 개인 사업가(Nvidia CEO)의 개인적 성적 행동에 관한 것으로, 대만과 미국 정부/국가 간의 국가급 행위나 상호작용이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 CEO의 부적절한 개인 행동에 대한 비판적 보도인데, GoldsteinScale +0.0으로 협력적/긍정적으로 분류되어 불일치합니다. 최종: 아니오"
       }
     },
     "https://www.techcentral.ie/nvidia-cuts-ceo-jensen-huangs-base-salary-to-1/|0831|pos": {
@@ -420,21 +420,49 @@
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사의 중심은 Nvidia CEO의 개인 스캔들과 회사의 급여 조정이며, 대만과 미국 정부 간의 직접적인 국가급 상호작용(외교, 군사, 안보 행위)을 다루고 있지 않습니다. 조건2: 아니오 — 기사 내용은 규제 조사, 수출법 위반 혐의, CEO 개인 스캔들 등 부정적/갈등적 성격이므로, +5.0의 긍정적 코드와 불일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사의 중심은 Nvidia CEO의 급여 감축과 개인적 스캔들이며, 대만-미국 간 국가급 행위나 상호작용이 아니라 미국 기업의 내부 문제와 제3국(싱가포르/중국)을 경유한 수출 규제 위반 사건입니다. 조건2: 아니오 — 기사 내용은 규제 조사, 불법 반출, 개인 스캔들 등 부정적/갈등적 성격이 강하며, GoldsteinScale +5.0(협력적)이라는 긍정적 코드와 맞지 "
       }
     },
-    "https://timesofindia.indiatimes.com/world/us/democratic-senator-flags-nvidias-25-million-trump-ballroom-donation-weeks-before-china-chip-sale-approval/articleshow/136556850.cms|043|pos": {
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/11/2003869250|071|pos": {
       "ok": false,
       "article_fetched": true,
-      "title": "Democratic senator flags Nvidia's $25 million Trump ballroom donation weeks before China chip sale approval",
+      "title": "Elections expose West’s betrayal - Taipei Times",
       "text_len": 2500,
-      "paragraph_1": null,
-      "paragraph_2": null,
+      "paragraph_1": "Last month’s local elections were widely framed abroad as another predictable referendum on cross-strait tensions: a binary contest between Beijing’s preferred posture and Taipei’s resistance. Yet what unfolded on the ground was far more instructive. Voters moved beneath the surface like deep ocean currents, looking past entrenched partisan labels, weighing competence and character, and delivering a democratic verdict that demanded humility from winners and losers alike.",
+      "paragraph_2": "As a registered voter in Taichung, I did not cast a ballot in the Taipei race, although I eagerly cast mine at home. On election day, I joined a popular local tradition on Facebook by posting a photo of my household registration stamped to confirm that I had voted — a small, proud ritual of civic ownership. Watching my own city go to the polls and the fierce, civilized debate in the capital reinforced a profound conviction: Over more than 30 years, Taiwan has turned democracy from an imported aspiration into a living, self-correcting civic habit. It has done so not in a sheltered vacuum, but under the constant shadow of an authoritarian superpower — absorbing the heaviest consequences of a historic strategic miscalculation made thousands of miles away in Western capitals.",
       "detail": {
         "c1": false,
         "c2": false,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 Nvidia의 Trump 기부금과 중국 칩 판매 승인 사이의 관계를 다루고 있으며, 대만과 미국 간의 직접적인 국가급 행위(군사행동, 외교 활동, 안보 사건)를 주제로 하지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 기업의 정치 기부금과 규제 승인 사이의 의혹을 제기하는 비판적/부정적 내용이므로 긍정적 코드(+2.8)와 불일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 대만의 민주주의 선거 과정과 서방의 대중국 정책을 비판하는 의견글이며, 중국과 대만 간의 구체적인 국가 행위(군사행동, 위협, 무력시위 등)를 직접 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 서방의 대중국 정책을 \"배신\"과 \"유화\"로 비판하고 중국의 공격성을 지적하는 부정적·갈등적 내용이므로, GoldsteinScale +7.4(협력적/긍정적)와"
+      }
+    },
+    "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia just put a giant warning label on its own stock",
+      "text_len": 2500,
+      "paragraph_1": "Nvidia ( NVDA ) bulls may want to read the new fine print.",
+      "paragraph_2": "Stifel analyst Ruben Roy has a message for investors after Nvidia dropped its delayed 10-Q late Wednesday: The company's operating story hasn't changed. The risks attached to owning its stock have.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 NVIDIA의 내부통제 약점, 정부조사, 수출규제 위험 등 NVIDIA 기업 자체의 문제를 다루고 있으며, 대만과 미국 정부 간의 직접적인 국가급 행위나 안보 관련 상호작용을 주요 내용으로 하지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.bursahakimiyet.com.tr/dunya/nvidia-ceo-sunun-maasi-1-dolara-dusuruldu-jensen-huang-icin-dikkat-ceken-karar-1769852|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia CEO'sunun maaÅÄ± 1 dolara dÃ¼ÅÃ¼rÃ¼ldÃ¼! Jensen Huang iÃ§in dikkat Ã§eken karar - Bursa Hakimiyet",
+      "text_len": 2500,
+      "paragraph_1": "Nvidia, 25 Ekim'de sona eren Ã¼Ã§ aylÄ±k dÃ¶neme iliÅkin finansal raporunu ek sÃ¼re talebinin ardÄ±ndan ABD Menkul KÄ±ymetler ve Borsa Komisyonuna (SEC) sundu.",
+      "paragraph_2": "Raporda, Nvidia CEO'su Jensen Huang'Ä±n Megaspeed'in eski bir yÃ¶neticisiyle yaÅadÄ±ÄÄ± iliÅki ve bunun ABD yasalarÄ±nÄ± ya da Åirket politikalarÄ±nÄ± ihlal edip etmediÄi konusunda baÄÄ±msÄ±z soruÅturma baÅlatÄ±ldÄ±ÄÄ± hatÄ±rlatÄ±ldÄ±.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Nvidia CEO의 급여 삭감, 내부 조사, SEC 보고 등 기업 거버넌스 문제를 다루고 있으며, 대만은 단순히 Nvidia의 수출 통제 준수 검토 대상으로만 언급되어 미국-대만 간 국가급 행위자의 직접적 상호작용이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 CEO 조사, 수출 위반 가능성, 재무 보고 지연, 잠재적 벌금과 제재 등 부정적 내용이므로 긍정적"
       }
     },
     "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html|061|pos": {
@@ -448,7 +476,7 @@
         "c1": false,
         "c2": true,
         "c3": null,
-        "reason": "조건1: 아니오 — 기사는 TSMC의 매출 증가와 미국 애리조나 공장 착공식을 다루고 있으며, 이는 대만 정부와 미국 정부 간의 국가급 사건이 아니라 민간 기업(TSMC)의 비즈니스 활동과 미국 내 산업 활동에 관한 것입니다. 조건2: 예 — 기사의 논조는 TSMC의 성공적인 성장, 수출 증가, 국제 협력(미국 공장 건설)을 긍정적으로 보도하고 있어 긍정적 코드와 일치합니다. 최종: 아니오"
+        "reason": "조건1: 아니오 — 기사는 TSMC의 매출 증가와 미국 애리조나 공장 착공식을 다루고 있으며, 이는 대만 기업의 경제 활동이지 대만 정부와 미국 정부 간의 직접적인 국가급 행위(외교, 군사, 안보 관련 상호작용)가 아닙니다. 조건2: 예 — 기사의 논조는 경제 성장, 국제 협력, 투자 확대 등 긍정적이고 우호적인 내용으로 일치합니다. 최종: 아니오"
       }
     }
   }

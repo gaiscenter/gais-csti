@@ -1,0 +1,214 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T06:51:19.687435",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 26,
+ "n_coded": 26,
+ "n_relevant": 2,
+ "stats": {
+  "api_calls": 26,
+  "api_failures": 0,
+  "unparseable": 0,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 275900,
+  "input_uncached": 4336,
+  "folded": 0
+ },
+ "articles": {
+  "https://ianslive.in/trump-says-nvidias-huang-could-work-for-china-if-treated-badly-enough-in-us--20261216073002": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 12,
+   "title": "Trump says Nvidia's Huang could work for China if treated 'badly enough' in US"
+  },
+  "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Pekín propone compartir polémico nuevo aeropuerto de Xiamen con islas taiwanesas de Kinmen - Mundo - ABC Color"
+  },
+  "https://aif.ru/politics/stalo-izvestno-o-chem-govorili-za-uzhinom-v-mayami-tramp-i-si-czinpin": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Стало известно, о чем говорили за ужином в Майами Трамп и Си Цзиньпин | Аргументы и Факты"
+  },
+  "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "unjudgeable",
+    "v4": "unjudgeable",
+    "v5": "unjudgeable",
+    "conf": "low"
+   },
+   "mentions": 8,
+   "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen"
+  },
+  "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés"
+  },
+  "https://www.hani.co.kr/arti/international/america/1292262.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "미·중 정상 올 네번째 회담…중 “미, 반도체 수출 확대 의향”"
+  },
+  "https://www.haberturk.com/dunya/cin-devlet-baskani-si-ve-abd-baskani-trump-bu-yil-dorduncu-kez-bir-araya-geldi-cin-abd-iliskilerinde-onemli-uzlasi-mesaji-3935284": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Çin Devlet Başkanı Şi ve ABD Başkanı Trump bu yıl dördüncü kez bir araya geldi: Çin-ABD ilişkilerinde önemli uzlaşı mesajı - Son Dakika Dünya Haberleri - Habertürk"
+  },
+  "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Taipei and Shanghai hold annual forum amid rgional tensions | News.az"
+  },
+  "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - KSEV Radio 700"
+  },
+  "https://wiky.com/2026/12/15/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say | 104.1 WIKY | Adult Contemporary Radio"
+  },
+  "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Nvidia CEO Admits to Affairs During Hearing – Chennaionline"
+  },
+  "https://www.freepressjournal.in/tech/nvidia-ceo-jensen-huang-admits-to-having-sex-with-more-foreign-women-list-includes-one-woman-in-taiwan": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Nvidia CEO Jensen Huang Admits To Sexual Relationships With More Foreign Women, Including One In Taiwan"
+  },
+  "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Nvidia CEO Jensen Huang admitted to more affairs with foreign women during closed-door congressional grilling: report"
+  },
+  "https://news.webindia123.com/news/Articles/Business/20261216/4533328.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Jensen Huang admitted to more affairs with foreign women says NYT report even as Trump warns of 'not treating him well'"
+  },
+  "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "GSA Awards Celebration 2026: AI makes chipmaking a systems race - SiliconANGLE"
+  },
+  "https://www.prokerala.com/news/articles/a1849563.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Trump says Nvidia's Huang could work for China if treated 'badly enough' in US"
+  },
+  "https://www.rawstory.com/trump-nvidia-2678743967/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "'Going to look worse': GOP strategist warns report pushed Trump scandal to new heights - Raw Story"
+  },
+  "https://english.news.cn/20261216/47b2e47835b94d419f118d34104e3ed2/c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Mainland supports Kinmen sharing Xiamen's new airport-Xinhua"
+  },
+  "https://www.businesstoday.in/world/us/story/jensen-huang-admits-to-physical-relationships-with-more-foreign-nationals-report-573589-2026-12-16": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Jensen Huang admits to physical relationships with more foreign nationals: Report - BusinessToday"
+  },
+  "https://www.khaama.com/jensen-huang-foreign-relationships-congressional-hearing/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Nvidia CEO Disclosed Affairs with Foreign Women During Secret Congressional Hearing"
+  },
+  "https://www.wral.com/news/ap/politics-nvidia-chief-affairs-testimony/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Jensen Huang admitted sex with more foreign women, prompting concerns :: WRAL.com"
+  },
+  "https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Abbott approves $22.6B TSMC chip campus for Brazos County"
+  },
+  "https://english.news.cn/20261216/8e67a8a029044d71b71d407843999781/c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Mainland supports Kinmen sharing Xiamen's new airport-Xinhua"
+  },
+  "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Jensen Huang admitted sex with more foreign women"
+  },
+  "https://www.thestar.com.my/tech/tech-news/2026/12/16/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports | The Star"
+  },
+  "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-admitted-to-having-sex-with-more-foreign-women-prompting-concerns": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Jensen Huang faces scrutiny over more affairs | The Straits Times"
+  }
+ }
+}
