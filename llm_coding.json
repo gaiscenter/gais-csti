@@ -1,666 +1,172 @@
 {
- "date": "2026-12-16",
- "generated_at": "2026-12-16T22:01:13.892518",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T07:48:54.273572",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 88,
- "n_coded": 87,
- "n_relevant": 7,
+ "n_articles": 21,
+ "n_coded": 20,
+ "n_relevant": 2,
  "stats": {
-  "api_calls": 62,
+  "api_calls": 21,
   "api_failures": 0,
   "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 673196,
-  "input_uncached": 13770,
+  "cache_read": 220720,
+  "input_uncached": 2213,
   "folded": 0
  },
  "articles": {
-  "https://focustaiwan.tw/culture/202612160016": {
+  "https://focustaiwan.tw:443/politics/202612170005": {
    "tags": {
     "v1": "no"
    },
    "mentions": 20,
-   "title": "Pixar exhibition to open in Kaohsiung with 13 life-size film sets - Focus Taiwan"
+   "title": "Honduran legislative Taiwan Friendship Group signals 'positive developments': MOFA - Focus Taiwan"
   },
-  "http://arabic.news.cn/20261216/0a7fa9798f154d63bb166ffc9cb57953/c.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 20,
-   "title": "البر الرئيسي الصيني يحذر من اتخاذ إجراءات حازمة إذا تجاوز دعاة \"استقلال تايوان\" الخط الأحمر"
-  },
-  "https://ianslive.in/trump-says-nvidias-huang-could-work-for-china-if-treated-badly-enough-in-us--20261216073002": {
+  "https://www.newcastleherald.com.au/story/9411446/unwieldy-pacific-islands-forum-summit-downsizes/": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 12,
-   "title": "Trump says Nvidia's Huang could work for China if treated 'badly enough' in US"
+   "mentions": 16,
+   "title": "Unwieldy Pacific Islands Forum summit downsizes | Newcastle Herald | Newcastle, NSW"
   },
-  "https://echo.msk.ru/istoriya/plen-dlinoyu-v-34-goda-chto-sluchilos-s-ekipazhem-sovetskogo-tankera-tuapse-zahvachennogo-u-beregov-tayvanya-3/": {
+  "https://www.eldia.com.bo/2026-12-16/internacional/china-extiende-su-aparato-de-vigilancia-y-represion-politica-alrededor-del-mundo.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Плен длиною в 34 года: что случилось с экипажем советского танкера «Туапсе», захваченного у берегов Тайваня - Эхо мира"
+   "title": "EL DÍA - Noticias de Bolivia para el mundo"
   },
-  "http://www.taiwansun.com/news/279507779/key-takeaways-xi-trump-meet-on-bilateral-ties-taiwan-and-more": {
+  "http://www.china.org.cn/2026-12/16/content_118815908.shtml": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Key takeaways: Xi, Trump meet on bilateral ties, Taiwan and more"
+   "title": "US not to fight for Taiwan: Defense spokesperson - China.org.cn"
   },
-  "https://english.news.cn/20261216/16aa8e46fe954e199b46a4a361dfe0eb/c.html": {
+  "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/trump-says-taiwan-wasn-t-discussed-much-in-his-meeting-with-china-s-xi": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Annual cross-Strait city forum opens in Taipei, with new cooperation reached-Xinhua"
+   "title": "Trump says Taiwan wasn’t discussed much in his meeting with China’s Xi - Internazionale"
   },
-  "https://www.lesaffaires.com/secteurs/techno-et-ia/semi-conducteurs-et-ia-taiwan-et-le-japon-renforcent-leurs-liens-economiques/": {
+  "http://www.bjreview.com/World/202612/t20261217_800454142.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Semi-conducteurs et IA: TaÃ¯wan et le Japon renforcent leurs liens Ã©conomiques - Les Affaires"
+   "title": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability-- Beijing Review"
   },
-  "https://www.haberport.com/haber/trump-ve-xinin-aksam-yemeginde-tayvan-ve-cipler-de-konusuldu/88545": {
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869642": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Trump ve Xi’nin akşam yemeğinde Tayvan ve çipler de konuşuldu | Haberport"
+   "title": "MOFA welcomes Honduras-Taiwan parliamentary friendship group - Taipei Times"
   },
-  "https://www.infobae.com/america/mundo/2026/12/16/el-regimen-de-xi-jinping-mas-alla-de-sus-fronteras-espionaje-intimidacion-y-control-politico/": {
+  "https://fakti.bg/world/1112098-tramp-taivan-ne-e-bil-osnovna-tema-v-razgovora-sas-si": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "El régimen de Xi Jinping más allá de sus fronteras: espionaje, intimidación y control político - Infobae"
+   "title": "Тръмп: Тайван не е бил основна тема със Си"
   },
-  "https://www.gazetadopovo.com.br/mundo/china-propoe-dividir-novo-aeroporto-de-xiamen-com-kinmen-em-taiwan-neve-cancela-225-voos/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "China quer dividir aeroporto de Xiamen com Kinmen, em Taiwan"
-  },
-  "https://ianslive.in/taiwan-raises-alarm-over-chinese-linked-navigation-devices-warns-of-security-risks--20261216165343": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Taiwan raises alarm over Chinese-linked navigation devices, warns of security risks"
-  },
-  "http://www.taiwansun.com/news/279506480/mainland-warns-secessionists-americans-will-not-fight-for-taiwan": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Mainland warns secessionists: Americans 'will not fight for Taiwan'"
-  },
-  "https://www.taipeitimes.com/News/feat/archives/2026/12/17/2003869601": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Notes from Central Taiwan: Cheng Li-wun: 2015 redux? - Taipei Times"
-  },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869581": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "160",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Beijing cites ‘one China’ in blocking SEF visits - Taipei Times"
-  },
-  "https://www.larepublica.co/globoeconomia/china-afirma-que-trump-prometio-cooperar-en-chips-durante-su-cena-con-xi-4548103": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "China afirma que Trump prometió cooperar en chips durante su cena con Xi"
-  },
-  "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Pekín propone compartir polémico nuevo aeropuerto de Xiamen con islas taiwanesas de Kinmen - Mundo - ABC Color"
-  },
-  "https://aif.ru/politics/stalo-izvestno-o-chem-govorili-za-uzhinom-v-mayami-tramp-i-si-czinpin": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Стало известно, о чем говорили за ужином в Майами Трамп и Си Цзиньпин | Аргументы и Факты"
-  },
-  "http://www.bignewsnetwork.com/news/279506812/1st-ld-writethru-xi-says-china-us-should-remain-committed-to-constructive-relationship-of-strategic-stability": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "1st LD Writethru: Xi says China, U.S. should remain committed to constructive relationship of strategic stability"
-  },
-  "http://arabic.peopledaily.com.cn/n3/2026/1216/c31664-20530173.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Ø§ÙØ¨Ø± Ø§ÙØ±Ø¦ÙØ³Ù Ø§ÙØµÙÙÙ ÙØ­Ø°Ø± ÙÙ Ø§ØªØ®Ø§Ø° Ø¥Ø¬Ø±Ø§Ø¡Ø§Øª Ø­Ø§Ø²ÙØ© Ø¥Ø°Ø§ ØªØ¬Ø§ÙØ² Ø¯Ø¹Ø§Ø© \"Ø§Ø³ØªÙÙØ§Ù ØªØ§ÙÙØ§Ù\" Ø§ÙØ®Ø· Ø§ÙØ£Ø­ÙØ±"
-  },
-  "https://cyprusnews.eu/strategist/taipei-kai-sagkai-ypegrapsan-dyo-mnimonia-kai-kratoun-anoichto-ton-dialogo-sta-stena-tis-taivan/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Ταϊπέι και Σαγκάη υπέγραψαν δύο μνημόνια και κρατούν ανοιχτό τον διάλογο στα Στενά της Ταϊβάν - CyprusNews.eu"
-  },
-  "http://arabic.peopledaily.com.cn/n3/2026/1216/c31664-20530179.html": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 10,
-   "title": "ÙØªØ­Ø¯Ø«: Ø§ÙØ¨Ø± Ø§ÙØ±Ø¦ÙØ³Ù Ø§ÙØµÙÙÙ ÙØ¯Ø¹Ù ÙÙÙÙÙ ÙÙÙØ´Ø§Ø±ÙØ© ÙÙ Ø§Ø³ØªØ®Ø¯Ø§Ù ÙØ·Ø§Ø± Ø¬Ø¯ÙØ¯ ÙÙ ÙØ¯ÙÙØ© Ø´ÙØ§ÙÙ Ø§ÙÙØ¬Ø§ÙØ±Ø©"
-  },
-  "https://www.finanznachrichten.de/nachrichten-2026-12/70403884-chunghwa-telecom-receives-frost-sullivan-s-2026-taiwanese-data-center-colocation-services-company-of-the-year-recognition-for-excellence-in-digital-008.htm": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Chunghwa Telecom Receives Frost & Sullivan's 2026 Taiwanese Data Center Colocation Services Company of the Year Recognition for Excellence in Digital Infrastructure Leadership"
-  },
-  "https://biz.heraldcorp.com/article/10971547": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "中 “트럼프·시진핑, 반도체 협력 합의…한반도 문제도 논의” - 헤럴드경제"
-  },
-  "https://www.slashgear.com/2340833/harbor-freight-tools-made-in-america/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Does Harbor Freight Sell Any American-Made Tools?"
-  },
-  "https://www.pakistantoday.com.pk/2026/12/16/xi-terms-2026-a-historic-and-landmark-year-in-china-us-relations": {
+  "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Xi terms 2026 a historic and landmark year - Pakistan Today"
+   "title": "Singapore's non-oil exports rise 28.3% in November as AI-related demand fuels electronics growth - CNA"
   },
-  "http://www.jpost.com/international/article-918359": {
+  "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-xi-jinping-muestran-su-sintonia-y-acuerdan-cooperar-en-los-semiconductores-durante-encuentro-en-miami-3609886": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "China, US agree to cooperate on chips in Xi-Trump talks, state media says | The Jerusalem Post"
+   "title": "Donald Trump y Xi Jinping muestran su sintonía y acuerdan cooperar en el comercio de semiconductores tras encuentro en Miami"
   },
-  "https://www.haberturk.com/dunya/cin-devlet-baskani-si-ve-abd-baskani-trump-bu-yil-dorduncu-kez-bir-araya-geldi-cin-abd-iliskilerinde-onemli-uzlasi-mesaji-3935284": {
+  "https://economictimes.indiatimes.com/news/international/world-news/trump-says-taiwan-wasnt-discussed-much-in-his-meeting-with-chinas-xi/articleshow/136806644.cms": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Çin Devlet Başkanı Şi ve ABD Başkanı Trump bu yıl dördüncü kez bir araya geldi: Çin-ABD ilişkilerinde önemli uzlaşı mesajı - Son Dakika Dünya Haberleri - Habertürk"
+   "title": "Trump Xi Taiwan meeting: Trump says Taiwan wasn't discussed much in his meeting with China's Xi - The Economic Times"
   },
-  "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/": {
+  "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
-    "v3": "unjudgeable",
-    "v4": "unjudgeable",
-    "v5": "unjudgeable",
-    "conf": "low"
-   },
-   "mentions": 8,
-   "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen"
-  },
-  "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
     "v3": "response",
-    "v4": "economic",
-    "v5": "060",
+    "v4": "diplomatic",
+    "v5": "110",
     "conf": "high"
-   },
-   "mentions": 8,
-   "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés"
-  },
-  "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Taipei and Shanghai hold annual forum amid rgional tensions | News.az"
-  },
-  "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Trump Tells Xi He Doesn't Back Taiwan Leader, Beijing Says"
-  },
-  "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - KSEV Radio 700"
-  },
-  "https://city.udn.com/2976/7240019?raid=7301545": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "日本國會選舉--S. Khalil/K. Ng - 時事論壇 - udn城市"
-  },
-  "https://www.minuto30.com/trump-y-xi-acordaron-cooperar-en-semiconductores-y-trump-dijo-que-no-respalda-a-taiwan/464649/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Trump y Xi acordaron cooperar en semiconductores y Trump dijo que no respalda a Taiwán | Minuto30"
-  },
-  "https://www.laprensa.com.ar/Trump-pacta-con-Xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-578794.note.aspx": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés - El mundo | Diario La Prensa"
-  },
-  "https://www.gazetadopovo.com.br/mundo/trump-e-xi-acertam-cooperacao-em-chips-e-americano-diz-nao-apoiar-ideias-do-presidente-de-taiwan/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Trump e Xi acertam cooperação em chips e falam de Taiwan"
-  },
-  "https://www.hani.co.kr/arti/international/america/1292262.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "미·중 정상 올 네번째 회담…중 “미, 반도체 수출 확대 의향”"
-  },
-  "https://econotimes.com/Trump-Raises-Prospect-of-More-U-S-Chip-Exports-to-China-After-Dinner-With-Xi-1787228": {
-   "tags": {
-    "v1": "no"
    },
    "mentions": 7,
-   "title": "Trump Raises Prospect of More U.S. Chip Exports to China After Dinner With Xi | EconoTimes"
+   "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims  | China | The Guardian"
   },
-  "http://eng.chinamil.com.cn/2025xb/O_251451/16506365.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Trump's rare direct criticism of Lai Ching-te deals a heavy blow to 'Taiwan independence' separatist forces - China Military"
-  },
-  "https://adevarul.ro/stiri-externe/sua/ce-ar-fi-negociat-trump-cu-xi-jinping-la-o-cina-2579726.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Ce ar fi negociat Trump cu Xi Jinping la o cinÄ privatÄ. Taiwan Èi exporturile de cipuri, Ã®n centrul  discuÈiilor | adevarul.ro"
-  },
-  "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "NVIDIA CEO Jensen Huang Reportedly Admitted To More Affairs Involving Foreign Women"
-  },
-  "https://www.latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "G20 Summit Ends With Brazil Rejecting Declaration as Trump-XI Dinner Yields No Trade-Truce Extension"
-  },
-  "https://article.wn.com/view/2026/12/16/Taipei_mayor_calls_for_less_confrontation_with_China_at_Shan_g/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - Worldnews.com"
-  },
-  "https://news.ltn.com.tw/news/focus/breakingnews/5675055": {
+  "https://seekingalpha.com/news/4683646-state-dept-cable-revealed-systemic-industrial-scale-diversion-of-nvidia-chips-to-china---cbs-news": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
-   "title": "《TAIPEI TIMES》 Consensus reached on Xiamen airport: CAA - 焦點 - 自由時報電子報"
+   "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News"
   },
-  "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips": {
+  "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
-   "title": "China claims Trump offered to export more US chips to Xi at dinner | Fox News"
+   "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News"
   },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869576": {
+  "https://redstate.com/jenniferoo/2026/12/17/state-department-alarm-bells-were-ignored-on-nvidia-chips-being-diverted-to-china-n2210566": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
-   "title": "Chiang calls for less confrontation with China at Twin-City forum - Taipei Times"
+   "title": "REPORT: Commerce Failed to Act on State Dept. Cable Documenting Massive China Chip Smuggling Network – RedState"
   },
-  "https://aa.com.tr/en/opinion/opinion-constrained-at-home-unbound-abroad-trumps-final-two-years/4160931": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Constrained at home, unbound abroad: Trump's final two years"
-  },
-  "https://wiky.com/2026/12/15/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say | 104.1 WIKY | Adult Contemporary Radio"
-  },
-  "https://redstate.com/wardclark/2026/12/16/nvidias-chief-apparently-hasnt-learned-that-loose-lips-arent-the-only-security-risk-n2210557": {
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869639": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Nvidia's Chief Apparently Hasn't Learned That Loose Lips Aren't the Only Security Risk – RedState"
+   "title": "Trump says Taiwan wasn’t discussed much in meeting with Xi - Taipei Times"
   },
-  "https://www.freepressjournal.in/tech/nvidia-ceo-jensen-huang-admits-to-having-sex-with-more-foreign-women-list-includes-one-woman-in-taiwan": {
+  "https://www.indiablooms.com/world/more-than-one-woman-nvidia-ceo-jensen-huangs-fresh-sex-admission-in-classified-us-hearing/details": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Nvidia CEO Jensen Huang Admits To Sexual Relationships With More Foreign Women, Including One In Taiwan"
+   "title": "'More than one woman': Nvidia CEO Jensen Huang's fresh sex admission in classified US hearing | Indiablooms - First Portal on Digital News Management"
   },
-  "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Nvidia CEO Jensen Huang admitted to more affairs with foreign women during closed-door congressional grilling: report"
-  },
-  "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Trump reportedly says US willing to export more chips to China, during dinner with Xi at end of G20 summit - ABC News"
-  },
-  "https://openthemagazine.com/world/trump-tells-xi-us-policy-on-taiwan-unchanged-agrees-on-semiconductor-cooperation": {
+  "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-says-taiwan-was-not-discussed-much-in-meeting-with-china-s-xi": {
    "tags": {
     "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "economic",
-    "v5": "060",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
     "conf": "high"
    },
-   "mentions": 4,
-   "title": "Trump Reaffirms Taiwan Policy, Agrees on Semiconductor Cooperation with Xi at G20 Summit"
+   "mentions": 2,
+   "title": "Trump says Taiwan was not discussed much in meeting with China’s Xi | FMT"
   },
-  "https://www.geo.tv/latest/695289-nvidia-ceo-huang-acknowledges-more-affairs-with-foreigners": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Nvidia CEO Huang 'acknowledges' more affairs with foreigners"
-  },
-  "https://news.webindia123.com/news/Articles/Business/20261216/4533328.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Jensen Huang admitted to more affairs with foreign women says NYT report even as Trump warns of 'not treating him well'"
-  },
-  "https://economictimes.indiatimes.com/news/international/world-news/how-many-extramarital-affairs-did-nvidia-ceo-jensen-huang-have-1-2-3-4-5-or-more/articleshow/136785240.cms": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Jensen Huang's Extramarital Affairs: How many extramarital affairs did Nvidia CEO Jensen Huang have? 1, 2, 3, 4, 5, or more? - The Economic Times"
-  },
-  "https://siliconangle.com/2026/12/15/gsa-awards-celebration-2026-ai-makes-chipmaking-systems-race-gsaawardscelebration/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "GSA Awards Celebration 2026: AI makes chipmaking a systems race - SiliconANGLE"
-  },
-  "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Nvidia CEO Admits to Affairs During Hearing – Chennaionline"
-  },
-  "https://www.columbian.com/news/2026/dec/16/china-says-trump-vowed-to-cooperate-on-chips-at-xi-dinner/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "China says Trump vowed to ‘cooperate’ on chips at Xi dinner - The Columbian"
-  },
-  "https://www.prokerala.com/news/articles/a1849563.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "Trump says Nvidia's Huang could work for China if treated 'badly enough' in US"
-  },
-  "https://www.globaltimes.cn/page/202612/1376356.shtml": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "Mainland backs Kinmen residents sharing use of Xiamen new airport: Taiwan Affairs Office - Global Times"
-  },
-  "https://www.933thedrive.com/2026/12/16/taiwan-says-it-has-signed-economic-framework-agreement-with-japan/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "Taiwan says it has signed economic framework agreement with Japan | 93.3 The Drive"
-  },
-  "https://www.theepochtimes.com/china/china-says-trump-agreed-to-work-together-on-chips-6137757": {
+  "https://bdnews24.com/world/americas/e0ncp83974": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "China Says Trump Agreed to Work Together on Chips | The Epoch Times"
+   "title": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi"
   },
-  "https://www.breitbart.com/tech/2026/12/16/nvidia-boss-jensen-huang-admits-to-more-affairs-with-foreign-women/": {
+  "https://www.breitbart.com/politics/2026/12/16/nvidia-boss-jensen-huang-admits-to-more-affairs-with-foreign-women/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
    "title": "Nvidia Boss Jensen Huang Admits to More Affairs with 'Foreign' Women"
-  },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/16/2003869579": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "NSB flags Chinese student over fake ROC passport video - Taipei Times"
-  },
-  "https://www.rawstory.com/trump-nvidia-2678743967/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "'Going to look worse': GOP strategist warns report pushed Trump scandal to new heights - Raw Story"
-  },
-  "https://english.news.cn/20261216/47b2e47835b94d419f118d34104e3ed2/c.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Mainland supports Kinmen sharing Xiamen's new airport-Xinhua"
-  },
-  "https://home.nzcity.co.nz/news/article.aspx?id=460053&fm=psp,tst": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Trump reportedly says US willing to export more chips to China, during dinner with Xi at end of G20 summit - 16-Dec-2026 - NZ International news"
-  },
-  "https://www.khaama.com/jensen-huang-foreign-relationships-congressional-hearing/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Nvidia CEO Disclosed Affairs with Foreign Women During Secret Congressional Hearing"
-  },
-  "https://www.hankookilbo.com/news/article/A2026121614080001586": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "'반도체 협력' 언급한 미중 회담… 무역 휴전 등 핵심 현안은 안갯속-국제ㅣ한국일보"
-  },
-  "https://www.businesstimes.com.sg/companies-markets/tsmc-picks-site-us22-6-billion-chipmaking-plant-texas": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "TSMC picks Texas site for US$22.6 billion chip plant - The Business Times"
-  },
-  "https://www.staradvertiser.com/2026/12/16/breaking-news/new-affairs-raise-national-security-concerns-for-nvidias-huang/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "New affairs raise national security concerns for Nvidia’s Huang | Honolulu Star-Advertiser"
-  },
-  "https://www.businesstoday.in/world/us/story/jensen-huang-admits-to-physical-relationships-with-more-foreign-nationals-report-573589-2026-12-16": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Jensen Huang admits to physical relationships with more foreign nationals: Report - BusinessToday"
-  },
-  "http://en.people.cn/n3/2026/1216/c90000-20530118.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability - People's Daily Online"
-  },
-  "https://www.ibtimes.co.uk/nvidia-ceo-jensen-huang-faces-foreign-relationship-scrutiny-1839080": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Jensen Huang's New Sex Scandal: More Foreign Affairs Trigger Fresh US Security Fears for NVIDIA Again | IBTimes UK"
-  },
-  "https://redstate.com/jenvanlaar/2026/12/16/chinese-military-sought-nvidia-chips-in-304-procurements-including-64-for-restricted-hardware-n2210536": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "New Evidence Ties Alice Huang's Nvidia Chip Smuggling Network to China's Military-Industrial Complex – RedState"
-  },
-  "https://www.wctrib.com/opinion/letters/charles-o-miller-letter-normalizing-death-in-our-world": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Charles O. Miller letter: Normalizing death in our world - West Central Tribune | News, weather, sports from Willmar Minnesota"
-  },
-  "https://www.naftemporiki.gr/techscience/2203823/skandalo-nvidia-nea-tropi-meta-tin-omologia-toy-tzensen-choyangk-gia-exoysyzygikes-scheseis-kai-me-alles-xenes-ypikooys/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Σκάνδαλο Nvidia: Νέα τροπή μετά την ομολογία του Τζένσεν Χουάνγκ για εξωσυζυγικές σχέσεις και με άλλες ξένες υπηκόους"
-  },
-  "https://athens-times.com/nvidia-ceo-jensen-huang-acknowledges-additional-extramarital-relationships-during-congressional-testimony/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Jensen Huang Admits Additional Extramarital Relationships in"
-  },
-  "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-admitted-to-having-sex-with-more-foreign-women-prompting-concerns": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Jensen Huang faces scrutiny over more affairs | The Straits Times"
-  },
-  "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Jensen Huang admitted sex with more foreign women"
-  },
-  "https://www.thestar.com.my/tech/tech-news/2026/12/16/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports | The Star"
-  },
-  "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge | Euronews"
-  },
-  "https://english.news.cn/20261216/8e67a8a029044d71b71d407843999781/c.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Mainland supports Kinmen sharing Xiamen's new airport-Xinhua"
-  },
-  "http://www.bignewsnetwork.com/news/279507229/texas-governor-abbott-announces-tsmc-expansion-in-brazos-county-with-usd-226-billion-investment": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Texas Governor Abbott announces TSMC expansion in Brazos County with USD 22.6 billion investment"
-  },
-  "https://www.wral.com/news/ap/politics-nvidia-chief-affairs-testimony/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Jensen Huang admitted sex with more foreign women, prompting concerns :: WRAL.com"
-  },
-  "https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Abbott approves $22.6B TSMC chip campus for Brazos County"
   }
  }
 }
