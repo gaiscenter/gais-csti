@@ -1,23 +1,35 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T07:48:54.273572",
+ "generated_at": "2026-12-17T18:41:05.707677",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 21,
- "n_coded": 20,
- "n_relevant": 2,
+ "n_articles": 56,
+ "n_coded": 51,
+ "n_relevant": 6,
  "stats": {
-  "api_calls": 21,
+  "api_calls": 36,
   "api_failures": 0,
-  "unparseable": 1,
+  "unparseable": 5,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 220720,
-  "input_uncached": 2213,
+  "cache_read": 386260,
+  "input_uncached": 15100,
   "folded": 0
  },
  "articles": {
+  "https://focustaiwan.tw:443/politics/202612170023": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 20,
+   "title": "Taiwan accuses Beijing of distorting Trump's remarks at dinner with Xi - Focus Taiwan"
+  },
   "https://focustaiwan.tw:443/politics/202612170005": {
    "tags": {
     "v1": "no"
@@ -31,6 +43,34 @@
    },
    "mentions": 16,
    "title": "Unwieldy Pacific Islands Forum summit downsizes | Newcastle Herald | Newcastle, NSW"
+  },
+  "https://www.straitstimes.com/asia/taiwans-kinmen-islands-a-cold-war-relic-on-the-frontline-with-china": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 16,
+   "title": "Kinmen islands and Taiwan-China tensions | The Straits Times"
+  },
+  "https://veja.abril.com.br/economia/samsung-aumenta-investimentos-na-producao-de-chips-nos-estados-unidos/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 16,
+   "title": "Samsung aumenta investimentos na produção de chips nos Estados Unidos | VEJA"
+  },
+  "https://www.heraldk.com/article/2026121623290351525": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "칩, 대만, AI, 일본…이번에도 시진핑 판정승 - 헤럴드경제 미주판"
+  },
+  "https://www.levelup.com/noticias/gta-6-es-uno-de-los-mejores-titulos-del-ano-pero-sufrio-mas-censura-en-este-pais-y-sus-fans-quieren-boicotearlo-por-un-detalle-de-su-mundo-abierto/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "GTA 6 es uno de los mejores títulos del año, pero sufrió más censura en este país y sus fans quieren boicotearlo por un detalle de su mundo abierto | LEVEL UP"
   },
   "https://www.eldia.com.bo/2026-12-16/internacional/china-extiende-su-aparato-de-vigilancia-y-represion-politica-alrededor-del-mundo.html": {
    "tags": {
@@ -53,12 +93,12 @@
    "mentions": 10,
    "title": "Trump says Taiwan wasn’t discussed much in his meeting with China’s Xi - Internazionale"
   },
-  "http://www.bjreview.com/World/202612/t20261217_800454142.html": {
+  "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability-- Beijing Review"
+   "title": "Taiwan says it reached deal with China on new airport to ensure flight safety | FMT"
   },
   "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869642": {
    "tags": {
@@ -67,6 +107,20 @@
    "mentions": 10,
    "title": "MOFA welcomes Honduras-Taiwan parliamentary friendship group - Taipei Times"
   },
+  "https://hardware.developpez.com/actu/390225/La-Chine-affirme-que-Donald-Trump-et-Xi-Jinping-ont-convenu-de-cooperer-sur-les-puces-electroniques-Trump-propose-d-exporter-plus-de-semi-conducteurs-malgre-le-scandale-Nvidia/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "La Chine affirme que Donald Trump et Xi Jinping ont convenu de « coopérer » sur les puces électroniques, Trump propose d'exporter plus de semi-conducteurs, malgré le scandale Nvidia"
+  },
+  "http://www.bjreview.com/World/202612/t20261217_800454142.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability-- Beijing Review"
+  },
   "https://fakti.bg/world/1112098-tramp-taivan-ne-e-bil-osnovna-tema-v-razgovora-sas-si": {
    "tags": {
     "v1": "no"
@@ -74,12 +128,33 @@
    "mentions": 10,
    "title": "Тръмп: Тайван не е бил основна тема със Си"
   },
-  "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676": {
+  "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-safety": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan says it reached agreement with China on new airport to ensure safety - Nikkei Asia"
+  },
+  "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times"
+  },
+  "https://www.generation-nt.com/actualites/donald-trump-xi-jinping-diner-vente-puces-chine-2086227": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Donald Trump veut vendre davantage de puces à la Chine, mais ce n'est pas si simple"
+  },
+  "https://article.wn.com/view/2026/12/17/Trump_says_Taiwan_was_not_discussed_much_in_meeting_with_Chi/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Singapore's non-oil exports rise 28.3% in November as AI-related demand fuels electronics growth - CNA"
+   "title": "Trump says Taiwan was not discussed much in meeting with China's Xi - Worldnews.com"
   },
   "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-xi-jinping-muestran-su-sintonia-y-acuerdan-cooperar-en-los-semiconductores-durante-encuentro-en-miami-3609886": {
    "tags": {
@@ -88,12 +163,33 @@
    "mentions": 8,
    "title": "Donald Trump y Xi Jinping muestran su sintonía y acuerdan cooperar en el comercio de semiconductores tras encuentro en Miami"
   },
+  "https://www.ukrinform.ua/rubric-world/4196378-vidnosini-ssakitaj-i-samit-g20-peremoga-simvoliv-nad-zmistom.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Відносини США-Китай і саміт G20: перемога символів над змістом"
+  },
   "https://economictimes.indiatimes.com/news/international/world-news/trump-says-taiwan-wasnt-discussed-much-in-his-meeting-with-chinas-xi/articleshow/136806644.cms": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
    "title": "Trump Xi Taiwan meeting: Trump says Taiwan wasn't discussed much in his meeting with China's Xi - The Economic Times"
+  },
+  "https://cyprusnews.eu/strategist/o-trab-leei-oti-milise-elachista-me-ton-si-gia-tin-taivan-i-frasi-pou-amfisvitei-i-taipei/": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 8,
+   "title": "Î Î¤ÏÎ±Î¼Ï Î»Î­ÎµÎ¹ ÏÏÎ¹ Î¼Î¯Î»Î·ÏÎµ Â«ÎµÎ»Î¬ÏÎ¹ÏÏÎ±Â» Î¼Îµ ÏÎ¿Î½ Î£Î¹ Î³Î¹Î± ÏÎ·Î½ Î¤Î±ÏÎ²Î¬Î½ â Î ÏÏÎ¬ÏÎ· ÏÎ¿Ï Î±Î¼ÏÎ¹ÏÎ²Î·ÏÎµÎ¯ Î· Î¤Î±ÏÏÎ­Î¹ - CyprusNews.eu"
+  },
+  "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Singapore's non-oil exports rise 28.3% in November as AI-related demand fuels electronics growth - CNA"
   },
   "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims": {
    "tags": {
@@ -107,12 +203,52 @@
    "mentions": 7,
    "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims  | China | The Guardian"
   },
-  "https://seekingalpha.com/news/4683646-state-dept-cable-revealed-systemic-industrial-scale-diversion-of-nvidia-chips-to-china---cbs-news": {
+  "https://www.cfr.org/event/religious-communities-and-civil-defense-in-taiwan": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Religious Communities and Civil Defense in Taiwan | Council on Foreign Relations"
+  },
+  "https://nportal.novosti.rs/vest/142250/vesti/planeta/kina-objavila-detalje-razgovora-s-trampom-moguca-bura-u-sad": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "030",
+    "conf": "low"
+   },
+   "mentions": 6,
+   "title": "Kinezi objavili detalje razgovora sa Trampom: Mogu izazvati političku buru u SAD"
+  },
+  "https://vesti.az/v-mire/kitai-i-taivan-dogovorilis-ob-obespecenii-bezopasnosti-poletov-636048": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Китай и Тайвань договорились об обеспечении безопасности полетов"
+  },
+  "https://wcbm.com/national-headline/heres-what-went-down-during-trump-and-xis-meeting-in-florida/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Here's What Went Down During Trump and Xi's Meeting in Florida - WCBM News-Talk Radio"
+  },
+  "http://www.asiabulletin.com/news/279509759/gaifa-computing-center-officially-opens-as-giga-computing-and-gigatoken-deepen-their-ai-infrastructure-and-compute-services-footprint": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "GAIFA Computing Center Officially Opens as Giga Computing and GigatokeN Deepen Their AI Infrastructure and Compute Services Footprint"
+  },
+  "https://www.digitimes.com/news/a20261217VL223/taiwan-production-ukraine-manufacturing-capacity.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
-   "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News"
+   "title": "US House China panel calls for interchangeable drone production across US, Taiwan, Japan and Ukraine"
   },
   "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/": {
    "tags": {
@@ -120,6 +256,20 @@
    },
    "mentions": 5,
    "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News"
+  },
+  "https://seekingalpha.com/news/4683646-state-dept-cable-revealed-systemic-industrial-scale-diversion-of-nvidia-chips-to-china---cbs-news": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News"
+  },
+  "https://aa.com.tr/en/opinion/constrained-at-home-unbound-abroad-trumps-final-two-years/4160931": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Constrained at home, unbound abroad: Trump's final two years"
   },
   "https://redstate.com/jenniferoo/2026/12/17/state-department-alarm-bells-were-ignored-on-nvidia-chips-being-diverted-to-china-n2210566": {
    "tags": {
@@ -135,12 +285,99 @@
    "mentions": 4,
    "title": "Trump says Taiwan wasn’t discussed much in meeting with Xi - Taipei Times"
   },
+  "https://focustaiwan.tw:443/politics/202612170017": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Beijing sows Taiwan distrust, sends signals with Trump-Xi account: Experts - Focus Taiwan"
+  },
   "https://www.indiablooms.com/world/more-than-one-woman-nvidia-ceo-jensen-huangs-fresh-sex-admission-in-classified-us-hearing/details": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
    "title": "'More than one woman': Nvidia CEO Jensen Huang's fresh sex admission in classified US hearing | Indiablooms - First Portal on Digital News Management"
+  },
+  "https://www.newsweek.com/how-china-is-outwitting-media-savvy-trump-12834272": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "How China Is Outwitting Media-Savvy Trump - Newsweek"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869640": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "070",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "US House passes bill designating Taiwan “NATO Plus” - Taipei Times"
+  },
+  "https://www.newstribune.com/news/2026/dec/17/china-says-trump-vowed-to-cooperate-on-chips-at/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "China says Trump vowed to ‘cooperate’ on chips at Xi dinner | Jefferson City News Tribune"
+  },
+  "https://patriotpost.us/opinion/1003683-taiwan-confronts-2027s-davidson-window": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Taiwan Confronts 2027’s Davidson Window | The Patriot Post"
+  },
+  "https://www.asiaone.com/china/taiwan-says-it-reached-agreement-china-new-airport-ensure-flight-safety": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan says it reached agreement with China on new airport to ensure flight safety, China News - AsiaOne"
+  },
+  "https://www.mediafax.ro/externe/taiwan-si-china-au-ajuns-la-un-acord-privind-siguranta-zborurilor-in-apropierea-unui-nou-aeroport-din-xiamen-23861492": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan și China au ajuns la un acord privind siguranța zborurilor în apropierea unui nou aeroport din Xiamen"
+  },
+  "https://bdnews24.com/world/americas/e0ncp83974": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi"
+  },
+  "https://www.thedailybeast.com/trumps-cozy-dinner-with-dictator-bff-backfires-horribly": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trumpâs Cozy Dinner With Dictator BFF Backfires Horribly"
+  },
+  "https://www.breitbart.com/politics/2026/12/16/nvidia-boss-jensen-huang-admits-to-more-affairs-with-foreign-women/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Nvidia Boss Jensen Huang Admits to More Affairs with 'Foreign' Women"
+  },
+  "https://www.wnem.com/2026/12/17/thursday-dec-17-5-things-you-need-know/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Thursday, Dec. 17: 5 things you need to know"
   },
   "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-says-taiwan-was-not-discussed-much-in-meeting-with-china-s-xi": {
    "tags": {
@@ -154,19 +391,19 @@
    "mentions": 2,
    "title": "Trump says Taiwan was not discussed much in meeting with China’s Xi | FMT"
   },
-  "https://bdnews24.com/world/americas/e0ncp83974": {
+  "https://focustaiwan.tw:443/business/202612170009": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi"
+   "title": "U.S. lifts import restrictions on Taiwan-made Giant bicycles - Focus Taiwan"
   },
-  "https://www.breitbart.com/politics/2026/12/16/nvidia-boss-jensen-huang-admits-to-more-affairs-with-foreign-women/": {
+  "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 2,
-   "title": "Nvidia Boss Jensen Huang Admits to More Affairs with 'Foreign' Women"
+   "mentions": 1,
+   "title": "Here's What Went Down During Trump and Xi's Meeting in Florida"
   }
  }
 }

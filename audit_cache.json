@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "prompt_version": 3,
-  "saved_at": "2026-12-17T07:47:38.727828",
+  "saved_at": "2026-12-17T18:38:51.769819",
   "entries": {
     "https://focustaiwan.tw:443/politics/202612170005|161|neg": {
       "ok": false,
@@ -743,6 +743,300 @@
         "c2": true,
         "c3": false,
         "reason": "조건1: 아니오 — 기사의 중심은 미국(트럼프)과 중국(시진핑) 간의 양자 대화이며, 대만은 그 대화의 주제로만 언급될 뿐 대만-중국 간의 직접적인 행위(군사 행동, 위협, 충돌 등)가 아니다. 조건2: 예 — 기사의 실제 논조는 트럼프가 대만 지도자의 \"입장과 행동\"을 지지하지 않는다고 선언한 것으로, 대만에 대해 부정적/갈등적이며 GoldsteinScale의 음수 코딩과 일치한다. 조건3"
+      }
+    },
+    "https://www.straitstimes.com/asia/taiwans-kinmen-islands-a-cold-war-relic-on-the-frontline-with-china|193|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kinmen islands and Taiwan-China tensions | The Straits Times",
+      "text_len": 2500,
+      "paragraph_1": "Sign up now: Get insights on Asia's fast-moving developments",
+      "paragraph_2": "FILE PHOTO: Construction of Xiang'an International Airport in China's Xiamen as seen from Kinmen, Taiwan December 20, 2023. REUTERS/Ann Wang/File Photo",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 Kinmen 섬의 지리적 위치, 역사, 현재 관광지로서의 상태를 설명하는 배경 정보를 제공하며, 중국의 새 공항 개장이라는 단순한 사실 보도일 뿐 중국이나 대만이 상대를 겨냥한 직접적인 군사 행위나 위협을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 중립적 정보 제공 및 역사 설명이지, 갈등적이거나 부정적이지 않습니다. 조건3: 해당 없음 —"
+      }
+    },
+    "https://www.levelup.com/noticias/gta-6-es-uno-de-los-mejores-titulos-del-ano-pero-sufrio-mas-censura-en-este-pais-y-sus-fans-quieren-boicotearlo-por-un-detalle-de-su-mundo-abierto/|163|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "GTA 6 es uno de los mejores títulos del año, pero sufrió más censura en este país y sus fans quieren boicotearlo por un detalle de su mundo abierto | LEVEL UP",
+      "text_len": 2500,
+      "paragraph_1": "A Grand Theft Auto VI ( GTA 6 ) le bastaron unos días para convertirse en uno de los juegos más populares y aclamados de la historia. Sin embargo, no todos los fans de la franquicia están contentos con el título de Rockstar Games , que recientemente sufrió más censura en un país y fue blanco de un intento de boicot.",
+      "paragraph_2": "Desde sus orígenes, la saga ha protagonizado diversas polémicas en todo el mundo. GTA 6 no fue la excepción, pues fue prohibido en algunos países o parte de su contenido fue censurado . Recientemente, el título provocó el descontento de miles de jugadores y las autoridades de una región por un pequeño, pero significativo detalle de su mundo abierto.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 비디오게임(GTA 6)의 검열과 게이머들의 반응이며, 중국-대만 간 국가 행위(군사행동, 외교조치, 안보위협 등)가 아니라 게임 콘텐츠의 상징(대만 국기 표시)에 대한 반응일 뿐입니다. 조건2: 예 — 기사의 논조는 중국의 검열 강화와 게이머들의 보이콧 시도를 부정적으로 다루고 있어 \"갈등적/부정적\" 코드와 일치합니다. 조건3: 해당 없음 — 조건1을 "
+      }
+    },
+    "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan says it reached deal with China on new airport to ensure flight safety | FMT",
+      "text_len": 2274,
+      "paragraph_1": "Xiamen’s massive new Xiangan airport, which opens on Jan 21, is only around 3km (1.9 miles) at its closest point from the Taiwan-controlled Kinmen Islands, the scene of on-off fighting during the Cold War.",
+      "paragraph_2": "It is less than 10km (6 miles) from Kinmen’s airport, which mostly offers domestic flights to other Taiwanese airports but has occasional international charters.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 샤먼 신공항의 위치(대만 통제 금먼도로부터 3km)와 금먼공항과의 근접성으로 인한 비행안전 문제로 인해 양측 간의 직접적인 안보 영향을 다루고 있으며, 중국의 해안경비대 순찰 강화로 대만의 분노를 초래한 사건도 포함하고 있다. 조건2: 아니오 — 기사의 실제 논조는 양측이 \"매우 현실적인 의사소통\"을 하고 \"조율 메커니즘\"에 서명하여 비행안전을 협력적으로 보장하려는 우"
+      }
+    },
+    "https://article.wn.com/view/2026/12/17/Trump_says_Taiwan_was_not_discussed_much_in_meeting_with_Chi/|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump says Taiwan was not discussed much in meeting with China's Xi - Worldnews.com",
+      "text_len": 409,
+      "paragraph_1": "WEST PALM BEACH: The subject of Taiwan was not much discussed with Chinese President Xi Jinping, President Donald Trump told Reuters on Wednesday, after China's readout of their meeting this week cited the US leader as talking about Taiwan's president.  China claims democratically governed Taiwan as its own territory and ... read full story",
+      "paragraph_2": "Answer for your question of the article will be displayed here ...",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국 트럼프 대통령과 중국 시진핑 주석 간의 양자 회담에서 대만이 \"많이 논의되지 않았다\"는 외교적 발언이며, 중국-대만 간의 직접적인 군사행동, 위협, 영토침범, 무력시위 등 대만의 안보에 직접 영향을 주는 행위가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 대만에 관한 외교적 불확실성과 양국 간 입장 차이를 다루는 중립적-부정적 내용(대만을 \""
+      }
+    },
+    "https://focustaiwan.tw:443/politics/202612170023|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan accuses Beijing of distorting Trump's remarks at dinner with Xi - Focus Taiwan",
+      "text_len": 2500,
+      "paragraph_1": "Taipei, Dec. 17 (CNA) Taiwan's top China affairs agency on Thursday accused Beijing of distorting U.S. President Donald Trump's remarks on Taiwan during a meeting with Chinese President Xi Jinping (習近平) following the Group of 20 (G20) summit in Miami.",
+      "paragraph_2": "\"We believe this is a distortion or an overinterpretation,\" Liang Wen-chieh (梁文傑), deputy head and spokesperson of the Mainland Affairs Council (MAC), said at a regular news briefing in Taipei.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국 트럼프 대통령과 중국 시진핑 주석 간의 회담에서 나온 발언을 두고 대만이 중국의 해석을 반박하는 것으로, 대만-중국 간 직접적인 군사행동, 위협, 영토침범 등의 사건이 아니라 외교적 언론 논쟁입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적/대립적(대만이 중국을 \"왜곡\"으로 비난)이나, GDELT 코드는 협력적/긍정적(+3.4)으로 분류되어 "
+      }
+    },
+    "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-safety|030|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan says it reached agreement with China on new airport to ensure safety - Nikkei Asia",
+      "text_len": 2500,
+      "paragraph_1": "Xiamen hub due to open Jan. 21, around 3 km from closest Taiwan-controlled point",
+      "paragraph_2": "A drone view shows the construction site of the Xiamen section of a new bridge that will link to the city's new airport. (cnsphoto via Reuters) © Reuters",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 새로운 샤먼공항 개설과 대만 금문도 공항 간의 비행안전 조율에 관한 양측 정부 간 직접 협상과 합의를 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 사항입니다. 조건2: 예 — 기사의 실제 내용은 양측이 \"매우 현실적인 소통\"을 나누었고 비행안전을 위한 조율체계에 합의했으며 고도 분리와 비행경로 설정 등 협력적 조치를 취하고 있다는 우호적이고 협력적인 내"
+      }
+    },
+    "https://www.cfr.org/event/religious-communities-and-civil-defense-in-taiwan|072|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Religious Communities and Civil Defense in Taiwan | Council on Foreign Relations",
+      "text_len": 2500,
+      "paragraph_1": "FASKIANOS: Thank you, and welcome to the Council on Foreign Relations Religion and Foreign Policy Webinar Series. The purpose of this series is to provide direct access to CFR’s foreign policy experts and religion leaders on issues that are of interest to faith leaders and their communities. I am Irina Faskianos, vice president of the National Program and Outreach here at CFR.",
+      "paragraph_2": "As a reminder, today’s webinar is on the record, and the video and transcript will be available on CFR’s website, CFR.org. As always, CFR takes no institutional positions on matters of policy.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 싱크탱크(CFR)에서 주최한 웨비나로서 대만의 종교공동체와 민방위에 대한 학술·정책 토론이며, 미국과 대만 정부 간의 직접적인 국가급 행위(군사행동, 외교제스처, 정책결정 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 협력적이고 긍정적이며, 대만의 안보와 회복력을 지원하기 위한 교육적·정책적 대화로서 GoldsteinScale +8.3(협력적)과"
+      }
+    },
+    "https://hardware.developpez.com/actu/390225/La-Chine-affirme-que-Donald-Trump-et-Xi-Jinping-ont-convenu-de-cooperer-sur-les-puces-electroniques-Trump-propose-d-exporter-plus-de-semi-conducteurs-malgre-le-scandale-Nvidia/|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "La Chine affirme que Donald Trump et Xi Jinping ont convenu de « coopérer » sur les puces électroniques, Trump propose d'exporter plus de semi-conducteurs, malgré le scandale Nvidia",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 반도체 협력에 관한 것이며, 대만은 Trump이 \"대만에 대한 미국 정책이 변하지 않았다\"고 언급한 부분에서만 곁가지로 등장할 뿐 대만-미국 또는 대만-중국 간의 직접적인 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 미국과 중국이 반도체 분야에서 \"협력\"하기로 합의했으며 \"윈-윈\" 결과를 추구한다는 내용으"
+      }
+    },
+    "https://www.generation-nt.com/actualites/donald-trump-xi-jinping-diner-vente-puces-chine-2086227|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Donald Trump veut vendre davantage de puces à la Chine, mais ce n'est pas si simple",
+      "text_len": 2500,
+      "paragraph_1": "Lors d'un dîner privé de deux heures et demie au complexe de Doral en Floride, Donald Trump a affirmé à Xi Jinping que les États-Unis étaient disposés à exporter davantage de puces électroniques vers la Chine.",
+      "paragraph_2": "Malgré cet engagement verbal de coopération bilatérale, aucun assouplissement officiel des restrictions sur le matériel de pointe n'a été formalisé par Washington.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 반도체 수출 협상이며, 대만은 직접 행위자로 등장하지 않고 제3국으로서만 간접적으로 언급됩니다. 조건2: 예 — 기사의 실제 논조는 미국-중국 간의 협력적 의도(트럼프의 협력 약속, 양국 정상회담)를 긍정적으로 보도하고 있어 GoldsteinScale +3.4의 협력적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.heraldk.com/article/2026121623290351525|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "칩, 대만, AI, 일본…이번에도 시진핑 판정승 - 헤럴드경제 미주판",
+      "text_len": 2417,
+      "paragraph_1": "[헤럴드경제=도현정 기자] 시진핑 중국 국가주석이 주요20개국(G20) 정상회의 폐막 후 진행된 미·중 정상회담에서 중국에 유리한 메시지를 대거 확보하고, 중국의 희토류 협상력을 유지한 채 외교적 존재감 높였다는 평가가 나온다. 시 주석은 이번 회담에서 미국 첨단 반도체 대중(對中) 수출 확대와 라이칭더 대만 총통에 대한 도널드 트럼프 미국 대통령의 부정적인 인식 확보 등의 성과를 냈다. 트럼프 대통령은 이번 G20부터 이어진 시 주석에 대한 예우에서부터 의제, 회담 후 대응에 이르기까지 시 주석에게 주도권을 내주는 모습을 보였다.",
+      "paragraph_2": "15일(현지시간) 진행된 만찬을 겸한 미중 정상회담 이후 중국 외교부는 트럼프 대통령이 “미국은 중국에 더 많은 반도체를 수출할 용의가 있다”고 말했고, 미중 정상이 반도체 분야에서 협력을 전개해 호혜·윈윈을 실현하는 데 합의했다고 전했다. 트럼프 대통령은 16일(현지시간) 로이터통신 인터뷰에서 “반도체 수출 문제와 이란 전쟁 문제가 회담의 주를 이뤘다”며 “고성능칩이 아니라면 중국과의 협력을 확대할 의향이 있다”고 언급했다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미중 정상회담과 트럼프-시진핑 간의 협상이며, 대만은 제3자 입장에서 미중 협상의 대상으로만 언급되고 있어 미국-대만 간의 직접적인 국가 행위(군사행동, 정책 수행, 직접 상호작용)가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프 대통령이 대만 총통 라이칭더에 대해 \"지지하지 않는다\"고 발언하고 중국 측 입장에 기울어지는 모습을 보이는 것으로"
+      }
+    },
+    "http://www.asiabulletin.com/news/279509759/gaifa-computing-center-officially-opens-as-giga-computing-and-gigatoken-deepen-their-ai-infrastructure-and-compute-services-footprint|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "GAIFA Computing Center Officially Opens as Giga Computing and GigatokeN Deepen Their AI Infrastructure and Compute Services Footprint",
+      "text_len": 2500,
+      "paragraph_1": "PR Newswire 17 Dec 2026, 19:30 GMT+10",
+      "paragraph_2": "Integrating AI hardware, software platforms, and data center infrastructure to provide enterprises with flexible and diverse compute services through the BMaaS model",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 GIGABYTE(대만 기업)의 데이터센터 개설 사건으로, 대만 정부와 미국 정부 간의 직접적인 국가급 상호작용(군사행동, 외교분쟁, 안보위협 등)을 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 AI 인프라 협력과 경제개발에 관한 긍정적 내용으로, GoldsteinScale +3.5의 \"협력적/긍정적\" 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.indiablooms.com/world/more-than-one-woman-nvidia-ceo-jensen-huangs-fresh-sex-admission-in-classified-us-hearing/details|050|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "'More than one woman': Nvidia CEO Jensen Huang's fresh sex admission in classified US hearing | Indiablooms - First Portal on Digital News Management",
+      "text_len": 2500,
+      "paragraph_1": "Washington DC/IBNS: Nvidia CEO Jensen Huang has reportedly admitted to having sexual relationships with multiple women, including foreign nationals, during a classified Congressional session, contradicting his earlier statements, The New York Times reported.",
+      "paragraph_2": "According to the report, Huang told members of the House Intelligence Committee that he had sexual relationships with a Taiwanese woman and at least one other foreign national.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 NVIDIA CEO의 개인적 스캔들(혼외정사, 중국 정보원 의혹)을 다루고 있으며, 대만과 미국 정부 간의 국가급 행위나 상호작용이 아니라 미국 내 개인의 보안 문제를 다루고 있습니다. 조건2: 아니오 — 기사의 논조는 CEO의 거짓 진술, 중국 첩보 의혹, 보안 위협 등 부정적 내용으로, +3.5의 \"협력적/긍정적\" 코드와 명백히 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://focustaiwan.tw:443/society/202612170025|051|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan welcomes flight safety deal for Xiamen airport - Focus Taiwan",
+      "text_len": 2500,
+      "paragraph_1": "Taipei, Dec. 17 (CNA) Taiwan's Civil Aviation Administration (CAA) on Thursday welcomed Beijing's pragmatic approach to aviation safety after China made public a flight coordination agreement ahead of the opening of Xiamen Xiang'an International Airport in a publication issued Dec. 12.",
+      "paragraph_2": "The new airport, built on Dadeng Island just 3 kilometers from Taiwan-controlled Kinmen County at its closest point, is scheduled to begin operations on Jan. 21, 2027. Concerns had arisen over the overlap between the airport's terminal control airspace and that of Kinmen Airport.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 대만과 중국 간 항공안전 협력에 관한 사건으로, 샤먼 신공항 개항으로 인한 김먼공항의 항공관제 공역 겹침 문제를 양측 정부가 직접 협의하여 해결한 국가 간 사건입니다. 조건2: 예 — 기사는 양측의 실질적인 항공안전 협력, 기술 협의, 조율 메커니즘 수립 등 우호적이고 협력적인 내용을 다루고 있으며, 이는 긍정적 코드(GoldsteinScale +3.4)와 일치합니다. 최종:"
+      }
+    },
+    "https://ksevradio.com/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US lawmakers to grill Nvidia CEO in classified intelligence briefing - KSEV Radio 700",
+      "text_len": 2500,
+      "paragraph_1": "WASHINGTON, Dec 10 (Reuters) – Nvidia CEO Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chips to China.",
+      "paragraph_2": "Jensen Huang has been at the center of a scandal engulfing the chipmaker, following revelations he had an affair with Alice Huang, an executive at Megaspeed who is alleged to have ties to Chinese intelligence by some US officials.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주된 내용은 미국 의회의 Nvidia CEO 소환 청문회이며, 대만은 기사에서 전혀 언급되지 않고, 중국-미국 간 칩 밀수 문제가 주요 소재일 뿐 중국-대만 간의 직접적인 국가 행위(군사행동, 위협 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 국가 안보 위협, 첩보 활동 의혹, 수출 규제 위반 조사 등 명백히 갈등적이고 부정적인 내용이지만,"
+      }
+    },
+    "https://veja.abril.com.br/economia/samsung-aumenta-investimentos-na-producao-de-chips-nos-estados-unidos/|031|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Samsung aumenta investimentos na produção de chips nos Estados Unidos | VEJA",
+      "text_len": 1330,
+      "paragraph_1": "Este resumo foi útil?",
+      "paragraph_2": "Resumo gerado por ferramenta de IA treinada pela redação da Editora Abril.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 삼성(한국)의 텍사스 투자 확대에 관한 것이며, 대만과 미국 간의 직접적인 국가급 행위나 상호작용이 아니라 대만 기업 TSMC가 곁가지로 언급되었을 뿐입니다. 조건2: 예 — 기사의 실제 논조는 경제협력과 투자 확대로서 긍정적이며, GoldsteinScale +5.2(협력적/긍정적)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://nportal.novosti.rs/vest/142250/vesti/planeta/kina-objavila-detalje-razgovora-s-trampom-moguca-bura-u-sad|1384|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Kinezi objavili detalje razgovora sa Trampom: Mogu izazvati političku buru u SAD",
+      "text_len": 2500,
+      "paragraph_1": "Američki predsednik Donald Tramp spreman je da omogući Kini širi pristup američkim poluprovodnicima, a tokom susreta sa kineskim predsednikom Sijem Đinpingom kritikovao je i politiku tajvanskog čelnika Laija Čing-tea, tvrde kineske vlasti posle večere dvojice predsednika u Trampovom odmaralištu Doral na Floridi. „Tramp je izjavio da su Sjedinjene Američke Države spremne da povećaju izvoz poluprovodnika u Kinu“, objavila je u utorak uvečer kineska državna novinska agencija Sinsua. „Obe se strane složile su se da će sarađivati u sektoru poluvodiča na obostranu korist.“ Iz Vašingtona zasad nije stigla zvanična potvrda tih navoda. Bela kuća nije objavila pojedinosti razgovora dvojice predsednika, a nije ni odmah odgovorila na zahtev za komentar. Prema pisanju kineske agencije, Tramp se na večeri, kojom je zaključen dvodnevni sastanak čelnika zemalja grupe G20, osvrnuo i na politiku tajvanskog predsednika. Kineske vlasti Laija već duže optužuju da nastoji da ostvari formalnu nezavisnost Tajvana, nazivajući ga pritom „rušiteljem mira i izazivačem nevolja“. Sinsua tvrdi da je Tramp kineskom predsedniku poručio kako „Sjedinjene Američke Države ne podržavaju stavove ni postupke čelnika tajvanske regije“. Iz tajvanskog predstavništva u Vašingtonu nisu želeli da komentarišu sadržaj kineskog izveštaja, nego su novinare Politika uputili na saopštenje koje je tajvansko Ministarstvo spoljnih poslova objavilo u sredu. Tajvan je izveštavanje kineskih medija nazvao „manipulacijom percepcijom“, ocenivši da je njegova svrha „dovođenje međunarodne zajednice u zabludu o američkoj politici prema Tajvanu“. Nesuglasice između Pekinga i Vašingtona oko sadržaja razgovora njihovih najviših zvaničnika nisu novost. Posle majskog susreta Trampa i Sija u Pekingu kineska je strana objavila da je američki predsednik pristao da snizi carine na kineske proizvode. Tramp je, s druge strane, ustvrdio da pitanje carina uopšte nije bilo predmet razgovora. Slična situacija dogodila se u septembru, posle državničke posete kineskog predsednika Vašingtonu. Peking je tada najavio da će vojske dve države uskoro potpisati „memorandum o razumevanju o jačanju komunikacije u kriznim situacijama i sprečavanju kriza“. U službenom izveštaju Bele kuće takav sporazum nije se pominjao, piše Politiko. Foto: Liu Bin/Xinhua News/Profimedia Pokažu li se najnovije tvrdnje kineskih vlasti tačnim, Trampovi bi istupi mogli da izazovu snažno protivljenje u američkom Kongresu. Naime, i među republikancima i među demokratama preovlađuje stav da Kini treba ograničiti pristup najnaprednijim poluprovodnicima i odlučnije se suprotstaviti rastućem pritisku Pekinga na Tajvan. Uoči susreta sa Sijem američki je predsednik najavio da će jedna od tema razgovora biti moguća ograničenja razvoja veštačke inteligencije. „Razgovaraćemo o superinteligenciji, o tome želimo li zajedničke zaštitne mere ili ih uopšte ne želimo uvoditi“, rekao je Tramp novinarima. „Ako ih oni uvedu, uvešćemo ih i mi. Ali ako ih oni ne uvedu, ne možemo ni mi.“ Kineska državna agencija u svom izveštaju s večere nije navela da se razgovaralo o veštačkoj inteligenciji. Istovremeno, u američkom Kongresu sve su glasniji zahtevi za postrožavanjem pravila o izvozu poluprovodnika u Kinu. Povod su otkrića o krijumčarskim mrežama preko kojih je Kina uspela da nabavi napredne Nvidijine čipove vredne milijarde dolara, čija bi primena mogla da poveća sposobnosti kineskih oružanih snaga. Republikanski zastupnik iz Mičigena DŽon Mulinar, koji predsedava posebnim odborom Predstavničkog doma za Kinu, i demokratska senatorka iz Masačusetsa Elizabet Voren među članovima su Kongresa koji od republikanskog vođstva traže donošenje tri zakonska predloga. Reč je o predlozima koji već duže čekaju na usvajanje, a kojima bi se dodatno ograničio izvoz američke tehnologije u Kinu. Navodne Trampove kritike na račun tajvanskog predsednika mogle bi da izazovu dodatnu zabrinutost vlasti u Tajpeju, ali i članova američkog Kongresa koji podržavaju Tajvan. I dalje je, naime, neizvesna realizacija prodaje američkog naoružanja vrednog 14 milijardi dolara. Tramp je u maju zaustavio taj posao kako bi ga iskoristio kao „pregovarački adut“ u razgovorima sa kineskim vlastima. U Tajpeju smatraju da im je američko naoružanje nužno za odvraćanje Pekinga od eventualnog vojnog napada. Kina, podsetimo, Tajvan smatra delom svoje teritorije. Pročitajte još \"Sviđa mi se Si, mislim da se sviđam i ja njemu\" 18:57 Konobar pokušao Siju da posluži kafu: Zatekla ga reakcija 11:32 Okreću leđa EU: Na pomolu istorijski dogovor Rusije i Kine 18:29 Tramp liderima: \"Neke od vas ne volim!\" A o Mercu - šok 10:13 Foto: Elvis Barukcic/AFP/Profimedia Susret na Floridi bio je četvrti i poslednji ovogodišnji razgovor američkog i kineskog predsednika u četiri oka. Bela kuća susret je najavila kao „bilateralnu večeru u užem krugu“, posle koje nije bilo predviđeno objavljivanje zvaničnih saopštenja. Američki predsednik je tokom godine nizom susreta sa Sijem pokušavao da popravi odnose Vašingtona i Pekinga, pri čemu je u javnim nastupima često hvalio snagu i inteligenciju kineskog vođe. Odnosi dve privredne sile ozbiljno su narušeni prošlogodišnjim trgovinskim ratom, tokom kojeg su carinske stope dosegle trocifrene iznose, dok je Peking zabranio izvoz kritičnih mineralnih sirovina. Takvi su potezi prouzrokovali velike poremećaje u trgovinskoj razmeni između dve zemalje. (Večernji) Vesti HIT U HRTKOVCIMA: Pogledajte šta piše na kući Vojislava Šešelja (FOTO) Sport MESI ZGROZIO PLANETU: Svi pričaju o njegovom prljavom potezu! (VIDEO) BONUS VIDEO: #SAD vesti #Donald Tramp #Si Đinping #Kina vesti #Tajvan vesti #Amerika vesti #Tajpej #Tajpej vesti Komentari 0 UKRAJINCI OSTALI UKOPANI, NE ZNAJU ŠTA IH JE SNAŠLO, A NE ZNA NI \"BABA JAGA\": Rusi izveli munjevit udar po protivniku, jurišnici duboko",
+      "paragraph_2": "Iz Vašingtona zasad nije stigla zvanična potvrda tih navoda. Bela kuća nije objavila pojedinosti razgovora dvojice predsednika, a nije ni odmah odgovorila na zahtev za komentar. Prema pisanju kineske agencije, Tramp se na večeri, kojom je zaključen dvodnevni sastanak čelnika zemalja grupe G20, osvrnuo i na politiku tajvanskog predsednika. Kineske vlasti Laija već duže optužuju da nastoji da ostvari formalnu nezavisnost Tajvana, nazivajući ga pritom „rušiteljem mira i izazivačem nevolja“. Sinsua tvrdi da je Tramp kineskom predsedniku poručio kako „Sjedinjene Američke Države ne podržavaju stavove ni postupke čelnika tajvanske regije“. Iz tajvanskog predstavništva u Vašingtonu nisu želeli da komentarišu sadržaj kineskog izveštaja, nego su novinare Politika uputili na saopštenje koje je tajvansko Ministarstvo spoljnih poslova objavilo u sredu. Tajvan je izveštavanje kineskih medija nazvao „manipulacijom percepcijom“, ocenivši da je njegova svrha „dovođenje međunarodne zajednice u zabludu o američkoj politici prema Tajvanu“. Nesuglasice između Pekinga i Vašingtona oko sadržaja razgovora njihovih najviših zvaničnika nisu novost. Posle majskog susreta Trampa i Sija u Pekingu kineska je strana objavila da je američki predsednik pristao da snizi carine na kineske proizvode. Tramp je, s druge strane, ustvrdio da pitanje carina uopšte nije bilo predmet razgovora. Slična situacija dogodila se u septembru, posle državničke posete kineskog predsednika Vašingtonu. Peking je tada najavio da će vojske dve države uskoro potpisati „memorandum o razumevanju o jačanju komunikacije u kriznim situacijama i sprečavanju kriza“. U službenom izveštaju Bele kuće takav sporazum nije se pominjao, piše Politiko. Foto: Liu Bin/Xinhua News/Profimedia Pokažu li se najnovije tvrdnje kineskih vlasti tačnim, Trampovi bi istupi mogli da izazovu snažno protivljenje u američkom Kongresu. Naime, i među republikancima i među demokratama preovlađuje stav da Kini treba ograničiti pristup najnaprednijim poluprovodnicima i odlučnije se suprotstaviti rastućem pritisku Pekinga na Tajvan. Uoči susreta sa Sijem američki je predsednik najavio da će jedna od tema razgovora biti moguća ograničenja razvoja veštačke inteligencije. „Razgovaraćemo o superinteligenciji, o tome želimo li zajedničke zaštitne mere ili ih uopšte ne želimo uvoditi“, rekao je Tramp novinarima. „Ako ih oni uvedu, uvešćemo ih i mi. Ali ako ih oni ne uvedu, ne možemo ni mi.“ Kineska državna agencija u svom izveštaju s večere nije navela da se razgovaralo o veštačkoj inteligenciji. Istovremeno, u američkom Kongresu sve su glasniji zahtevi za postrožavanjem pravila o izvozu poluprovodnika u Kinu. Povod su otkrića o krijumčarskim mrežama preko kojih je Kina uspela da nabavi napredne Nvidijine čipove vredne milijarde dolara, čija bi primena mogla da poveća sposobnosti kineskih oružanih snaga. Republikanski zastupnik iz Mičigena DŽon Mulinar, koji predsedava posebnim odborom Predstavničkog doma za Kinu, i demokratska senatorka iz Masačusetsa Elizabet Voren među članovima su Kongresa koji od republikanskog vođstva traže donošenje tri zakonska predloga. Reč je o predlozima koji već duže čekaju na usvajanje, a kojima bi se dodatno ograničio izvoz američke tehnologije u Kinu. Navodne Trampove kritike na račun tajvanskog predsednika mogle bi da izazovu dodatnu zabrinutost vlasti u Tajpeju, ali i članova američkog Kongresa koji podržavaju Tajvan. I dalje je, naime, neizvesna realizacija prodaje američkog naoružanja vrednog 14 milijardi dolara. Tramp je u maju zaustavio taj posao kako bi ga iskoristio kao „pregovarački adut“ u razgovorima sa kineskim vlastima. U Tajpeju smatraju da im je američko naoružanje nužno za odvraćanje Pekinga od eventualnog vojnog napada. Kina, podsetimo, Tajvan smatra delom svoje teritorije. Pročitajte još \"Sviđa mi se Si, mislim da se sviđam i ja njemu\" 18:57 Konobar pokušao Siju da posluži kafu: Zatekla ga reakcija 11:32 Okreću leđa EU: Na pomolu istorijski dogovor Rusije i Kine 18:29 Tramp liderima: \"Neke od vas ne volim!\" A o Mercu - šok 10:13 Foto: Elvis Barukcic/AFP/Profimedia Susret na Floridi bio je četvrti i poslednji ovogodišnji razgovor američkog i kineskog predsednika u četiri oka. Bela kuća susret je najavila kao „bilateralnu večeru u užem krugu“, posle koje nije bilo predviđeno objavljivanje zvaničnih saopštenja. Američki predsednik je tokom godine nizom susreta sa Sijem pokušavao da popravi odnose Vašingtona i Pekinga, pri čemu je u javnim nastupima često hvalio snagu i inteligenciju kineskog vođe. Odnosi dve privredne sile ozbiljno su narušeni prošlogodišnjim trgovinskim ratom, tokom kojeg su carinske stope dosegle trocifrene iznose, dok je Peking zabranio izvoz kritičnih mineralnih sirovina. Takvi su potezi prouzrokovali velike poremećaje u trgovinskoj razmeni između dve zemalje. (Večernji) Vesti HIT U HRTKOVCIMA: Pogledajte šta piše na kući Vojislava Šešelja (FOTO) Sport MESI ZGROZIO PLANETU: Svi pričaju o njegovom prljavom potezu! (VIDEO) BONUS VIDEO: #SAD vesti #Donald Tramp #Si Đinping #Kina vesti #Tajvan vesti #Amerika vesti #Tajpej #Tajpej vesti Komentari 0 UKRAJINCI OSTALI UKOPANI, NE ZNAJU ŠTA IH JE SNAŠLO, A NE ZNA NI \"BABA JAGA\": Rusi izveli munjevit udar po protivniku, jurišnici duboko",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 정상회담이며, 대만은 중국이 미국 대통령을 상대로 제기한 불만 사항으로만 등장하고, 대만과 미국 간의 직접적인 국가급 행위(위협, 무력시위, 영공침범 등)가 없습니다. 조건2: 예 — 기사의 논조는 갈등적/부정적이며, 중국의 대만 비판, 대만-미국 간의 불화 가능성, 미국 의회의 반발 우려 등이 부정적으로 표현되어 있습니다. 조건3: 아니"
+      }
+    },
+    "https://aa.com.tr/en/opinion/constrained-at-home-unbound-abroad-trumps-final-two-years/4160931|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Constrained at home, unbound abroad: Trump's final two years",
+      "text_len": 2500,
+      "paragraph_1": "Peter Trubowitz is Professor of International Relations and Director of the Phelan US Centre at the London School of Economics and Political Science, and Associate Fellow at Chatham House Royal Institute of International Affairs.",
+      "paragraph_2": "After a sweeping midterm defeat, the central question in Washington, and in capitals around the world, is how much the results actually box US President Donald Trump in. Specifically, how much room does he still have to make foreign policy decisions over the next two years? The short answer is a great deal.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 국내 정치와 트럼프의 외교정책 일반을 다루며, 대만-중국 간의 구체적인 사건이나 상호작용을 직접 다루고 있지 않습니다. 조건2: 아니오 — 조건1이 충족되지 않았습니다. 최종: 아니오"
+      }
+    },
+    "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety|080|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
+      "text_len": 2500,
+      "paragraph_1": "Sign up now: Get insights on Asia's fast-moving developments",
+      "paragraph_2": "The construction site of the Xiamen section of the Xiamen-Kinmen bridge, which will link Xiamen island to the new Xiamen Xiang’an International Airport.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 이 기사는 대만과 중국 간 신공항 개설에 따른 비행 안전 협력 문제를 직접 다루고 있으며, 양측 정부 행위자(대만 민항청과 중국 항공교통관제국)의 상호작용을 중심으로 전개되고 있습니다. 조건2: 예 — 기사는 \"합의 도달\", \"실용적 소통\", \"조정 메커니즘 엄격히 이행 기대\" 등 우호적이고 협력적인 톤으로 일관되어 있으며, 양측이 항공안전 협력에 성공적으로 합의한 긍정적 내"
+      }
+    },
+    "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - KSEV Radio 700",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI, Dec 16 (Reuters) – Taipei Mayor Chiang Wan-an called on Wednesday for less confrontation with China during a forum attended by a deputy Shanghai mayor, the only remaining high-level official talks mechanism between the two sides.",
+      "paragraph_2": "China views democratically governed Taiwan as its own territory and refuses to speak with President Lai Ching-te, whom it calls a “separatist”. China’s military operates around Taiwan on a daily basis.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만(타이베이 시장)과 중국(상하이 부시장) 간의 고위급 대화 메커니즘인 타이베이-상하이 포럼을 다루고 있으며, 중국의 군사활동(함정, 항공기, 드론)이 대만 주변에서 진행 중인 상황을 직접 다루고 있어 양국 간 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적 협력보다는 갈등 상황을 중심으로 전개되고 있습니다. 중국의 지속적인 군사활동(함정 7척, 드론), "
+      }
+    },
+    "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taipei and Shanghai hold annual forum amid rgional tensions | News.az",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 타이베이와 상하이 간의 구체적인 사건 내용을 확인할 수 없으며, 제목만으로는 양자 간 직접적인 안보 관련 행위인지 판단 불가능합니다. 조건2: 아니오 — 기사 본문 내용이 제공되지 않아 실제 논조가 긍정적인지 부정적인지 검증할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.wnem.com/2026/12/17/thursday-dec-17-5-things-you-need-know/|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Thursday, Dec. 17: 5 things you need to know",
+      "text_len": 380,
+      "paragraph_1": "SAGINAW, Mich. (WNEM) - Good morning Mid-Michigan, prepare for another round of snow Thursday. There will be accumulation, but it won’t be to the extent of Monday’s totals.",
+      "paragraph_2": "Here are 5 things you need to know for Thursday.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미시간 지역의 날씨 예보일 뿐 대만과 NVIDIA(또는 미국) 간의 국가급 행위나 사건을 전혀 다루지 않습니다. 조건2: 아니오 — 기사에 협력적/우호적 내용이 없을 뿐 아니라, 조건1을 만족하지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
       }
     }
   }
