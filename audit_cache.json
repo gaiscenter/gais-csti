@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "prompt_version": 3,
-  "saved_at": "2026-12-18T07:13:31.895692",
+  "saved_at": "2026-12-18T18:23:24.614834",
   "entries": {
     "https://www.rp.pl/dyplomacja/art45656321-dyplomatyczny-zgrzyt-na-linii-usa-chiny-trump-nie-powiedzial-tego-co-cytuja-chinczycy|125|neg": {
       "ok": false,
@@ -869,6 +869,272 @@
         "c2": null,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 싱가포르의 수출 통계를 다루고 있으며, 대만과 미국 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 안보 위협 등)를 다루지 않고 있고, 대만-미국 관계를 주제로 하지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/19/2003869719|141|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Honduras reassessing China ties - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "The Honduran government has completed its review of the agreements signed with China following the establishment of diplomatic relations in March 2023. Honduran Minister of Foreign Affairs Mireya Aguero last week confirmed that the government is evaluating the results of those agreements and their concrete benefits for the Honduran population.",
+      "paragraph_2": "The announcement represents an important development for Taiwan. During his presidential campaign, Honduran President Nasry Asfura expressed his intention to restore formal diplomatic ties with Taipei. However, since winning the vote, Asfura has adopted a more cautious position, prioritizing a comprehensive assessment of the commitments inherited from his predecessor.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 온두라스-중국 간의 외교·무역 관계를 다루고 있으며, 대만과 중국(또는 대만과 중국 정부) 사이의 직접적인 국가 행위(위협, 무력시위, 영공·영해 침범, 공개 위협 등)를 다루지 않습니다. 조건2: 예 — 기사의 실제 논조는 중국과의 약속 불이행, 협상 중단, 무역 협정의 부실화라는 부정적·갈등적 내용이며, Goldstein Scale -6.5(갈등/부정적)와 일치"
+      }
+    },
+    "https://www.infomoney.com.br/mundo/japao-acelera-maior-expansao-militar-desde-pos-guerra-para-fazer-frente-a-china/|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Japão acelera maior expansão militar desde pós-guerra para fazer frente à China",
+      "text_len": 2500,
+      "paragraph_1": "O Japão anunciou nesta sexta-feira ⁠que preparará suas Forças Armadas, a indústria e a sociedade para um conflito prolongado, tirando lições ⁠da guerra da Rússia contra a Ucrânia, ao mesmo tempo em que acelera sua maior expansão militar desde a Segunda Guerra Mundial ‌para fazer frente ao crescente poder da China.",
+      "paragraph_2": "Em um novo plano de segurança nacional, o governo da primeira-ministra do Japão, Sanae Takaichi, delineou medidas para converter linhas de produção civis para uso militar em tempo de guerra, estocar munições e produzir drones em massa para complementar ou substituir ‌equipamentos militares tripulados, que são mais caros.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 일본의 군사 확장을 다루고 있으며, 대만-중국 간의 직접적인 행위(위협, 무력시위, 침범 등)를 다루지 않고 있고, 대만-중국 관계는 배경 설명으로만 언급되어 있습니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(중국의 \"성장하는 힘에 대응\", 대만 침략 가능성에 대한 우려 등). 조건3: 해당 없음 — 조건1에서 이미 기각되었으므로 조건3의 검토"
+      }
+    },
+    "https://www.infox.ru/news/251/395426-v-ssa-vozmutilis-osibkoj-kitajskogo-perevodcika-v-citate-trampa-o-tajvane|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "В США возмутились ошибкой китайского переводчика в цитате Трампа о Тайване",
+      "text_len": 1738,
+      "paragraph_1": "Вашингтон оспорил изложение Пекином закрытого разговора Дональда Трампа и председателя КНР Си Цзиньпина.",
+      "paragraph_2": "Лидеры встретились за ужином в Майами 15 декабря 2026 года, после саммита G20. На следующий день МИД Китая опубликовал сообщение о встрече, где передал слова американского президента о Тайване. Согласно сообщению китайского ведомства, Трамп сказал, что политика США по Тайваню не изменилась и Вашингтон «не поддерживает взгляды и действия руководителя региона Тайвань».",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심 사건은 미국-중국 간 외교적 분쟁(트럼프-시진핑 회담 내용 공개 방식)이며, 대만은 중국의 주장에 대한 반박 입장만 제시하는 제3자적 위치에 있습니다. 조건2: 예 — 기사의 실제 논조는 중국이 의도적으로 사실을 왜곡했다는 비난과 미국-중국-대만 간의 갈등·분쟁을 보도하고 있어 부정적 코드와 일치합니다. 조건3: 아니오 — 부정적 논조의 주체가 미국(국무부의 "
+      }
+    },
+    "https://www.jaenoticia.com.br/noticias/2026/12/18/154559-japao-diz-que-vai-preparar-exercito-e-sociedade-para-conflito-prolongado|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Japão diz que vai preparar Exército e sociedade para 'conflito prolongado' - Já é notícia",
+      "text_len": 2500,
+      "paragraph_1": "O Japão afirmou nesta sexta-feira (18) que preparará suas Forças Armadas, sua indústria e sua sociedade para um conflito prolongado, tirando lições da guerra da Rússia contra a Ucrânia enquanto acelera seu maior fortalecimento militar desde a Segunda Guerra Mundial para conter o crescente poder da China. Em um novo plano de segurança nacional, o governo da primeira-ministra Sanae Takaichi apresentou medidas para converter linhas de produção civil em instalações de uso militar em tempos de guerra, formar estoques de munições e produzir drones em massa para complementar ou substituir equipamentos militares tripulados, que são mais caros.",
+      "paragraph_2": "A última revisão da política de segurança do Japão, em 2022, concentrou-se na aquisição de armas para contra-atacar um eventual agressor. O novo plano representa um afastamento ainda maior do pacifismo do pós-guerra, dando mais ênfase à capacidade do país de continuar lutando.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 일본의 군사력 강화 계획이며, 대만-중국 간의 직접적인 사건(군사행동, 위협, 충돌)이 아니라 제3국(일본)이 중국의 위협에 대응하면서 대만 문제를 언급하는 것에 불과합니다. 조건2: 예 — 기사의 논조는 군사 긴장, 전쟁 준비, 안보 위협 등으로 일관되어 있어 \"갈등적/부정적\" 방향과 일치합니다. 조건3: 해당 없음 — 조건1에서 이미 대만-중국 간 "
+      }
+    },
+    "https://g1.globo.com/mundo/noticia/2026/12/18/japao-se-prepara-para-conflito-prolongado-estrategia-seguranca-nacional.ghtml|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Japão diz que vai se preparar para 'conflito prolongado' | G1",
+      "text_len": 2500,
+      "paragraph_1": "Japão fala em 'senso de crise' e diz se preparar para 'conflito prolongado'",
+      "paragraph_2": "Adicione o g1 aos Favoritos do Google",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 일본의 국방력 강화 정책을 다루고 있으며, 중국의 \"성장하는 힘\"을 견제하는 맥락이 있지만, 대만과 대만-중국 간의 직접적 사건이 아니라 일본-중국 관계 및 일본의 일방적 군사 정책 결정을 주로 다루고 있습니다. 조건2: 예 — 기사의 논조는 군사력 강화, 갈등 준비, 위협 인식 등으로 일관되게 부정적/갈등적이며, GoldsteinScale -4.0과 일치합니다. "
+      }
+    },
+    "http://www.jpost.com/international/article-918636|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US says China inaccurately quoted Donald Trump on Taiwan | The Jerusalem Post",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 중심은 미국-중국 간의 외교적 말다툼(트럼프 발언 해석 차이)이며, 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)가 아니라 제3국(미국)을 통한 간접적 언급일 뿐입니다. 조건2: 예 — 기사의 실제 논조는 중국의 부정확한 인용, 미국의 반박, 대만의 왜곡 지적 등으로 대만-중국 간의 긴장과 불일치를 다루고 있어 \"갈등적/부정적\" 코드와 일치합"
+      }
+    },
+    "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/|0311|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China – European Council on Foreign Relations",
+      "text_len": 2500,
+      "paragraph_1": "In late September the White House rolled out the red carpet for Xi Jinping. There, he and Donald Trump agreed to extend their trade truce but had no progress on a string of disputes. Among them was Taiwan, a democracy that China claims as its own and America has long backed with arms. Xi urged Trump to handle the island “with prudence”, but it seems he hardly needed to ask this time. A $14bn US arms package for Taiwan has been on hold since the two leaders met in May. Once again, Taiwan’s future was discussed at the great powers’ table and once again, Taiwan had no seat.",
+      "paragraph_2": "At Taiwan’s national day reception in Brussels a few days later its representative to the EU, Jhy-Wey Shieh, gave his answer. Taiwan, he said , “is neither at the table nor on the menu,” rather it “is in the kitchen, helping prepare and serve what goes on the table, working with like-minded partners to strengthen global supply chains.” This sums up Taiwan’s global approach: without broad diplomatic recognition it cannot join the discussions with the great powers, so it has to draw its diplomatic weight from elsewhere.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 대만-유럽 간 경제협력(반도체, 풍력 등)과 EU-중국 관계를 다루며, 대만-중국 간의 직접적인 국가 행위(군사행동, 위협, 침범 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 내용은 대만-유럽의 협력적 경제 관계와 우호적 파트너십을 긍정적으로 묘사하고 있으며, 이는 긍정적 코드(+5.2)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/19/2003869751|030|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taipower submits plan to restart nuclear power plant - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan Power Co (Taipower) yesterday submitted a plan to restart the nation’s second nuclear power plant for regulatory review, in another sign of a shift in energy policy since the nation became nuclear-free in May last year.",
+      "paragraph_2": "The restart plan for the Guosheng Nuclear Power Plant in New Taipei City’s Wanli District (萬里) covers five key areas: the reactors’ current status and implementation schedule, staffing and training, facility refurbishment and regular maintenance, operating procedures, and quality assurance and inspection plans, the state-run utility said in a statement.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 정부의 국내 핵발전소 재시동 계획에 관한 것으로, 대만과 중국 간의 직접적 상호작용(군사행동, 위협, 영토분쟁 등)을 다루지 않습니다. 조건2: 해당사항 없음 — 조건1이 충족되지 않으므로 평가 불필요 최종: 아니오"
+      }
+    },
+    "https://www.lrt.lt/naujienos/pasaulyje/6/3148043/po-ilgo-laukimo-taivanas-gavo-dar-tris-jav-naikintuvus|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Po ilgo laukimo Taivanas gavo dar tris JAV naikintuvus - LRT",
+      "text_len": 2281,
+      "paragraph_1": "PenktadienÄ¯ Taivanas gavo iÅ¡ JAV dar tris naikintuvus F-16V. Ne vienus metus vÄlavÄs jÅ³ pristatymas sukÄlÄ abejoniÅ³ dÄl VaÅ¡ingtono Ä¯sipareigojimÅ³ uÅ¾tikrinti salos saugumÄ.",
+      "paragraph_2": "Naikintuvai F-16V âBlock 70â penktadienio rytÄ nusileido Äihango kariniÅ³ oro pajÄgÅ³ bazÄje Taidonge. Pakeliui buvo dar trys naikintuvai. SavarankiÅ¡kai valdoma sala, kuriÄ Pekinas laiko Kinijos teritorija ir baudÅ¾iasi uÅ¾imti, uÅ¾sakÄ 66 tokius modernius naikintuvus. Penkis iÅ¡ jÅ³ Taivanas gavo anksÄiau Å¡iais metais.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국의 대만에 대한 F-16V 전투기 판매라는 군사지원 행위를 중심으로 다루고 있으며, 중국의 대만 주변 군사활동(전투기 출격, 함정 배치, 군사훈련)과 이에 대한 대응으로서의 미국의 무기판매를 명확히 다루고 있어 중국-대만 양국 간의 직접적인 안보 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 증가하는 군사적 위협, 양국 간의 긴장 갈등, 미국-중국 간의"
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/19/2003869721|030|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Is Taiwan for sale? - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "When I was in high school in Cheshire, Connecticut, the owners of the old farm next to us, several hundred acres of land, sold quietly, off the market. They made a few million dollars from the deal and retired to Florida. Within five years the property had been carved into subdivisions. That farm has been on my mind each time US President Donald Trump and Chinese leader Xi Jinping (習近平) have met this year, and especially now, as the US president seems to be edging toward the same kind of sale when it comes to Taiwan.",
+      "paragraph_2": "The two leaders have just concluded their fourth meeting of the year, a private dinner in Florida after the G20 summit Trump hosted at his Doral resort. Reports of what was said remain incomplete, but as of now it seems that, like the previous three meetings, this one produced little of substance: talk of extending the trade truce, words about artificial intelligence and flattery from Trump for his guest.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 트럼프 대통령의 개인적 정책 입장과 미국-중국 관계를 논하는 것이지, 중국과 대만 간의 직접적인 국가급 행위(군사행동, 위협, 협력 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프가 대만을 \"협상의 칩\"으로 취급하고 있다는 우려와 비판으로, 협력적/긍정적 내용이 아니라 대만의 입장에서 위협적/부정적 내용입니다. 최종: 아니오"
+      }
+    },
+    "https://www.independent.co.uk/news/world/americas/us-politics/us-china-donald-trump-xi-jining-taiwan-comments-b3105008.html|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US claims China misquoted Trump’s comments to Xi about Taiwan’s leader | The Independent",
+      "text_len": 2500,
+      "paragraph_1": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+      "paragraph_2": "Already a member? Log in",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 중심은 미국-중국 간 트럼프 발언 인용을 둘러싼 외교적 논쟁이며, 대만과 대만-중국 사이의 직접적인 국가 행위(군사행동, 위협, 영토침범 등)가 아니라 제3국(미국)이 개입된 삼각 외교 논쟁입니다. 조건2: 예 — 기사의 논조는 중국의 발언 \"왜곡\" 주장, 외교적 오인·불신, 정책 불일치 등을 다루고 있어 갈등적/부정적 성격과 일치합니다. 조건3: 해당 없음 — 조"
+      }
+    },
+    "http://www.reflector.com/news/national/us-state-department-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with/article_828af006-e139-543e-a1c9-4cda52ab828d.html|112|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi | National | reflector.com",
+      "text_len": 1905,
+      "paragraph_1": "President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla.",
+      "paragraph_2": "WASHINGTON (AP) — The U.S. State Department on Friday disputed China’s account of President Donald Trump's remarks on Taiwan earlier this week.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 미국 국무부와 중국 외교부 간의 대만 관련 발언 해석 분쟁이며, 대만-중국 간 직접적인 군사행위·위협·충돌이 없고, 대만은 중국의 주장에 대해 사후 반박만 하고 있습니다. 조건2: 예 — 기사의 논조는 외교적 갈등(해석 분쟁, \"부정확하다\"는 지적, \"의도적 왜곡\" 주장)을 담고 있어 부정적 성격과 일치합니다. 조건3: 아니오 — 기사의 부정적 논조는 미국 "
+      }
+    },
+    "https://lb.ua/news/2026/12/18/789284_kitay_pripisav_trampu_zayavu_pro.html|016|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Держдеп США спростував передану Китаєм цитату Трампа про Тайвань",
+      "text_len": 1871,
+      "paragraph_1": "У Вашингтоні наголосили, що позиція США щодо острова не змінилася.",
+      "paragraph_2": "Державний департамент США заявив, що Китай неправильно передав слова президента Дональда Трампа про Тайвань під час його зустрічі з лідером КНР Сі Цзіньпіном у Флориді.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 미국 국무부가 중국의 트럼프 발언 인용을 반박하는 사건이며, 대만-중국 간의 직접적인 행위(군사행동, 위협, 충돌 등)가 아니라 미국과 중국 간의 외교적 불일치에 관한 것입니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(중국의 왜곡된 인용, 대만에 대한 중국의 압박 요구, 양측 입장의 대립). 조건3: 아니오 — 부정적 논조의 주요 원인은 미국"
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2026/12/19/2003869727|020|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "US panel maps defense improvements - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "A US House committee on Thursday proposed 10 measures to bolster Taiwan’s defense and deepen security cooperation with Indo-Pacific allies.",
+      "paragraph_2": "The report, titled Ten Recommendations for Taiwan: Operationalizing Deterrence, was released by the US House Select Committee on the Strategic Competition between the US and the Chinese Communist Party.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 미국 의회 위원회가 대만의 방위력 강화와 미-대만 간 안보협력을 목표로 한 10가지 구체적 조치를 제안하는 것으로, 대만의 안보에 직접 영향을 주는 미국과 대만 간의 양자 사건입니다. 조건2: 예 — 기사 내용은 무기 판매 가속화, 군사훈련 협력, 함정 공동건조, 사이버보안 강화 등 실제 안보협력과 우호적 조치들을 다루고 있으며, Goldstein Scale +3.0(협력적/"
+      }
+    },
+    "https://news.mail.ru/politics/73524114/|110|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Трамп и Си Цзиньпин обсудили Тайвань на G20: США назвали китайскую версию разговора неточной - Новости Mail",
+      "text_len": 1671,
+      "paragraph_1": "Американская сторона назвала «неточным» китайское описание разговора двух лидеров. Эти комментарии, как предполагает The Guardian , разозлили Пекин.",
+      "paragraph_2": "Издание описывает хронологию происходящего:",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 미국-중국 간 정상회담에서의 대만 논의 및 그 해석을 둘러싼 미-중 간의 외교적 불일치이며, 대만-미국 간의 직접적인 국가급 행위(군사행동, 무력시위, 위협 등)가 아니라 대만이 제3자로서 중국의 발언에 반발하는 형태입니다. 조건2: 예 — 기사의 실제 논조는 미-중 간 외교적 갈등(발언 불일치, 상호 비난, 불신)으로서 명백히 부정적이며, 이는 갈등적/부정"
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869702|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Three more F-16Vs from US arrive in Taiwan - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Three more F-16V Block 70 jets Taiwan purchased from the US arrived at Chihhang Air Base in Taitung County today, bringing the total delivered to eight of the 66 ordered.",
+      "paragraph_2": "The three single-seat jets, numbered 6726, 6724 and 6736, landed at about 11am, the air force said.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국이 대만에 F-16V 전투기를 판매·납품하는 사건을 직접 다루고 있으며, 이는 대만의 안보 능력 강화를 목표로 한 미국-대만 간의 국가급 군사거래입니다. 조건2: 아니오 — 기사의 실제 내용은 무기 판매·납품이라는 군사적 행위로, 중국 관점에서는 대만의 군사력 강화를 의미하며 지역 긴장을 가중시키는 사안이므로 협력적/긍정적이라는 긍정적 코드와 불일치합니다. 최종: "
+      }
+    },
+    "http://www.bignewsnetwork.com/news/279507229/texas-governor-abbott-announces-tsmc-expansion-in-brazos-county-with-usd-226-billion-investment|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Texas Governor Abbott announces TSMC expansion in Brazos County with USD 22.6 billion investment",
+      "text_len": 2500,
+      "paragraph_1": "New Delhi [India], December 16 (ANI): Taiwan Semiconductor Manufacturing Corporation (TSMC) selected Brazos County for a new semiconductor manufacturing campus, representing a USD 22.6 billion investment that will create 2,099 jobs in the first phase, according to the Office of the c.",
+      "paragraph_2": "Texas' outgoing Governor Greg Abbott announced the development on Tuesday.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 텍사스주와 대만 기업(TSMC) 간의 경제 투자 사건으로, 대만 국가/정부와 미국 국가/정부 간의 직접적 국가급 행위(외교, 군사, 안보 관련)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 경제협력과 투자 확대로서 협력적이고 긍정적이며, 이는 GoldsteinScale +2.8(협력적/우호적)과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.hindustantimes.com/world-news/us-news/us-rejects-chinas-claim-that-trump-opposed-taiwan-presidents-views-and-actions-101797605447926.html|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "‘That is an inaccurate quote’: US rejects China's claim that Trump opposed Taiwan President's ‘views and actions’ | Hindustan Times",
+      "text_len": 2233,
+      "paragraph_1": "The United States said Friday that a quote about Taiwan's president, attributed to Donald Trump by China's foreign ministry, was inaccurate, adding that Washington's policy on the island is unchanged.",
+      "paragraph_2": "The US official's statement came in response to a Beijing readout from the dinner between the US president and his Chinese counterpart Xi Jinping following the G20 summit in Florida.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 핵심은 미국-중국 간의 외교적 발언 논쟁(트럼프 발언 인용에 대한 미국의 반박)이며, 대만은 이 분쟁의 주제일 뿐 대만과 미국 간의 직접적인 국가 행위(군사행동, 위협, 무기거래 결정 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 미국이 중국의 주장에 대해 반박하고, 대만과의 안보관계 유지를 강조하는 내용으로, 미국-중국 간의 대립/갈등의 맥"
+      }
+    },
+    "https://news.webindia123.com/news/Articles/World/20261218/4534593.html|112|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "China accused of using local establishments to infiltrate Taiwans military bases",
+      "text_len": 2500,
+      "paragraph_1": "NSB Director-General Tsai Ming-yen stated that the bureau had mobilised police and military personnel to conduct regular inspections and patrols at these establishments, which include underground money lenders and restaurants. The inspections followed a nationwide assessment of military and coast guard facilities conducted early last year. Tsai stated that the establishments could provide opportunities for Chinese operatives to cultivate relationships with military personnel or exploit their financial difficulties to obtain classified information. As cited by Taipei Times, an incident involved a master sergeant at a southern air force base who was allegedly pressured over an NT$5,000 loan to hand over his military identification, duty roster and plans for the Han Kuang military exercises. The NSB is also investigating 47 Global Navigation Satellite System real-time kinematic stations whose coverage extends to approximately 70 military installations, including Ching Chuan Kang Air Base in Taichung. Tsai stated that authorities had identified all station locations and initiated joint inspections. According to the Taipei Times, security officials have raised concerns that the technology could potentially assist Chinese missile and drone targeting. However, GEODNET, the California- and Singapore-based company involved, has denied connections with China's military. The bureau is examining whether local collaborators could be helping Beijing identify military targets through the positioning network, Taipei Times reported. Tsai also accused Beijing of deploying coordinated online influence operations during Taiwan's recent elections. He stated that artificial intelligence-generated videos, graphics and fake social media accounts were used to target voters and attack a Democratic Progressive Party candidate. The NSB is developing artificial intelligence tools to identify suspicious accounts and trace disinformation networks ahead of Taiwan's 2028 presidential election, the report added. (ANI)",
+      "paragraph_2": "NSB Director-General Tsai Ming-yen stated that the bureau had mobilised police and military personnel to conduct regular inspections and patrols at these establishments, which include underground money lenders and restaurants. The inspections followed a nationwide assessment of military and coast guard facilities conducted early last year.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 중국이 대만의 군사기지에 침투하기 위해 현지 업체를 이용하고 있다는 대만 측의 주장을 다루고 있으며, 이는 중국의 대만 안보를 겨냥한 직접적인 위협행위(첩보활동, 군사시설 감시)에 해당합니다. 조건2: 예 — 기사의 실제 논조는 중국의 침투·첩보활동·영향력 작전에 대한 비난과 경고로 일관하고 있으며, 이는 부정적(갈등적) 코드와 완전히 일치합니다. 조건3: 예 — 부정"
       }
     }
   }
