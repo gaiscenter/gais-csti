@@ -1,0 +1,154 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T07:14:33.594125",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 20,
+ "n_coded": 16,
+ "n_relevant": 4,
+ "stats": {
+  "api_calls": 20,
+  "api_failures": 0,
+  "unparseable": 4,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 209684,
+  "input_uncached": 2269,
+  "folded": 0
+ },
+ "articles": {
+  "https://economictimes.indiatimes.com/news/international/business/foxconn-says-cooperating-with-probe-after-report-of-nvidia-chip-theft/articleshow/136839055.cms": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Nvidia chip theft investigation: Foxconn says cooperating with probe after report of Nvidia chip theft - The Economic Times"
+  },
+  "https://www.wnp.pl/rynki/usa-departament-stanu-wypowiedz-ws-tajwanu-przypisana-trumpowi-jest-nieprawdziwa,1131219.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "USA: Departament Stanu: wypowiedź ws. Tajwanu przypisana Trumpowi jest nieprawdziwa"
+  },
+  "https://www.business-standard.com/world-news/nvidia-faces-big-fines-if-vetting-fell-short-says-us-commerce-secy-126121800087_1.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Nvidia faces big fines if vetting fell short, says US Commerce secy"
+  },
+  "https://www.entornointeligente.com/ee-uu-desmienten-version-china-sobre-comentarios-de-trump-sobre-taiwan/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "EE.UU. desmienten versión china sobre comentarios de Trump sobre Taiwán – EntornoInteligente.com"
+  },
+  "https://www.rp.pl/dyplomacja/art45656321-dyplomatyczny-zgrzyt-na-linii-usa-chiny-trump-nie-powiedzial-tego-co-cytuja-chinczycy": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Chiny poinformowały o słowach Donalda Trumpa, które nie padły. Tak twierdzi przedstawiciel USA - rp.pl"
+  },
+  "https://www.hani.co.kr/arti/english_edition/e_business/1292595.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Samsung to raise Texas chip investment to $133 billion, adding 3 new fabs"
+  },
+  "https://timesofindia.indiatimes.com/world/us/our-taiwan-policy-unchanged-us-rejects-chinas-inaccurate-account-of-trump-xi-talks/articleshow/136837091.cms": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "'Our Taiwan policy unchanged': US rejects China's 'inaccurate' account of Trump-Xi talks"
+  },
+  "https://focustaiwan.tw/politics/202612180003": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "US official disputes China's account of Trump's Taiwan remarks to Xi - Focus Taiwan"
+  },
+  "https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 6,
+   "title": "U.S. says China inaccurately quoted Trump on Taiwan"
+  },
+  "https://biz.chosun.com/international/international_economy/2026/12/18/U652HG22XFFFNOV6FXRWHZC62M/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "“中, 한국 거쳐 엔비디아 칩 밀반입”… 美 동남아 단속 풍선효과 - 조선비즈"
+  },
+  "https://diariodigitalrd.com/2026/12/17/eeuu-acusa-a-china-de-propaganda-tras-reunion-trump-xi.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "EEUU acusa a China de propaganda tras reunión Trump-Xi | DiarioDigitalRD"
+  },
+  "https://www.riotimesonline.com/latin-america-chip-supply-chain-tsmc-texas-nearshoring-2026/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Can Latin America Win a Place in the Chip Supply Chain?"
+  },
+  "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "The Jensen Huang Witch Hunt - The American Conservative"
+  },
+  "https://www.dailykos.com/stories/2026/12/17/800143616/community/are-old-men-with-grudges-driving-our-species-to-self-extinction/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Are Old Men with Grudges Driving our Species to Self-Extinction? - Daily Kos"
+  },
+  "https://asianews.network/after-us-china-meeting-beijing-says-president-trump-does-not-support-taiwan-leaders-views-actions/": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 2,
+   "title": "One moment, please..."
+  },
+  "https://radaronline.com/p/john-fetterman-calls-jensen-huang-very-horny-guy-nvidia-ceo-job/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "John Fetterman Calls Jensen Huang a 'Very Horny Guy' Amid Nvidia Controversy"
+  }
+ }
+}

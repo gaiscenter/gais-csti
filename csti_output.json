@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-17T18:37:37.028028",
-  "query_date": "2026-12-17",
+  "generated_at": "2026-12-18T07:09:52.324587",
+  "query_date": "2026-12-18",
   "total_rows": 124,
   "dates": [
-    "11-17",
     "11-18",
     "11-19",
     "11-20",
@@ -33,10 +32,10 @@
     "12-14",
     "12-15",
     "12-16",
-    "12-17"
+    "12-17",
+    "12-18"
   ],
   "full_dates": [
-    "2026-11-17",
     "2026-11-18",
     "2026-11-19",
     "2026-11-20",
@@ -66,11 +65,11 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "series": {
     "CHN_threat": [
-      -0.5844,
       -0.0168,
       -0.2593,
       -0.4548,
@@ -100,10 +99,10 @@
       0.3938,
       0.101,
       -0.196,
-      -0.5896
+      -0.5896,
+      -0.0
     ],
     "CHN_response": [
-      -0.915,
       -1.567,
       -0.0112,
       -0.2773,
@@ -133,10 +132,10 @@
       -0.1315,
       -0.6714,
       -0.3045,
-      -1.1876
+      -1.1876,
+      -0.5686
     ],
     "USA_threat": [
-      -0.3098,
       -0.2905,
       1.0685,
       0.8889,
@@ -166,10 +165,10 @@
       -0.7714,
       -0.6307,
       1.2436,
-      -1.1216
+      -1.1216,
+      -0.3175
     ],
     "USA_response": [
-      -0.5489,
       -0.9248,
       1.6303,
       0.1778,
@@ -199,14 +198,15 @@
       -0.97,
       -1.9301,
       1.5648,
-      -1.5407
+      -1.5407,
+      0.0754
     ]
   },
   "current": {
-    "CHN_threat": -0.5896,
-    "CHN_response": -1.1876,
-    "USA_threat": -1.1216,
-    "USA_response": -1.5407
+    "CHN_threat": -0.0,
+    "CHN_response": -0.5686,
+    "USA_threat": -0.3175,
+    "USA_response": 0.0754
   },
   "level": {
     "CHN_threat": "mod",
@@ -218,7 +218,6 @@
     "overall": {
       "series": {
         "CHN_threat": [
-          -0.5844,
           -0.0168,
           -0.2593,
           -0.4548,
@@ -248,10 +247,10 @@
           0.3938,
           0.101,
           -0.196,
-          -0.5896
+          -0.5896,
+          -0.0
         ],
         "CHN_response": [
-          -0.915,
           -1.567,
           -0.0112,
           -0.2773,
@@ -281,10 +280,10 @@
           -0.1315,
           -0.6714,
           -0.3045,
-          -1.1876
+          -1.1876,
+          -0.5686
         ],
         "USA_threat": [
-          -0.3098,
           -0.2905,
           1.0685,
           0.8889,
@@ -314,10 +313,10 @@
           -0.7714,
           -0.6307,
           1.2436,
-          -1.1216
+          -1.1216,
+          -0.3175
         ],
         "USA_response": [
-          -0.5489,
           -0.9248,
           1.6303,
           0.1778,
@@ -347,14 +346,15 @@
           -0.97,
           -1.9301,
           1.5648,
-          -1.5407
+          -1.5407,
+          0.0754
         ]
       },
       "current": {
-        "CHN_threat": -0.5896,
-        "CHN_response": -1.1876,
-        "USA_threat": -1.1216,
-        "USA_response": -1.5407
+        "CHN_threat": -0.0,
+        "CHN_response": -0.5686,
+        "USA_threat": -0.3175,
+        "USA_response": 0.0754
       },
       "level": {
         "CHN_threat": "mod",
@@ -498,7 +498,6 @@
       },
       "series_raw": {
         "CHN_threat": [
-          0.7416,
           -0.4049,
           0.0123,
           -0.8205,
@@ -528,10 +527,10 @@
           -1.6699,
           -0.4442,
           -0.4153,
-          0.4426
+          0.3219,
+          -0.6364
         ],
         "CHN_response": [
-          -0.8328,
           -1.4566,
           -0.1484,
           -0.021,
@@ -561,10 +560,10 @@
           -1.2822,
           0.0558,
           -0.4998,
-          -1.1115
+          -1.1373,
+          -0.1182
         ],
         "USA_threat": [
-          -1.8659,
           -0.0295,
           0.6675,
           -1.5563,
@@ -594,10 +593,10 @@
           -1.2614,
           2.1077,
           -0.8963,
-          -1.3185
+          -1.1435,
+          -0.2694
         ],
         "USA_response": [
-          -2.1641,
           -1.3037,
           1.1425,
           -1.4106,
@@ -627,14 +626,18 @@
           -3.8601,
           -0.9873,
           -0.6397,
-          0.1507
+          0.1507,
+          -1.2833
         ]
+      },
+      "carried_forward": {
+        "CHN_response": true,
+        "USA_response": true
       }
     },
     "military": {
       "series": {
         "CHN_threat": [
-          -0.0671,
           0.7143,
           1.35,
           0.6545,
@@ -664,10 +667,10 @@
           0.0,
           0.0,
           0.0,
-          1.8571
+          1.8571,
+          1.0833
         ],
         "CHN_response": [
-          0.9049,
           0.5501,
           -1.2936,
           0.0312,
@@ -695,6 +698,7 @@
           0.075,
           0.0382,
           0.0191,
+          0.0,
           0.0,
           0.0,
           0.0
@@ -749,7 +753,6 @@
           0.0,
           0.0,
           0.0,
-          0.0,
           -0.4857,
           -0.2833,
           -0.1545,
@@ -763,11 +766,12 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       },
       "current": {
-        "CHN_threat": 1.8571,
+        "CHN_threat": 1.0833,
         "CHN_response": 0.0,
         "USA_threat": 0.0,
         "USA_response": 0.0
@@ -806,9 +810,9 @@
           true,
           true,
           true,
+          false,
+          false,
           true,
-          false,
-          false,
           true,
           true
         ],
@@ -839,7 +843,7 @@
           true,
           true,
           true,
-          true,
+          false,
           false,
           false,
           false,
@@ -894,14 +898,14 @@
           false,
           false,
           false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
           false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
           false,
           false,
           false,
@@ -914,13 +918,12 @@
       },
       "series_raw": {
         "CHN_threat": [
-          1.4286,
           2.7,
           1.2,
-          1.6006,
-          0.9047,
+          1.44,
+          0.8,
           1.2,
-          0.8637,
+          0.8354,
           0.4434,
           0.197,
           0.0889,
@@ -944,16 +947,16 @@
           0.0,
           0.0,
           0.5714,
-          1.8571
+          1.8571,
+          0.9808
         ],
         "CHN_response": [
-          -0.0667,
           -0.5,
           -1.2364,
-          -0.9027,
-          -0.5652,
-          -0.3234,
-          -0.1743,
+          -0.9342,
+          -0.5817,
+          -0.3315,
+          -0.1782,
           0.3333,
           0.1735,
           0.0952,
@@ -974,6 +977,7 @@
           0.15,
           0.0759,
           0.0382,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -1013,7 +1017,6 @@
           0.0
         ],
         "USA_response": [
-          0.0,
           0.0,
           0.0,
           0.0,
@@ -1043,6 +1046,7 @@
           0.0,
           0.0,
           0.0,
+          0.0,
           0.0
         ]
       }
@@ -1050,7 +1054,6 @@
     "supply": {
       "series": {
         "CHN_threat": [
-          -0.7417,
           -0.6074,
           -0.4953,
           -2.046,
@@ -1080,10 +1083,10 @@
           -1.3375,
           -1.1228,
           -0.9351,
-          -0.7735
+          -0.7735,
+          1.0666
         ],
         "CHN_response": [
-          0.7545,
           0.2329,
           0.1919,
           0.322,
@@ -1113,10 +1116,10 @@
           -1.2252,
           0.0,
           0.0,
-          -0.8534
+          -0.8534,
+          -1.92
         ],
         "USA_threat": [
-          -0.3936,
           -0.3188,
           -0.2576,
           -0.9866,
@@ -1146,10 +1149,10 @@
           -2.2281,
           -1.6568,
           -0.5934,
-          -0.4859
+          -0.4859,
+          0.0
         ],
         "USA_response": [
-          -1.5421,
           -1.2915,
           -0.4953,
           -0.8703,
@@ -1179,14 +1182,15 @@
           -0.3188,
           -0.2576,
           -0.3149,
-          -0.255
+          -0.255,
+          -1.4629
         ]
       },
       "current": {
-        "CHN_threat": -0.7735,
-        "CHN_response": -0.8534,
-        "USA_threat": -0.4859,
-        "USA_response": -0.255
+        "CHN_threat": 1.0666,
+        "CHN_response": -1.92,
+        "USA_threat": 0.0,
+        "USA_response": -1.4629
       },
       "level": {
         "CHN_threat": "mod",
@@ -1196,8 +1200,8 @@
       },
       "measured": {
         "CHN_threat": [
-          true,
-          true,
+          false,
+          false,
           true,
           true,
           true,
@@ -1230,7 +1234,6 @@
         ],
         "CHN_response": [
           false,
-          false,
           true,
           true,
           true,
@@ -1258,12 +1261,12 @@
           true,
           false,
           false,
+          true,
           true,
           true
         ],
         "USA_threat": [
           false,
-          false,
           true,
           true,
           true,
@@ -1292,12 +1295,13 @@
           true,
           true,
           true,
+          false,
           false
         ],
         "USA_response": [
           false,
           false,
-          false,
+          true,
           true,
           true,
           true,
@@ -1330,12 +1334,11 @@
       },
       "series_raw": {
         "CHN_threat": [
-          -1.8286,
-          -1.5515,
-          -1.3045,
+          0.0,
+          0.0,
           -2.0327,
-          -2.3039,
-          -1.9717,
+          -1.7247,
+          -1.45,
           -1.0667,
           -1.6385,
           -1.8286,
@@ -1360,10 +1363,10 @@
           -1.4035,
           -1.1689,
           -0.9669,
-          1.3333
+          1.3333,
+          -2.4
         ],
         "CHN_response": [
-          0.0,
           0.0,
           -2.8444,
           -1.0667,
@@ -1393,10 +1396,10 @@
           0.0,
           0.0,
           -1.0667,
+          -2.4,
           -2.4
         ],
         "USA_threat": [
-          0.0,
           0.0,
           -1.2333,
           -1.0207,
@@ -1426,10 +1429,10 @@
           -2.071,
           -0.7417,
           -0.6074,
+          0.0,
           0.0
         ],
         "USA_response": [
-          0.0,
           0.0,
           0.0,
           -1.0667,
@@ -1459,20 +1462,19 @@
           -0.758,
           -0.3936,
           -0.3188,
-          -1.8286
+          -1.8286,
+          -1.5515
         ]
       },
       "carried_forward": {
-        "CHN_threat": true,
         "CHN_response": true,
-        "USA_response": true,
-        "USA_threat": true
+        "CHN_threat": true,
+        "USA_response": true
       }
     },
     "diplomatic": {
       "series": {
         "CHN_threat": [
-          -1.8749,
           -1.3362,
           -0.4804,
           -0.0947,
@@ -1502,10 +1504,10 @@
           -0.0118,
           -0.0059,
           -0.003,
-          -1.2514
+          -1.2514,
+          -0.5118
         ],
         "CHN_response": [
-          -0.1423,
           -0.5933,
           -0.2356,
           -0.3688,
@@ -1535,10 +1537,10 @@
           0.0186,
           0.0093,
           -0.5,
-          -0.7244
+          -0.7244,
+          -0.0394
         ],
         "USA_threat": [
-          -0.0497,
           -0.0249,
           -0.5383,
           -0.2954,
@@ -1568,10 +1570,10 @@
           -0.0177,
           -0.0029,
           -0.0,
-          -0.5365
+          -0.5365,
+          0.0952
         ],
         "USA_response": [
-          -0.0661,
           -0.5121,
           -0.2727,
           -0.1429,
@@ -1601,14 +1603,15 @@
           -0.2091,
           -0.1041,
           -0.0519,
-          -0.0712
+          -0.0712,
+          -0.3333
         ]
       },
       "current": {
-        "CHN_threat": -1.2514,
-        "CHN_response": -0.7244,
-        "USA_threat": -0.5365,
-        "USA_response": -0.0712
+        "CHN_threat": -0.5118,
+        "CHN_response": -0.0394,
+        "USA_threat": 0.0952,
+        "USA_response": -0.3333
       },
       "level": {
         "CHN_threat": "mod",
@@ -1684,7 +1687,7 @@
           true
         ],
         "USA_threat": [
-          true,
+          false,
           true,
           true,
           true,
@@ -1752,12 +1755,11 @@
       },
       "series_raw": {
         "CHN_threat": [
-          -0.1833,
           -0.8811,
           0.5259,
           0.1481,
           -1.1667,
-          -0.119,
+          -0.1142,
           -0.3167,
           -0.6667,
           -1.6444,
@@ -1782,15 +1784,15 @@
           -0.0277,
           0.75,
           -2.1012,
-          -1.5695
+          -1.7731,
+          -0.8727
         ],
         "CHN_response": [
-          -0.7763,
           -0.0315,
           -0.487,
           -0.5,
           -1.4679,
-          -0.783,
+          -0.7712,
           0.3,
           0.25,
           -1.275,
@@ -1815,15 +1817,15 @@
           -0.2737,
           1.5,
           0.6418,
-          0.3238
+          0.3684,
+          -1.1
         ],
         "USA_threat": [
-          -0.9375,
-          -0.5769,
+          0.0,
           -0.5909,
-          -0.4701,
+          -0.4062,
           0.8333,
-          -0.07,
+          -0.0429,
           -0.4296,
           0.8333,
           -0.4167,
@@ -1848,15 +1850,15 @@
           -0.008,
           -0.0,
           -1.073,
-          -1.1417
+          -1.1417,
+          -2.9273
         ],
         "USA_response": [
-          -1.3111,
           -0.5,
           0.4444,
           -0.8571,
-          -0.4597,
-          -0.274,
+          -0.3871,
+          -0.2275,
           -0.5667,
           -0.8542,
           -0.9821,
@@ -1881,18 +1883,17 @@
           -0.2081,
           -0.1037,
           -0.1425,
-          -0.6667
+          -0.6667,
+          -0.5067
         ]
       },
       "carried_forward": {
-        "USA_threat": true,
         "USA_response": true
       }
     },
     "cyber": {
       "series": {
         "CHN": [
-          0.2057,
           0.2017,
           0.1571,
           0.1464,
@@ -1922,10 +1923,10 @@
           0.0811,
           0.1421,
           0.1566,
-          0.142
+          0.142,
+          0.2021
         ],
         "USA": [
-          0.2906,
           0.2864,
           0.2234,
           0.2003,
@@ -1955,22 +1956,22 @@
           0.0989,
           0.1704,
           0.1868,
-          0.1886
+          0.1886,
+          0.2481
         ]
       },
       "current": {
-        "CHN": 0.142,
-        "USA": 0.1886
+        "CHN": 0.2021,
+        "USA": 0.2481
       },
       "series_raw": {
         "CHN": [
-          0.2144,
-          0.1306,
-          0.1365,
-          0.1391,
-          0.1443,
-          0.1466,
-          0.1509,
+          0.1103,
+          0.1217,
+          0.1259,
+          0.1327,
+          0.1356,
+          0.1412,
           0.1432,
           0.1968,
           0.2074,
@@ -1994,16 +1995,16 @@
           0.1311,
           0.1486,
           0.1513,
-          0.142
+          0.1534,
+          0.2021
         ],
         "USA": [
-          0.2766,
-          0.1469,
-          0.1488,
-          0.1657,
-          0.1693,
-          0.1699,
-          0.1685,
+          0.1142,
+          0.1206,
+          0.1472,
+          0.152,
+          0.1533,
+          0.1525,
           0.1517,
           0.1879,
           0.1932,
@@ -2027,135 +2028,132 @@
           0.1465,
           0.1743,
           0.1979,
-          0.1886
+          0.1959,
+          0.2481
         ]
       }
     }
   },
   "stats": {
     "window_days": 30,
-    "run_date": "2026-12-17",
+    "run_date": "2026-12-18",
     "events": {
-      "total_events_matched": 4433,
-      "total_mentions_matched": 18372,
-      "military_events": 72,
-      "military_mentions": 313,
-      "supply_events": 91,
-      "supply_mentions": 403,
-      "diplomatic_events": 519,
-      "diplomatic_mentions": 1933,
+      "total_events_matched": 4311,
+      "total_mentions_matched": 17866,
+      "military_events": 69,
+      "military_mentions": 301,
+      "supply_events": 95,
+      "supply_mentions": 411,
+      "diplomatic_events": 513,
+      "diplomatic_mentions": 1939,
       "by_partner": {
         "CHN": {
-          "events_all": 2922,
-          "events_military": 70,
-          "events_supply": 64,
-          "events_diplomatic": 367
+          "events_all": 2827,
+          "events_military": 67,
+          "events_supply": 68,
+          "events_diplomatic": 359
         },
         "USA": {
-          "events_all": 1511,
+          "events_all": 1484,
           "events_military": 2,
           "events_supply": 27,
-          "events_diplomatic": 152
+          "events_diplomatic": 154
         }
       }
     },
     "gkg_cyber": {
-      "total_documents_matched": 2368,
+      "total_documents_matched": 2345,
       "by_partner": {
-        "CHN": 1327,
-        "USA": 1288
+        "CHN": 1309,
+        "USA": 1260
       }
     },
     "audit": {
       "enabled": true,
-      "date_audited": "2026-12-17",
-      "checked": 67,
-      "flagged": 63,
+      "date_audited": "2026-12-18",
+      "checked": 63,
+      "flagged": 59,
       "flagged_urls": [
-        "https://focustaiwan.tw/politics/202612150018",
-        "https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county",
-        "https://aa.com.tr/en/opinion/opinion-constrained-at-home-unbound-abroad-trumps-final-two-years/4160931",
+        "https://www.hani.co.kr/arti/english_edition/e_business/1292595.html",
         "https://economictimes.indiatimes.com/news/international/world-news/trump-says-taiwan-wasnt-discussed-much-in-his-meeting-with-chinas-xi/articleshow/136806644.cms",
-        "https://fakti.bg/world/1112098-tramp-taivan-ne-e-bil-osnovna-tema-v-razgovora-sas-si",
-        "https://hardware.developpez.com/actu/390225/La-Chine-affirme-que-Donald-Trump-et-Xi-Jinping-ont-convenu-de-cooperer-sur-les-puces-electroniques-Trump-propose-d-exporter-plus-de-semi-conducteurs-malgre-le-scandale-Nvidia/",
-        "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions",
-        "https://www.ibtimes.co.uk/nvidia-ceo-jensen-huang-faces-foreign-relationship-scrutiny-1839080",
-        "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
-        "https://www.freepressjournal.in/tech/nvidia-ceo-jensen-huang-admits-to-having-sex-with-more-foreign-women-list-includes-one-woman-in-taiwan",
-        "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-admitted-to-having-sex-with-more-foreign-women-prompting-concerns",
-        "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm",
-        "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
-        "https://nportal.novosti.rs/vest/142250/vesti/planeta/kina-objavila-detalje-razgovora-s-trampom-moguca-bura-u-sad",
-        "https://www.taipeitimes.com/News/editorials/archives/2026/12/11/2003869250",
-        "https://www.eldia.com.bo/2026-12-16/internacional/china-extiende-su-aparato-de-vigilancia-y-represion-politica-alrededor-del-mundo.html",
-        "https://www.heraldk.com/article/2026121623290351525",
-        "https://www.diariodepernambuco.com.br/mundo/2026/12/11731621-trump-e-xi-dominam-g20-enquanto-tregua-comercial-se-aproxima-do-fim.html",
-        "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/",
-        "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/",
-        "https://www.infobae.com/america/mundo/2026/12/16/el-regimen-de-xi-jinping-mas-alla-de-sus-fronteras-espionaje-intimidacion-y-control-politico/",
-        "https://www.geo.tv/latest/695289-nvidia-ceo-huang-acknowledges-more-affairs-with-foreigners",
-        "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/17/2003869642",
-        "https://bdnews24.com/world/americas/e0ncp83974",
-        "https://veja.abril.com.br/economia/samsung-aumenta-investimentos-na-producao-de-chips-nos-estados-unidos/",
-        "http://www.china.org.cn/2026-12/16/content_118815908.shtml",
-        "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/",
-        "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/trump-says-taiwan-wasn-t-discussed-much-in-his-meeting-with-china-s-xi",
-        "https://www.generation-nt.com/actualites/donald-trump-xi-jinping-diner-vente-puces-chine-2086227",
-        "https://www.straitstimes.com/asia/taiwans-kinmen-islands-a-cold-war-relic-on-the-frontline-with-china",
-        "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
-        "https://www.techcentral.ie/nvidia-cuts-ceo-jensen-huangs-base-salary-to-1/",
-        "https://www.slashgear.com/2340833/harbor-freight-tools-made-in-america/",
-        "https://focustaiwan.tw:443/politics/202612170023",
         "https://www.vloranews.com/trump-dhe-xi-jinping-ne-takim-koke-me-koke-darke-private-ne-florida-armepushimi-tregtar-ne-qender-te-bisedimeve-mes-dy-fuqive-boterore/",
+        "https://www.entornointeligente.com/ee-uu-desmienten-version-china-sobre-comentarios-de-trump-sobre-taiwan/",
+        "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/",
+        "https://www.riotimesonline.com/latin-america-chip-supply-chain-tsmc-texas-nearshoring-2026/",
+        "https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county",
         "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676",
-        "https://www.cfr.org/event/religious-communities-and-civil-defense-in-taiwan",
-        "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
-        "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/",
-        "https://redstate.com/jenniferoo/2026/12/17/state-department-alarm-bells-were-ignored-on-nvidia-chips-being-diverted-to-china-n2210566",
-        "https://www.minuto30.com/trump-y-xi-acordaron-cooperar-en-semiconductores-y-trump-dijo-que-no-respalda-a-taiwan/464649/",
-        "https://ksevradio.com/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/",
-        "https://www.newcastleherald.com.au/story/9411446/unwieldy-pacific-islands-forum-summit-downsizes/",
-        "https://www.laprensa.com.ar/Trump-pacta-con-Xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-578794.note.aspx",
-        "https://www.asiaone.com:443/world/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace",
-        "https://aa.com.tr/en/opinion/constrained-at-home-unbound-abroad-trumps-final-two-years/4160931",
-        "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-        "https://www.wral.com/news/ap/politics-nvidia-chief-affairs-testimony/",
-        "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998",
-        "https://www.bursahakimiyet.com.tr/dunya/nvidia-ceo-sunun-maasi-1-dolara-dusuruldu-jensen-huang-icin-dikkat-ceken-karar-1769852",
-        "https://www.levelup.com/noticias/gta-6-es-uno-de-los-mejores-titulos-del-ano-pero-sufrio-mas-censura-en-este-pais-y-sus-fans-quieren-boicotearlo-por-un-detalle-de-su-mundo-abierto/",
-        "https://focustaiwan.tw/politics/202612140009",
-        "https://www.wnem.com/2026/12/17/thursday-dec-17-5-things-you-need-know/",
+        "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+        "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+        "https://whbl.com/2026/12/17/us-says-trump-quote-on-taiwan-attributed-to-him-by-china-is-inaccurate/",
+        "https://article.wn.com/view/2026/12/16/Taipei_mayor_calls_for_less_confrontation_with_China_at_Shan_g/",
         "http://www.bignewsnetwork.com/news/279507229/texas-governor-abbott-announces-tsmc-expansion-in-brazos-county-with-usd-226-billion-investment",
-        "https://finance.yahoo.com/markets/article/nvidia-just-put-a-giant-warning-label-on-its-own-stock-110535507.html",
-        "https://www.indiablooms.com/world/more-than-one-woman-nvidia-ceo-jensen-huangs-fresh-sex-admission-in-classified-us-hearing/details",
-        "https://focustaiwan.tw:443/politics/202612170005",
-        "http://www.asiabulletin.com/news/279509759/gaifa-computing-center-officially-opens-as-giga-computing-and-gigatoken-deepen-their-ai-infrastructure-and-compute-services-footprint",
+        "https://www.eldia.com.bo/2026-12-16/internacional/china-extiende-su-aparato-de-vigilancia-y-represion-politica-alrededor-del-mundo.html",
+        "https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan",
+        "https://aa.com.tr/en/opinion/opinion-constrained-at-home-unbound-abroad-trumps-final-two-years/4160931",
+        "https://www.laprensa.com.ar/Trump-pacta-con-Xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-578794.note.aspx",
+        "https://nportal.novosti.rs/vest/142250/vesti/planeta/kina-objavila-detalje-razgovora-s-trampom-moguca-bura-u-sad",
+        "https://www.wnp.pl/rynki/usa-departament-stanu-wypowiedz-ws-tajwanu-przypisana-trumpowi-jest-nieprawdziwa,1131219.html",
+        "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/",
+        "https://focustaiwan.tw:443/politics/202612170023",
+        "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/",
+        "https://focustaiwan.tw/politics/202612150018",
+        "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/trump-says-taiwan-wasn-t-discussed-much-in-his-meeting-with-china-s-xi",
+        "https://www.dailykos.com/stories/2026/12/17/800143616/community/are-old-men-with-grudges-driving-our-species-to-self-extinction/",
+        "https://www.rp.pl/dyplomacja/art45656321-dyplomatyczny-zgrzyt-na-linii-usa-chiny-trump-nie-powiedzial-tego-co-cytuja-chinczycy",
+        "https://www.asiaone.com:443/world/taiwan-says-us-military-exchanges-form-cornerstone-regional-peace",
+        "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm",
+        "https://focustaiwan.tw/politics/202612180003",
+        "https://www.slashgear.com/2340833/harbor-freight-tools-made-in-america/",
+        "https://diariodigitalrd.com/2026/12/17/eeuu-acusa-a-china-de-propaganda-tras-reunion-trump-xi.html",
         "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-xi-jinping-muestran-su-sintonia-y-acuerdan-cooperar-en-los-semiconductores-durante-encuentro-en-miami-3609886",
+        "https://aa.com.tr/en/opinion/constrained-at-home-unbound-abroad-trumps-final-two-years/4160931",
+        "https://www.freepressjournal.in/tech/nvidia-ceo-jensen-huang-admits-to-having-sex-with-more-foreign-women-list-includes-one-woman-in-taiwan",
+        "https://www.wnem.com/2026/12/17/thursday-dec-17-5-things-you-need-know/",
+        "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998",
+        "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-admitted-to-having-sex-with-more-foreign-women-prompting-concerns",
+        "https://timesofindia.indiatimes.com/world/us/our-taiwan-policy-unchanged-us-rejects-chinas-inaccurate-account-of-trump-xi-talks/articleshow/136837091.cms",
+        "https://www.wral.com/news/ap/politics-nvidia-chief-affairs-testimony/",
+        "https://www.minuto30.com/trump-y-xi-acordaron-cooperar-en-semiconductores-y-trump-dijo-que-no-respalda-a-taiwan/464649/",
+        "https://www.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/",
+        "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
+        "https://www.generation-nt.com/actualites/donald-trump-xi-jinping-diner-vente-puces-chine-2086227",
+        "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/",
+        "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+        "https://www.freemalaysiatoday.com/category/world/2026/12/18/us-says-china-inaccurately-quoted-trump-on-taiwan",
+        "https://focustaiwan.tw/politics/202612140009",
+        "http://www.asiabulletin.com/news/279509759/gaifa-computing-center-officially-opens-as-giga-computing-and-gigatoken-deepen-their-ai-infrastructure-and-compute-services-footprint",
+        "https://www.diariodepernambuco.com.br/mundo/2026/12/11731621-trump-e-xi-dominam-g20-enquanto-tregua-comercial-se-aproxima-do-fim.html",
         "https://seekingalpha.com/news/4683646-state-dept-cable-revealed-systemic-industrial-scale-diversion-of-nvidia-chips-to-china---cbs-news",
-        "https://article.wn.com/view/2026/12/17/Trump_says_Taiwan_was_not_discussed_much_in_meeting_with_Chi/",
-        "http://www.bjreview.com/World/202612/t20261217_800454142.html"
+        "https://redstate.com/jenniferoo/2026/12/17/state-department-alarm-bells-were-ignored-on-nvidia-chips-being-diverted-to-china-n2210566",
+        "https://www.infobae.com/america/mundo/2026/12/16/el-regimen-de-xi-jinping-mas-alla-de-sus-fronteras-espionaje-intimidacion-y-control-politico/",
+        "https://www.levelup.com/noticias/gta-6-es-uno-de-los-mejores-titulos-del-ano-pero-sufrio-mas-censura-en-este-pais-y-sus-fans-quieren-boicotearlo-por-un-detalle-de-su-mundo-abierto/",
+        "https://www.geo.tv/latest/695289-nvidia-ceo-huang-acknowledges-more-affairs-with-foreigners",
+        "https://www.ibtimes.co.uk/nvidia-ceo-jensen-huang-faces-foreign-relationship-scrutiny-1839080",
+        "https://www.business-standard.com/world-news/nvidia-faces-big-fines-if-vetting-fell-short-says-us-commerce-secy-126121800087_1.html",
+        "https://economictimes.indiatimes.com/news/international/business/foxconn-says-cooperating-with-probe-after-report-of-nvidia-chip-theft/articleshow/136839055.cms",
+        "https://www.marketing-interactive.com/ogilvy-pr-china-president-joe-yu-to-depart-after-27-years",
+        "https://bdnews24.com/world/americas/e0ncp83974"
       ],
-      "corrections_applied": 13,
+      "corrections_applied": 12,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 21,
+      "api_calls": 62,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 35464,
-        "output_tokens": 5083,
+        "input_tokens": 111674,
+        "output_tokens": 15619,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 46,
+      "cache_hits": 0,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.USA_response",
-        "diplomatic.USA_threat",
+        "overall.CHN_response",
+        "overall.USA_response",
         "supply.CHN_response",
         "supply.CHN_threat",
-        "supply.USA_response",
-        "supply.USA_threat"
+        "supply.USA_response"
       ],
       "carried_forward_count": 6
     }
@@ -2167,102 +2165,62 @@
   "note": "CSTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
     "overall": {
+      "CHN_response": [],
       "CHN_threat": [
         {
-          "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-safety",
-          "goldstein": 4.0,
-          "mentions": 10,
+          "url": "https://asianews.network/after-us-china-meeting-beijing-says-president-trump-does-not-support-taiwan-leaders-views-actions/",
+          "goldstein": 0.0,
+          "mentions": 2,
           "actor1": "CHINA",
           "actor2": "TAIWAN",
-          "event_code": "030",
-          "title": "Taiwan says it reached agreement with China on new airport to ensure safety - Nikkei Asia",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety",
-          "goldstein": 5.0,
-          "mentions": 7,
-          "actor1": "CHINESE",
-          "actor2": "TAIPEI",
-          "event_code": "080",
-          "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
+          "event_code": "010",
+          "title": null,
           "days_ago": 0
         }
       ],
       "USA_threat": [
         {
-          "url": "https://wcbm.com/national-headline/heres-what-went-down-during-trump-and-xis-meeting-in-florida/",
+          "url": "https://biz.chosun.com/international/international_economy/2026/12/18/U652HG22XFFFNOV6FXRWHZC62M/",
           "goldstein": 1.0,
           "mentions": 6,
-          "actor1": "REUTERS",
+          "actor1": "UNITED STATES",
           "actor2": "TAIWAN",
           "event_code": "040",
           "title": null,
           "days_ago": 0
         },
         {
-          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869668",
-          "goldstein": 3.4,
-          "mentions": 1,
-          "actor1": "THE US",
-          "actor2": "TAIWAN",
-          "event_code": "051",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "CHN_response": [
-        {
-          "url": "https://focustaiwan.tw:443/society/202612170025",
-          "goldstein": 3.4,
-          "mentions": 20,
-          "actor1": "TAIWAN",
-          "actor2": "XIAMEN",
-          "event_code": "051",
-          "title": "Taiwan welcomes flight safety deal for Xiamen airport - Focus Taiwan",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.thenews.com.pk/latest/1427989-japans-new-taiwan-deal-draws-strong-response-from-china",
-          "goldstein": 8.0,
-          "mentions": 3,
-          "actor1": "TAIWAN",
-          "actor2": "BEIJING",
-          "event_code": "057",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "USA_response": [
-        {
-          "url": "https://focustaiwan.tw:443/politics/202612170017",
-          "goldstein": 2.8,
-          "mentions": 4,
-          "actor1": "TAIWAN",
-          "actor2": "FLORIDA",
-          "event_code": "043",
-          "title": null,
-          "days_ago": 0
-        },
-        {
-          "url": "https://focustaiwan.tw:443/business/202612170009",
-          "goldstein": 5.0,
+          "url": "https://radaronline.com/p/john-fetterman-calls-jensen-huang-very-horny-guy-nvidia-ceo-job/",
+          "goldstein": 0.0,
           "mentions": 2,
-          "actor1": "TAIPEI",
-          "actor2": "UNITED STATES",
-          "event_code": "081",
+          "actor1": "UNITED STATES",
+          "actor2": "TAIWAN",
+          "event_code": "015",
           "title": null,
           "days_ago": 0
         }
-      ]
+      ],
+      "USA_response": []
     },
     "supply": {
-      "CHN_threat": [],
       "CHN_response": [],
-      "USA_response": [],
-      "USA_threat": []
+      "CHN_threat": [],
+      "USA_response": []
     },
     "diplomatic": {
+      "USA_response": [],
+      "USA_threat": [
+        {
+          "url": "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/",
+          "goldstein": -2.0,
+          "mentions": 4,
+          "actor1": "US OFFICIAL",
+          "actor2": "TAIWAN",
+          "event_code": "112",
+          "title": "Nvidia CEO Admits to Affairs During Hearing – Chennaionline",
+          "days_ago": 2
+        }
+      ],
       "CHN_threat": [
         {
           "url": "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety",
@@ -2272,43 +2230,41 @@
           "actor2": "TAIPEI",
           "event_code": "080",
           "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
-          "days_ago": 0
+          "days_ago": 1
         },
         {
-          "url": "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/",
-          "goldstein": 2.8,
-          "mentions": 2,
+          "url": "https://www.hellenicshippingnews.com/china-coast-guard-cutters-at-kinmen-now-operate-as-one-group/",
+          "goldstein": -2.0,
+          "mentions": 4,
           "actor1": "CHINA",
           "actor2": "TAIWAN",
-          "event_code": "043",
-          "title": null,
+          "event_code": "111",
+          "title": "China Coast Guard Cutters at Kinmen Now Operate as One Group | Hellenic Shipping News Worldwide",
           "days_ago": 1
         }
       ],
       "CHN_response": [
         {
-          "url": "https://article.wn.com/view/2026/12/16/Taipei_mayor_calls_for_less_confrontation_with_China_at_Shan_g/",
-          "goldstein": 3.0,
-          "mentions": 6,
-          "actor1": "TAIPEI",
-          "actor2": "CHINA",
-          "event_code": "020",
-          "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - Worldnews.com",
-          "days_ago": 1
+          "url": "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions",
+          "goldstein": -2.0,
+          "mentions": 8,
+          "actor1": "TAIWAN",
+          "actor2": "BEIJING",
+          "event_code": "016",
+          "title": null,
+          "days_ago": 2
         },
         {
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-says-taiwan-was-not-discussed-much-in-meeting-with-china-s-xi",
+          "url": "https://www.theepochtimes.com/china/us-confirms-taiwan-chip-policies-unchanged-after-trump-xi-meeting-6138327",
           "goldstein": -2.0,
           "mentions": 2,
           "actor1": "TAIWAN",
-          "actor2": "CHINA",
-          "event_code": "111",
+          "actor2": "BEIJING",
+          "event_code": "112",
           "title": null,
-          "days_ago": 0
+          "days_ago": 1
         }
-      ],
-      "USA_threat": [],
-      "USA_response": []
+      ]
     },
     "military": {
       "CHN_threat": [
@@ -2320,43 +2276,37 @@
           "actor2": "TAIWAN",
           "event_code": "141",
           "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
-          "days_ago": 0
+          "days_ago": 1
         }
       ]
     }
   },
   "commentary": {
-    "ko": "중국에서 대만으로의 관계가 협력 방향으로 움직였다. 중국-대만 간 샤먼공항 항공안전 협정 체결 보도가 외교 채널에서 긴장 지수를 하락시켰고, 금문 비행로 안전 협의 합의 보도도 전체 채널에서 협력 신호로 작용했다. 대만에서 중국으로의 관계도 협력 쪽으로 이동했으며, 타이베이 시장의 대중국 대화 촉구 발언이 외교 채널을 낮췄다. 미국과의 양방향 관계는 모두 협력 방향으로 나타났다.",
-    "en": "Relations from China to Taiwan shifted toward cooperation. Reporting on the Xiamen airport aviation safety agreement between China and Taiwan reduced tension on the diplomatic channel, while coverage of Kinmen flight safety agreement negotiations also signaled cooperation across the broader relationship. Taiwan-to-China relations similarly moved toward cooperation, with Taipei's mayor calling for reduced confrontation lowering the diplomatic channel. Both directions of Taiwan-US relations moved in a cooperative direction.",
-    "zh": "中國對臺灣的關係朝協力方向發展。中臺廈門機場航空安全協議簽訂報導在外交管道降低了緊張指數，金門航線安全協議合意報導也在整體關係上呈現協力信號。臺灣對中國的關係同樣轉向協力，臺北市長呼籲減少對抗言論在外交管道上有所降低。臺灣與美國的雙向關係均呈現協力方向。",
+    "ko": "중국에서 대만으로의 관계에서 군사 채널이 +1.08로 측정되었습니다. 金門 상공 비행로 안전 협정 관련 보도가 긴장 지수를 높였습니다. 같은 방향 외교 채널은 -0.51로, 중국 해안경비대 단위 운영 관련 보도에도 불구하고 협력 쪽으로 측정되었습니다. 미국에서 대만으로의 관계는 전체적으로 -0.32이며, 외교 채널에서 소폭의 긴장 상승이 관측되었으나 공급망 채널은 협력 상태를 유지하고 있습니다.",
+    "en": "The military channel from China to Taiwan registered +1.08, with reporting on the Kinmen airport safety agreement contributing to heightened tension. The diplomatic channel in the same direction measured -0.51, registering toward cooperation despite coverage of China Coast Guard cutter operations. The US-Taiwan relationship overall stands at -0.32, with a slight uptick in the diplomatic channel, while the supply chain channel maintains a cooperative stance.",
+    "zh": "中國對臺灣方向的軍事管道錄得+1.08，金門航線安全協議相關報導推高緊張指數。同方向外交管道為-0.51，儘管涵蓋中國海警艦隊運作報導，仍朝合作方向測得。美國對臺灣的關係整體為-0.32，外交管道出現輕微緊張上升，而供應鏈管道維持合作態勢。",
     "sources": [
       {
-        "url": "https://focustaiwan.tw:443/society/202612170025",
-        "title": "Taiwan welcomes flight safety deal for Xiamen airport - Focus Taiwan",
-        "actor1": "TAIWAN",
-        "actor2": "XIAMEN"
-      },
-      {
-        "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-safety",
-        "title": "Taiwan says it reached agreement with China on new airport to ensure safety - Nikkei Asia",
+        "url": "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety",
+        "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
         "actor1": "CHINA",
         "actor2": "TAIWAN"
       },
       {
-        "url": "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety",
-        "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
-        "actor1": "CHINESE",
-        "actor2": "TAIPEI"
+        "url": "https://www.hellenicshippingnews.com/china-coast-guard-cutters-at-kinmen-now-operate-as-one-group/",
+        "title": "China Coast Guard Cutters at Kinmen Now Operate as One Group | Hellenic Shipping News Worldwide",
+        "actor1": "CHINA",
+        "actor2": "TAIWAN"
       },
       {
-        "url": "https://article.wn.com/view/2026/12/16/Taipei_mayor_calls_for_less_confrontation_with_China_at_Shan_g/",
-        "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - Worldnews.com",
-        "actor1": "TAIPEI",
-        "actor2": "CHINA"
+        "url": "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/",
+        "title": "Nvidia CEO Admits to Affairs During Hearing – Chennaionline",
+        "actor1": "US OFFICIAL",
+        "actor2": "TAIWAN"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-17T18:41:11.977077",
+    "generated_at": "2026-12-18T07:14:39.623770",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }
