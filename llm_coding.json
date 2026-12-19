@@ -1,310 +1,83 @@
 {
- "date": "2026-12-18",
- "generated_at": "2026-12-18T18:25:42.978516",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T07:00:00.600184",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 52,
- "n_coded": 41,
- "n_relevant": 16,
+ "n_articles": 15,
+ "n_coded": 12,
+ "n_relevant": 3,
  "stats": {
-  "api_calls": 36,
+  "api_calls": 15,
   "api_failures": 0,
-  "unparseable": 11,
+  "unparseable": 3,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 386260,
-  "input_uncached": 6312,
+  "cache_read": 154504,
+  "input_uncached": 2735,
   "folded": 0
  },
  "articles": {
-  "https://www.infomoney.com.br/mundo/japao-acelera-maior-expansao-militar-desde-pos-guerra-para-fazer-frente-a-china/": {
+  "https://focustaiwan.tw:443/society/202612190001": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 10,
-   "title": "Japão acelera maior expansão militar desde pós-guerra para fazer frente à China"
+   "mentions": 20,
+   "title": "Taiwan headline news - Focus Taiwan"
   },
-  "https://www.taipeitimes.com/News/front/archives/2026/12/19/2003869727": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "military",
-    "v5": "030",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "US panel maps defense improvements - Taipei Times"
-  },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/19/2003869751": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Taipower submits plan to restart nuclear power plant - Taipei Times"
-  },
-  "https://economictimes.indiatimes.com/news/international/business/foxconn-says-cooperating-with-probe-after-report-of-nvidia-chip-theft/articleshow/136839055.cms": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Nvidia chip theft investigation: Foxconn says cooperating with probe after report of Nvidia chip theft - The Economic Times"
-  },
-  "https://news.webindia123.com/news/Articles/World/20261218/4534593.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "090",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "China accused of using local establishments to infiltrate Taiwans military bases"
-  },
-  "https://www.infox.ru/news/251/395426-v-ssa-vozmutilis-osibkoj-kitajskogo-perevodcika-v-citate-trampa-o-tajvane": {
+  "https://www.moneycontrol.com/world/us-state-dept-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with-xi-jinping-article-14107384.html": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
     "v3": "response",
     "v4": "diplomatic",
-    "v5": "040",
+    "v5": "110",
     "conf": "high"
    },
-   "mentions": 10,
-   "title": "В США возмутились ошибкой китайского переводчика в цитате Трампа о Тайване"
+   "mentions": 16,
+   "title": "US State Dept disputes China’s account of Trump’s Taiwan remarks at dinner with Xi Jinping"
   },
-  "https://www.wnp.pl/rynki/usa-departament-stanu-wypowiedz-ws-tajwanu-przypisana-trumpowi-jest-nieprawdziwa,1131219.html": {
+  "https://mkd.mk/svet/japonija-go-podgotvuva-celoto-opshtestvo-za-dolgotrajna-vojna/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "USA: Departament Stanu: wypowiedź ws. Tajwanu przypisana Trumpowi jest nieprawdziwa"
+   "title": "Јапонија го подготвува целото општество за долготрајна војна - МКД.МК"
   },
-  "https://www.dw.com/id/jepang-perkuat-militer-rambah-industri-dan-gaet-peran-masyarakat-sipil/a-80261439": {
+  "https://www.sandiegouniontribune.com/2026/12/18/foxconn-taiwan-probe-china-chips/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Jepang Genjot Anggaran Militer, Industri, dan Peran Sipil"
+   "title": "Taiwan's Foxconn helping with probe into theft of chips sold in China"
   },
-  "https://www.jaenoticia.com.br/noticias/2026/12/18/154559-japao-diz-que-vai-preparar-exercito-e-sociedade-para-conflito-prolongado": {
+  "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 10,
-   "title": "Japão diz que vai preparar Exército e sociedade para 'conflito prolongado' - Já é notícia"
+   "mentions": 8,
+   "title": "Trump calls Taiwan-made chips 'made in China'"
   },
-  "https://www.abc.es/internacional/japon-prepara-mayor-rearme-fabricas-armas-estatales-20261218094059-nt.html": {
+  "https://www.akhbrna.ae/news/trmb-ylwh-bshb-qwath-mn/": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 10,
-   "title": "Japón acelera su rearme ante la amenaza de China, Rusia y Corea del Norte"
+   "mentions": 8,
+   "title": "ترمب يلوح بسحب قواته من كوريا الجنوبية ويتحدث عن إيران والصين وكوبا - صحيفة اخبارنا"
   },
-  "https://www.lrt.lt/naujienos/pasaulyje/6/3148043/po-ilgo-laukimo-taivanas-gavo-dar-tris-jav-naikintuvus": {
+  "https://www.theepochtimes.com/china/china-is-eroding-taiwans-self-rule-without-going-to-war-uk-think-tank-warns-6138915": {
    "tags": {
     "v1": "yes",
-    "v2": "USA",
+    "v2": "CHN",
     "v3": "threat",
     "v4": "military",
     "v5": "150",
     "conf": "high"
    },
-   "mentions": 10,
-   "title": "Po ilgo laukimo Taivanas gavo dar tris JAV naikintuvus - LRT"
+   "mentions": 7,
+   "title": "China Is Eroding Taiwan’s Self-Rule Without Going to War, UK Think Tank Warns | The Epoch Times"
   },
-  "https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869702": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "060",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Three more F-16Vs from US arrive in Taiwan - Taipei Times"
-  },
-  "https://www.taipeitimes.com/News/editorials/archives/2026/12/19/2003869719": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Honduras reassessing China ties - Taipei Times"
-  },
-  "https://ecfr.eu/publication/chips-cables-and-drones-how-taiwan-can-help-europe-reduce-its-reliance-on-china/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Chips, cables and drones: How Taiwan can help Europe reduce its reliance on China – European Council on Foreign Relations"
-  },
-  "https://timesofindia.indiatimes.com/world/us/our-taiwan-policy-unchanged-us-rejects-chinas-inaccurate-account-of-trump-xi-talks/articleshow/136837091.cms": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "'Our Taiwan policy unchanged': US rejects China's 'inaccurate' account of Trump-Xi talks"
-  },
-  "https://focustaiwan.tw/politics/202612180003": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "US official disputes China's account of Trump's Taiwan remarks to Xi - Focus Taiwan"
-  },
-  "https://www.entornointeligente.com/ee-uu-desmienten-version-china-sobre-comentarios-de-trump-sobre-taiwan/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "EE.UU. desmienten versión china sobre comentarios de Trump sobre Taiwán – EntornoInteligente.com"
-  },
-  "https://www.rp.pl/dyplomacja/art45656321-dyplomatyczny-zgrzyt-na-linii-usa-chiny-trump-nie-powiedzial-tego-co-cytuja-chinczycy": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Chiny poinformowały o słowach Donalda Trumpa, które nie padły. Tak twierdzi przedstawiciel USA - rp.pl"
-  },
-  "https://g1.globo.com/mundo/noticia/2026/12/18/japao-se-prepara-para-conflito-prolongado-estrategia-seguranca-nacional.ghtml": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Japão diz que vai se preparar para 'conflito prolongado' | G1"
-  },
-  "https://zn.ua/ukr/usa/ssha-nazvali-netochnoju-zajavu-kitaju-pro-perehovori-trampa-z-si-zokrema-shchodo-tajvanju.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Зустріч Трампа із Сі Цзіньпіном - Вашингтон звинуватив Китай у неточному цитуванні президента США – ZN.ua"
-  },
-  "https://www.business-standard.com/world-news/nvidia-faces-big-fines-if-vetting-fell-short-says-us-commerce-secy-126121800087_1.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Nvidia faces big fines if vetting fell short, says US Commerce secy"
-  },
-  "https://www.hani.co.kr/arti/english_edition/e_business/1292595.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Samsung to raise Texas chip investment to $133 billion, adding 3 new fabs"
-  },
-  "https://www.independent.co.uk/news/world/americas/us-politics/us-china-donald-trump-xi-jining-taiwan-comments-b3105008.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "US claims China misquoted Trump’s comments to Xi about Taiwan’s leader | The Independent"
-  },
-  "https://www.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "040",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "Trump says Taiwan barely discussed with Xi as Taipei eyes progress on arms sales – Radio Free Asia"
-  },
-  "http://www.jpost.com/international/article-918636": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "US says China inaccurately quoted Donald Trump on Taiwan | The Jerusalem Post"
-  },
-  "https://diariodigitalrd.com/2026/12/17/eeuu-acusa-a-china-de-propaganda-tras-reunion-trump-xi.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "EEUU acusa a China de propaganda tras reunión Trump-Xi | DiarioDigitalRD"
-  },
-  "https://biz.chosun.com/international/international_economy/2026/12/18/U652HG22XFFFNOV6FXRWHZC62M/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "“中, 한국 거쳐 엔비디아 칩 밀반입”… 美 동남아 단속 풍선효과 - 조선비즈"
-  },
-  "https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "low"
-   },
-   "mentions": 6,
-   "title": "U.S. says China inaccurately quoted Trump on Taiwan"
-  },
-  "https://www.riotimesonline.com/latin-america-chip-supply-chain-tsmc-texas-nearshoring-2026/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Can Latin America Win a Place in the Chip Supply Chain?"
-  },
-  "https://www.taipeitimes.com/News/editorials/archives/2026/12/19/2003869721": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Is Taiwan for sale? - Taipei Times"
-  },
-  "http://www.chinanationalnews.com/news/279511556/taiwan-accuses-china-of-distorting-trump-remarks-to-mislead-the-international-community": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "Taiwan accuses China of distorting Trump's remarks to mislead the international community"
-  },
-  "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "The Jensen Huang Witch Hunt - The American Conservative"
-  },
-  "https://www.dailykos.com/stories/2026/12/17/800143616/community/are-old-men-with-grudges-driving-our-species-to-self-extinction/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Are Old Men with Grudges Driving our Species to Self-Extinction? - Daily Kos"
-  },
-  "https://www.taipeitimes.com/News/front/archives/2026/12/19/2003869728": {
+  "https://www.business-standard.com/world-news/trump-calls-china-global-centre-of-chipmaking-in-slight-to-taiwan-126121900119_1.html": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
@@ -313,77 +86,36 @@
     "v5": "010",
     "conf": "high"
    },
-   "mentions": 2,
-   "title": "US says China inaccurately quoted Trump on Taiwan - Taipei Times"
+   "mentions": 6,
+   "title": "Trump calls China 'global centre of chipmaking' in slight to Taiwan"
   },
-  "https://www.therecord.com/news/world/united-states/us-state-department-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with-xi/article_97bd3cea-5636-559a-b580-7fa9c4b6e004.html": {
+  "https://www.prokerala.com/news/articles/a1850894.html": {
    "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
+    "v1": "no"
    },
-   "mentions": 2,
-   "title": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi"
+   "mentions": 6,
+   "title": "Trump plays down Taiwan talks with Xi"
   },
-  "https://www.winnipegfreepress.com/world/2026/12/18/us-state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi – Winnipeg Free Press"
-  },
-  "https://www.asiaone.com:443/asia/taiwan-receives-3-more-delayed-us-fighter-jets": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "070",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Taiwan receives 3 more delayed US fighter jets, Asia News - AsiaOne"
-  },
-  "https://asianews.network/after-us-china-meeting-beijing-says-president-trump-does-not-support-taiwan-leaders-views-actions/": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 2,
-   "title": "One moment, please..."
-  },
-  "https://radaronline.com/p/john-fetterman-calls-jensen-huang-very-horny-guy-nvidia-ceo-job/": {
+  "https://www.bbc.co.uk/news/articles/c804w4evprzko": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "John Fetterman Calls Jensen Huang a 'Very Horny Guy' Amid Nvidia Controversy"
+   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis' - BBC News"
   },
-  "https://www.freemalaysiatoday.com/category/world/2026/12/18/us-says-china-inaccurately-quoted-trump-on-taiwan": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "US says China inaccurately quoted Trump on Taiwan | FMT"
-  },
-  "https://www.vesti.ru/ns/karasin-ubezhden-chto-ssha-prodolzhat-vesti-dvojnuyu-igru-s-kitaem-i-tajvanem": {
+  "https://focustaiwan.tw/politics/202612190005": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 1,
-   "title": "Карасин убежден, что США продолжат вести двойную игру с Китаем и Тайванем - Новости на Вести.ru"
+   "mentions": 2,
+   "title": "Trump says Taiwan barely discussed at dinner with Xi, hopes for peace - Focus Taiwan"
+  },
+  "https://focustaiwan.tw:443/politics/202612190005": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump says Taiwan barely discussed at dinner with Xi, hopes for peace - Focus Taiwan"
   }
  }
 }
