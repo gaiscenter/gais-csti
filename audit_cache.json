@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "prompt_version": 3,
-  "saved_at": "2026-12-19T06:59:16.729987",
+  "saved_at": "2026-12-19T17:53:27.551526",
   "entries": {
     "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398|020|pos": {
       "ok": false,
@@ -967,6 +967,286 @@
         "c2": true,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 싱가포르의 수출 통계를 다루고 있으며, 대만과 미국 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 위협 등)를 다루지 않고, 제3국(싱가포르)의 경제지표에서 대만과 미국이 단순히 거래 대상으로 언급되는 것일 뿐입니다. 조건2: 예 — 기사의 실제 내용은 무역 통계 보도로 중립적이지만, GDELT가 긍정 코드(+6.4)를 부여한 것은 경제 활동 자체를 협력적으로 "
+      }
+    },
+    "https://www.theepochtimes.com/china/china-is-eroding-taiwans-self-rule-without-going-to-war-uk-think-tank-warns-6138915|0214|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "China Is Eroding Taiwan’s Self-Rule Without Going to War, UK Think Tank Warns | The Epoch Times",
+      "text_len": 2500,
+      "paragraph_1": "China is gradually undermining Taiwan’s ability to govern itself without resorting to war, taking advantage of Western governments’ failure to clearly define the status quo they have pledged to uphold, a British think tank warned.",
+      "paragraph_2": "Having made military operations beyond the Taiwan Strait’s unofficial dividing line routine, Beijing is increasingly challenging Taiwan’s authority to police its surrounding waters, according to a Dec. 18 report from London-based China Strategic Risks Institute (CSRI).",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 해안경비대 순찰, 영공 침범, 대만 주변 해역 도전 등 중국의 일방적 군사·해양 행위로 인한 대만의 안보에 직접 영향을 주는 사건을 중심으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 \"점진적 침식(eroding)\", \"도전(challenging)\", \"일방적 변화(unilateral change)\" 등 대만에 대한 위협적·갈등적 행위를 비"
+      }
+    },
+    "https://www.prokerala.com/news/articles/a1850894.html|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump plays down Taiwan talks with Xi",
+      "text_len": 2500,
+      "paragraph_1": "Washington, Dec 19 : US President Donald Trump has played down the extent of his discussions on Taiwan with Chinese President Xi Jinping, amid a diplomatic row over Beijing's claim that Washington had distanced itself from the island's leadership.",
+      "paragraph_2": "Trump said the two leaders spent very little time discussing Taiwan during their nearly four-hour dinner in Miami earlier this week.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간의 외교적 불일치에 관한 것이며, 대만은 제3자로서 중국의 왜곡을 지적하는 역할만 하고 있어 대만-중국 간의 직접적인 국가 행위(군사행동, 위협, 영토침범 등)를 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 미국-중국 간의 외교적 갈등(중국의 왜곡된 발표, 미국의 반박, 대만의 비판)으로 충돌적이며, 이는 긍정적 협력 내용과 불"
+      }
+    },
+    "https://moderntokyotimes.com/japan-geopolitics-and-increase-in-military-spending-china-and-russia/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Japan Geopolitics and Increase in Military Spending: China and Russia – Modern Tokyo Times",
+      "text_len": 2500,
+      "paragraph_1": "Japan Geopolitics and Increase in Military Spending: China and Russia",
+      "paragraph_2": "Kanako Mita, Sawako Utsumi, and Lee Jay Walker",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 일본의 지정학적 위치, 군사 지출, 그리고 미국·중국·러시아와의 관계를 다루고 있으며, 대만과 대만-중국 간의 직접적인 사건(군사행동, 위협, 분쟁)을 구체적으로 다루지 않습니다. 조건2: 아니오 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.dw.com/es/china-advierte-a-jap%C3%B3n-sobre-las-l%C3%ADneas-rojas-en-taiw%C3%A1n/a-80265952|110|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "China advierte a Japón por su acuerdo con Taiwán",
+      "text_len": 2500,
+      "paragraph_1": "La firma de un nuevo acuerdo macro económico entre Japón y Taiwán generó esta semana una airada reacción de parte de China , que exigió a Tokio que \"deje de cruzar la línea\" y cese sus desafíos a las reivindicaciones de Pekín sobre la soberanía taiwanesa.",
+      "paragraph_2": "Esta reacción de China ocurre pocos días después de que la primera ministra nipona, Sanae Takaichi , y el presidente chino, Xi Jinping , sostuvieran un breve intercambio durante la cumbre del G20 en Florida ( Estados Unidos ).",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 중국-일본 간의 갈등(대만 협정에 대한 중국의 경고)이며, 대만-중국 간의 직접적 행위나 상호작용이 아니라 일본-대만 협정에 대한 중국의 반응입니다. 조건2: 예 — 기사의 실제 논조는 중국의 \"airada reacción\"(격한 반응), \"exigió\"(요구), \"medidas para perjudicar\"(경제적 피해 조치), \"línea roja\""
+      }
+    },
+    "https://focustaiwan.tw:443/politics/202612190008|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks - Focus Taiwan",
+      "text_len": 1966,
+      "paragraph_1": "Taipei, Dec. 19 (CNA) Taiwan's Ministry of Foreign Affairs (MOFA) stressed Saturday that the Republic of China (Taiwan), and the People's Republic of China are not subordinate to each other, and that \"made in Taiwan means made in Taiwan,\" in response to U.S. President Donald Trump's remark that advanced semiconductors manufactured in Taiwan are \"made in China.\"",
+      "paragraph_2": "\"Taiwan is Taiwan,\" and the label \"Made in Taiwan\" represents the country's technological strengths developed over the years, as well as its excellent quality and international reputation for reliability and safety, MOFA added.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프 미국 대통령의 발언에 대한 대만의 외교적 반박이며, 대만-중국 간의 직접적인 군사행위·위협·충돌·무력시위가 아니라 제3국(미국) 행위자의 발언에 대한 대응입니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(대만의 강한 항의, 주권 강조, 중국과의 비종속성 강조). 조건3: 아니오 — 부정적 논조는 대만-중국 사이의 행위에서 나온 것이 아니"
+      }
+    },
+    "https://focustaiwan.tw/politics/202612190008|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks - Focus Taiwan",
+      "text_len": 1966,
+      "paragraph_1": "Taipei, Dec. 19 (CNA) Taiwan's Ministry of Foreign Affairs (MOFA) stressed Saturday that the Republic of China (Taiwan), and the People's Republic of China are not subordinate to each other, and that \"made in Taiwan means made in Taiwan,\" in response to U.S. President Donald Trump's remark that advanced semiconductors manufactured in Taiwan are \"made in China.\"",
+      "paragraph_2": "\"Taiwan is Taiwan,\" and the label \"Made in Taiwan\" represents the country's technological strengths developed over the years, as well as its excellent quality and international reputation for reliability and safety, MOFA added.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프 미국 대통령의 발언에 대한 대만의 외교적 반박이며, 대만과 중국 간의 직접적인 군사·안보 행위(미사일, 군사훈련, 영공 침범 등)가 아니라 제3국(미국)의 발언과 그에 대한 대만의 언론 대응입니다. 조건2: 예 — 기사의 논조는 대만이 미국 대통령의 발언을 \"오류\"라고 지적하고 이를 바로잡으려는 비판적·방어적 톤으로, GoldsteinScale의 \"갈"
+      }
+    },
+    "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "The Jensen Huang Witch Hunt - The American Conservative",
+      "text_len": 2500,
+      "paragraph_1": "The Nvidia boss’s detractors rely on suspect premises to advance nefarious agendas.",
+      "paragraph_2": "The narrative against Jensen Huang increasingly resembles an old car in need of maintenance. That is to say, the more it whines, screeches and fumes, the more you suspect the wheels are about to fall off.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 젠슨 황(개인 사업가)과 미국 언론/정치인들 간의 갈등을 다루고 있으며, 대만 국가나 정부, 대만-미국 양국 간의 직접적인 국가급 행위나 상호작용을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 비판적/갈등적(언론의 \"witch hunt\", 허위 보도, 경제적 피해)이므로 GoldsteinScale +2.8의 협력적/긍정적 분류와 일치하지 않습니다."
+      }
+    },
+    "http://www.bignewsnetwork.com/news/279507229/texas-governor-abbott-announces-tsmc-expansion-in-brazos-county-with-usd-226-billion-investment|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Texas Governor Abbott announces TSMC expansion in Brazos County with USD 22.6 billion investment",
+      "text_len": 2500,
+      "paragraph_1": "New Delhi [India], December 16 (ANI): Taiwan Semiconductor Manufacturing Corporation (TSMC) selected Brazos County for a new semiconductor manufacturing campus, representing a USD 22.6 billion investment that will create 2,099 jobs in the first phase, according to the Office of the c.",
+      "paragraph_2": "Texas' outgoing Governor Greg Abbott announced the development on Tuesday.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 미국 텍사스주와 대만 기업(TSMC) 간의 경제 투자 사건이며, 대만 국가/정부와 미국 국가/정부 간의 직접적인 국가급 상호작용 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 경제협력, 투자, 일자리 창출 등 명백히 협력적이고 긍정적이며, GoldsteinScale +2.8의 긍정적 분류와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.hindustantimes.com/world-news/us-news/taiwan-is-taiwan-taipei-hits-back-at-trump-over-chips-are-made-in-china-remark-101797691414033.html|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "'Taiwan is Taiwan': Taipei hits back at Trump over ‘chips are made in China’ remark | Hindustan Times",
+      "text_len": 2364,
+      "paragraph_1": "President Donald Trump named China as the global center of semiconductor manufacturing, in a subtle blow to Taiwan’s reputation as a global chipmaking hub and status as a self-governing democracy.",
+      "paragraph_2": "“Chips are made in China,” Trump told reporters Friday at his residence in Florida, repeating the claim multiple times. “The chips are made in the country that everyone’s talking about. They’re made in Taiwan, to be exact. They’re made in China.”",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 트럼프 대통령의 \"칩은 중국에서 만들어진다\"는 발언에 대한 대만 외교부의 공식 반박과 대만 관리들의 우려를 직접 다루고 있으며, 이는 대만-미국 간 국가급 행위자 사이의 외교적 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 대만이 미국 대통령의 발언에 \"반박(hits back)\"하고 있으며, 대만 관리들이 \"우려(anxiety and doubt about Wash"
+      }
+    },
+    "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398|016|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump calls Taiwan-made chips 'made in China'",
+      "text_len": 2500,
+      "paragraph_1": "US President Donald Trump unexpectedly referred to Taiwan -made chips as \"made in China\" on Friday while speaking with reporters at the beginning of a meeting with South Korean President Lee Jae Myung.",
+      "paragraph_2": "\"The chips are made in the country that everyone's talking about. They're made in Taiwan, to be exact — they're made in China ,\" Trump said, addressing concerns about US export controls on advanced semiconductors.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프 대통령의 발언이며, 대만과 중국 간의 직접적인 국가 행위(군사행동, 위협, 제재 등)가 아니라 제3국(미국) 지도자의 언급에 관한 것입니다. 조건2: 예 — 트럼프가 대만산 칩을 \"중국산\"으로 표현한 것은 대만의 주권과 정체성을 부정하는 부정적·갈등적 논조이며, 중국의 대만 영유권 주장을 간접적으로 지지하는 내용으로 볼 수 있습니다. 조건3: 아니오 "
+      }
+    },
+    "https://alwahdawi.net/news-41950|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "تايوان تحذر من السفر إلى شينجيانغ الصينية بعد تسجيل 3 إصابات بفيروس «ميرس»            |\n         الوحدوي نت",
+      "text_len": 2500,
+      "paragraph_1": "أصدرت مراكز مكافحة الأمراض في تايوان تحذيراً صحياً من السفر إلى منطقة شينجيانغ ذاتية الحكم شمال غربي الصين، عقب تسجيل ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية (ميرس)، بينها حالة وفاة في مدينة أورومتشي. وصُنّف التحذير ضمن المستوى الأول، الذي يوصي باتخاذ الاحتياطات الصحية ومراقبة الوضع. ونقلت وكالة الأنباء المركزية التايوانية عن السلطات الصينية، الجمعة، تأكيدها تسجيل الإصابات الثلاث الخميس، لدى رجل وامرأتين تتراوح أعمارهم بين 54 و83 عاماً، بعد ظهور أعراض التهاب رئوي حاد مجهول السبب عليهم اعتباراً من 30 نوفمبر. وأفادت السلطات بوفاة أحد المصابين، فيما تعافى الثاني، وتواصل الحالة الصحية للمصاب الثالث تحسنها. وأكدت عدم تسجيل إصابات إضافية، مشيرة إلى أن الفحوص والمتابعة الصحية للمخالطين لم تكشف عن أي مؤشرات غير طبيعية. ما متلازمة الشرق الأوسط التنفسية (ميرس)؟ متلازمة الشرق الأوسط التنفسية مرض فيروسي يصيب الجهاز التنفسي، ويسببه فيروس كورونا المعروف باسم (MERS-CoV) وسُجلت أولى الإصابات البشرية به عام 2012 في السعودية والأردن، ومنذ ذلك الحين رُصدت أكثر من 2600 إصابة مؤكدة مخبرياً حول العالم، وفق منظمة الصحة العالمية. وتشمل الأعراض الشائعة الحمى والسعال وضيق التنفس، وقد تتطور الإصابة إلى التهاب رئوي حاد. كما أُبلغ عن أعراض في الجهاز الهضمي، بينها الإسهال. وتتفاوت شدة المرض بين حالات لا تظهر عليها أعراض أو تعاني أعراضاً تنفسية خفيفة، وأخرى تتطور إلى مضاعفات تنفسية حادة قد تؤدي إلى الوفاة.",
+      "paragraph_2": "أصدرت مراكز مكافحة الأمراض في تايوان تحذيراً صحياً من السفر إلى منطقة شينجيانغ ذاتية الحكم شمال غربي الصين، عقب تسجيل ثلاث إصابات بمتلازمة الشرق الأوسط التنفسية (ميرس)، بينها حالة وفاة في مدينة أورومتشي.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 신장에서 발생한 메르스 감염증 사건 자체를 다루고 있으며, 대만과 중국(신장) 간의 직접적인 국가 행위(군사행동, 위협, 제재 등)가 아니라 대만이 자국민 보호를 위해 일방적으로 발령한 여행 경고일 뿐입니다. 조건2: 예 — 기사의 실제 논조는 질병 위협에 대한 경고와 주의 권고로, GoldsteinScale의 부정적 분류(-4.4)와 일치합니다. 조건3: 아니오 "
+      }
+    },
+    "https://www.moneycontrol.com/news/business/taiwan-to-probe-local-firms-blacklisted-by-us-over-alleged-ai-chip-smuggling-to-china-14107670.html|160|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan to probe local firms blacklisted by US over alleged AI chip smuggling to China",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
+      "paragraph_2": "“We will continue to work with the US to clamp down on illicit activities,” the ministry said in a statement on Saturday, adding that it will visit the companies and examine their exports. The agency said that some of the blacklisted entities and individuals have been indicted in Taiwan, without naming them.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 미국이 대만 기업들을 제재 명단에 올린 조치이며, 대만과 중국 간의 직접적인 국가급 행위(위협, 무력시위, 영공 침범 등)가 아니라 대만 기업의 불법 수출 행위를 다루고 있습니다. 조건2: 예 — 기사의 논조는 불법 칩 밀매, 제재, 규제 조사 등으로 일관되게 부정적이며 갈등적입니다. 조건3: 아니오 — 기사의 부정적 논조는 미국 상무부의 제재 조치와 미국의"
+      }
+    },
+    "https://www.15min.lt/naujiena/aktualu/pasaulis/jav-senatoriaus-kritika-nausedai-ragina-nenusileisti-kinijos-spaudimui-del-taivano-57-2832626|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "JAV senatoriaus kritika Nausėdai: ragina nenusileisti Kinijos spaudimui dėl Taivano | 15min.lt",
+      "text_len": 402,
+      "paragraph_1": "Šio straipsnio įgarsinimo gali klausyti tik 15min prenumeratoriai",
+      "paragraph_2": "Laišką senatorius išsiuntė gruodžio 18 d., jį J.Bankso biuras taip pat paskelbė savo interneto svetainėje. Jame senatorius ragina G. Nausėdą nekeisti anksčiau išsakytos pozicijos, kad sprendimą dėl atstovybės pavadinimo turi priimti pats Taivanas.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 리투아니아 상원의원이 리투아니아 대통령에게 보낸 편지에 관한 것으로, 대만-중국 간 직접적인 국가급 행위(군사행동, 무력시위, 영공침범 등)가 아니라 제3국의 외교정책 입장에 관한 보도입니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 \"압력(spaudimui)\"에 \"굴하지 말 것(nenusileisti)\"을 촉구하는 것으로, 중국에 대한 비판적·대항적 톤이며,"
+      }
+    },
+    "https://article.wn.com/view/2026/12/19/Taiwan_rejects_Trumps_remarks_on_made_in_China_AI_chips/|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan rejects Trump's remarks on 'made in China' AI chips - Worldnews.com",
+      "text_len": 402,
+      "paragraph_1": "TAIPEI: Taiwan pushed back on Saturday against \"false\" remarks by US President Donald Trump, who suggested advanced chips manufactured on the self-ruled island democracy were \"made in China.\"  Trump was discussing US export controls on advanced semiconductors, a day after US Commerce Secretary Howard Lutnick faced ... read full story",
+      "paragraph_2": "Answer for your question of the article will be displayed here ...",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 미국 트럼프 대통령의 발언에 대한 대만의 반박이며, 대만-중국 간의 직접적인 국가급 행위(위협, 무력시위, 영공·영해 침범, 군사훈련 등)가 아닌 제3국(미국)의 정책 발언과 그에 대한 대만의 외교적 대응입니다. 조건2: 예 — 기사의 논조는 대만이 미국의 발언을 \"거짓\"이라 거부하며 반박하는 내용으로, 갈등적·부정적 논조와 일치합니다. 조건3: 아니오 — "
+      }
+    },
+    "https://www.arabnews.com/world/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist-3017073|173|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan to investigate companies named in new US tech blacklist",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 대만과 미국 간의 직접적인 국가급 행위(미국의 기업 블랙리스트 조치)가 실제로 대만 안보에 직접 영향을 주는지 또는 대만이 이에 응수하는 행위인지 확인할 수 없습니다. 조건2: 예|아니오 — 기사 제목과 URL만으로는 실제 본문의 논조가 \"갈등적/부정적\"인지 \"우호적\"인지 판단하기에 충분한 내용이 없습니다. 조건3: 예|아니오 — 기사 본문이 제"
+      }
+    },
+    "https://www.prabhasakshi.com/currentaffairs/us-taiwan-f16-fighter-jets-trump-xi-jinping-china-tensions|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "us taiwan f16 fighter jets trump xi jinping china tensions - Prabhasakshi",
+      "text_len": 2500,
+      "paragraph_1": "अमेरिका और चीन के बीच ताइवान को लेकर चल रही रणनीतिक रस्साकशी में डोनाल्ड ट्रंप ने एक बार फिर बीजिंग की मुश्किलें बढ़ा दी हैं। दरअसल, अमेरिकी राष्ट्रपति और चीनी राष्ट्रपति शी जिनपिंग की हालिया मुलाकात के बाद चीन ने दावा किया था कि ट्रंप ने ताइवान के नेतृत्व की गतिविधियों का समर्थन नहीं करने की बात कही है। इस बयान से संकेत मिला कि वॉशिंगटन ताइवान के मामले में बीजिंग की चिंताओं के प्रति नरम पड़ रहा है। लेकिन अमेरिका ने चीन के इस दावे को गलत बताते हुए साफ कर दिया कि उसकी ताइवान नीति में कोई बदलाव नहीं हुआ है। इसी बीच ताइवान को अत्याधुनिक एफ-16 लड़ाकू विमानों की नई खेप पहुंचना इस अमेरिकी रुख का महत्वपूर्ण संकेत है। देखा जाये तो कूटनीतिक बातचीत की मेज पर नरमी और सैन्य मोर्चे पर समर्थन का यह विरोधाभास बताता है कि ट्रंप चीन के साथ रिश्ते सुधारने की कोशिश करते हुए भी हिंद-प्रशांत में अमेरिकी रणनीतिक हितों से पीछे हटने को तैयार नहीं हैं।",
+      "paragraph_2": "66 लड़ाकू विमानों का सौदा, चीन के लिए क्यों है बड़ी चुनौती?",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 예 — 기사는 미국이 대만에 F-16 전투기를 공급하는 행위를 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 미국의 일방적 군사지원 행위입니다. 조건2: 예 — 기사의 논조는 미국-중국 간 긴장, 전략적 대립, 중국에 대한 도전으로 일관되어 있으며, GoldsteinScale -4.0의 갈등적/부정적 평가와 일치합니다. 조건3: 아니오 — 기사의 부정적 논조는 중국의 반발과 "
+      }
+    },
+    "https://www.kbtx.com/2026/12/19/texas-am-regents-chairman-says-university-helped-draw-tsmc-brazos-county/|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Texas A&M regents chairman says university helped draw TSMC to Brazos County",
+      "text_len": 1895,
+      "paragraph_1": "COLLEGE STATION, Texas (KBTX) - The chairman of the Texas A&M University System Board of Regents says the university is a big reason TSMC chose the Brazos Valley for a semiconductor manufacturing campus.",
+      "paragraph_2": "Gov. Greg Abbott announced Tuesday that Taiwan Semiconductor Manufacturing Company (TSMC) selected Brazos County for the $22.6 billion project. The first phase is expected to create 2,099 jobs, and the state has awarded the company more than $261 million in grants.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 정부와 미국 정부 간의 직접적인 국가급 상호작용이 아니라, 대만 기업(TSMC)의 미국 텍사스 주 투자 사업 선정에 관한 사건입니다. 조건2: 예 — 기사의 실제 논조는 TSMC의 투자 유치, 고용 창출, 대학과의 협력 등 경제협력을 긍정적으로 다루고 있으며, 이는 긍정적 코드(GoldsteinScale: +7.0)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.nwaonline.com/news/2026/dec/19/taiwans-foxconn-aiding-with-probe-into-chip-theft/|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan’s Foxconn aiding with probe into chip theft | Northwest Arkansas Democrat-Gazette",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI, Taiwan -- Taiwan technology giant Foxconn said it is cooperating with authorities in an investigation into the theft of advanced computer chips reportedly made by Nvidia.",
+      "paragraph_2": "A statement from Foxconn, a major contract manufacturer for Apple and other big tech companies, followed Taiwan media reports that nearly 100 Nvidia chips were stolen from Taiwan-based Ingrasys Technology, a Foxconn subsidiary, and sold in Hong Kong and mainland China.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 대만 기업 Foxconn 산하 Ingrasys에서 발생한 칩 절도 사건이며, 대만과 미국 정부 간의 직접적인 국가급 행위(위협, 무력시위, 영공침범 등)가 아닙니다. 조건2: 예 — 기사의 실제 논조는 절도 사건, 적발, 수사 진행이라는 부정적/갈등적 내용을 담고 있으며, 부여된 \"부정적\" 코드와 일치합니다. 조건3: 아니오 — 기사의 부정적 논조는 대만과 "
+      }
+    },
+    "https://economictimes.indiatimes.com/world/us/a-few-weeks-before-admitting-to-infidelity-jensen-huang-flew-wife-lori-halfway-around-the-world-for-seven-90-cent-pork-buns-a-100000-jaunt/articleshow/136877630.cms|161|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "A few weeks before admitting to infidelity, Jensen Huang flew wife Lori halfway around the world for seven 90-cent pork buns - a $100,000 jaunt - The Economic Times",
+      "text_len": 342,
+      "paragraph_1": "Listen to this article in summarized format",
+      "paragraph_2": "Jensen Huang is now $100 billion less rich since admitting to adultery, as Nvidia stock plunges over 50% from October peak",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 엔비디아 CEO 젠슨 황의 개인적 부정행위(불륜)에 관한 것으로, 대만과 미국 정부/국가 간의 국가급 행위나 상호작용이 아니라 개인의 사생활 문제를 다루고 있습니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오"
+      }
+    },
+    "https://www.malatyaguncel.com/abd-ye-bagimli-tayvan-a-gecikmeli-f-16-teslimati-3126999h.htm|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "ABD'ye bağımlı Tayvan'a gecikmeli F-16 teslimatı: Milyarlarca dolarlık silah sevkiyatında kriz",
+      "text_len": 2500,
+      "paragraph_1": "ABD'nin Tayvan'a teslim etmesi gereken milyarlarca dolarlık silah ve askeri teçhizatın önemli bölümünün hâlâ beklemede olduğu bir dönemde, adaya üç yeni F-16V savaş uçağı daha gönderildi. Cuma sabahı Tayvan'ın Taitung bölgesindeki Chihhang Hava Üssü'ne ul",
+      "paragraph_2": "ABD'nin Tayvan'a teslim etmesi gereken milyarlarca dolarlık silah ve askeri teçhizatın önemli bölümünün hâlâ beklemede olduğu bir dönemde, adaya üç yeni F-16V savaş uçağı daha gönderildi.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 미국의 대만에 대한 F-16 전투기 판매 및 군사 장비 공급은 미국-대만 양국 간의 직접적인 안보 관련 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 \"지연된 무기 납품\", \"공급망 문제\", \"대만의 미국 의존도 증가\", \"미국의 보안 약속의 신뢰성 의문\" 등 부정적이고 문제적 측면을 강조하고 있으나, GDELT 코드는 이를 긍정적(+3.0)으로 분류했으므로 불일"
       }
     }
   }
