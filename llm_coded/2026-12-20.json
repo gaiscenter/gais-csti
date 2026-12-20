@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T07:08:11.554926",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 10,
+ "n_coded": 9,
+ "n_relevant": 2,
+ "stats": {
+  "api_calls": 10,
+  "api_failures": 0,
+  "unparseable": 1,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 99324,
+  "input_uncached": 2017,
+  "folded": 0
+ },
+ "articles": {
+  "https://focustaiwan.tw:443/society/202612200001": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan headline news - Focus Taiwan"
+  },
+  "https://cyprusnews.eu/strategist/i-taivan-paredose-ston-agorasti-kineziko-vythokoro-pou-eiche-kataschesei-to-2022/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Η Ταϊβάν παρέδωσε στον αγοραστή κινεζικό βυθοκόρο που είχε κατασχέσει το 2022 - CyprusNews.eu"
+  },
+  "https://www.theepochtimes.com/china/taiwan-says-trump-xi-summit-offered-little-substance-warns-beijing-is-distorting-us-policy-6139185": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan Says Trump–Xi Summit Offered Little Substance, Warns Beijing Is Distorting US Policy | The Epoch Times"
+  },
+  "https://www.abc.com.py/nacionales/2026/12/20/el-pulso-militar-de-china-por-taiwan-se-traslado-a-su-costa-oriental/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "El pulso militar de China por Taiwán se trasladó a su costa oriental - Nacionales - ABC Color"
+  },
+  "https://www.biobiochile.cl/noticias/internacional/asia/2026/12/19/acuerdo-economico-entre-japon-y-taiwan-genera-tension-en-china-exigen-a-tokio-no-cruzar-la-linea.shtml": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Acuerdo econÃ³mico entre JapÃ³n y TaiwÃ¡n genera tensiÃ³n en China: exigen a Tokio no \"cruzar la lÃ­nea\" | Internacional | BioBioChile"
+  },
+  "https://www.hindustantimes.com/opinion/g20s-miami-summit-was-all-about-action-on-the-sidelines-101797703365987.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "G20’s Miami summit was all about action on the sidelines | Hindustan Times"
+  },
+  "http://www.strategypage.com/on_point/20261219211635.aspx": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Austin Bay's On PointTaiwan Confronts 2027's Davidson Window"
+  },
+  "https://news.webindia123.com/news/Articles/World/20261220/4535179.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Taiwan detects five PLAN vessels, one official ship around its territory"
+  },
+  "https://econotimes.com/Trump-s-Taiwan-Chip-Remarks-Draw-Response-From-Island-s-Foreign-Ministry-1788163": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Trump’s Taiwan Chip Remarks Draw Response From Island’s Foreign Ministry | EconoTimes"
+  }
+ }
+}

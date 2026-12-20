@@ -1,158 +1,45 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T17:54:58.854489",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T07:08:11.554926",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 40,
- "n_coded": 36,
- "n_relevant": 7,
+ "n_articles": 10,
+ "n_coded": 9,
+ "n_relevant": 2,
  "stats": {
-  "api_calls": 28,
+  "api_calls": 10,
   "api_failures": 0,
-  "unparseable": 4,
+  "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 297972,
-  "input_uncached": 11223,
+  "cache_read": 99324,
+  "input_uncached": 2017,
   "folded": 0
  },
  "articles": {
-  "https://focustaiwan.tw:443/society/202612190001": {
+  "https://focustaiwan.tw:443/society/202612200001": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 20,
+   "mentions": 10,
    "title": "Taiwan headline news - Focus Taiwan"
   },
-  "https://www.moneycontrol.com/world/us-state-dept-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with-xi-jinping-article-14107384.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 16,
-   "title": "US State Dept disputes China’s account of Trump’s Taiwan remarks at dinner with Xi Jinping"
-  },
-  "https://www.nwaonline.com/news/2026/dec/19/taiwans-foxconn-aiding-with-probe-into-chip-theft/": {
+  "https://cyprusnews.eu/strategist/i-taivan-paredose-ston-agorasti-kineziko-vythokoro-pou-eiche-kataschesei-to-2022/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Taiwan’s Foxconn aiding with probe into chip theft | Northwest Arkansas Democrat-Gazette"
+   "title": "Η Ταϊβάν παρέδωσε στον αγοραστή κινεζικό βυθοκόρο που είχε κατασχέσει το 2022 - CyprusNews.eu"
   },
-  "https://www.sandiegouniontribune.com/2026/12/18/foxconn-taiwan-probe-china-chips/": {
+  "https://www.theepochtimes.com/china/taiwan-says-trump-xi-summit-offered-little-substance-warns-beijing-is-distorting-us-policy-6139185": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Taiwan's Foxconn helping with probe into theft of chips sold in China"
+   "title": "Taiwan Says Trump–Xi Summit Offered Little Substance, Warns Beijing Is Distorting US Policy | The Epoch Times"
   },
-  "https://mkd.mk/svet/japonija-go-podgotvuva-celoto-opshtestvo-za-dolgotrajna-vojna/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Јапонија го подготвува целото општество за долготрајна војна - МКД.МК"
-  },
-  "https://alwahdawi.net/news-41950": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "تايوان تحذر من السفر إلى شينجيانغ الصينية بعد تسجيل 3 إصابات بفيروس «ميرس»            |\n         الوحدوي نت"
-  },
-  "https://targetednews.com/pr_disp.php?pr_id=9933605": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 10,
-   "title": "Targeted News Service"
-  },
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist/articleshow/136878043.cms": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "taiwan: Taiwan to investigate companies named in new US tech blacklist - The Economic Times"
-  },
-  "https://www.15min.lt/naujiena/aktualu/pasaulis/jav-senatoriaus-kritika-nausedai-ragina-nenusileisti-kinijos-spaudimui-del-taivano-57-2832626": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "JAV senatoriaus kritika Nausėdai: ragina nenusileisti Kinijos spaudimui dėl Taivano | 15min.lt"
-  },
-  "https://www.hindustantimes.com/world-news/us-news/taiwan-is-taiwan-taipei-hits-back-at-trump-over-chips-are-made-in-china-remark-101797691414033.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "'Taiwan is Taiwan': Taipei hits back at Trump over ‘chips are made in China’ remark | Hindustan Times"
-  },
-  "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-rejects-trumps-remarks-on-made-in-china-ai-chips/articleshow/136872939.cms": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Taiwan rejects Trump remarks on made in China chips: Taiwan rejects Trump's remarks on 'made in China' AI chips - The Economic Times"
-  },
-  "https://www.moneycontrol.com/news/business/taiwan-to-probe-local-firms-blacklisted-by-us-over-alleged-ai-chip-smuggling-to-china-14107670.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "economic",
-    "v5": "090",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "Taiwan to probe local firms blacklisted by US over alleged AI chip smuggling to China"
-  },
-  "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Trump calls Taiwan-made chips 'made in China'"
-  },
-  "https://www.akhbrna.ae/news/trmb-ylwh-bshb-qwath-mn/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "ترمب يلوح بسحب قواته من كوريا الجنوبية ويتحدث عن إيران والصين وكوبا - صحيفة اخبارنا"
-  },
-  "https://www.westhawaiitoday.com/2026/12/19/nation-world-news/japans-biggest-postwar-military-buildup-reaches-factories-and-homes/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Japan’s biggest postwar military buildup reaches factories and homes | West Hawaii Today"
-  },
-  "https://www.infobae.com/america/mundo/2026/12/18/estados-unidos-califico-de-inexacta-la-version-difundida-por-china-sobre-los-comentarios-de-donald-trump-acerca-de-taiwan/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "EEUU desmiente a China: niega cita atribuida a Trump sobre Taiwán - Infobae"
-  },
-  "https://www.opinionnigeria.com/concrete-over-coral-antelope-reef-and-the-limits-of-law-in-the-south-china-sea-by-baryanto-sh-llm/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "Concrete Over Coral: Antelope Reef and the Limits of Law in the South China Sea -By Baryanto, SH, LLM - Opinion Nigeria"
-  },
-  "https://www.theepochtimes.com/china/china-is-eroding-taiwans-self-rule-without-going-to-war-uk-think-tank-warns-6138915": {
+  "https://www.abc.com.py/nacionales/2026/12/20/el-pulso-militar-de-china-por-taiwan-se-traslado-a-su-costa-oriental/": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
@@ -161,149 +48,48 @@
     "v5": "150",
     "conf": "high"
    },
-   "mentions": 7,
-   "title": "China Is Eroding Taiwan’s Self-Rule Without Going to War, UK Think Tank Warns | The Epoch Times"
+   "mentions": 10,
+   "title": "El pulso militar de China por Taiwán se trasladó a su costa oriental - Nacionales - ABC Color"
   },
-  "https://www.investor.bg/a/516-politika/441240-tramp-nareche-kitay-vodesht-proizvoditel-na-chipove-v-sveta-i-razgnevi-tayvan": {
+  "https://www.biobiochile.cl/noticias/internacional/asia/2026/12/19/acuerdo-economico-entre-japon-y-taiwan-genera-tension-en-china-exigen-a-tokio-no-cruzar-la-linea.shtml": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 7,
-   "title": "Тръмп нарече Китай водещ производител на чипове в света и разгневи Тайван - Investor.bg"
+   "mentions": 8,
+   "title": "Acuerdo econÃ³mico entre JapÃ³n y TaiwÃ¡n genera tensiÃ³n en China: exigen a Tokio no \"cruzar la lÃ­nea\" | Internacional | BioBioChile"
   },
-  "https://www.dw.com/es/china-advierte-a-jap%C3%B3n-sobre-las-l%C3%ADneas-rojas-en-taiw%C3%A1n/a-80265952": {
+  "https://www.hindustantimes.com/opinion/g20s-miami-summit-was-all-about-action-on-the-sidelines-101797703365987.html": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 6,
-   "title": "China advierte a Japón por su acuerdo con Taiwán"
+   "mentions": 8,
+   "title": "G20’s Miami summit was all about action on the sidelines | Hindustan Times"
   },
-  "https://www.business-standard.com/world-news/trump-calls-china-global-centre-of-chipmaking-in-slight-to-taiwan-126121900119_1.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "Trump calls China 'global centre of chipmaking' in slight to Taiwan"
-  },
-  "https://www.malatyaguncel.com/abd-ye-bagimli-tayvan-a-gecikmeli-f-16-teslimati-3126999h.htm": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "ABD'ye bağımlı Tayvan'a gecikmeli F-16 teslimatı: Milyarlarca dolarlık silah sevkiyatında kriz"
-  },
-  "https://www.prokerala.com/news/articles/a1850894.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Trump plays down Taiwan talks with Xi"
-  },
-  "https://moderntokyotimes.com/japan-geopolitics-and-increase-in-military-spending-china-and-russia/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Japan Geopolitics and Increase in Military Spending: China and Russia – Modern Tokyo Times"
-  },
-  "https://alquds.com/ar/posts/529739-taiwan-rejects-trump-china-chips-claim": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "تايوان ترفض مزاعم ترمب بشأن تصنيع الرقائق في الصين | جريدة القدس"
-  },
-  "https://www.prahaar.in/2026/12/19/news-that-will-make-china-sweat-us-delivers-3-more-f-16v-fighter-jets-to-taiwan-when-will-30-billion-dollar-backlog-end/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "चीनचा घाम फोडणारी बातमी! अमेरिकेकडून तैवानला आणखी 3 F-16V लढाऊ विमाने; 30 अब्ज डॉलर्सचा बॅकलॉग कधी संपणार? – www.prahaar.in"
-  },
-  "https://www.nippon.com/en/articles/-/59236": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "China Protests Japan's New Security Documents | Nippon.com"
-  },
-  "https://focustaiwan.tw:443/politics/202612190008": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks - Focus Taiwan"
-  },
-  "https://article.wn.com/view/2026/12/19/Taiwan_rejects_Trumps_remarks_on_made_in_China_AI_chips/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Taiwan rejects Trump's remarks on 'made in China' AI chips - Worldnews.com"
-  },
-  "https://www.kbtx.com/2026/12/19/texas-am-regents-chairman-says-university-helped-draw-tsmc-brazos-county/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Texas A&M regents chairman says university helped draw TSMC to Brazos County"
-  },
-  "https://focustaiwan.tw/politics/202612190008": {
+  "http://www.strategypage.com/on_point/20261219211635.aspx": {
    "tags": {
     "v1": "no"
    },
    "mentions": 3,
-   "title": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks - Focus Taiwan"
+   "title": "Austin Bay's On PointTaiwan Confronts 2027's Davidson Window"
   },
-  "http://www.taiwansun.com/news/279512760/didnt-really-talk-about-taiwan-trump-downplays-beijing-readout-of-xi-dinner": {
+  "https://news.webindia123.com/news/Articles/World/20261220/4535179.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Taiwan detects five PLAN vessels, one official ship around its territory"
+  },
+  "https://econotimes.com/Trump-s-Taiwan-Chip-Remarks-Draw-Response-From-Island-s-Foreign-Ministry-1788163": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 2,
-   "title": "\"Didn't really talk about Taiwan\": Trump downplays Beijing's readout of Xi dinner"
-  },
-  "https://www.bbc.co.uk/news/articles/c804w4evprzko": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Japan approves major defence spending boost in response to 'strong sense of crisis' - BBC News"
-  },
-  "https://focustaiwan.tw:443/politics/202612190005": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Trump says Taiwan barely discussed at dinner with Xi, hopes for peace - Focus Taiwan"
-  },
-  "https://focustaiwan.tw/politics/202612190005": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Trump says Taiwan barely discussed at dinner with Xi, hopes for peace - Focus Taiwan"
-  },
-  "https://economictimes.indiatimes.com/world/us/a-few-weeks-before-admitting-to-infidelity-jensen-huang-flew-wife-lori-halfway-around-the-world-for-seven-90-cent-pork-buns-a-100000-jaunt/articleshow/136877630.cms": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "A few weeks before admitting to infidelity, Jensen Huang flew wife Lori halfway around the world for seven 90-cent pork buns - a $100,000 jaunt - The Economic Times"
+   "mentions": 1,
+   "title": "Trump’s Taiwan Chip Remarks Draw Response From Island’s Foreign Ministry | EconoTimes"
   }
  }
 }
