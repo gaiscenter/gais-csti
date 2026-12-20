@@ -1,20 +1,20 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T07:08:11.554926",
+ "generated_at": "2026-12-20T17:57:01.454757",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 10,
- "n_coded": 9,
- "n_relevant": 2,
+ "n_articles": 21,
+ "n_coded": 20,
+ "n_relevant": 4,
  "stats": {
-  "api_calls": 10,
+  "api_calls": 12,
   "api_failures": 0,
   "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 99324,
-  "input_uncached": 2017,
+  "cache_read": 121396,
+  "input_uncached": 1909,
   "folded": 0
  },
  "articles": {
@@ -90,6 +90,93 @@
    },
    "mentions": 1,
    "title": "Trump’s Taiwan Chip Remarks Draw Response From Island’s Foreign Ministry | EconoTimes"
+  },
+  "https://biz.chosun.com/international/international_general/2026/12/20/2V7KQDIEXFCDHADQW7DLOYK53A/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "대만, 트럼프 ‘반도체 생산지 중국산’ 발언에 반발 - 조선비즈"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869817": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "India’s military supply chain dilemma is Taiwan’s opportunity - Taipei Times"
+  },
+  "http://eng.chinamil.com.cn/2025xb/O_251451/16507035.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Trump singles out Taiwan again, leaving DPP rattled and scrambling to respond - China Military"
+  },
+  "https://www.nippon.com/en/articles/-/59273": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Statue of Ex-Japan PM Abe Unveiled in Southern Taiwan City | Nippon.com"
+  },
+  "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Taiwan–Japan Economic Pact Complicates Beijing’s Tech Ambitions: Analysts | The Epoch Times"
+  },
+  "http://www.bignewsnetwork.com/news/279515140/trump-sparks-backlash-by-referring-to-taiwan-as-china": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Trump sparks backlash by referring to Taiwan as China"
+  },
+  "https://www.independent.co.uk/news/world/americas/us-politics/trump-taiwan-china-comments-chips-b3105774.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "Trump blasted for ‘troubling’ comments referring to Taiwan as China | The Independent"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869816": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "The CCP does not keep its promises - Taipei Times"
+  },
+  "https://www.chvnradio.com/articles/congress-sends-bill-to-trump-targeting-chinas-forced-organ-harvesting-of-religious-minorities": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Congress sends bill to Trump targeting China’s forced organ harvesting of religious minorities - CHVNRadio: Southern Manitoba's hub for local and Christian news, and adult contemporary Christian programming."
+  },
+  "https://focustaiwan.tw/politics/202612200011": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - Focus Taiwan"
+  },
+  "https://newpost.gr/eidiseis/ipa-kina-i-anametrisi-poy-tha-kathorisei-ton-21o-aiona-i-machi-gia-tin-pagkosmia-kyriarchia-kai-oi-nees-isorropies-ischyos/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "ΗΠΑ – Κίνα: Η αναμέτρηση που θα καθορίσει τον 21ο αιώνα – Η μάχη για την παγκόσμια κυριαρχία και οι νέες ισορροπίες ισχύος - Newpost.gr"
   }
  }
 }

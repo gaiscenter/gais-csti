@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T07:03:23.385535",
+  "generated_at": "2026-12-20T17:55:27.022592",
   "query_date": "2026-12-20",
-  "total_rows": 123,
+  "total_rows": 124,
   "dates": [
     "11-20",
     "11-21",
@@ -100,7 +100,7 @@
       -0.5896,
       0.2812,
       -0.0468,
-      0.3333
+      0.4
     ],
     "CHN_response": [
       -0.2773,
@@ -133,7 +133,7 @@
       -1.1876,
       0.8085,
       0.7783,
-      0.3333
+      0.65
     ],
     "USA_threat": [
       0.8889,
@@ -166,7 +166,7 @@
       -1.1216,
       0.1058,
       0.3986,
-      -0.8788
+      -0.7812
     ],
     "USA_response": [
       0.1778,
@@ -203,9 +203,9 @@
     ]
   },
   "current": {
-    "CHN_threat": 0.3333,
-    "CHN_response": 0.3333,
-    "USA_threat": -0.8788,
+    "CHN_threat": 0.4,
+    "CHN_response": 0.65,
+    "USA_threat": -0.7812,
     "USA_response": 0.0242
   },
   "level": {
@@ -248,7 +248,7 @@
           -0.5896,
           0.2812,
           -0.0468,
-          0.3333
+          0.4
         ],
         "CHN_response": [
           -0.2773,
@@ -281,7 +281,7 @@
           -1.1876,
           0.8085,
           0.7783,
-          0.3333
+          0.65
         ],
         "USA_threat": [
           0.8889,
@@ -314,7 +314,7 @@
           -1.1216,
           0.1058,
           0.3986,
-          -0.8788
+          -0.7812
         ],
         "USA_response": [
           0.1778,
@@ -351,9 +351,9 @@
         ]
       },
       "current": {
-        "CHN_threat": 0.3333,
-        "CHN_response": 0.3333,
-        "USA_threat": -0.8788,
+        "CHN_threat": 0.4,
+        "CHN_response": 0.65,
+        "USA_threat": -0.7812,
         "USA_response": 0.0242
       },
       "level": {
@@ -528,7 +528,7 @@
           0.3219,
           -0.2564,
           0.4527,
-          -0.0
+          0.1001
         ],
         "CHN_response": [
           -0.021,
@@ -561,7 +561,7 @@
           -1.1373,
           1.1871,
           1.2864,
-          0.0137
+          0.8543
         ],
         "USA_threat": [
           -1.5563,
@@ -594,7 +594,7 @@
           -1.1435,
           -0.2256,
           -1.5625,
-          -0.8788
+          2.1491
         ],
         "USA_response": [
           -1.4106,
@@ -627,11 +627,12 @@
           0.1507,
           -0.9506,
           0.0484,
-          -0.3771
+          -1.5285
         ]
       },
       "carried_forward": {
-        "USA_response": true
+        "USA_response": true,
+        "USA_threat": true
       }
     },
     "military": {
@@ -947,7 +948,7 @@
           1.8571,
           0.9808,
           -0.7314,
-          0.3333
+          3.7333
         ],
         "CHN_response": [
           0.0,
@@ -1363,7 +1364,7 @@
           1.3333,
           -2.4,
           0.9307,
-          0.8055
+          -1.0667
         ],
         "CHN_response": [
           -1.0667,
@@ -1504,7 +1505,7 @@
           -1.2514,
           -0.4722,
           0.1777,
-          -0.2571
+          -0.008
         ],
         "CHN_response": [
           -0.3688,
@@ -1537,7 +1538,7 @@
           -0.7244,
           0.4431,
           0.0273,
-          0.2737
+          0.4804
         ],
         "USA_threat": [
           -0.2954,
@@ -1607,8 +1608,8 @@
         ]
       },
       "current": {
-        "CHN_threat": -0.2571,
-        "CHN_response": 0.2737,
+        "CHN_threat": -0.008,
+        "CHN_response": 0.4804,
         "USA_threat": -0.0,
         "USA_response": 0.0546
       },
@@ -1784,7 +1785,7 @@
           -1.7731,
           -0.7521,
           0.35,
-          0.5714
+          0.2222
         ],
         "CHN_response": [
           -0.5,
@@ -1817,7 +1818,7 @@
           0.3684,
           0.0109,
           0.8845,
-          0.75
+          1.6
         ],
         "USA_threat": [
           0.0,
@@ -1850,7 +1851,7 @@
           -1.1417,
           -2.0375,
           -1.7267,
-          -1.7034
+          -0.0
         ],
         "USA_response": [
           -0.8571,
@@ -1883,7 +1884,7 @@
           -0.6667,
           -0.3734,
           0.1091,
-          -0.0477
+          -2.0
         ]
       },
       "carried_forward": {
@@ -2037,26 +2038,26 @@
     "window_days": 30,
     "run_date": "2026-12-20",
     "events": {
-      "total_events_matched": 4187,
-      "total_mentions_matched": 17452,
-      "military_events": 64,
-      "military_mentions": 283,
-      "supply_events": 92,
-      "supply_mentions": 400,
-      "diplomatic_events": 493,
-      "diplomatic_mentions": 1775,
+      "total_events_matched": 4234,
+      "total_mentions_matched": 17582,
+      "military_events": 67,
+      "military_mentions": 291,
+      "supply_events": 93,
+      "supply_mentions": 410,
+      "diplomatic_events": 504,
+      "diplomatic_mentions": 1817,
       "by_partner": {
         "CHN": {
-          "events_all": 2730,
-          "events_military": 62,
-          "events_supply": 64,
-          "events_diplomatic": 331
+          "events_all": 2765,
+          "events_military": 65,
+          "events_supply": 65,
+          "events_diplomatic": 338
         },
         "USA": {
-          "events_all": 1457,
+          "events_all": 1469,
           "events_military": 2,
           "events_supply": 28,
-          "events_diplomatic": 162
+          "events_diplomatic": 166
         }
       }
     },
@@ -2070,99 +2071,108 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-20",
-      "checked": 78,
-      "flagged": 68,
+      "checked": 85,
+      "flagged": 76,
       "flagged_urls": [
-        "https://focustaiwan.tw/politics/202612180003",
-        "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm",
-        "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998",
-        "https://focustaiwan.tw:443/society/202612200001",
-        "https://www.zerohedge.com/geopolitical/inaccurate-quote-state-dept-breaks-silence-pushes-back-against-beijings-readout-trump",
-        "https://www.theepochtimes.com/china/taiwan-says-trump-xi-summit-offered-little-substance-warns-beijing-is-distorting-us-policy-6139185",
-        "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
-        "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/",
-        "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-admitted-to-having-sex-with-more-foreign-women-prompting-concerns",
-        "https://www.infobae.com/america/mundo/2026/12/16/el-regimen-de-xi-jinping-mas-alla-de-sus-fronteras-espionaje-intimidacion-y-control-politico/",
-        "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/",
-        "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869764",
-        "https://news.webindia123.com/news/Articles/World/20261219/4534798.html",
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-rejects-trumps-remarks-on-made-in-china-ai-chips/articleshow/136872939.cms",
-        "https://www.hindustantimes.com/opinion/g20s-miami-summit-was-all-about-action-on-the-sidelines-101797703365987.html",
-        "https://www.slashgear.com/2340833/harbor-freight-tools-made-in-america/",
-        "https://aa.com.tr/en/opinion/opinion-constrained-at-home-unbound-abroad-trumps-final-two-years/4160931",
-        "http://www.bignewsnetwork.com/news/279507229/texas-governor-abbott-announces-tsmc-expansion-in-brazos-county-with-usd-226-billion-investment",
-        "https://www.eldia.com.bo/2026-12-16/internacional/china-extiende-su-aparato-de-vigilancia-y-represion-politica-alrededor-del-mundo.html",
-        "https://www.geo.tv/latest/695289-nvidia-ceo-huang-acknowledges-more-affairs-with-foreigners",
-        "http://www.strategypage.com/on_point/20261219211635.aspx",
-        "https://www.prokerala.com/news/articles/a1850894.html",
-        "https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan",
-        "https://www.marketing-interactive.com/ogilvy-pr-china-president-joe-yu-to-depart-after-27-years",
-        "https://www.generation-nt.com/actualites/donald-trump-xi-jinping-diner-vente-puces-chine-2086227",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869817",
         "https://www.kxxv.com/news/local-news/gov-abbott-approves-22-6-billion-tsmc-semiconductor-campus-for-brazos-county",
-        "https://www.wnem.com/2026/12/17/thursday-dec-17-5-things-you-need-know/",
-        "https://nportal.novosti.rs/vest/142250/vesti/planeta/kina-objavila-detalje-razgovora-s-trampom-moguca-bura-u-sad",
-        "https://www.freepressjournal.in/tech/nvidia-ceo-jensen-huang-admits-to-having-sex-with-more-foreign-women-list-includes-one-woman-in-taiwan",
-        "https://www.diariodepernambuco.com.br/mundo/2026/12/11731621-trump-e-xi-dominam-g20-enquanto-tregua-comercial-se-aproxima-do-fim.html",
+        "https://www.theepochtimes.com/china/taiwan-says-trump-xi-summit-offered-little-substance-warns-beijing-is-distorting-us-policy-6139185",
+        "https://aa.com.tr/en/opinion/opinion-constrained-at-home-unbound-abroad-trumps-final-two-years/4160931",
+        "http://www.asiabulletin.com/news/279509759/gaifa-computing-center-officially-opens-as-giga-computing-and-gigatoken-deepen-their-ai-infrastructure-and-compute-services-footprint",
+        "https://www.freemalaysiatoday.com/category/world/2026/12/18/us-says-china-inaccurately-quoted-trump-on-taiwan",
+        "https://www.ibtimes.co.uk/nvidia-ceo-jensen-huang-faces-foreign-relationship-scrutiny-1839080",
+        "http://eng.chinamil.com.cn/2025xb/O_251451/16507035.html",
+        "https://www.geo.tv/latest/695289-nvidia-ceo-huang-acknowledges-more-affairs-with-foreigners",
+        "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/",
+        "https://www.theepochtimes.com/china/china-is-eroding-taiwans-self-rule-without-going-to-war-uk-think-tank-warns-6138915",
+        "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/",
         "https://bdnews24.com/world/americas/e0ncp83974",
-        "https://econotimes.com/Trump-s-Taiwan-Chip-Remarks-Draw-Response-From-Island-s-Foreign-Ministry-1788163",
-        "https://www.biobiochile.cl/noticias/internacional/asia/2026/12/19/acuerdo-economico-entre-japon-y-taiwan-genera-tension-en-china-exigen-a-tokio-no-cruzar-la-linea.shtml",
-        "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/",
-        "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
-        "http://www.reflector.com/news/national/us-state-department-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with/article_828af006-e139-543e-a1c9-4cda52ab828d.html",
-        "https://focustaiwan.tw:443/politics/202612190008",
-        "https://focustaiwan.tw/politics/202612190008",
+        "https://aa.com.tr/en/opinion/constrained-at-home-unbound-abroad-trumps-final-two-years/4160931",
+        "https://www.laprensa.com.ar/Trump-pacta-con-Xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-578794.note.aspx",
+        "https://focustaiwan.tw/politics/202612150018",
         "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/taiwan-to-investigate-companies-named-in-new-us-tech-blacklist",
         "https://article.wn.com/view/2026/12/18/ChinaJapan_Row_Escalating_Over_TokyoTaipei_Trade_Deal/",
-        "https://www.taipeitimes.com/News/editorials/archives/2026/12/19/2003869721",
+        "https://www.wnem.com/2026/12/17/thursday-dec-17-5-things-you-need-know/",
         "https://www.manilatimes.net/2026/12/19/world/us-challenges-chinas-account-of-trump-xi-dinner-remarks-on-taiwan/2494607",
-        "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
-        "https://www.independent.co.uk/news/world/americas/us-politics/us-china-donald-trump-xi-jining-taiwan-comments-b3105008.html",
+        "https://rpp.pe/mundo/actualidad/trump-pacta-con-xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-noticia-1722998",
+        "https://redstate.com/jenniferoo/2026/12/17/state-department-alarm-bells-were-ignored-on-nvidia-chips-being-diverted-to-china-n2210566",
+        "https://www.eldia.com.bo/2026-12-16/internacional/china-extiende-su-aparato-de-vigilancia-y-represion-politica-alrededor-del-mundo.html",
+        "http://www.reflector.com/news/national/us-state-department-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with/article_828af006-e139-543e-a1c9-4cda52ab828d.html",
+        "https://www.riotimesonline.com/latin-america-chip-supply-chain-tsmc-texas-nearshoring-2026/",
+        "https://lb.ua/news/2026/12/18/789284_kitay_pripisav_trampu_zayavu_pro.html",
+        "https://www.nippon.com/en/articles/-/59273",
+        "https://www.diariodepernambuco.com.br/mundo/2026/12/11731621-trump-e-xi-dominam-g20-enquanto-tregua-comercial-se-aproxima-do-fim.html",
+        "https://newpost.gr/eidiseis/ipa-kina-i-anametrisi-poy-tha-kathorisei-ton-21o-aiona-i-machi-gia-tin-pagkosmia-kyriarchia-kai-oi-nees-isorropies-ischyos/",
+        "https://www.minuto30.com/trump-y-xi-acordaron-cooperar-en-semiconductores-y-trump-dijo-que-no-respalda-a-taiwan/464649/",
+        "https://www.citizen.co.za/news/how-taiwan-learnt-from-russias-invasion-of-ukraine-and-why-it-hopes-sa-will-help-it-against-china/",
+        "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/",
+        "https://www.infobae.com/america/mundo/2026/12/16/el-regimen-de-xi-jinping-mas-alla-de-sus-fronteras-espionaje-intimidacion-y-control-politico/",
+        "https://economictimes.indiatimes.com/news/international/world-news/trump-says-taiwan-wasnt-discussed-much-in-his-meeting-with-chinas-xi/articleshow/136806644.cms",
+        "https://seekingalpha.com/news/4683646-state-dept-cable-revealed-systemic-industrial-scale-diversion-of-nvidia-chips-to-china---cbs-news",
+        "https://news.webindia123.com/news/Articles/World/20261219/4534798.html",
+        "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions",
         "https://www.theepochtimes.com/us/house-china-committee-urges-stronger-taiwan-defenses-as-us-expands-strategy-against-beijing-6139025",
         "https://www.hindustantimes.com/world-news/us-news/taiwan-is-taiwan-taipei-hits-back-at-trump-over-chips-are-made-in-china-remark-101797691414033.html",
-        "https://www.theepochtimes.com/china/china-is-eroding-taiwans-self-rule-without-going-to-war-uk-think-tank-warns-6138915",
-        "https://economictimes.indiatimes.com/news/international/world-news/trump-says-taiwan-wasnt-discussed-much-in-his-meeting-with-chinas-xi/articleshow/136806644.cms",
-        "https://www.minuto30.com/trump-y-xi-acordaron-cooperar-en-semiconductores-y-trump-dijo-que-no-respalda-a-taiwan/464649/",
+        "https://www.hindustantimes.com/opinion/g20s-miami-summit-was-all-about-action-on-the-sidelines-101797703365987.html",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/19/2003869721",
+        "https://www.independent.co.uk/news/world/americas/us-politics/trump-taiwan-china-comments-chips-b3105774.html",
+        "https://www.zerohedge.com/geopolitical/inaccurate-quote-state-dept-breaks-silence-pushes-back-against-beijings-readout-trump",
         "https://www.vloranews.com/trump-dhe-xi-jinping-ne-takim-koke-me-koke-darke-private-ne-florida-armepushimi-tregtar-ne-qender-te-bisedimeve-mes-dy-fuqive-boterore/",
-        "https://seekingalpha.com/news/4683646-state-dept-cable-revealed-systemic-industrial-scale-diversion-of-nvidia-chips-to-china---cbs-news",
-        "https://focustaiwan.tw/politics/202612140009",
-        "https://lb.ua/news/2026/12/18/789284_kitay_pripisav_trampu_zayavu_pro.html",
-        "https://www.ibtimes.co.uk/nvidia-ceo-jensen-huang-faces-foreign-relationship-scrutiny-1839080",
-        "https://www.voanews.com/a/us-official-tells-voa-beijing-inaccurately-quoted-trump-on-taiwan-20261218/8237641.html",
-        "https://www.bostonglobe.com/2026/12/15/nation/jensen-huang-nvidia-sex-foreign-women/",
-        "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/",
-        "https://www.freemalaysiatoday.com/category/world/2026/12/18/us-says-china-inaccurately-quoted-trump-on-taiwan",
-        "https://www.laprensa.com.ar/Trump-pacta-con-Xi-cooperar-en-chips-y-no-avala-actos-ni-ideas-del-presidente-taiwanes-578794.note.aspx",
-        "https://redstate.com/jenniferoo/2026/12/17/state-department-alarm-bells-were-ignored-on-nvidia-chips-being-diverted-to-china-n2210566",
+        "https://focustaiwan.tw/politics/202612180003",
+        "https://www.biobiochile.cl/noticias/internacional/asia/2026/12/19/acuerdo-economico-entre-japon-y-taiwan-genera-tension-en-china-exigen-a-tokio-no-cruzar-la-linea.shtml",
+        "http://www.bignewsnetwork.com/news/279515140/trump-sparks-backlash-by-referring-to-taiwan-as-china",
         "https://www.lrt.lt/naujienos/pasaulyje/6/3148043/po-ilgo-laukimo-taivanas-gavo-dar-tris-jav-naikintuvus",
-        "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-xi-jinping-muestran-su-sintonia-y-acuerdan-cooperar-en-los-semiconductores-durante-encuentro-en-miami-3609886",
-        "https://cyprusnews.eu/strategist/i-taivan-paredose-ston-agorasti-kineziko-vythokoro-pou-eiche-kataschesei-to-2022/",
-        "https://aa.com.tr/en/opinion/constrained-at-home-unbound-abroad-trumps-final-two-years/4160931",
         "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676",
-        "https://focustaiwan.tw/politics/202612150018",
-        "http://www.asiabulletin.com/news/279509759/gaifa-computing-center-officially-opens-as-giga-computing-and-gigatoken-deepen-their-ai-infrastructure-and-compute-services-footprint",
-        "https://www.riotimesonline.com/latin-america-chip-supply-chain-tsmc-texas-nearshoring-2026/"
+        "https://focustaiwan.tw:443/society/202612200001",
+        "https://focustaiwan.tw:443/politics/202612190008",
+        "https://biz.chosun.com/international/international_general/2026/12/20/2V7KQDIEXFCDHADQW7DLOYK53A/",
+        "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+        "https://www.generation-nt.com/actualites/donald-trump-xi-jinping-diner-vente-puces-chine-2086227",
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-rejects-trumps-remarks-on-made-in-china-ai-chips/articleshow/136872939.cms",
+        "https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869764",
+        "https://focustaiwan.tw/politics/202612140009",
+        "https://www.freepressjournal.in/tech/nvidia-ceo-jensen-huang-admits-to-having-sex-with-more-foreign-women-list-includes-one-woman-in-taiwan",
+        "https://www.slashgear.com/2340833/harbor-freight-tools-made-in-america/",
+        "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+        "https://www.abc.com.py/internacionales/2026/12/16/pekin-propone-compartir-polemico-nuevo-aeropuerto-de-xiamen-con-islas-taiwanesas-de-kinmen/",
+        "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-xi-jinping-muestran-su-sintonia-y-acuerdan-cooperar-en-los-semiconductores-durante-encuentro-en-miami-3609886",
+        "https://focustaiwan.tw/politics/202612190008",
+        "https://www.straitstimes.com/world/united-states/nvidia-ceo-jensen-huang-admitted-to-having-sex-with-more-foreign-women-prompting-concerns",
+        "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
+        "https://www.independent.co.uk/news/world/americas/us-politics/us-china-donald-trump-xi-jining-taiwan-comments-b3105008.html",
+        "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/",
+        "http://www.bignewsnetwork.com/news/279507229/texas-governor-abbott-announces-tsmc-expansion-in-brazos-county-with-usd-226-billion-investment",
+        "https://www.voanews.com/a/us-official-tells-voa-beijing-inaccurately-quoted-trump-on-taiwan-20261218/8237641.html",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869816",
+        "http://www.strategypage.com/on_point/20261219211635.aspx",
+        "https://nportal.novosti.rs/vest/142250/vesti/planeta/kina-objavila-detalje-razgovora-s-trampom-moguca-bura-u-sad",
+        "https://cyprusnews.eu/strategist/i-taivan-paredose-ston-agorasti-kineziko-vythokoro-pou-eiche-kataschesei-to-2022/",
+        "https://www.marketing-interactive.com/ogilvy-pr-china-president-joe-yu-to-depart-after-27-years",
+        "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm"
       ],
-      "corrections_applied": 13,
+      "corrections_applied": 14,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 75,
+      "api_calls": 12,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 132854,
-        "output_tokens": 18865,
+        "input_tokens": 24602,
+        "output_tokens": 3577,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 0,
+      "cache_hits": 71,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.USA_response",
         "overall.USA_response",
+        "overall.USA_threat",
         "supply.CHN_response",
         "supply.USA_response",
         "supply.USA_threat"
       ],
-      "carried_forward_count": 5
+      "carried_forward_count": 6
     }
   },
   "partner_names": {
@@ -2172,18 +2182,6 @@
   "note": "CSTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
     "overall": {
-      "CHN_response": [
-        {
-          "url": "https://www.abc.com.py/nacionales/2026/12/20/el-pulso-militar-de-china-por-taiwan-se-traslado-a-su-costa-oriental/",
-          "goldstein": -2.0,
-          "mentions": 10,
-          "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "090",
-          "title": "El pulso militar de China por Taiwán se trasladó a su costa oriental - Nacionales - ABC Color",
-          "days_ago": 0
-        }
-      ],
       "CHN_threat": [
         {
           "url": "https://news.webindia123.com/news/Articles/World/20261220/4535179.html",
@@ -2194,78 +2192,42 @@
           "event_code": "090",
           "title": "Taiwan detects five PLAN vessels, one official ship around its territory",
           "days_ago": 0
-        }
-      ],
-      "USA_response": []
-    },
-    "diplomatic": {
-      "CHN_threat": [
-        {
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869783",
-          "goldstein": 7.0,
-          "mentions": 1,
-          "actor1": "CHINESE",
-          "actor2": "TAIWAN",
-          "event_code": "046",
-          "title": null,
-          "days_ago": 1
         },
         {
-          "url": "https://timesofindia.indiatimes.com/world/us/our-taiwan-policy-unchanged-us-rejects-chinas-inaccurate-account-of-trump-xi-talks/articleshow/136837091.cms",
-          "goldstein": 1.9,
-          "mentions": 6,
-          "actor1": "CHINESE",
-          "actor2": "TAIWAN",
-          "event_code": "042",
-          "title": "Access Denied",
-          "days_ago": 2
-        }
-      ],
-      "USA_threat": [
-        {
-          "url": "https://focustaiwan.tw:443/politics/202612170023",
-          "goldstein": 0.0,
-          "mentions": 4,
-          "actor1": "THE WHITE HOUSE",
-          "actor2": "TAIWAN",
-          "event_code": "010",
-          "title": null,
-          "days_ago": 3
-        },
-        {
-          "url": "https://www.wral.com/news/ap/politics-nvidia-chief-affairs-testimony/",
-          "goldstein": 0.0,
+          "url": "https://econotimes.com/Trump-s-Taiwan-Chip-Remarks-Draw-Response-From-Island-s-Foreign-Ministry-1788163",
+          "goldstein": -2.0,
           "mentions": 1,
-          "actor1": "NVIDIA",
+          "actor1": "CHINA",
           "actor2": "TAIWAN",
-          "event_code": "015",
+          "event_code": "110",
           "title": null,
-          "days_ago": 4
+          "days_ago": 0
         }
       ],
       "CHN_response": [
         {
-          "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398",
-          "goldstein": -2.0,
-          "mentions": 6,
-          "actor1": "TAIWAN",
-          "actor2": "BEIJING",
-          "event_code": "016",
-          "title": null,
-          "days_ago": 1
-        },
-        {
-          "url": "https://www.inquisitr.com/us-disputes-china-trump-taiwan-quote/",
+          "url": "https://www.abc.com.py/nacionales/2026/12/20/el-pulso-militar-de-china-por-taiwan-se-traslado-a-su-costa-oriental/",
           "goldstein": -2.0,
           "mentions": 10,
           "actor1": "TAIWAN",
-          "actor2": "BEIJING",
-          "event_code": "016",
-          "title": "Just a moment...",
-          "days_ago": 2
+          "actor2": "CHINESE",
+          "event_code": "090",
+          "title": "El pulso militar de China por Taiwán se trasladó a su costa oriental - Nacionales - ABC Color",
+          "days_ago": 0
+        },
+        {
+          "url": "https://focustaiwan.tw/politics/202612200011",
+          "goldstein": -0.4,
+          "mentions": 1,
+          "actor1": "TAIWAN",
+          "actor2": "CHINA",
+          "event_code": "012",
+          "title": null,
+          "days_ago": 0
         }
       ],
-      "USA_response": []
+      "USA_response": [],
+      "USA_threat": []
     },
     "military": {
       "CHN_threat": [
@@ -2303,9 +2265,79 @@
         }
       ]
     },
+    "diplomatic": {
+      "CHN_threat": [
+        {
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869783",
+          "goldstein": 7.0,
+          "mentions": 1,
+          "actor1": "CHINESE",
+          "actor2": "TAIWAN",
+          "event_code": "046",
+          "title": null,
+          "days_ago": 1
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/world/us/our-taiwan-policy-unchanged-us-rejects-chinas-inaccurate-account-of-trump-xi-talks/articleshow/136837091.cms",
+          "goldstein": 1.9,
+          "mentions": 6,
+          "actor1": "CHINESE",
+          "actor2": "TAIWAN",
+          "event_code": "042",
+          "title": "Access Denied",
+          "days_ago": 2
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "https://www.prokerala.com/news/articles/a1850894.html",
+          "goldstein": -2.0,
+          "mentions": 6,
+          "actor1": "TAIWAN",
+          "actor2": "BEIJING",
+          "event_code": "112",
+          "title": null,
+          "days_ago": 1
+        },
+        {
+          "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398",
+          "goldstein": -2.0,
+          "mentions": 6,
+          "actor1": "TAIWAN",
+          "actor2": "BEIJING",
+          "event_code": "016",
+          "title": null,
+          "days_ago": 1
+        }
+      ],
+      "USA_threat": [
+        {
+          "url": "https://focustaiwan.tw:443/politics/202612170023",
+          "goldstein": 0.0,
+          "mentions": 4,
+          "actor1": "THE WHITE HOUSE",
+          "actor2": "TAIWAN",
+          "event_code": "010",
+          "title": null,
+          "days_ago": 3
+        },
+        {
+          "url": "https://www.wral.com/news/ap/politics-nvidia-chief-affairs-testimony/",
+          "goldstein": 0.0,
+          "mentions": 1,
+          "actor1": "NVIDIA",
+          "actor2": "TAIWAN",
+          "event_code": "015",
+          "title": null,
+          "days_ago": 4
+        }
+      ],
+      "USA_response": []
+    },
     "supply": {
       "USA_threat": [],
       "CHN_response": [],
+      "USA_response": [],
       "CHN_threat": [
         {
           "url": "https://www.levelup.com/noticias/gta-6-es-uno-de-los-mejores-titulos-del-ano-pero-sufrio-mas-censura-en-este-pais-y-sus-fans-quieren-boicotearlo-por-un-detalle-de-su-mundo-abierto/",
@@ -2317,14 +2349,13 @@
           "title": "GTA 6 es uno de los mejores títulos del año, pero sufrió más censura en este país y sus fans quieren boicotearlo por un detalle de su mundo abierto | LEVEL UP",
           "days_ago": 3
         }
-      ],
-      "USA_response": []
+      ]
     }
   },
   "commentary": {
-    "ko": "중국에서 대만으로의 관계에서 공급망 채널이 긴장 쪽으로 +2.66 상승했다. GTA 6 게임의 검열 관련 보도가 이를 주도했다. 같은 방향에서 군사 채널은 +0.06으로 보합을 유지했으며, 킹먼 공항 항공편 안전 협정 관련 보도가 긴장도를 높였다. 대만에서 중국으로의 관계에서는 전체 지수가 -0.45 하락하여 협력 쪽으로 움직였다. 중국 동부 해역 군사 활동 관련 보도가 긴장을 더했으나, 대만-미국 관계는 미국에서 대만으로의 채널에서 협력 쪽으로 -1.28 하락했다.",
-    "en": "In the China-to-Taiwan direction, the supply chain channel rose +2.66 toward tension, driven primarily by reports on GTA 6 game censorship. The military channel remained stable at +0.06, with coverage of the Kinmen airport flight safety agreement contributing to heightened tension. The Taiwan-to-China direction saw the overall index decline -0.45 toward cooperation. Reports on military activity near China's eastern coast added tension. The US-to-Taiwan channel in the US-Taiwan relationship declined -1.28 toward cooperation.",
-    "zh": "中國對臺灣方向的公供鏈通道上升+2.66，朝向緊張。GTA 6遊戲審查相關報導為主要驅動力。軍事通道保持穩定，+0.06，金門機場航班安全協議相關報導提升了緊張度。臺灣對中國方向的整體指數下降-0.45，趨向合作。中國東部海域軍事活動報導增加了緊張。美國對臺灣方向在美臺關係中下降-1.28，趨向合作。",
+    "ko": "중국에서 대만으로의 관계에서 긴장이 높아졌다. 공급망 채널이 어제 대비 2.66 상승하여 +0.74를 기록했는데, 이는 GTA 6 게임 검열 관련 보도가 긴장 기여도 +8.0으로 영향을 미쳤기 때문이다. 군사 채널도 측정되고 있으며 +0.61의 값을 유지 중인데, 금문 항로 안전협정 관련 보도(긴장 기여도 +6.5)가 이를 뒷받침하고 있다. 전체 채널은 어제 대비 0.45 상승하여 +0.40을 기록했다. 대만에서 중국으로의 관계는 전체 채널에서 +0.65, 외교 채널에서 어제 대비 0.45 상승하여 +0.48을 나타냈으며, 중국 해역 감시 보도(긴장 기여도 +2.0)가 오늘의 움직임을 주도했다. 한편 미국과의 관계는 양방향 모두 측정 증거가 없어 평가하기 어렵다.",
+    "en": "Tensions in China-to-Taiwan relations rose, with the supply chain channel climbing 2.66 points to +0.74 yesterday against today, driven by GTA 6 censorship coverage (tension contribution +8.0). The military channel remains at +0.61, supported by reports on the Kinmen airport safety agreement (tension contribution +6.5). The overall channel rose 0.45 points to reach +0.40. Taiwan-to-China relations showed +0.65 overall and +0.48 in the diplomatic channel, which rose 0.45 points, with reports on Chinese vessel detection (tension contribution +2.0) driving today's movement. Meanwhile, U.S. relations lack measured evidence on both sides and are difficult to assess.",
+    "zh": "中國對臺灣方向的關係緊張度上升。公供鏈管道相比昨日上升2.66，今日達+0.74，受GTA 6遊戲審查報導驅動（緊張貢獻度+8.0）。軍事管道維持+0.61，金門航線安全協議報導予以支撐（緊張貢獻度+6.5）。整體管道上升0.45至+0.40。臺灣對中國方向呈現整體+0.65及外交管道+0.48，外交管道相比昨日上升0.45，今日由中國艦隊偵測報導主導（緊張貢獻度+2.0）。美國方向雙向均缺乏今日量測證據，難以評估。",
     "sources": [
       {
         "url": "https://www.levelup.com/noticias/gta-6-es-uno-de-los-mejores-titulos-del-ano-pero-sufrio-mas-censura-en-este-pais-y-sus-fans-quieren-boicotearlo-por-un-detalle-de-su-mundo-abierto/",
@@ -2352,7 +2383,7 @@
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-20T07:08:18.728230",
+    "generated_at": "2026-12-20T17:57:11.134173",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }

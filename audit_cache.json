@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "prompt_version": 3,
-  "saved_at": "2026-12-20T07:07:44.843545",
+  "saved_at": "2026-12-20T17:56:17.250222",
   "entries": {
     "https://cyprusnews.eu/strategist/i-taivan-paredose-ston-agorasti-kineziko-vythokoro-pou-eiche-kataschesei-to-2022/|080|pos": {
       "ok": false,
@@ -1051,6 +1051,174 @@
         "c2": null,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 싱가포르의 수출 통계에 관한 것으로, 대만과 미국 간의 직접적인 국가 간 사건(군사행동, 외교갈등, 안보 위협 등)을 다루지 않으며, 대만과 미국이 행위자로서 상호작용하는 내용이 없습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://biz.chosun.com/international/international_general/2026/12/20/2V7KQDIEXFCDHADQW7DLOYK53A/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "대만, 트럼프 ‘반도체 생산지 중국산’ 발언에 반발 - 조선비즈",
+      "text_len": 836,
+      "paragraph_1": "도널드 트럼프 미국 대통령이 대만에서 생산되는 반도체를 중국산이라고 언급한 것에 대해 대만 정부가 공개적으로 반발했다.",
+      "paragraph_2": "20일 대만 중앙통신사 등에 따르면 대만 외교부는 입장문을 통해 \"중화민국 대만과 중화인민공화국은 서로 종속되지 않는다\"며 \"대만은 대만, 대만산(Made in Taiwan)은 대만산\"이라고 강조했다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국 대통령의 발언과 미국-중국, 미국-대만 간의 외교 갈등이며, 대만-중국 간 직접적인 안보 행위(군사 위협, 영공 침범 등)나 상호작용이 없습니다. 조건2: 아니오 — 기사의 실제 논조는 대만이 미국 대통령의 발언에 \"공개적으로 반발\"하고 \"반박\"하는 갈등 상황이므로, GoldsteinScale +6.4(협력적/긍정적)와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan–Japan Economic Pact Complicates Beijing’s Tech Ambitions: Analysts | The Epoch Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan and Japan’s new economic pact is a blow to Beijing that could limit its access to cutting-edge chips and reduce its sway over technology rules in the Indo-Pacific, analysts say.",
+      "paragraph_2": "The pact, officially called the Economic Framework Arrangement, was signed in Tokyo on Dec. 16, according to Taiwan’s Office of Trade Negotiations.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 대만-일본 간의 경제협력 협정이며, 중국은 이에 대한 제3자 반응(항의, 반대 입장)으로만 등장하고, 대만-중국 간의 직접적인 행위(군사행동, 위협, 충돌)는 없습니다. 조건2: 아니오 — 대만-일본 관계의 논조는 우호적·협력적(경제협력, 기술협력 강화)이며, 부정적 논조는 중국이 이를 보고 항의한 반응에서만 나옵니다. 조건3: 아니오 — 부정적 논조의"
+      }
+    },
+    "http://www.bignewsnetwork.com/news/279515140/trump-sparks-backlash-by-referring-to-taiwan-as-china|110|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump sparks backlash by referring to Taiwan as China",
+      "text_len": 2500,
+      "paragraph_1": "The US president said semiconductors produced on the island were \"made in China\" while discussing Washington's restrictions on advanced chip exports to Beijing",
+      "paragraph_2": "US President Donald Trump has drawn sharp criticism after blurring the distinction between Taiwan and mainland China. He made the remark while discussing US restrictions on advanced chip exports to Beijing and the self-governing island's role in global semiconductor production.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심 사건은 미국 대통령 트럼프의 발언이며, 대만과 중국 간의 직접적인 행위(군사행동, 위협, 제재 등)가 아니라 제3국(미국)의 언사가 주된 내용입니다. 조건2: 예 — 기사의 논조는 트럼프의 발언이 대만의 주권을 훼손하고 미국의 대만 지지 신뢰도를 감소시킨다는 점에서 갈등적/부정적입니다. 조건3: 아니오 — 부정적 논조의 주체가 미국 대통령, 국제 분석가, 대만"
+      }
+    },
+    "https://www.theepochtimes.com/china/taiwan-says-trump-xi-summit-offered-little-substance-warns-beijing-is-distorting-us-policy-6139185|040|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan Says Trump–Xi Summit Offered Little Substance, Warns Beijing Is Distorting US Policy | The Epoch Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan views President Donald Trump’s meeting with Chinese leader Xi Jinping on Dec. 15 as an effort to contain tensions between Washington and Beijing rather than a breakthrough in their rivalry. An official in Taipei warns that Beijing is using the summit to misrepresent the U.S. position on Taiwan.",
+      "paragraph_2": "Shen You-chung, deputy minister of Taiwan’s Mainland Affairs Council, said on Dec. 18 that the fourth Trump–Xi meeting this year produced few substantive results and did little to resolve the underlying differences between the two powers.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 사건은 미국-중국 정상회담이며, 대만은 그 회담에서 자신이 어떻게 표현되었는지에 대해 반응하는 제3자 입장에서만 등장하므로 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 협력 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 논조는 대만이 중국의 왜곡을 경고하고, 미국 국무부가 베이징의 주장을 반박하는 등 갈등적·대립적 내용이므로, Golds"
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869816|042|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "The CCP does not keep its promises - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "December 12, sometimes called “Double 12,” was the 90th anniversary of the Xian Incident (西安事變), when Chinese Nationalist Party (KMT) officer Zhang Xueliang (張學良) took KMT leader Chiang Kai-shek (蔣介石) hostage in Xian, China, in 1936. This incident began the Second KMT-Chinese Communist Party (CCP) Cooperation, which ultimately resulted in the Republic of China (ROC) being driven to Taiwan by the CCP, a major turning point for the CCP.",
+      "paragraph_2": "Chinese People’s Political Consultative Conference (CPPCC) National Committee Chairman Wang Huning (王滬寧) recently praised Zhang as a hero of the CCP during a speech.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 1936년 西安事變과 그 역사적 배경, CCP의 약속 위반 등 역사적 사건들을 다루고 있으며, 현재 西安과 대만 사이의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 논조는 CCP의 약속 불이행, 배신, 역사적 거짓을 비판하는 강하게 부정적인 내용이지만, GDELT 코드 GoldsteinScale +1.9는"
+      }
+    },
+    "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety|141|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
+      "text_len": 2500,
+      "paragraph_1": "Sign up now: Get insights on Asia's fast-moving developments",
+      "paragraph_2": "The construction site of the Xiamen section of the Xiamen-Kinmen bridge, which will link Xiamen island to the new Xiamen Xiang’an International Airport.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 대만과 중국 간 신공항 주변 항공안전 협정이라는 양국 정부 간 직접적인 사건을 다루고 있으며, 중국의 연안경비대 순찰과 대만 해협 일방적 비행로 개설 등 양국 간 직접적인 안보 관련 행위들도 포함하고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 양국이 \"매우 실용적인 소통\"을 하고 비행안전을 위해 \"조정 메커니즘을 엄격히 이행\"하기를 기대하는 등 협력적이고 우호적"
+      }
+    },
+    "https://www.nippon.com/en/articles/-/59273|172|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Statue of Ex-Japan PM Abe Unveiled in Southern Taiwan City | Nippon.com",
+      "text_len": 1000,
+      "paragraph_1": "Published: Dec 20, 2026 18:43",
+      "paragraph_2": "Tainan, Dec. 20 (Jiji Press)--A ceremony to unveil a statue of the late former Japanese Prime Minister Shinzo Abe was held in the city of Tainan in southern Taiwan on Sunday.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 대만과 중국 간의 직접적인 국가급 행위(위협, 무력시위, 영토침범 등)를 다루지 않으며, 오직 대만의 타이난시가 일본 전 총리의 동상을 세운 행사를 보도하고 있고, 중국과의 직접적인 상호작용은 \"중국의 대만 파인애플 금지\"에 대한 과거 맥락일 뿐입니다. 조건2: 아니오 — 기사의 실제 논조는 우호적이고 긍정적입니다(대만-일본 우정 강조, 감사 표현, 동상 헌신 등)"
+      }
+    },
+    "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions|016|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taipei and Shanghai hold annual forum amid rgional tensions | News.az",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 대만-중국 간 직접적인 갈등 행위(군사훈련, 위협, 영공침범 등)가 실제로 다루어지고 있는지 확인할 수 없습니다. 조건2: 아니오 — 제목은 \"연례 포럼 개최\"로 협력적 활동을 나타내며, 이는 갈등적/부정적 코드(GoldsteinScale: -2.0)와 불일치합니다. 조건3: 아니오 — 기사 본문 전체가 제공되지 않아 부정적 논조의 출처(두 나라"
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/21/2003869817|100|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "India’s military supply chain dilemma is Taiwan’s opportunity - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "India’s ambition to become a self-reliant military power must confront an uncomfortable reality: Weapons manufactured domestically might depend on components produced in the country that poses one of its biggest strategic challenges — China.",
+      "paragraph_2": "The Indian military is taking steps to address this vulnerability. Procurement requests indicate that the armed forces are increasingly looking beyond the conventional definition of indigenous manufacturing to examine the origins of individual components used in military equipment.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 인도의 군사 공급망 문제와 대만의 상업적 기회를 다루고 있으며, 대만과 중국 사이의 직접적인 국가급 행위(위협, 무력시위, 침범, 군사훈련 등)를 다루고 있지 않다. 조건2: 예 — 기사의 논조는 중국의 공급망 의존성과 보안 위험을 부정적으로 묘사하고 있으며, 이는 \"갈등적/부정적\" 코드와 일치한다. 조건3: 해당 없음 — 조건1을 충족하지 못했으므로 조건3의 평가"
+      }
+    },
+    "http://eng.chinamil.com.cn/2025xb/O_251451/16507035.html|112|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump singles out Taiwan again, leaving DPP rattled and scrambling to respond - China Military",
+      "text_len": 2500,
+      "paragraph_1": "Delusions shattered. Illustration: Liu Rui/GT",
+      "paragraph_2": "On Friday, local time, US President Donald Trump, when addressing US export controls on advanced semiconductors, repeatedly emphasized that chips were made in China - \"They're made in Taiwan, to be exact - they're made in China.\" His remarks have sent the already uneasy Democratic Progressive Party (DPP) authorities in Taiwan into a state of panic. Some analysts on the island believe that Trump's latest remarks, coming just days after he said that the US does not support the views and actions of the leader of the Taiwan region, were no slip of the tongue and could signal a shift in Washington's actual attitude toward the Taiwan authorities.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프 미국 대통령의 발언과 그에 대한 대만 DPP의 반응이며, 대만과 중국 간의 직접적인 행위(군사행동, 위협, 충돌 등)가 아니라 미국이라는 제3국의 정책 발언과 그에 대한 대만의 국내 정치적 반응입니다. 조건2: 예 — 기사의 논조는 대만 당국의 \"패닉\", \"당황\", \"망신\", \"불안감\" 등으로 표현되는 명확한 부정적·갈등적 맥락으로 일치합니다. 조건3"
+      }
+    },
+    "https://www.independent.co.uk/news/world/americas/us-politics/trump-taiwan-china-comments-chips-b3105774.html|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump blasted for ‘troubling’ comments referring to Taiwan as China | The Independent",
+      "text_len": 2500,
+      "paragraph_1": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+      "paragraph_2": "Already a member? Log in",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 트럼프 대통령의 발언이 대만을 중국의 일부로 언급한 것에 대한 비판을 다루고 있으나, 미국이나 대만 정부가 상대방을 겨냥한 직접적인 군사행위·위협·제재 등을 한 사건이 아니라 단순한 언급 논쟁입니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프 발언 자체를 비판하는 내용이므로 부정적이나, 이는 미국-대만 간의 갈등적 행위가 아니라 미국 내 정치 논쟁 및 대만의 항"
+      }
+    },
+    "https://newpost.gr/eidiseis/ipa-kina-i-anametrisi-poy-tha-kathorisei-ton-21o-aiona-i-machi-gia-tin-pagkosmia-kyriarchia-kai-oi-nees-isorropies-ischyos/|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "ΗΠΑ – Κίνα: Η αναμέτρηση που θα καθορίσει τον 21ο αιώνα – Η μάχη για την παγκόσμια κυριαρχία και οι νέες ισορροπίες ισχύος - Newpost.gr",
+      "text_len": 2500,
+      "paragraph_1": "Πίσω από τις χειραψίες Τραμπ και Σι Τζινπίνγκ, ένας πολυδιάστατος ανταγωνισμός βρίσκεται σε πλήρη εξέλιξη – Τεχνητή νοημοσύνη, ημιαγωγοί, σπάνιες γαίες, Ταϊβάν και εμπορικοί δρόμοι διαμορφώνουν τη νέα γεωπολιτική πραγματικότητα",
+      "paragraph_2": "Πίσω από τις χειραψίες Τραμπ και Σι Τζινπίνγκ, ένας πολυδιάστατος ανταγωνισμός βρίσκεται σε πλήρη εξέλιξη – Τεχνητή νοημοσύνη, ημιαγωγοί, σπάνιες γαίες, Ταϊβάν και εμπορικοί δρόμοι διαμορφώνουν τη νέα γεωπολιτική πραγματικότητα",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-중국 간의 전략적 경쟁을 다루고 있으며, 대만은 경쟁의 쟁점 영역으로만 언급될 뿐 미국과 대만 간의 직접적인 양자 사건(군사행동, 외교회담, 협력 등)을 구체적으로 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 미국-중국 간의 \"다차원적 경쟁(multidimensional competition)\"과 \"장기적 대립(long-term confron"
       }
     }
   }
