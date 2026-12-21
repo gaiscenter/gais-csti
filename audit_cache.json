@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "prompt_version": 3,
-  "saved_at": "2026-12-21T07:55:12.126344",
+  "saved_at": "2026-12-21T21:51:17.954352",
   "entries": {
     "https://www.the-messenger.com/news/world/article_e1721888-8553-53e0-9e2a-09af305efd51.html|046|pos": {
       "ok": false,
@@ -1037,6 +1037,300 @@
         "c2": true,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 싱가포르의 수출 통계를 다루고 있으며, 대만과 미국 간의 직접적인 국가급 행위(군사행동, 외교적 상호작용, 안보 관련 행동)를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 경제 데이터(수출 증감)를 보도하는 것으로, 긍정적 코드(GoldsteinScale +6.4)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.asiaone.com:443/world/trumps-made-china-comments-taiwanese-chips-raise-questions-about-us-policy|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about US policy, World News - AsiaOne",
+      "text_len": 2500,
+      "paragraph_1": "BEIJING — US President Donald Trump described chips manufactured in Taiwan as \"made in China.\"",
+      "paragraph_2": "His choice of words has left some wondering whether it was a slip of the tongue or a sign of a shift in how his administration views Taiwan, the self-governing island that China claims as its own.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 트럼프 대통령의 언급과 그에 대한 해석을 다루고 있으며, 중국-대만 간의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)가 아니라 미국 대통령의 발언과 그 정책적 의미에 관한 보도입니다. 조건2: 아니오 — 기사의 실제 논조는 긴장과 갈등을 담고 있습니다(중국의 \"대만 독립 분리주의 세력에 대한 타격\", 대만의 \"밀어붙임\", 정책 방향의 불확실성 등)는 "
+      }
+    },
+    "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety|080|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
+      "text_len": 2500,
+      "paragraph_1": "Your 2026 recap is here: Explore ST Rewind now",
+      "paragraph_2": "The construction site of the Xiamen section of the Xiamen-Kinmen bridge, which will link Xiamen island to the new Xiamen Xiang’an International Airport.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만과 중국 간 신공항 운항 안전을 둘러싼 직접적인 양자 협상과 합의를 다루고 있으며, 양측 정부 간 공식 협력을 중심 사건으로 다룬다. 조건2: 예 — 기사의 실제 내용은 양측이 항공 안전 문제를 \"실용적으로 소통\"하고 \"협력 메커니즘\"에 합의한 것으로, GoldsteinScale의 긍정적 점수(+5.0)와 일치한다. 최종: 예"
+      }
+    },
+    "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions|016|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taipei and Shanghai hold annual forum amid rgional tensions | News.az",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 타이베이와 상하이 간 포럼의 실질적 내용과 대만-중국 간 직접적 갈등 행위 여부를 확인할 수 없습니다. 조건2: 아니오 — 제목의 \"regional tensions\" 표현만으로는 기사의 실제 논조가 갈등적인지, 아니면 긴장 속에서의 협력(포럼 개최)을 다루고 있는지 판단할 수 없습니다. 조건3: 아니오 — 기사 본문이 불완전하여 부정적 논조의 출"
+      }
+    },
+    "https://focustaiwan.tw:443/society/202612210024|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Doctors trained to treat newborns help save Taipei Zoo orangutan - Focus Taiwan",
+      "text_len": 2500,
+      "paragraph_1": "Taipei, Dec. 21 (CNA) A premature orangutan at Taipei Zoo has survived a life-threatening respiratory condition after veterinarians teamed up with doctors trained in human neonatal intensive care, the zoo said Monday.",
+      "paragraph_2": "The female Bornean orangutan, Yi Bao (乙寶), previously known as Da Bao (大寶), was discharged on Oct. 19 and moved to a conservation area of the zoo closed to visitors, where keepers continue to monitor her health and development, the zoo said in a statement.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 이 기사는 대만 국립대학 병원의 의료진이 대만 동물원의 오랑우탄을 치료한 사건으로, 대만과 미국 정부/국가 간의 국가급 행위자 사건이 아니라 의료 기술 협력에 관한 개별 사례입니다. 조건2: 예 — 기사의 실제 논조는 의료 전문가들 간의 협력을 통한 생명 구조로, GoldsteinScale의 긍정적 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "The Jensen Huang Witch Hunt - The American Conservative",
+      "text_len": 2500,
+      "paragraph_1": "The Nvidia boss’s detractors rely on suspect premises to advance nefarious agendas.",
+      "paragraph_2": "The narrative against Jensen Huang increasingly resembles an old car in need of maintenance. That is to say, the more it whines, screeches and fumes, the more you suspect the wheels are about to fall off.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 젠슨 황(개인 사업가)과 미국 언론/정치인의 갈등을 다루고 있으며, 대만 정부나 대만-미국 국가 간 사건이 아니라 미국-중국 간 첩보 의혹과 엔비디아 경영진 개인을 겨냥한 미국 내부 논쟁입니다. 조건2: 아니오 — 기사의 실제 논조는 젠슨 황에 대한 \"마녀사냥\"과 미국 언론의 부정확한 보도를 비판하는 갈등적/부정적 내용이므로, GoldsteinScale +2.8(협"
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869764|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "EDITORIAL: A tale of four cities - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taipei Mayor Chiang Wan-an (蔣萬安) on Wednesday last week hosted this year’s Taipei-Shanghai Twin-City Forum in Taipei. It was the second time Chiang hosted the forum in Taipei. The Chinese side was represented by Shanghai Vice Mayor Lu Shan (盧山), attending for the first time.",
+      "paragraph_2": "In terms of the forum’s political messaging and its assessment from within Taiwan, we have all been here before.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만-중국 간 직접적인 안보 사건(중국 군함·전투기의 대만 주변 작전)을 중심으로 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 군사 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 비판적이고 회의적입니다(포럼의 \"실질 부족\", \"위선성 노출\", 군사 위협 계속 등을 지적). GoldsteinScale +2.8(협력적/긍정적)은 기사의 실제 내용과 불일치합니"
+      }
+    },
+    "https://www.advance.hr/telegrafska-zica/azija/tajvan/2026/12/21/trump-tajvanske-cipove-proglasio-kineskima-iz-tajpeja-mu-porucili-tajvan-je-tajvan|054|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump tajvanske čipove proglasio kineskima, iz Tajpeja mu poručili \"Tajvan je Tajvan\" | advance.hr",
+      "text_len": 1073,
+      "paragraph_1": "Američki predsjednik Donald Trump izazvao je brojne kritike nakon što je, govoreći o američkim ograničenjima izvoza naprednih čipova u Kinu, u nekoliko navrata izjednačio Tajvan i kontinentalnu Kinu. \"Da budem precizan, proizvode se na Tajvanu. Proizvode se u Kini\", rekao je novinarima u petak u Mar-a-Lagu, ocijenivši kako je \"prilično ludo\" ograničavati izvoz čipova u zemlju koja ih proizvodi.",
+      "paragraph_2": "\"Tajvan je Tajvan\" , odgovorilo je tajvansko ministarstvo vanjskih poslova, ističući kako oznaka \"Made in Taiwan\" znači upravo to – proizvedeno na Tajvanu. William Yang, analitičar Međunarodne krizne skupine, upozorio je da Trumpove riječi ostavljaju dojam da Washington priznaje Tajvan kao dio Kine.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 핵심은 트럼프가 대만 칩을 중국 칩으로 표현한 발언과 그에 대한 대만의 외교적 반박이며, 이는 미국-대만 간의 직접적인 국가급 행위(군사행동, 위협, 안보 침해 등)가 아니라 언론 보도에 대한 의견 차이입니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 발언이 대만-미국 관계에 부정적 영향을 미치는 \"논란의 소지가 있는\" 내용이며, 이는 협력적/긍정적 성격과 "
+      }
+    },
+    "https://www.livemint.com/news/world/okinawa-at-the-centre-of-china-taiwan-tensions-why-japan-is-expanding-its-military-presence-11797859801942.html|052|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Okinawa at the centre of China-Taiwan tensions: Why Japan is expanding its military presence | Today News",
+      "text_len": 2500,
+      "paragraph_1": "Japan is accelerating its military build-up across the strategically important Okinawa island chain as concerns grow over a possible Chinese military move against Taiwan, bringing the southwestern Japanese islands closer to the centre of an increasingly tense regional security environment.",
+      "paragraph_2": "Okinawa, located near Taiwan and the East China Sea, is becoming a critical component of Tokyo's defence strategy, serving as a military outpost for Japan and a major staging ground for US forces in the region.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 일본의 군사 증강과 오키나와 군사 전개에 관한 것이며, 미국-대만 간의 직접적인 국가급 행위(미사일 발사, 무력시위, 영공·영해 침범, 위협, 훈련 등)를 다루고 있지 않고 대만은 사건의 맥락에서만 언급될 뿐입니다. 조건2: 아니오 — 기사는 중국의 대만 공격 가능성, 군사적 긴장, 갈등 우려 등 충돌과 위협의 맥락을 다루고 있으나, GoldsteinS"
+      }
+    },
+    "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945|036|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
+      "text_len": 2500,
+      "paragraph_1": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead",
+      "paragraph_2": "The chipmaking industry logged a huge rise in revenue last quarter thanks to AI, but a bumpier road lies ahead thanks to growing US export restrictions and high prices killing consumer demand.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 반도체 산업의 수익 성장과 미국의 수출 규제라는 글로벌 차원의 사건을 다루고 있으며, 대만(TSMC 언급)과 대만-미국 간의 직접적인 국가급 상호작용(군사행동, 외교 갈등, 안보 위협 등)을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 논조는 불확실성, 수출 규제 강화, 소비자 수요 감소 등 부정적 요소들을 강조하고 있으며, +4.0의 긍정적 코드와 불일"
+      }
+    },
+    "https://www.openpr.com/news/4721555/3d-ic-market-projected-to-reach-usd-81-73-billion-by-2035-growing|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "3D IC Market Projected to Reach USD 81.73 Billion by 2035, Growing",
+      "text_len": 2500,
+      "paragraph_1": "Polaris Market Research has released a new industry study estimating the global 3D IC market at USD 20.60 billion in 2026, with the market on track to touch USD 81.73 billion by 2035 at a CAGR of 16.4% across the forecast window.",
+      "paragraph_2": "Demand for 3D integrated circuits is being pulled forward by AI accelerators and data center servers, which need far more memory bandwidth than planar packaging can supply. Foundries, memory makers and outsourced packaging providers are stacking memory and logic vertically to raise bandwidth while limiting board area and power draw, and packaging capacity is increasingly being sited alongside fabs.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 글로벌 3D IC 시장 전망에 관한 산업 분석이며, 대만과 미국 정부/국가급 행위자 간의 직접적인 사건(군사행동, 외교적 대응, 안보 관련 행위)을 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 산업 협력, 공급망 통합, 기술 협력 등 경제적 협력 내용으로 긍정적이며, GoldsteinScale +3.0(협력적/긍정적)과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.koreaherald.com/article/10976433|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - The Korea Herald",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 트럼프 대통령의 언어 선택에 대한 정책 해석 논쟁이며, 미국과 대만 간의 직접적인 국가급 행위(군사행동, 외교조치, 안보 직접 영향 등)를 다루고 있지 않다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 모호한 발언으로 인한 대만 정책 불확실성, 중국의 긍정적 해석, 대만의 방어적 반발 등 긴장 상황을 다루고 있으며, GoldsteinScale +3"
+      }
+    },
+    "http://www.hngnews.com/nation_world/ap-news-summary-at-4-21-a-m-est/article_7b17eb06-cc6b-5cdf-95ab-9d63b45bcb63.html|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "AP News Summary at 4:17 p.m. EST | Nation & World | hngnews.com",
+      "text_len": 2500,
+      "paragraph_1": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+      "paragraph_2": "JERUSALEM (AP) — Israel's new prime minister, Gadi Eisenkot, meets U.S. President Donald Trump on Tuesday in Florida. This is his first major international appearance since taking office on Dec. 10. Eisenkot, a former military chief, leads a fragile government after ousting Benjamin Netanyahu. He aims to restore bipartisan U.S. support and address Israel's international isolation. The meeting is expected to cover contentious issues like Iran and Gaza. Eisenkot has said Israel supports the U.S. ceasefire plan for Gaza and plans to eliminate Hamas' military capabilities. Domestically, his government is reversing some of Netanyahu's unpopular policies, including judicial reforms.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 이스라엘-미국, 미국 국내 사건, 태평양 북서부 날씨 등을 다루고 있으며, 대만과 미국 간의 국가급 행위나 상호작용을 전혀 언급하지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.newsday.com/news/nation/china-taiwan-trump-us-chips-ai-r77152|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about US policy - Newsday",
+      "text_len": 2500,
+      "paragraph_1": "In this Jan. 11, 2017 file photo, President-elect Donald Trump speaks during a news conference in the lobby of Trump Tower in New York. China's Foreign Ministry has rejected President-elect Donald Trump's suggestion that he might use support of Taiwan as a bargaining chip in future negotiations between the two sides. Credit: AP/Evan Vucci",
+      "paragraph_2": "BEIJING — U.S. President Donald Trump described chips manufactured in Taiwan as “made in China.”",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Trump의 언어 선택에 대한 해석과 미국 정책 방향에 대한 논의이며, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 협력 등)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이지 않으며, Trump의 발언이 대만 독립 세력에 대한 타격이 될 수 있다는 우려와 정책 변화의 가능성을 다루고 있어 미중 갈등 맥락이 담겨 있습니다. 최종"
+      }
+    },
+    "https://www.newsweek.pl/swiat/chiny-przechytrzyly-trumpa-chodzi-o-komunikat-na-temat-tajwanu/jg710yh|054|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chiny przechytrzyły Trumpa. Chodzi o komunikat na temat Tajwanu | Newsweek",
+      "text_len": 2500,
+      "paragraph_1": "Donald Trump powinien martwić się tym, że Xi Jinping przejrzał jego obsesję na punkcie spotkań na szczycie, które amerykański prezydent traktuje nie jako środek do celu, lecz cel sam w sobie. Dla niego liczy się więc samo spotkanie i wymiana uprzejmości pomiędzy przywódcami.",
+      "paragraph_2": "P rzez medioznawców Barack Obama uznawany jest za pierwszego amerykańskiego prezydenta ery mediów społecznościowych. Trudno jednak zaprzeczyć, że Donald Trump jest jednym z najbardziej medialnie świadomych przywódców naszych czasów.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-중국 간 외교적 커뮤니케이션 불일치에 관한 것으로, 중국-대만 간 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 논조는 중국이 미국을 \"속였다(przechytrzyły)\"고 표현하며 비판적이고 부정적이지만, GDELT 코드는 협력적/긍정적(+6.0)으로 분류되어 있어 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.kmib.co.kr/article/20261221501331|080|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "中 “대만은 美의 바둑돌⋯사석으로 전락할 것” - 국민일보",
+      "text_len": 2500,
+      "paragraph_1": "중국 관영매체가 도널드 트럼프 미국 대통령의 최근 대만 관련 발언을 근거로 미국이 결국 대만을 포기할 수밖에 없다고 주장했다.",
+      "paragraph_2": "중국 관영 환구시보는 21일 ‘미국이 대만을 포기할 수밖에 없는 이유’라는 제목의 사설에서 “현실이 변화하면서 미국의 인식도 바뀌고 있다. 미국이 대만을 포기하는 것은 필연이며 의심할 여지가 없다”고 밝혔다.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 중국 관영매체의 주장과 미국의 반박이며, 대만-중국 간 직접적인 군사행동, 위협, 영토침범 등 국가급 행위자 간의 사건이 아니라 중국이 미국의 대만 정책을 평가하는 논평에 불과합니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 대만 위협, 미국의 대만 포기 주장, 통일 필연성 강조 등 본질적으로 충돌적이고 위협적인 내용이므로 긍정적 협력 내용과 불일"
+      }
+    },
+    "https://www.justsecurity.org/180050/early-edition-december-21-2026/|037|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Early Edition: December 21, 2026",
+      "text_len": 2500,
+      "paragraph_1": "Editor’s Note: Just Security’s Early Edition newsletter will be on hiatus starting Dec. 23, 2026, returning on Monday, Jan. 4, 2027. We look forward to being back with you on our regular schedule in 2027.",
+      "paragraph_2": "Sign up to receive the Early Edition in your inbox here .",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-이란 전쟁, 사우디-후티 갈등, 이스라엘-가자 분쟁 등을 다루고 있으며, 중국과 대만 간의 직접적인 사건이나 행위를 전혀 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://nypost.com/2026/12/21/business/nvidia-ceo-jensen-huang-apologizes-to-staff-again-after-chinese-spy-sex-scandal-i-let-you-down/|186|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia CEO Jensen Huang apologizes to staff again after Chinese spy sex scandal: 'I let you down'",
+      "text_len": 2500,
+      "paragraph_1": "Nvidia CEO Jensen Huang told employees Monday that he had let them down and vowed to tighten safeguards at the AI chip giant after his affair with a woman US officials have linked to Chinese intelligence briefly cost him his job.",
+      "paragraph_2": "“The last several weeks have been incredibly difficult for you and humbling for me,” Huang wrote in a year-end memo obtained by the New York Times.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Nvidia CEO의 개인적 부정행위와 미국 정부의 대응을 다루고 있으며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 위협 등)를 다루고 있지 않습니다. 조건2: 예|아니오 — 적용 불가 (조건1 불충족) 조건3: 예|아니오 — 적용 불가 (조건1 불충족) 최종: 아니오"
+      }
+    },
+    "https://www.bostonglobe.com/2026/12/21/nation/trump-taiwan-chips-comments/|046|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump's comments on Taiwanese chips raise questions",
+      "text_len": 2500,
+      "paragraph_1": "BEIJING (AP) — U.S. President Donald Trump described chips manufactured in Taiwan as “made in China.”",
+      "paragraph_2": "His choice of words has left some wondering whether it was a slip of the tongue or a sign of a shift in how his administration views Taiwan, the self-governing island that China claims as its own.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 트럼프 대통령의 발언에 대한 대만과 중국의 외교적 반응을 다루고 있으며, 대만과 중국 간의 직접적인 군사행동, 위협, 영토침범 등 국가 간 실질적 행위가 아니라 제3국(미국)의 발언에 대한 반응으로서의 외교적 성명에 불과합니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 대만 정책 입장 변화 가능성에 대한 우려, 중국의 긍정적 해석, 대만의 반발 등 갈등적"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869861|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Court rejects detained Changhua speaker’s swearing-in request - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "The Taichung branch of the High Court today rejected an appeal by Chinese Nationalist Party (KMT) Changhua County Council Speaker Hsieh Dien-lin (謝典霖) to attend his swearing-in ceremony with an escort, issuing a final ruling that cannot be appealed further.",
+      "paragraph_2": "Hsieh, who is being held incommunicado in a case involving alleged corruption and other offenses, won re-election as a county councilor last month and plans to seek another term as speaker.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 내 지방자치 행정(台中高等法院의 창화현의원 선서식 허가 거부)을 다루고 있으며, 대만 정부와 중국 정부 간의 국가급 행위나 상호작용이 아니다. 조건2: 예 — 법원의 항소 기각이라는 부정적 판정 내용이 \"갈등적/부정적\" 코드와 논조가 일치한다. 조건3: 예|아니오 — 조건1에서 이미 대만-중국 간 국가급 사건이 아니므로 조건3을 평가할 대상이 없다. 최종: 아"
+      }
+    },
+    "https://focustaiwan.tw:443/business/202612210022|030|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "GlobalWafers shareholders approve sale of bonds to Micron - Focus Taiwan",
+      "text_len": 2500,
+      "paragraph_1": "Taipei, Dec. 21 (CNA) Shareholders of Taiwan-based GlobalWafers Co., the world's third-largest silicon wafer supplier, on Monday approved a plan for the company to issue up to US$500 million in unsecured corporate convertible bonds through a private placement with U.S. memory chipmaker Micron Technology Inc. as the sole subscriber.",
+      "paragraph_2": "The approval was made in an extraordinary general meeting (EGM) of shareholders in Hsinchu.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만과 미국 정부 간의 국가급 행위가 아닌, 대만 기업(GlobalWafers)과 미국 기업(Micron Technology)의 민간 경제거래(채권 발행 및 공급계약)를 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 두 기업 간의 협력적이고 긍정적인 경제 파트너십을 설명하고 있으며, 이는 GoldsteinScale +4.0(협력적/긍정적)과 일치합니다. 최종"
+      }
+    },
+    "https://seekingalpha.com/news/4683646-state-dept-cable-revealed-systemic-industrial-scale-diversion-of-nvidia-chips-to-china---cbs-news|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 국무부가 엔비디아 칩의 중국으로의 불법 반출을 적발한 사건을 다루고 있으며, 대만과 중국 간의 직접적인 국가급 행위나 상호작용이 아니라 미국-중국 간의 기술 수출통제 문제입니다. 조건2: 아니오 — 기사의 실제 논조는 \"불법 반출\", \"산업 규모의 우회\" 등 중국의 규제 위반을 비판하는 부정적·갈등적 내용인데, GDELT가 +6.4의 협력적/긍정적 코드를 부여"
       }
     }
   }
