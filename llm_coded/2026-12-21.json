@@ -1,0 +1,97 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T07:55:53.163516",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 10,
+ "n_coded": 10,
+ "n_relevant": 1,
+ "stats": {
+  "api_calls": 10,
+  "api_failures": 0,
+  "unparseable": 0,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 99324,
+  "input_uncached": 1109,
+  "folded": 0
+ },
+ "articles": {
+  "https://www.the-messenger.com/news/world/article_e1721888-8553-53e0-9e2a-09af305efd51.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 42,
+   "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy | World | the-messenger.com"
+  },
+  "https://www.winnipegfreepress.com/arts-and-life/life/sci-tech/2026/12/21/trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 12,
+   "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy – Winnipeg Free Press"
+  },
+  "http://en.people.cn/n3/2026/1221/c90000-20531236.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Why the US is bound to 'abandon Taiwan' - People's Daily Online"
+  },
+  "https://www.wgauradio.com/news/world/trumps-made-china/KMKWQ26BZUYP7A5N7BPZC4ZABI/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - WGAU"
+  },
+  "https://www.straitstimes.com/singapore/nvidia-ai-chips-booked-in-spore-shipped-from-us-to-other-countries-shanmugam": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Inaccurate to conflate Singapore with Nvidia AI chip smuggling: Minister | The Straits Times"
+  },
+  "https://www.aol.com/articles/nike-says-youll-see-fix-223700000.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Nike says you'll see its fix in stores. Check the sale rack - AOL"
+  },
+  "https://baptistnews.com/article/congress-passes-bill-to-investigate-chinas-alleged-organ-harvesting/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Congress passes bill to investigate China's organ harvesting"
+  },
+  "https://lancasteronline.com/news/world/trump-s-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy/article_08de3d22-e9b8-5e33-a907-769d0a1b1a21.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy | World News | lancasteronline.com"
+  },
+  "https://abcnews.com/Technology/wireStory/trumps-made-china-comments-taiwanese-chips-raise-questions-139084981": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - ABC News"
+  },
+  "https://www.latintimes.com/japan-taiwan-economic-framework-china-protest-603151": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "A Day After a 90-Second Thaw, Japan and Taiwan Sign a Trade Pact — and Beijing Calls It a Red Line"
+  }
+ }
+}
