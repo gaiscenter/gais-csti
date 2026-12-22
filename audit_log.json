@@ -1,8 +1,8 @@
 {
-  "date_audited": "2026-12-21",
-  "generated_at": "2026-12-21T21:51:17.957436",
-  "total_checked": 87,
-  "total_flagged": 78,
+  "date_audited": "2026-12-22",
+  "generated_at": "2026-12-22T07:59:53.655200",
+  "total_checked": 74,
+  "total_flagged": 66,
   "entries": [
     {
       "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-taiwan-wasnt-discussed-much-in-his-meeting-with-chinas-xi/articleshow/136806644.cms",
@@ -18,10 +18,10 @@
       "text_len": 318,
       "cond": {
         "c1": false,
-        "c2": false,
+        "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 중국-대만 간 직접적 상호작용 여부를 판단할 수 없으며, 제목만으로는 트럼프-시진핑 회담에서 대만이 \"많이 논의되지 않았다\"는 제3자 관점의 언급으로 보여 양국 간 직접 행위로 확인되지 않습니다. 조건2: 아니오 — 기사 본문 전체가 제시되지 않아 실제 논조를 판단할 수 없습니다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사는 Trump과 Xi의 만남에서 대만이 \"많이 논의되지 않았다\"는 내용으로, 중국-대만 간의 직접적인 국가급 행위(군사행동, 위협, 협력 등)를 다루지 않고 제3국(미국)의 중재자적 언급에 불과합니다. 조건2: 예 — 대만 문제가 논의되지 않았다는 것은 긴장 완화를 시사하는 긍정적 톤으로 해석될 수 있습니다. 최종: 아니오",
       "unparseable": false,
       "title": "Trump Xi Taiwan meeting: Trump says Taiwan wasn't discussed much in his meeting with China's Xi - The Economic Times",
       "paragraph_1": "Listen to this article in summarized format",
@@ -44,7 +44,7 @@
         "c2": null,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 오길비 PR 그룹의 중국 지역 회장 개인의 경력 종료에 관한 비즈니스 뉴스이며, 대만과 중국 정부/국가 간 행위(군사, 외교, 안보 관련)를 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사는 홍보회사 임원의 개인적 경력 이동에 관한 비즈니스 뉴스이며, 대만과 중국 정부 간의 국가급 행위나 상호작용(군사, 외교, 안보 관련)을 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오",
       "unparseable": false,
       "title": "Ogilvy PR China boss Joe Yu calls time on 27-year tenure | Marketing-Interactive",
       "paragraph_1": "Ogilvy PR China president Joe Yu will step down at the end of December, bringing to a close a 27-year career with the agency spanning Taiwan and mainland China.",
@@ -67,7 +67,7 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 예 — 기사는 미국의 대만에 대한 F-16V 전투기 판매라는 군사지원 행위를 중심으로 다루고 있으며, 중국의 대만에 대한 군사적 위협(매일 전투기 출동, 해안경비대 순찰 확대, 군사훈련)을 직접 언급하고 있어 명확히 대만-중국 간의 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 군사적 긴장, 중국의 위협 증가, 미국의 무기 판매 지연 문제 등 갈등적이고 대립적인 성격이지만, G",
+      "reason": "조건1: 예 — 기사는 미국의 대만에 대한 F-16V 전투기 판매라는 대만-중국 간 직접적인 안보 현안을 다루고 있으며, 중국의 군사적 위협(매일의 전투기 출격, 군사훈련, 해안경비청 활동 확대)도 함께 기술하고 있어 두 국가 간의 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적/대립적입니다(중국의 계속되는 군사위협, 미국의 무기 판매 지연에 대한 의문, 양국 간 근본적 분쟁)인데",
       "unparseable": false,
       "title": "Po ilgo laukimo Taivanas gavo dar tris JAV naikintuvus - LRT",
       "paragraph_1": "PenktadienÄ¯ Taivanas gavo iÅ¡ JAV dar tris naikintuvus F-16V. Ne vienus metus vÄlavÄs jÅ³ pristatymas sukÄlÄ abejoniÅ³ dÄl VaÅ¡ingtono Ä¯sipareigojimÅ³ uÅ¾tikrinti salos saugumÄ.",
@@ -90,7 +90,7 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 예 — 기사는 중국의 대만 침략 야욕, 전투기 출격, 해상 작전 등 중국의 대만을 겨냥한 직접적인 군사 위협과 압박 행위를 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 침략 위협, 군사 압박, 영공 침범 등 갈등과 위협을 주로 다루고 있으나, GDELT가 부여한 GoldsteinScale +7.0(협력적/긍정적)은 이러한 부정적 논조와 불일치합니다. 최종: 아니오",
+      "reason": "조건1: 예 — 기사는 중국의 대만에 대한 침략 야욕, 전투기 출격, 해상 작전 등 중국의 일방적 군사 압박 행위와 대만의 군사훈련을 다루고 있으며, 이는 양국 간 직접적인 안보 갈등을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 침략 위협, 군사 압박, 영공 침범 등 갈등적이고 위협적인 내용이 주를 이루고 있으나, GDELT가 부여한 코드 046과 +7.0(협력적/긍정적",
       "unparseable": false,
       "title": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China | The Citizen",
       "paragraph_1": null,
@@ -113,7 +113,7 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 제공된 기사 본문에서 대만이나 중국-대만 관계에 대한 구체적인 내용이 전혀 나타나지 않으며, 오직 웹사이트 네비게이션과 헤더 정보만 포함되어 있습니다. 조건2: 아니오 — 기사의 실제 본문 내용을 확인할 수 없어 논조 판단이 불가능합니다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 제공된 기사 본문에서 대만이나 대만-중국 관계에 대한 내용을 찾을 수 없으며, 기사는 Trump의 국내외 정책에 관한 의견글일 뿐입니다. 조건2: 아니오 — 기사 본문이 제시되지 않아 실제 논조를 확인할 수 없습니다. 최종: 아니오",
       "unparseable": false,
       "title": "Constrained at home, unbound abroad: Trump's final two years",
       "paragraph_1": null,
@@ -136,7 +136,7 @@
         "c2": null,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 Trump의 국내 정치적 제약과 외교정책 자율성에 관한 일반론이며, 대만-중국 간의 직접적인 사건이나 상호작용을 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사는 미국 대통령 트럼프의 국내 정치 제약과 외교 정책 자유도에 관한 일반적인 논의일 뿐, 대만과 중국(시진핑) 간의 직접적인 양자 사건이나 대만을 겨냥한 중국의 구체적 행위(미사일, 군사 활동 등)를 다루고 있지 않습니다. 조건2: 예|아니오 — 기사에 Xi Jinping→Taiwan 간의 협력적/긍정적 상호작용 내용이 전혀 나타나지 않습니다. 최종: 아니오",
       "unparseable": false,
       "title": "Constrained at home, unbound abroad: Trump's final two years",
       "paragraph_1": "Anadolu Ajansı © 2026",
@@ -159,11 +159,34 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 주요 사건은 중국-일본 간의 갈등(일본의 대만과의 무역협정 체결에 대한 중국의 항의)이며, 대만-중국 간 직접 상호작용이 아니라 제3국(일본)을 통한 간접적 언급입니다. 조건2: 아니오 — 기사 내용은 중국의 \"분노한 반응\", \"항의\"(rebuke), \"선을 넘지 말라\"는 경고로 명확히 갈등/충돌 성격이지만, GoldsteinScale +8.0은 협력적/긍정적 방향",
+      "reason": "조건1: 아니오 — 기사의 주요 사건은 중국-일본 간의 갈등(일본의 대만과의 무역협정에 대한 중국의 반발)이며, 중국-대만 간의 직접적인 행위(군사행동, 위협, 영토침범 등)가 아니라 제3국(일본)을 통한 간접적 언급입니다. 조건2: 아니오 — 기사의 실제 논조는 \"중국의 강한 반발\", \"베이징의 주권 주장에 도전\", \"선을 넘지 말라는 요구\" 등 갈등과 긴장을 나타내고 있으나, GDELT가",
       "unparseable": false,
       "title": "China-Japan Row Escalating Over Tokyo-Taipei Trade Deal - Worldnews.com",
       "paragraph_1": "The Chinese government reacted angrily to Japan signing a new economic framework agreement with Taiwan this week, demanding that Tokyo \" stop crossing the line \" and stop challenging Beijing's claims over the sovereignty of the self-ruled island.   The rebuke from China comes just days after a brief exchange between ... read full story",
       "paragraph_2": "Answer for your question of the article will be displayed here ..."
+    },
+    {
+      "url": "https://www.asiaone.com:443/world/trumps-made-china-comments-taiwanese-chips-raise-questions-about-us-policy",
+      "actor1": "CHINESE",
+      "actor2": "TAIWAN",
+      "event_code": "046",
+      "goldstein": 7.0,
+      "mentions": 3,
+      "partner": "CHN",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 이 기사는 미국 트럼프 대통령의 언급이 대만-중국 관계에 미치는 정책적 해석에 관한 것으로, 대만과 중국 간의 직접적인 국가 행위(군사작전, 무력시위, 영토침범, 위협 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이지 않습니다; 미국 정책의 불명확성, 대만의 우려, 중국의 분리주의 세력 압박 주장 등 긴장 관계를 반영하고 있어 Goldstei",
+      "unparseable": false,
+      "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about US policy, World News - AsiaOne",
+      "paragraph_1": "BEIJING — US President Donald Trump described chips manufactured in Taiwan as \"made in China.\"",
+      "paragraph_2": "His choice of words has left some wondering whether it was a slip of the tongue or a sign of a shift in how his administration views Taiwan, the self-governing island that China claims as its own."
     },
     {
       "url": "https://nportal.novosti.rs/vest/142250/vesti/planeta/kina-objavila-detalje-razgovora-s-trampom-moguca-bura-u-sad",
@@ -179,14 +202,14 @@
       "text_len": 2500,
       "cond": {
         "c1": false,
-        "c2": true,
+        "c2": null,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 트럼프-시진핑 정상회담이며, 대만은 중국이 미국 대통령을 통해 대만 지도자를 비판했다는 제3국(미국)을 통한 간접적 언급일 뿐 대만과 중국 간의 직접적인 국가 행위(군사행동, 위협, 충돌 등)가 없습니다. 조건2: 예 — 기사의 논조는 중국의 비판적 주장, 대만의 \"조작된 인식\" 비판 반박, 미국 의회의 잠재적 반발 우려 등으로 갈등적·부",
+      "reason": "조건1: 아니오 — 기사의 중심은 트럼프-시진핑 간의 미중 정상회담이며, 대만은 그 회담에서 언급된 부수적 주제일 뿐 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 충돌 등)를 다루고 있지 않습니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오",
       "unparseable": false,
       "title": "Kinezi objavili detalje razgovora sa Trampom: Mogu izazvati političku buru u SAD",
-      "paragraph_1": "Američki predsednik Donald Tramp spreman je da omogući Kini širi pristup američkim poluprovodnicima, a tokom susreta sa kineskim predsednikom Sijem Đinpingom kritikovao je i politiku tajvanskog čelnika Laija Čing-tea, tvrde kineske vlasti posle večere dvojice predsednika u Trampovom odmaralištu Doral na Floridi. „Tramp je izjavio da su Sjedinjene Američke Države spremne da povećaju izvoz poluprovodnika u Kinu“, objavila je u utorak uvečer kineska državna novinska agencija Sinsua. „Obe se strane složile su se da će sarađivati u sektoru poluvodiča na obostranu korist.“ Iz Vašingtona zasad nije stigla zvanična potvrda tih navoda. Bela kuća nije objavila pojedinosti razgovora dvojice predsednika, a nije ni odmah odgovorila na zahtev za komentar. Prema pisanju kineske agencije, Tramp se na večeri, kojom je zaključen dvodnevni sastanak čelnika zemalja grupe G20, osvrnuo i na politiku tajvanskog predsednika. Kineske vlasti Laija već duže optužuju da nastoji da ostvari formalnu nezavisnost Tajvana, nazivajući ga pritom „rušiteljem mira i izazivačem nevolja“. Sinsua tvrdi da je Tramp kineskom predsedniku poručio kako „Sjedinjene Američke Države ne podržavaju stavove ni postupke čelnika tajvanske regije“. Iz tajvanskog predstavništva u Vašingtonu nisu želeli da komentarišu sadržaj kineskog izveštaja, nego su novinare Politika uputili na saopštenje koje je tajvansko Ministarstvo spoljnih poslova objavilo u sredu. Tajvan je izveštavanje kineskih medija nazvao „manipulacijom percepcijom“, ocenivši da je njegova svrha „dovođenje međunarodne zajednice u zabludu o američkoj politici prema Tajvanu“. Nesuglasice između Pekinga i Vašingtona oko sadržaja razgovora njihovih najviših zvaničnika nisu novost. Posle majskog susreta Trampa i Sija u Pekingu kineska je strana objavila da je američki predsednik pristao da snizi carine na kineske proizvode. Tramp je, s druge strane, ustvrdio da pitanje carina uopšte nije bilo predmet razgovora. Slična situacija dogodila se u septembru, posle državničke posete kineskog predsednika Vašingtonu. Peking je tada najavio da će vojske dve države uskoro potpisati „memorandum o razumevanju o jačanju komunikacije u kriznim situacijama i sprečavanju kriza“. U službenom izveštaju Bele kuće takav sporazum nije se pominjao, piše Politiko. Foto: Liu Bin/Xinhua News/Profimedia Pokažu li se najnovije tvrdnje kineskih vlasti tačnim, Trampovi bi istupi mogli da izazovu snažno protivljenje u američkom Kongresu. Naime, i među republikancima i među demokratama preovlađuje stav da Kini treba ograničiti pristup najnaprednijim poluprovodnicima i odlučnije se suprotstaviti rastućem pritisku Pekinga na Tajvan. Uoči susreta sa Sijem američki je predsednik najavio da će jedna od tema razgovora biti moguća ograničenja razvoja veštačke inteligencije. „Razgovaraćemo o superinteligenciji, o tome želimo li zajedničke zaštitne mere ili ih uopšte ne želimo uvoditi“, rekao je Tramp novinarima. „Ako ih oni uvedu, uvešćemo ih i mi. Ali ako ih oni ne uvedu, ne možemo ni mi.“ Kineska državna agencija u svom izveštaju s večere nije navela da se razgovaralo o veštačkoj inteligenciji. Istovremeno, u američkom Kongresu sve su glasniji zahtevi za postrožavanjem pravila o izvozu poluprovodnika u Kinu. Povod su otkrića o krijumčarskim mrežama preko kojih je Kina uspela da nabavi napredne Nvidijine čipove vredne milijarde dolara, čija bi primena mogla da poveća sposobnosti kineskih oružanih snaga. Republikanski zastupnik iz Mičigena DŽon Mulinar, koji predsedava posebnim odborom Predstavničkog doma za Kinu, i demokratska senatorka iz Masačusetsa Elizabet Voren među članovima su Kongresa koji od republikanskog vođstva traže donošenje tri zakonska predloga. Reč je o predlozima koji već duže čekaju na usvajanje, a kojima bi se dodatno ograničio izvoz američke tehnologije u Kinu. Navodne Trampove kritike na račun tajvanskog predsednika mogle bi da izazovu dodatnu zabrinutost vlasti u Tajpeju, ali i članova američkog Kongresa koji podržavaju Tajvan. I dalje je, naime, neizvesna realizacija prodaje američkog naoružanja vrednog 14 milijardi dolara. Tramp je u maju zaustavio taj posao kako bi ga iskoristio kao „pregovarački adut“ u razgovorima sa kineskim vlastima. U Tajpeju smatraju da im je američko naoružanje nužno za odvraćanje Pekinga od eventualnog vojnog napada. Kina, podsetimo, Tajvan smatra delom svoje teritorije. Pročitajte još \"Sviđa mi se Si, mislim da se sviđam i ja njemu\" 18:57 Konobar pokušao Siju da posluži kafu: Zatekla ga reakcija 11:32 Okreću leđa EU: Na pomolu istorijski dogovor Rusije i Kine 18:29 Tramp liderima: \"Neke od vas ne volim!\" A o Mercu - šok 10:13 Foto: Elvis Barukcic/AFP/Profimedia Susret na Floridi bio je četvrti i poslednji ovogodišnji razgovor američkog i kineskog predsednika u četiri oka. Bela kuća susret je najavila kao „bilateralnu večeru u užem krugu“, posle koje nije bilo predviđeno objavljivanje zvaničnih saopštenja. Američki predsednik je tokom godine nizom susreta sa Sijem pokušavao da popravi odnose Vašingtona i Pekinga, pri čemu je u javnim nastupima često hvalio snagu i inteligenciju kineskog vođe. Odnosi dve privredne sile ozbiljno su narušeni prošlogodišnjim trgovinskim ratom, tokom kojeg su carinske stope dosegle trocifrene iznose, dok je Peking zabranio izvoz kritičnih mineralnih sirovina. Takvi su potezi prouzrokovali velike poremećaje u trgovinskoj razmeni između dve zemalje. (Večernji) Društvo OTAC PREDRAG POPOVIĆ ODGOVORIO POSLANICI STUDENTSKE LISTE: Ako izglasate zakon, oborićemo ga - ovo je zemlja Nemanjića i Svetog Save Sport Novi haos u Olimpijakosu: Dorsi suspendovan posle sukoba sa navijačima, Partizan mu došao glave! BONUS VIDEO: #SAD vesti #Donald Tramp #Si Đinping #Kina vesti #Tajvan vesti #Amerika vesti #Tajpej #Tajpej vesti Komentari 1 OLUJNI UDARI VETRA I VELIKI TEMPERATURNI ŠOK U SRBIJI: Dok se u pojedinim gradovima mrznu na -2, ovde je jutros izmereno čak 14 stepeni",
-      "paragraph_2": "Iz Vašingtona zasad nije stigla zvanična potvrda tih navoda. Bela kuća nije objavila pojedinosti razgovora dvojice predsednika, a nije ni odmah odgovorila na zahtev za komentar. Prema pisanju kineske agencije, Tramp se na večeri, kojom je zaključen dvodnevni sastanak čelnika zemalja grupe G20, osvrnuo i na politiku tajvanskog predsednika. Kineske vlasti Laija već duže optužuju da nastoji da ostvari formalnu nezavisnost Tajvana, nazivajući ga pritom „rušiteljem mira i izazivačem nevolja“. Sinsua tvrdi da je Tramp kineskom predsedniku poručio kako „Sjedinjene Američke Države ne podržavaju stavove ni postupke čelnika tajvanske regije“. Iz tajvanskog predstavništva u Vašingtonu nisu želeli da komentarišu sadržaj kineskog izveštaja, nego su novinare Politika uputili na saopštenje koje je tajvansko Ministarstvo spoljnih poslova objavilo u sredu. Tajvan je izveštavanje kineskih medija nazvao „manipulacijom percepcijom“, ocenivši da je njegova svrha „dovođenje međunarodne zajednice u zabludu o američkoj politici prema Tajvanu“. Nesuglasice između Pekinga i Vašingtona oko sadržaja razgovora njihovih najviših zvaničnika nisu novost. Posle majskog susreta Trampa i Sija u Pekingu kineska je strana objavila da je američki predsednik pristao da snizi carine na kineske proizvode. Tramp je, s druge strane, ustvrdio da pitanje carina uopšte nije bilo predmet razgovora. Slična situacija dogodila se u septembru, posle državničke posete kineskog predsednika Vašingtonu. Peking je tada najavio da će vojske dve države uskoro potpisati „memorandum o razumevanju o jačanju komunikacije u kriznim situacijama i sprečavanju kriza“. U službenom izveštaju Bele kuće takav sporazum nije se pominjao, piše Politiko. Foto: Liu Bin/Xinhua News/Profimedia Pokažu li se najnovije tvrdnje kineskih vlasti tačnim, Trampovi bi istupi mogli da izazovu snažno protivljenje u američkom Kongresu. Naime, i među republikancima i među demokratama preovlađuje stav da Kini treba ograničiti pristup najnaprednijim poluprovodnicima i odlučnije se suprotstaviti rastućem pritisku Pekinga na Tajvan. Uoči susreta sa Sijem američki je predsednik najavio da će jedna od tema razgovora biti moguća ograničenja razvoja veštačke inteligencije. „Razgovaraćemo o superinteligenciji, o tome želimo li zajedničke zaštitne mere ili ih uopšte ne želimo uvoditi“, rekao je Tramp novinarima. „Ako ih oni uvedu, uvešćemo ih i mi. Ali ako ih oni ne uvedu, ne možemo ni mi.“ Kineska državna agencija u svom izveštaju s večere nije navela da se razgovaralo o veštačkoj inteligenciji. Istovremeno, u američkom Kongresu sve su glasniji zahtevi za postrožavanjem pravila o izvozu poluprovodnika u Kinu. Povod su otkrića o krijumčarskim mrežama preko kojih je Kina uspela da nabavi napredne Nvidijine čipove vredne milijarde dolara, čija bi primena mogla da poveća sposobnosti kineskih oružanih snaga. Republikanski zastupnik iz Mičigena DŽon Mulinar, koji predsedava posebnim odborom Predstavničkog doma za Kinu, i demokratska senatorka iz Masačusetsa Elizabet Voren među članovima su Kongresa koji od republikanskog vođstva traže donošenje tri zakonska predloga. Reč je o predlozima koji već duže čekaju na usvajanje, a kojima bi se dodatno ograničio izvoz američke tehnologije u Kinu. Navodne Trampove kritike na račun tajvanskog predsednika mogle bi da izazovu dodatnu zabrinutost vlasti u Tajpeju, ali i članova američkog Kongresa koji podržavaju Tajvan. I dalje je, naime, neizvesna realizacija prodaje američkog naoružanja vrednog 14 milijardi dolara. Tramp je u maju zaustavio taj posao kako bi ga iskoristio kao „pregovarački adut“ u razgovorima sa kineskim vlastima. U Tajpeju smatraju da im je američko naoružanje nužno za odvraćanje Pekinga od eventualnog vojnog napada. Kina, podsetimo, Tajvan smatra delom svoje teritorije. Pročitajte još \"Sviđa mi se Si, mislim da se sviđam i ja njemu\" 18:57 Konobar pokušao Siju da posluži kafu: Zatekla ga reakcija 11:32 Okreću leđa EU: Na pomolu istorijski dogovor Rusije i Kine 18:29 Tramp liderima: \"Neke od vas ne volim!\" A o Mercu - šok 10:13 Foto: Elvis Barukcic/AFP/Profimedia Susret na Floridi bio je četvrti i poslednji ovogodišnji razgovor američkog i kineskog predsednika u četiri oka. Bela kuća susret je najavila kao „bilateralnu večeru u užem krugu“, posle koje nije bilo predviđeno objavljivanje zvaničnih saopštenja. Američki predsednik je tokom godine nizom susreta sa Sijem pokušavao da popravi odnose Vašingtona i Pekinga, pri čemu je u javnim nastupima često hvalio snagu i inteligenciju kineskog vođe. Odnosi dve privredne sile ozbiljno su narušeni prošlogodišnjim trgovinskim ratom, tokom kojeg su carinske stope dosegle trocifrene iznose, dok je Peking zabranio izvoz kritičnih mineralnih sirovina. Takvi su potezi prouzrokovali velike poremećaje u trgovinskoj razmeni između dve zemalje. (Večernji) Društvo OTAC PREDRAG POPOVIĆ ODGOVORIO POSLANICI STUDENTSKE LISTE: Ako izglasate zakon, oborićemo ga - ovo je zemlja Nemanjića i Svetog Save Sport Novi haos u Olimpijakosu: Dorsi suspendovan posle sukoba sa navijačima, Partizan mu došao glave! BONUS VIDEO: #SAD vesti #Donald Tramp #Si Đinping #Kina vesti #Tajvan vesti #Amerika vesti #Tajpej #Tajpej vesti Komentari 1 OLUJNI UDARI VETRA I VELIKI TEMPERATURNI ŠOK U SRBIJI: Dok se u pojedinim gradovima mrznu na -2, ovde je jutros izmereno čak 14 stepeni"
+      "paragraph_1": "Američki predsednik Donald Tramp spreman je da omogući Kini širi pristup američkim poluprovodnicima, a tokom susreta sa kineskim predsednikom Sijem Đinpingom kritikovao je i politiku tajvanskog čelnika Laija Čing-tea, tvrde kineske vlasti posle večere dvojice predsednika u Trampovom odmaralištu Doral na Floridi. „Tramp je izjavio da su Sjedinjene Američke Države spremne da povećaju izvoz poluprovodnika u Kinu“, objavila je u utorak uvečer kineska državna novinska agencija Sinsua. „Obe se strane složile su se da će sarađivati u sektoru poluvodiča na obostranu korist.“ Iz Vašingtona zasad nije stigla zvanična potvrda tih navoda. Bela kuća nije objavila pojedinosti razgovora dvojice predsednika, a nije ni odmah odgovorila na zahtev za komentar. Prema pisanju kineske agencije, Tramp se na večeri, kojom je zaključen dvodnevni sastanak čelnika zemalja grupe G20, osvrnuo i na politiku tajvanskog predsednika. Kineske vlasti Laija već duže optužuju da nastoji da ostvari formalnu nezavisnost Tajvana, nazivajući ga pritom „rušiteljem mira i izazivačem nevolja“. Sinsua tvrdi da je Tramp kineskom predsedniku poručio kako „Sjedinjene Američke Države ne podržavaju stavove ni postupke čelnika tajvanske regije“. Iz tajvanskog predstavništva u Vašingtonu nisu želeli da komentarišu sadržaj kineskog izveštaja, nego su novinare Politika uputili na saopštenje koje je tajvansko Ministarstvo spoljnih poslova objavilo u sredu. Tajvan je izveštavanje kineskih medija nazvao „manipulacijom percepcijom“, ocenivši da je njegova svrha „dovođenje međunarodne zajednice u zabludu o američkoj politici prema Tajvanu“. Nesuglasice između Pekinga i Vašingtona oko sadržaja razgovora njihovih najviših zvaničnika nisu novost. Posle majskog susreta Trampa i Sija u Pekingu kineska je strana objavila da je američki predsednik pristao da snizi carine na kineske proizvode. Tramp je, s druge strane, ustvrdio da pitanje carina uopšte nije bilo predmet razgovora. Slična situacija dogodila se u septembru, posle državničke posete kineskog predsednika Vašingtonu. Peking je tada najavio da će vojske dve države uskoro potpisati „memorandum o razumevanju o jačanju komunikacije u kriznim situacijama i sprečavanju kriza“. U službenom izveštaju Bele kuće takav sporazum nije se pominjao, piše Politiko. Foto: Liu Bin/Xinhua News/Profimedia Pokažu li se najnovije tvrdnje kineskih vlasti tačnim, Trampovi bi istupi mogli da izazovu snažno protivljenje u američkom Kongresu. Naime, i među republikancima i među demokratama preovlađuje stav da Kini treba ograničiti pristup najnaprednijim poluprovodnicima i odlučnije se suprotstaviti rastućem pritisku Pekinga na Tajvan. Uoči susreta sa Sijem američki je predsednik najavio da će jedna od tema razgovora biti moguća ograničenja razvoja veštačke inteligencije. „Razgovaraćemo o superinteligenciji, o tome želimo li zajedničke zaštitne mere ili ih uopšte ne želimo uvoditi“, rekao je Tramp novinarima. „Ako ih oni uvedu, uvešćemo ih i mi. Ali ako ih oni ne uvedu, ne možemo ni mi.“ Kineska državna agencija u svom izveštaju s večere nije navela da se razgovaralo o veštačkoj inteligenciji. Istovremeno, u američkom Kongresu sve su glasniji zahtevi za postrožavanjem pravila o izvozu poluprovodnika u Kinu. Povod su otkrića o krijumčarskim mrežama preko kojih je Kina uspela da nabavi napredne Nvidijine čipove vredne milijarde dolara, čija bi primena mogla da poveća sposobnosti kineskih oružanih snaga. Republikanski zastupnik iz Mičigena DŽon Mulinar, koji predsedava posebnim odborom Predstavničkog doma za Kinu, i demokratska senatorka iz Masačusetsa Elizabet Voren među članovima su Kongresa koji od republikanskog vođstva traže donošenje tri zakonska predloga. Reč je o predlozima koji već duže čekaju na usvajanje, a kojima bi se dodatno ograničio izvoz američke tehnologije u Kinu. Navodne Trampove kritike na račun tajvanskog predsednika mogle bi da izazovu dodatnu zabrinutost vlasti u Tajpeju, ali i članova američkog Kongresa koji podržavaju Tajvan. I dalje je, naime, neizvesna realizacija prodaje američkog naoružanja vrednog 14 milijardi dolara. Tramp je u maju zaustavio taj posao kako bi ga iskoristio kao „pregovarački adut“ u razgovorima sa kineskim vlastima. U Tajpeju smatraju da im je američko naoružanje nužno za odvraćanje Pekinga od eventualnog vojnog napada. Kina, podsetimo, Tajvan smatra delom svoje teritorije. Pročitajte još \"Sviđa mi se Si, mislim da se sviđam i ja njemu\" 18:57 Konobar pokušao Siju da posluži kafu: Zatekla ga reakcija 11:32 Okreću leđa EU: Na pomolu istorijski dogovor Rusije i Kine 18:29 Tramp liderima: \"Neke od vas ne volim!\" A o Mercu - šok 10:13 Foto: Elvis Barukcic/AFP/Profimedia Susret na Floridi bio je četvrti i poslednji ovogodišnji razgovor američkog i kineskog predsednika u četiri oka. Bela kuća susret je najavila kao „bilateralnu večeru u užem krugu“, posle koje nije bilo predviđeno objavljivanje zvaničnih saopštenja. Američki predsednik je tokom godine nizom susreta sa Sijem pokušavao da popravi odnose Vašingtona i Pekinga, pri čemu je u javnim nastupima često hvalio snagu i inteligenciju kineskog vođe. Odnosi dve privredne sile ozbiljno su narušeni prošlogodišnjim trgovinskim ratom, tokom kojeg su carinske stope dosegle trocifrene iznose, dok je Peking zabranio izvoz kritičnih mineralnih sirovina. Takvi su potezi prouzrokovali velike poremećaje u trgovinskoj razmeni između dve zemalje. (Večernji) Društvo OTAC PREDRAG POPOVIĆ ODGOVORIO POSLANICI STUDENTSKE LISTE: Ako izglasate zakon, oborićemo ga - ovo je zemlja Nemanjića i Svetog Save Sport Novi haos u Olimpijakosu: Dorsi suspendovan posle sukoba sa navijačima, Partizan mu došao glave! BONUS VIDEO: #SAD vesti #Donald Tramp #Si Đinping #Kina vesti #Tajvan vesti #Amerika vesti #Tajpej #Tajpej vesti Komentari 1 NJEGOVO SPASAVANJE UŠLO U GINISOVU KNJIGU: \"Smederevo\", kao tri fudbalska stadiona, najveći brod u istoriji jugoslovneskog rečnog pomorstva",
+      "paragraph_2": "Iz Vašingtona zasad nije stigla zvanična potvrda tih navoda. Bela kuća nije objavila pojedinosti razgovora dvojice predsednika, a nije ni odmah odgovorila na zahtev za komentar. Prema pisanju kineske agencije, Tramp se na večeri, kojom je zaključen dvodnevni sastanak čelnika zemalja grupe G20, osvrnuo i na politiku tajvanskog predsednika. Kineske vlasti Laija već duže optužuju da nastoji da ostvari formalnu nezavisnost Tajvana, nazivajući ga pritom „rušiteljem mira i izazivačem nevolja“. Sinsua tvrdi da je Tramp kineskom predsedniku poručio kako „Sjedinjene Američke Države ne podržavaju stavove ni postupke čelnika tajvanske regije“. Iz tajvanskog predstavništva u Vašingtonu nisu želeli da komentarišu sadržaj kineskog izveštaja, nego su novinare Politika uputili na saopštenje koje je tajvansko Ministarstvo spoljnih poslova objavilo u sredu. Tajvan je izveštavanje kineskih medija nazvao „manipulacijom percepcijom“, ocenivši da je njegova svrha „dovođenje međunarodne zajednice u zabludu o američkoj politici prema Tajvanu“. Nesuglasice između Pekinga i Vašingtona oko sadržaja razgovora njihovih najviših zvaničnika nisu novost. Posle majskog susreta Trampa i Sija u Pekingu kineska je strana objavila da je američki predsednik pristao da snizi carine na kineske proizvode. Tramp je, s druge strane, ustvrdio da pitanje carina uopšte nije bilo predmet razgovora. Slična situacija dogodila se u septembru, posle državničke posete kineskog predsednika Vašingtonu. Peking je tada najavio da će vojske dve države uskoro potpisati „memorandum o razumevanju o jačanju komunikacije u kriznim situacijama i sprečavanju kriza“. U službenom izveštaju Bele kuće takav sporazum nije se pominjao, piše Politiko. Foto: Liu Bin/Xinhua News/Profimedia Pokažu li se najnovije tvrdnje kineskih vlasti tačnim, Trampovi bi istupi mogli da izazovu snažno protivljenje u američkom Kongresu. Naime, i među republikancima i među demokratama preovlađuje stav da Kini treba ograničiti pristup najnaprednijim poluprovodnicima i odlučnije se suprotstaviti rastućem pritisku Pekinga na Tajvan. Uoči susreta sa Sijem američki je predsednik najavio da će jedna od tema razgovora biti moguća ograničenja razvoja veštačke inteligencije. „Razgovaraćemo o superinteligenciji, o tome želimo li zajedničke zaštitne mere ili ih uopšte ne želimo uvoditi“, rekao je Tramp novinarima. „Ako ih oni uvedu, uvešćemo ih i mi. Ali ako ih oni ne uvedu, ne možemo ni mi.“ Kineska državna agencija u svom izveštaju s večere nije navela da se razgovaralo o veštačkoj inteligenciji. Istovremeno, u američkom Kongresu sve su glasniji zahtevi za postrožavanjem pravila o izvozu poluprovodnika u Kinu. Povod su otkrića o krijumčarskim mrežama preko kojih je Kina uspela da nabavi napredne Nvidijine čipove vredne milijarde dolara, čija bi primena mogla da poveća sposobnosti kineskih oružanih snaga. Republikanski zastupnik iz Mičigena DŽon Mulinar, koji predsedava posebnim odborom Predstavničkog doma za Kinu, i demokratska senatorka iz Masačusetsa Elizabet Voren među članovima su Kongresa koji od republikanskog vođstva traže donošenje tri zakonska predloga. Reč je o predlozima koji već duže čekaju na usvajanje, a kojima bi se dodatno ograničio izvoz američke tehnologije u Kinu. Navodne Trampove kritike na račun tajvanskog predsednika mogle bi da izazovu dodatnu zabrinutost vlasti u Tajpeju, ali i članova američkog Kongresa koji podržavaju Tajvan. I dalje je, naime, neizvesna realizacija prodaje američkog naoružanja vrednog 14 milijardi dolara. Tramp je u maju zaustavio taj posao kako bi ga iskoristio kao „pregovarački adut“ u razgovorima sa kineskim vlastima. U Tajpeju smatraju da im je američko naoružanje nužno za odvraćanje Pekinga od eventualnog vojnog napada. Kina, podsetimo, Tajvan smatra delom svoje teritorije. Pročitajte još \"Sviđa mi se Si, mislim da se sviđam i ja njemu\" 18:57 Konobar pokušao Siju da posluži kafu: Zatekla ga reakcija 11:32 Okreću leđa EU: Na pomolu istorijski dogovor Rusije i Kine 18:29 Tramp liderima: \"Neke od vas ne volim!\" A o Mercu - šok 10:13 Foto: Elvis Barukcic/AFP/Profimedia Susret na Floridi bio je četvrti i poslednji ovogodišnji razgovor američkog i kineskog predsednika u četiri oka. Bela kuća susret je najavila kao „bilateralnu večeru u užem krugu“, posle koje nije bilo predviđeno objavljivanje zvaničnih saopštenja. Američki predsednik je tokom godine nizom susreta sa Sijem pokušavao da popravi odnose Vašingtona i Pekinga, pri čemu je u javnim nastupima često hvalio snagu i inteligenciju kineskog vođe. Odnosi dve privredne sile ozbiljno su narušeni prošlogodišnjim trgovinskim ratom, tokom kojeg su carinske stope dosegle trocifrene iznose, dok je Peking zabranio izvoz kritičnih mineralnih sirovina. Takvi su potezi prouzrokovali velike poremećaje u trgovinskoj razmeni između dve zemalje. (Večernji) Društvo OTAC PREDRAG POPOVIĆ ODGOVORIO POSLANICI STUDENTSKE LISTE: Ako izglasate zakon, oborićemo ga - ovo je zemlja Nemanjića i Svetog Save Sport Novi haos u Olimpijakosu: Dorsi suspendovan posle sukoba sa navijačima, Partizan mu došao glave! BONUS VIDEO: #SAD vesti #Donald Tramp #Si Đinping #Kina vesti #Tajvan vesti #Amerika vesti #Tajpej #Tajpej vesti Komentari 1 NJEGOVO SPASAVANJE UŠLO U GINISOVU KNJIGU: \"Smederevo\", kao tri fudbalska stadiona, najveći brod u istoriji jugoslovneskog rečnog pomorstva"
     },
     {
       "url": "https://focustaiwan.tw/politics/202612150018",
@@ -205,34 +228,34 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 상하이와 타이베이 간의 도시 차원 문화·경제 교류(Twin-City Forum, 동물 교환협정, 시설 방문)를 다루고 있으며, 한쪽이 다른 쪽을 겨냥한 군사위협·영토침범·공개위협 등 국가 간 안보 행위가 없습니다. 조건2: 아니오 — 기사의 실제 내용은 정부 차원의 우호적 교류·협력(공식 포럼 개최, 대표단 환영, 동물 교환협정, 만찬 등)이므로, Goldstein",
+      "reason": "조건1: 아니오 — 기사는 상하이와 타이베이 두 도시 간의 우호적 교류(쌍둥이 도시 포럼, 동물 교환 협정)를 다루고 있으며, 베이징의 겨냥한 행위나 대만 안보에 직접 영향을 주는 군사적/보안적 행동이 없습니다. 조건2: 아니오 — 기사의 실제 논조는 도시 간 협력과 문화 교류로 우호적이지만, GoldsteinScale -2.0은 갈등적/부정적으로 분류되어 있어 불일치합니다. 조건3: 해당 ",
       "unparseable": false,
       "title": "Shanghai vice mayor arrives in Taipei for Twin-City Forum - Focus Taiwan",
       "paragraph_1": "Taipei, Dec. 15 (CNA) Shanghai Vice Mayor Lu Shan (盧山) arrived in Taipei Tuesday with a delegation ahead of the annual Taipei-Shanghai Twin-City Forum, which is scheduled to open Wednesday.",
       "paragraph_2": "Lu and his delegation landed at Taipei Songshan Airport, where they were greeted by Taipei Deputy Mayor Lin Yi-hua (林奕華) and Wang Chiu-tung (王秋冬), commissioner of the Taipei City Department of Labor."
     },
     {
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/us-says-china-inaccurately-quoted-trump-on-taiwan",
-      "actor1": "CHINESE",
-      "actor2": "TAIWAN",
-      "event_code": "046",
-      "goldstein": 7.0,
-      "mentions": 2,
+      "url": "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety",
+      "actor1": "CHINA",
+      "actor2": "TAIPEI",
+      "event_code": "080",
+      "goldstein": 5.0,
+      "mentions": 3,
       "partner": "CHN",
       "direction": "threat",
-      "verdict": "flagged",
+      "verdict": "pass",
       "article_fetched": true,
-      "text_len": 2348,
+      "text_len": 2500,
       "cond": {
-        "c1": false,
-        "c2": false,
+        "c1": true,
+        "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간의 대화 내용 해석 불일치에 관한 것이며, 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 영토 침범 등)가 아니라 제3국(미국)을 통한 간접적인 언급입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 미국 발언 왜곡, 대만에 대한 중국의 압박, 미국-대만 간 정책 불일치 등 갈등과 불신을 다루고 있어서 긍정적 협력과 불일치합니다",
+      "reason": null,
       "unparseable": false,
-      "title": "US says China inaccurately quoted Trump on Taiwan | FMT",
-      "paragraph_1": "Following a dinner between Trump and Xi in Florida on Tuesday after a G20 summit, China’s foreign ministry cited Trump as saying the US “does not support the views and actions of the leader of the Taiwan region”.",
-      "paragraph_2": "China regularly denounces Taiwan President Lai Ching-te as a “separatist” and has rebuffed his repeated calls for talks."
+      "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
+      "paragraph_1": "Your 2026 recap is here: Explore ST Rewind now",
+      "paragraph_2": "The construction site of the Xiamen section of the Xiamen-Kinmen bridge, which will link Xiamen island to the new Xiamen Xiang’an International Airport."
     },
     {
       "url": "https://bdnews24.com/world/americas/e0ncp83974",
@@ -251,11 +274,34 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 미국-중국 정상회담에서 대만이 논의되었는지 여부에 관한 것으로, 중국과 대만 간의 직접적인 국가 간 행위(군사행동, 위협, 무력시위 등)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 긴장과 갈등(중국의 \"거짓 담론 조작\", 대만의 \"분노한 반응\", 인지전 언급)을 반영하고 있어 긍정적 협력 방향과 불일치합니다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사의 중심은 트럼프-시진핑 회담에서 대만이 \"별로 논의되지 않았다\"는 미국-중국 간의 외교적 상호작용이며, 대만-중국 간의 직접적인 군사행동이나 안보 위협 사건이 아니라 제3국(미국)을 통한 간접적 언급입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적입니다(대만의 분노 표현, 중국의 \"거짓 내러티브\" 비난, 인지전 언급, 대만의 \"조작이 무효가 될 것\" 주장 등).",
       "unparseable": false,
       "title": "Trump says Taiwan wasn't discussed much in his meeting with China's Xi",
       "paragraph_1": "Published : 17 Dec 2026, 09:05 AM",
       "paragraph_2": "Updated : 17 Dec 2026, 09:05 AM"
+    },
+    {
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/us-says-china-inaccurately-quoted-trump-on-taiwan",
+      "actor1": "CHINESE",
+      "actor2": "TAIWAN",
+      "event_code": "046",
+      "goldstein": 7.0,
+      "mentions": 2,
+      "partner": "CHN",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2348,
+      "cond": {
+        "c1": false,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사의 중심은 미국-중국 간의 대사 갈등(트럼프 발언 인용 논쟁)이며, 대만은 중국의 왜곡을 지적하는 수동적 입장에서만 등장하여 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 공식 성명 등)가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 발언 왜곡, 대만에 대한 중국의 거듭된 위협과 주권 주장, 미국-대만 관계의 갈등 양상 등 부정적/대립적 내용인데,",
+      "unparseable": false,
+      "title": "US says China inaccurately quoted Trump on Taiwan | FMT",
+      "paragraph_1": "Following a dinner between Trump and Xi in Florida on Tuesday after a G20 summit, China’s foreign ministry cited Trump as saying the US “does not support the views and actions of the leader of the Taiwan region”.",
+      "paragraph_2": "China regularly denounces Taiwan President Lai Ching-te as a “separatist” and has rebuffed his repeated calls for talks."
     },
     {
       "url": "https://japantoday.com/category/world/us-says-china-inaccurately-quoted-trump-on-taiwan",
@@ -274,7 +320,7 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 미국이 중국의 트럼프 발언 인용을 반박하는 내용으로, 중국-대만 간 직접적인 안보 사건(군사행동, 위협, 침범 등)이 아니라 미국과 중국 간의 외교적 논쟁입니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 반박과 중국의 부정확한 인용을 지적하는 갈등적/대립적 내용인데, GoldsteinScale +3.4는 협력적/긍정적으로 분류되어 불일치합니다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사는 미국이 중국의 트럼프 발언 인용을 반박하는 내용으로, 중국-대만 간 직접적인 정부간 행위(군사행동, 위협, 협력 등)가 아니라 미국-중국 간의 말싸움을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 중국 비판과 갈등적 성격을 보이므로 긍정적 코드(+3.4)와 불일치합니다. 최종: 아니오",
       "unparseable": false,
       "title": "U.S. says China inaccurately quoted Trump on Taiwan",
       "paragraph_1": null,
@@ -297,7 +343,7 @@
         "c2": true,
         "c3": false
       },
-      "reason": "조건1: 아니오 — 기사의 중심은 미국-중국 간의 발언 해석 논쟁이며, 대만-중국 사이의 직접적인 국가급 행위(군사행동, 위협, 제재 등)가 아니라 제3국(미국)을 통한 간접적 언급입니다. 조건2: 예 — 기사의 논조는 중국의 \"부정확한 인용\" 주장과 미국의 반박, 그리고 대만 지도자에 대한 중국의 \"분리주의자\" 규탄 등으로 갈등적이며, 부정적 코드와 일치합니다. 조건3: 아니오 — 부정적 ",
+      "reason": "조건1: 아니오 — 기사의 중심은 미국-중국 간의 말 다툼(트럼프 발언 인용 논란)이며, 대만-중국 간의 직접적인 국가급 행위(군사행동, 위협, 무력시위 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 중국 외교부의 \"부정확한 인용\", \"왜곡된 발언\" 등을 비판하는 갈등적·부정적 톤이 코드와 일치합니다. 조건3: 아니오 — 부정적 논조의 주체가 미국(국무부)과 대만(대륙위원회)이",
       "unparseable": false,
       "title": "US claims China misquoted Trump’s comments to Xi about Taiwan’s leader | The Independent",
       "paragraph_1": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
@@ -317,10 +363,10 @@
       "text_len": 1966,
       "cond": {
         "c1": false,
-        "c2": true,
-        "c3": false
+        "c2": false,
+        "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 중심은 트럼프 미국 대통령의 발언에 대한 대만의 외교적 대응이며, 대만과 중국 사이의 직접적인 국가 간 행위(군사행동, 위협, 충돌 등)가 아니라 미국이라는 제3국의 발언에 대한 반응입니다. 조건2: 예 — 기사의 논조는 대만이 자신의 주권과 정체성에 대한 오해를 바로잡으려는 방어적이고 항의적인 톤으로, 갈등적/부정적 방향과 일치합니다. 조건3: 아니오 — 부정적 ",
+      "reason": "조건1: 아니오 — 기사의 중심 사건은 트럼프 미국 대통령의 발언이고, 대만의 대응은 그에 대한 반박일 뿐 대만과 중국 간의 직접적인 국가 행위(군사행동, 위협, 충돌 등)가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 대만이 자신의 주권과 기술 역량을 긍정적으로 강조하는 외교적 설명이며, 이는 갈등적/부정적이기보다는 방어적·우호적 성격입니다. 조건3: 해당 없음 — 조건1에서 이미 두",
       "unparseable": false,
       "title": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks - Focus Taiwan",
       "paragraph_1": "Taipei, Dec. 19 (CNA) Taiwan's Ministry of Foreign Affairs (MOFA) stressed Saturday that the Republic of China (Taiwan), and the People's Republic of China are not subordinate to each other, and that \"made in Taiwan means made in Taiwan,\" in response to U.S. President Donald Trump's remark that advanced semiconductors manufactured in Taiwan are \"made in China.\"",
@@ -343,11 +389,34 @@
         "c2": true,
         "c3": false
       },
-      "reason": "조건1: 아니오 — 기사의 중심은 트럼프 미국 대통령이 \"대만산 칩이 중국산\"이라고 발언한 것에 대한 대만 정부의 공식 입장 표명이며, 대만-중국 간 직접적인 군사행동·위협·무력시위·침범 등의 행위가 없다. 조건2: 예 — 기사의 실제 논조는 대만 정부가 미국 대통령의 발언을 반박하고 대만의 독립성과 기술력을 강조하는 것으로, 대만-중국 관계에서의 갈등적·긴장적 맥락과 일치한다. 조건3: 아",
+      "reason": "조건1: 아니오 — 기사의 중심 사건은 트럼프 미국 대통령의 발언에 대한 대만의 반발이며, 대만-중국 간의 직접적인 군사행동, 위협, 침범 등 국가 간 갈등적 행위가 아니라 대만의 외교적 입장 표명입니다. 조건2: 예 — 대만이 자국의 주권과 정체성을 강조하며 중국과의 종속 관계를 명확히 거부하는 내용으로, 실제로 대만-중국 관계에서 갈등적·부정적 논조입니다. 조건3: 아니오 — 기사의 부정",
       "unparseable": false,
       "title": "Take 'Made in Taiwan' literally, Taiwan says after Trump chip remarks - Focus Taiwan",
       "paragraph_1": "Taipei, Dec. 19 (CNA) Taiwan's Ministry of Foreign Affairs (MOFA) stressed Saturday that the Republic of China (Taiwan), and the People's Republic of China are not subordinate to each other, and that \"made in Taiwan means made in Taiwan,\" in response to U.S. President Donald Trump's remark that advanced semiconductors manufactured in Taiwan are \"made in China.\"",
       "paragraph_2": "\"Taiwan is Taiwan,\" and the label \"Made in Taiwan\" represents the country's technological strengths developed over the years, as well as its excellent quality and international reputation for reliability and safety, MOFA added."
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/world/us/our-taiwan-policy-unchanged-us-rejects-chinas-inaccurate-account-of-trump-xi-talks/articleshow/136837091.cms",
+      "actor1": "CHINESE",
+      "actor2": "TAIWAN",
+      "event_code": "042",
+      "goldstein": 1.9,
+      "mentions": 6,
+      "partner": "CHN",
+      "direction": "threat",
+      "verdict": "pass",
+      "article_fetched": false,
+      "text_len": 0,
+      "cond": {
+        "c1": null,
+        "c2": null,
+        "c3": null
+      },
+      "reason": null,
+      "unparseable": false,
+      "title": null,
+      "paragraph_1": null,
+      "paragraph_2": null
     },
     {
       "url": "https://ksevradio.com/taipei-mayor-calls-for-less-confrontation-with-china-at-shanghai-forum/",
@@ -362,11 +431,11 @@
       "article_fetched": true,
       "text_len": 2500,
       "cond": {
-        "c1": false,
+        "c1": true,
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 중심은 타이베이 시장의 대화 촉구 발언과 양도시 포럼이라는 평화적 외교 행사이며, 군사 활동(중국 함정·드론)은 부수적으로 언급되었을 뿐 기사의 주요 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 긴장 완화와 대화 촉구라는 협력적 메시지이지만, 동시에 중국의 지속적인 군사활동, 양측 간 근본적 입장 대립(독립vs통일), 그리고 위협적 군사 태세가 함께 묘",
+      "reason": "조건1: 예 — 기사는 상하이와 타이페이 간 공식 포럼이라는 외교 채널을 중심으로 하되, 중국의 지속적인 군사 활동(군함 7척 배치, 드론 비행), 타이완 국방부의 일일 보고, 그리고 양측 간의 긴장 완화 논의를 다루고 있어 양측 국가 간의 직접적인 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적 협력보다는 갈등의 맥락이 지배적입니다. 중국의 연일 군사활동 계속, 양측의 상충하는 ",
       "unparseable": false,
       "title": "Taipei mayor calls for less confrontation with China at Shanghai forum - KSEV Radio 700",
       "paragraph_1": "TAIPEI, Dec 16 (Reuters) – Taipei Mayor Chiang Wan-an called on Wednesday for less confrontation with China during a forum attended by a deputy Shanghai mayor, the only remaining high-level official talks mechanism between the two sides.",
@@ -381,7 +450,7 @@
       "mentions": 8,
       "partner": "CHN",
       "direction": "response",
-      "verdict": "pass",
+      "verdict": "flagged",
       "article_fetched": true,
       "text_len": 2500,
       "cond": {
@@ -389,34 +458,11 @@
         "c2": false,
         "c3": null
       },
-      "reason": null,
+      "reason": "조건1: 아니오 — 기사는 중국이 샤먼 신공항을 금문 섬과 공유하겠다는 제안을 보도하는 것으로, 이는 경제·인프라 협력 제안이며 대만 정부를 직접 겨냥한 군사위협·영공침범·공개적 위협 등의 행위가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 협력 제안(우호적)과 대만의 기술적 우려(안전 검토)에 관한 것으로, GoldsteinScale -10.0(강한 갈등)과 불일치합니다. 조건",
       "unparseable": false,
       "title": "Pekín propone compartir polémico nuevo aeropuerto de Xiamen con islas taiwanesas de Kinmen - Mundo - ABC Color",
       "paragraph_1": "En una rueda de prensa, el portavoz de la Oficina de Asuntos de Taiwán del Consejo de Estado (Ejecutivo chino) Chen Binhua indicó que el aeropuerto de Xiang'an sustituirá el próximo 21 de enero al de Gaoqi, operativo desde hace 43 años, y tendrá capacidad para gestionar 45 millones de pasajeros y 750.000 toneladas de carga anuales.",
       "paragraph_2": "En una rueda de prensa, el portavoz de la Oficina de Asuntos de Taiwán del Consejo de Estado (Ejecutivo chino) Chen Binhua indicó que el aeropuerto de Xiang'an sustituirá el próximo 21 de enero al de Gaoqi, operativo desde hace 43 años, y tendrá capacidad para gestionar 45 millones de pasajeros y 750.000 toneladas de carga anuales."
-    },
-    {
-      "url": "https://focustaiwan.tw/politics/202612140009",
-      "actor1": "TAIWAN",
-      "actor2": "CHINESE",
-      "event_code": "018",
-      "goldstein": 3.4,
-      "mentions": 12,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 중국 간수성 지진이라는 제3국(중국 내부) 자연재해 사건을 다루고 있으며, 대만-중국 간의 정부 행위나 안보에 직접 영향을 주는 상호작용이 아니라 대만이 재해에 대해 조의를 표하는 단순 외교적 성의 표현일 뿐입니다. 조건2: 예 — 기사의 실제 논조는 조의 표현, 안전 확인, 구호 협력 희망 등 명백히 우호적이고 협력적인 내용으로서 긍정적 코드(+3.4)와 일치합니",
-      "unparseable": false,
-      "title": "Taiwan extends condolences over deadly quake in China's Gansu province - Focus Taiwan",
-      "paragraph_1": "Taipei, Dec. 14 (CNA) Taiwan's government on Monday expressed condolences over a deadly earthquake that struck China's northwestern province of Gansu earlier in the day, while urging Taiwanese nationals in the area to remain alert to potential safety risks.",
-      "paragraph_2": "The magnitude 5.8 earthquake struck Huining County in Gansu's Baiyin City at 5:13 a.m. at a depth of 10 kilometers, causing buildings to collapse and leaving residents trapped, according to China's state-run Xinhua News Agency."
     },
     {
       "url": "https://www.infobae.com/america/mundo/2026/12/16/el-regimen-de-xi-jinping-mas-alla-de-sus-fronteras-espionaje-intimidacion-y-control-politico/",
@@ -435,7 +481,7 @@
         "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 중국의 해외 감시·첩보 체계 전반을 다루며, 대만은 \"런던의 망명자 시위, 부에노스아이레스의 대만 학술활동\" 같은 예시로만 언급되어 있고, 대만-중국 두 국가 간의 직접적인 국가급 행위(군사행동, 위협, 충돌 등)를 주요 대상으로 다루지 않습니다. 조건2: 예 — 기사의 논조는 중국의 감시, 억압, 위협, 통제를 비판하는 명백히 부정적·갈등적 내용으로, Goldst",
+      "reason": "조건1: 아니오 — 기사는 중국의 국제적 감시·첩보 활동의 일반적 체계를 다루며, 대만과 중국 간의 직접적인 국가 행위(군사행동, 위협, 충돌 등)를 구체적으로 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 중국 정권의 감시, 협박, 정치적 통제를 비판적으로 묘사하고 있어 부정적 성격과 일치합니다. 조건3: 해당 없음 — 조건1을 만족하지 않으므로 평가 대상이 아닙니다. 최종: 아니오",
       "unparseable": false,
       "title": "El régimen de Xi Jinping más allá de sus fronteras: espionaje, intimidación y control político - Infobae",
       "paragraph_1": "El aparato represivo y de vigilancia de China es tan amplio que llega a cada rincón del mundo. Pretende no dejar esquina global sin cubrir. Y cada ciudadano chino en el exterior sabe que, si se lo requiere, deberá acceder a informar sobre aquello que el régimen considere de su interés. Desde quiénes son sus vecinos y qué actividades realizan, hasta de qué habla con determinado cliente o “ amigo ”.",
@@ -456,9 +502,9 @@
       "cond": {
         "c1": false,
         "c2": true,
-        "c3": true
+        "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 중국의 해외 첩보활동과 반체제 인사 감시에 관한 일반적 내용으로, 대만과 중국 간의 직접적인 국가 간 사건(군사행동, 영해침범, 위협 등)을 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 중국 정보기관의 해외 감시, 협박, 추적 활동을 비판하는 부정적 내용으로, 갈등적/부정적 코드와 일치합니다. 조건3: 예 — 부정적 논조는 중국 정부의 행위(해외 첩보",
+      "reason": "조건1: 아니오 — 기사는 중국의 해외 첩보활동과 반체제 인사 감시에 대한 일반적 설명이며, 호주, 미국 등 제3국에서의 사건들을 사례로 들고 있을 뿐 대만과 중국 간의 직접적인 국가 간 사건을 다루지 않습니다. 조건2: 예 — 기사의 논조는 중국 정부의 첩보활동, 감시, 위협, 통제 등을 비판적으로 묘사하고 있어 부정적/갈등적 성격과 일치합니다. 조건3: 해당 없음 — 조건1이 거짓이므로 ",
       "unparseable": false,
       "title": "EL DÍA - Noticias de Bolivia para el mundo",
       "paragraph_1": "mail: publicidad@eldia.com.bo",
@@ -481,7 +527,7 @@
         "c2": false,
         "c3": false
       },
-      "reason": "조건1: 아니오 — 기사는 대만과 중국 간의 직접적 행위나 상호작용을 다루지 않으며, 일본 전 총리 아베의 동상 제막식이라는 제3국(일본)과 대만의 사건을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만-일본 우호관계와 감사를 나타내는 긍정적이고 협력적인 내용이지만, GDELT는 갈등적/부정적 코드(GoldsteinScale: -5.0)를 부여했으므로 불일치입니다. 조건3: 아",
+      "reason": "조건1: 아니오 — 기사는 대만과 중국 간의 직접적인 국가급 행위(위협, 군사행동, 제재 등)를 다루지 않으며, 일본 전 총리 아베의 동상 건립이라는 제3국 관련 사건을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 대만-일본 우호관계와 감사를 나타내는 긍정적이고 우호적인 내용인데, GoldsteinScale -5.0은 갈등적/부정적 코드이므로 불일치합니다. 조건3: 아니오 — 조",
       "unparseable": false,
       "title": "Statue of Ex-Japan PM Abe Unveiled in Southern Taiwan City | Nippon.com",
       "paragraph_1": "Published: Dec 20, 2026 18:43",
@@ -501,10 +547,10 @@
       "text_len": 2500,
       "cond": {
         "c1": false,
-        "c2": true,
+        "c2": null,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 주로 미국-중국 간 통상 갈등과 G20 정상회담을 다루고 있으며, 대만은 제3국 사건으로 곁가지 언급(트럼프의 대만 무기 판매 연기, 중국의 대만 영토 주장)되어 있을 뿐 대만과 중국 간의 직접적 행위나 상호작용이 주된 내용이 아닙니다. 조건2: 예 — 기사의 실제 논조는 갈등적이며(통상 분쟁, 기술 제한, 긴장 관계), 부정적 코드와 일치합니다. 조건3: 해당 없",
+      "reason": "조건1: 아니오 — 기사는 미국-중국 간의 무역전쟁과 G20 정상회담을 주요 내용으로 다루고 있으며, 대만은 Trump이 미연기한 무기 판매 패키지와 중국의 영토주권 주장이라는 배경 맥락에서만 언급될 뿐, 대만과 중국(또는 대만-중국) 간의 직접적인 국가급 행위나 사건을 다루고 있지 않습니다. 조건2: 해당사항 없음 조건3: 해당사항 없음 최종: 아니오",
       "unparseable": false,
       "title": "Trump e Xi dominam G20 enquanto trÃ©gua comercial se aproxima do fim | Diario de Pernambuco - Conectando geraÃ§Ãµes desde 1825",
       "paragraph_1": "O presidente dos Estados Unidos, Donald Trump, recebe nesta terça-feira (15) o presidente da China, Xi Jinping, para um jantar privado durante o último dia da Cúpula do G20, na Flórida. O encontro é considerado o principal momento da reunião entre as maiores economias do mundo e ocorre enquanto uma trégua na guerra comercial entre Washington e Pequim se aproxima do fim.",
@@ -527,7 +573,7 @@
         "c2": null,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 미국 트럼프 대통령과 중국 시진핑 주석 간의 양자 회담을 다루고 있으며, 대만은 기사 본문에 전혀 언급되지 않습니다. 조건2: 예|아니오 — 기사의 실제 논조는 미국-중국 간의 무역휴전 연장과 협력을 긍정적으로 묘사하고 있어, 갈등적/부정적 코드(GoldsteinScale: -4.0)와 불일치합니다. 조건3: 해당 없음 — 조건1 단계에서 대만-중국 사건이 아니므로",
+      "reason": "조건1: 아니오 — 기사는 미국 트럼프 대통령과 중국 시진핑 주석 간의 양자회담을 다루고 있으며, 대만과 대만-중국 간의 사건은 전혀 언급되지 않습니다. 조건2: 해당없음 — 조건1이 충족되지 않아 평가 불가. 조건3: 해당없음 — 조건1이 충족되지 않아 평가 불가. 최종: 아니오",
       "unparseable": false,
       "title": "Trump dhe Xi Jinping në takim kokë më kokë, darkë private në Florida! Armëpushimi tregtar në qendër të bisedimeve mes dy fuqive botërore",
       "paragraph_1": "Presidenti amerikan Donald Trump do të zhvillojë një takim me homologun kinez Xi Jinping, të shoqëruar me një darkë private, në përmbyllje të samitit të G20-s në Florida. Bisedimet pritet të përqendrohen te marrëdhëniet tregtare mes dy ekonomive më të mëdha në botë, ndërsa në sfond mbeten tensionet për teknologjinë, kontrollet e eksporteve dhe sigurinë kombëtare. Ky do të jetë takimi i katërt mes dy udhëheqësve gjatë këtij viti. Edhe pse zyrtarët e Shtëpisë së Bardhë kanë ulur pritshmëritë për ndonjë zhvillim të madh, Trump e ka cilësuar Xi-në si të ftuarin e nderit në këtë samit. Presidenti amerikan shpreson që takimi të sjellë një zgjatje të armëpushimit tregtar, i cili ndihmoi në shmangien e një përplasjeje të re ekonomike mes dy vendeve.",
@@ -548,9 +594,9 @@
       "cond": {
         "c1": false,
         "c2": true,
-        "c3": null
+        "c3": false
       },
-      "reason": "조건1: 아니오 — 기사의 핵심 사건은 미국 트럼프 대통령의 발언과 그에 대한 대만의 공식 반발이며, 대만과 중국 간의 직접적인 행위(군사행동, 위협, 충돌 등)가 아니라 미국을 매개로 한 간접적인 논쟁입니다. 조건2: 예 — 기사의 실제 논조는 대만이 트럼프의 발언에 \"공개적으로 반발\"하고 \"반박\"하는 등 갈등적·부정적 톤을 유지하고 있어, GoldsteinScale -2.0과 일치합니다.",
+      "reason": "조건1: 아니오 — 기사의 중심 사건은 미국 트럼프 대통령의 발언과 그에 대한 대만의 공식 반발이며, 대만과 중국 사이의 직접적인 행위(군사행동, 위협, 충돌 등)가 아니라 제3국(미국) 행위에 대한 대만의 반응입니다. 조건2: 예 — 기사의 실제 논조는 대만이 트럼프의 발언에 \"공개적으로 반발\"했다는 내용으로 갈등적/부정적 방향과 일치합니다. 조건3: 아니오 — 부정적 논조의 출발점은 미국",
       "unparseable": false,
       "title": "대만, 트럼프 ‘반도체 생산지 중국산’ 발언에 반발 - 조선비즈",
       "paragraph_1": "도널드 트럼프 미국 대통령이 대만에서 생산되는 반도체를 중국산이라고 언급한 것에 대해 대만 정부가 공개적으로 반발했다.",
@@ -571,13 +617,36 @@
       "cond": {
         "c1": false,
         "c2": true,
-        "c3": null
+        "c3": false
       },
-      "reason": "조건1: 아니오 — 기사의 중심은 Trump-Xi 정상회담에서 대만이 \"별로 논의되지 않았다\"는 것으로, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 충돌 등)가 아니라 미국-중국 간의 외교적 상호작용에 관한 것입니다. 조건2: 예 — 기사는 중국의 \"거짓 주장 주입\" 시도, 대만에 대한 \"인지전\"으로 묘사되며, 대만 정부의 분노와 거부 반응이 담겨 있어 전반적으로 갈등적/부정적",
+      "reason": "조건1: 아니오 — 기사의 중심은 트럼프-시진핑 회담에서 대만이 \"별로 논의되지 않았다\"는 미국-중국 간 외교 상호작용이며, 대만-중국 간 직접적인 군사행동·위협·충돌·무력시위 등 국가 간 행위가 아니라 제3국(미국)을 통한 간접적 언급에 불과합니다. 조건2: 예 — 기사의 실제 논조는 중국의 \"거짓 내러티브\" 주장, 대만의 분노한 반발, 양측의 상호 비난 등으로 갈등적·부정적이며, Gold",
       "unparseable": false,
       "title": "Trump says Taiwan wasn’t discussed much in his meeting with China’s Xi - Internazionale",
       "paragraph_1": "WEST PALM BEACH, Florida, Dec 16 (Reuters) - The subject of Taiwan was not much discussed with Chinese President Xi Jinping, President Donald Trump told Reuters on Wednesday, after China’s readout of their meeting this week cited the US leader as talking about Taiwan’s president.",
       "paragraph_2": "China claims democratically governed Taiwan as its own territory and has repeatedly demanded an end to US arms sales and any form of official contact."
+    },
+    {
+      "url": "https://www.inquisitr.com/us-disputes-china-trump-taiwan-quote/",
+      "actor1": "TAIWAN",
+      "actor2": "BEIJING",
+      "event_code": "016",
+      "goldstein": -2.0,
+      "mentions": 10,
+      "partner": "CHN",
+      "direction": "response",
+      "verdict": "pass",
+      "article_fetched": false,
+      "text_len": 0,
+      "cond": {
+        "c1": null,
+        "c2": null,
+        "c3": null
+      },
+      "reason": null,
+      "unparseable": true,
+      "title": "Just a moment...",
+      "paragraph_1": null,
+      "paragraph_2": null
     },
     {
       "url": "https://article.wn.com/view/2026/12/16/Taipei_mayor_calls_for_less_confrontation_with_China_at_Shan_g/",
@@ -619,11 +688,34 @@
         "c2": true,
         "c3": false
       },
-      "reason": "조건1: 아니오 — 기사의 중심은 미국 국무부와 중국 외교부 간의 대만 관련 발언 해석 논쟁이며, 대만-중국 간 직접적인 군사행동·위협·충돌·무력시위 등의 사건이 아니라 제3국(미국)을 통한 간접적 갈등 표현입니다. 조건2: 예 — 기사의 논조는 외교적 불신(중국의 \"의도적 왜곡\", 미국의 \"부정확\" 주장, 정보 조작 지적)을 담고 있어 갈등적/부정적 방향과 일치합니다. 조건3: 아니오 — ",
+      "reason": "조건1: 아니오 — 기사의 중심은 미국 국무부와 중국 외교부 간의 말다툼이며, 대만-중국 간의 직접적 행위(군사행동, 위협, 충돌 등)가 아니라 미국이 개입된 삼각 외교 분쟁입니다. 조건2: 예 — 기사의 논조는 중국의 \"부정확한 주장\", 대만의 \"의도적 왜곡\" 주장 등으로 표현되며 갈등적·부정적입니다. 조건3: 아니오 — 부정적 논조는 미국 국무부(제3국)가 중국의 설명을 \"부정확\"이라고 ",
       "unparseable": false,
       "title": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi | National | reflector.com",
       "paragraph_1": "President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla.",
       "paragraph_2": "WASHINGTON (AP) — The U.S. State Department on Friday disputed China’s account of President Donald Trump's remarks on Taiwan earlier this week."
+    },
+    {
+      "url": "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions",
+      "actor1": "TAIWAN",
+      "actor2": "BEIJING",
+      "event_code": "016",
+      "goldstein": -2.0,
+      "mentions": 8,
+      "partner": "CHN",
+      "direction": "response",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": false,
+        "c3": false
+      },
+      "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 타이베이와 상하이 간 연례 포럼의 실제 내용을 확인할 수 없으므로, 대만-중국 두 국가 간 직접적인 갈등 행위(군사행동, 위협, 침범 등)가 있는지 판단 불가. 조건2: 아니오 — 기사 제목이 \"지역 긴장 속에서 연례 포럼 개최\"로 표현되어 있어, 실제 행위는 협력(포럼 개최)이고 부정적 코드(GoldsteinScale -2.0)와 불일치. 조건",
+      "unparseable": false,
+      "title": "Taipei and Shanghai hold annual forum amid rgional tensions | News.az",
+      "paragraph_1": null,
+      "paragraph_2": null
     },
     {
       "url": "https://www.manilatimes.net/2026/12/19/world/us-challenges-chinas-account-of-trump-xi-dinner-remarks-on-taiwan/2494607",
@@ -640,9 +732,9 @@
       "cond": {
         "c1": false,
         "c2": true,
-        "c3": null
+        "c3": false
       },
-      "reason": "조건1: 아니오 — 기사의 핵심 사건은 미국-중국 간 트럼프-시진핑 만찬에서의 발언 논쟁이며, 대만은 중국의 주장에 대해 \"의도적 왜곡\"이라고 반박하는 수준의 언급만 있을 뿐 대만과 중국 간의 직접적인 행위(군사행동, 위협, 충돌 등)가 없습니다. 조건2: 예 — 기사의 논조는 중국과 미국 간의 설명 불일치, 중국의 \"의도적 왜곡\" 주장, 대만의 \"정보 조작\" 비난 등으로 갈등적·부정적입니다",
+      "reason": "조건1: 아니오 — 기사의 중심은 미국-중국 간의 외교적 설명 불일치(트럼프-시진핑 만찬 발언 해석)에 관한 것이며, 대만은 중국의 주장에 대한 반박 논평만 제시할 뿐 대만과 중국(베이징) 사이의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)가 존재하지 않습니다. 조건2: 예 — 기사의 논조는 중국의 \"의도적 왜곡\" 주장, 외교적 분쟁, 정보 조작 시도 등 갈등적·부정적 내용으로 일관",
       "unparseable": false,
       "title": "US challenges China's account of Trump-Xi dinner remarks on Taiwan | The Manila Times",
       "paragraph_1": "WASHINGTON  — The US State Department on Friday disputed China’s account of President Donald Trump's remarks on Taiwan earlier this week.",
@@ -665,11 +757,218 @@
         "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 핵심은 미국 국무부가 중국의 트럼프 발언 인용을 반박하는 사건으로, 대만과 중국 간의 직접적인 갈등 행위(군사행동, 위협, 침범 등)가 아니라 미국-중국 간의 외교적 불일치에 관한 것입니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(중국의 왜곡된 인용, 양측의 상이한 입장, 긴장 관계). 조건3: 해당 없음 — 조건1에서 이미 불일치하므로 조건3 검토",
+      "reason": "조건1: 아니오 — 기사의 중심은 미국 국무부가 중국의 트럼프 발언 인용을 반박하는 사건이며, 대만-중국 간의 직접적인 행위(군사행동, 위협, 충돌 등)가 아니라 미국-중국 간의 외교적 불일치에 관한 것입니다. 조건2: 예 — 기사의 실제 논조는 중국의 왜곡된 인용, 미국의 반박, 대만의 비판으로 이루어져 있어 갈등적/부정적 방향과 일치합니다. 조건3: 해당 없음 — 조건1에서 이미 사건 자",
       "unparseable": false,
       "title": "Держдеп США спростував передану Китаєм цитату Трампа про Тайвань",
       "paragraph_1": "У Вашингтоні наголосили, що позиція США щодо острова не змінилася.",
       "paragraph_2": "Державний департамент США заявив, що Китай неправильно передав слова президента Дональда Трампа про Тайвань під час його зустрічі з лідером КНР Сі Цзіньпіном у Флориді."
+    },
+    {
+      "url": "https://dotchuoinon.com/2026/12/21/u-s-china-economic-and-security-review-commission-2026-annual-report-chapter-9-taiwan-a-crucial-window-for-a-critical-partner/",
+      "actor1": "TAIWAN",
+      "actor2": "CHINA",
+      "event_code": "110",
+      "goldstein": -2.0,
+      "mentions": 5,
+      "partner": "CHN",
+      "direction": "response",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2394,
+      "cond": {
+        "c1": false,
+        "c2": true,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사는 미국 의회 위원회의 보고서로서, 대만-중국 간 직접적인 군사행동·위협·충돌 사건이 아니라 미국이 대만 상황을 평가·분석하고 미국의 전략적 이익을 설명하는 제3국 관점의 평가문서입니다. 조건2: 예 — 기사의 논조는 중국의 군사적·경제적 압박, 위협, 강압 행위와 그에 따른 위험을 부정적으로 묘사하고 있어 \"갈등적/부정적\" 코딩과 일치합니다. 조건3: 해당 없음 — ",
+      "unparseable": false,
+      "title": "U.S. – China Economic And Security Review Commission (2026 Annual Report) (Chapter 9) Taiwan: A Crucial Window for a Critical Partner | Đọt Chuối Non",
+      "paragraph_1": "The next 24 months could shape cross-Strait relations for years. Beijing will assess Taiwan’s 2026 and 2028 elections to gauge whether coercion and political pressure can move Taiwan toward unification. However, even an outcome the PRC favors may not deliver what it expects. Taiwan’s public remains overwhelmingly opposed to political integration with China, limiting how far any elected government can move toward Beijing. Xi Jinping could therefore reach 2028 with greater military capabilities and less confidence that political and economic pressure and other forms of coercion can achieve unification. This realization may increase the risk that China will take more aggressive coercive actions against Taiwan, including imposing a quarantine or blockade.",
+      "paragraph_2": "The stakes for the United States have never been higher. Taiwan is indispensable to the Indo-Pacific balance of power and to U.S. technological leadership and economic security. Taiwan’s central geographic location in the first island chain and near key maritime routes constrains China’s options and concurrently enhances U.S. access, capabilities, and operational freedom in the Indo-Pacific. In recent years, Taiwan’s world-leading semiconductor industry has become foundational to U.S. leadership in advanced technologies, particularly AI. A change in Taiwan’s status would alter the military balance in the Western Pacific, test confidence in U.S. alliances, and threaten critical technology supply chains."
+    },
+    {
+      "url": "https://executivedigest.sapo.pt/china-pede-ao-japao-postura-correta-para-impulsionar-cooperacao-economica/",
+      "actor1": "TAIWAN",
+      "actor2": "CHINESE",
+      "event_code": "014",
+      "goldstein": 0.0,
+      "mentions": 10,
+      "partner": "CHN",
+      "direction": "response",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사의 주된 내용은 중국-일본 간 외교 위기이며, 대만은 중국이 일본을 항의하는 근거로만 언급되었을 뿐 대만-중국 간 직접적인 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 \"수개월간 지속된 외교 위기\", \"정식 항의\", \"상업 제한\", \"환경장관 불참\" 등 갈등과 긴장을 보여주고 있어 Goldstein +0.0(협력적)으로의 분류와 불일치합니다. 최종: 아니오",
+      "unparseable": false,
+      "title": "China pede ao Japão \"postura correta\" para impulsionar cooperação económica",
+      "paragraph_1": "O vice-primeiro-ministro chinês, He Lifeng, apelou a uma “postura correta” do Japão para facilitar a cooperação económica, numa reunião com empresários japoneses, em plena crise diplomática entre os dois países que dura há meses.",
+      "paragraph_2": "O vice-primeiro-ministro chinês, He Lifeng, apelou a uma “postura correta” do Japão para facilitar a cooperação económica, numa reunião com empresários japoneses, em plena crise diplomática entre os dois países que dura há meses."
+    },
+    {
+      "url": "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
+      "actor1": "CHINESE",
+      "actor2": "TAIWAN",
+      "event_code": "190",
+      "goldstein": -10.0,
+      "mentions": 6,
+      "partner": "CHN",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사의 주요 내용은 대만-일본 간의 경제협력 협정이며, 중국의 반발은 제3자의 반응으로만 나타나고 대만-중국 간의 직접적인 행위(군사행동, 위협, 충돌 등)는 없습니다. 조건2: 아니오 — 기사의 실제 논조는 대만-일본의 경제협력을 긍정적으로 보도하는 것이며, 중국에 대해서만 부정적 맥락(견제, 제약)을 제시하고 있어서 \"갈등적/부정적\" 코드와 불일치합니다. 조건3: 해당",
+      "unparseable": false,
+      "title": "Taiwan–Japan Economic Pact Complicates Beijing’s Tech Ambitions: Analysts | The Epoch Times",
+      "paragraph_1": "Taiwan and Japan’s new economic pact is a blow to Beijing that could limit its access to cutting-edge chips and reduce its sway over technology rules in the Indo-Pacific, analysts say.",
+      "paragraph_2": "The pact, officially called the Economic Framework Arrangement, was signed in Tokyo on Dec. 16, according to Taiwan’s Office of Trade Negotiations."
+    },
+    {
+      "url": "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm",
+      "actor1": "BEIJING",
+      "actor2": "TAIWAN",
+      "event_code": "111",
+      "goldstein": -2.0,
+      "mentions": 8,
+      "partner": "CHN",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": true,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사의 중심은 트럼프-시진핑 양자 대화이며, 대만은 그 대화의 주제로만 등장할 뿐 대만과 중국 간의 직접적인 행위(군사행동, 위협, 충돌 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 트럼프가 시진핑에게 대만에 대해 덜 지지적인 입장을 표현했다는 내용으로, 중국의 입장에서는 우호적이고 대만의 입장에서는 부정적이므로 갈등적/부정적 코드와 일치합니다. 조건",
+      "unparseable": false,
+      "title": "Trump Tells Xi He Doesn't Back Taiwan Leader, Beijing Says",
+      "paragraph_1": "President Donald Trump told Chinese President Xi Jinping that U.S. policy on Taiwan \"has not changed\" and that Washington \"does not support the views and actions of the leader of the Taiwan region,\" according to China's official account of a private dinner the two leaders held Tuesday night to close the Group of 20 summit in Florida. The readout from the state news agency Xinhua also said Trump told Xi the United States was \"willing to export more chips to China.\" The White House had not confirmed either statement by Wednesday morning, and neither side announced an extension of the trade truce that expires on Jan. 10.",
+      "paragraph_2": "The dinner at Trump National Doral Miami lasted a little over two and a half hours, from about 6:24 p.m. to 9 p.m. Eastern time, according to a White House official. It was closed to the press, and neither leader made opening remarks or took questions. Trump greeted Xi at the clubhouse entrance, called him \"my friend,\" and posed with him on a red carpet before they went inside. Xi was the only foreign leader Trump hosted for a private dinner during the two-day summit. It was their fourth in-person meeting this year, after Trump's state visit to Beijing in May, Xi's visit to Washington in September and the Asia-Pacific Economic Cooperation summit in Shenzhen in November."
+    },
+    {
+      "url": "https://www.theepochtimes.com/us/house-china-committee-urges-stronger-taiwan-defenses-as-us-expands-strategy-against-beijing-6139025",
+      "actor1": "CHINESE",
+      "actor2": "TAIWAN",
+      "event_code": "020",
+      "goldstein": 3.0,
+      "mentions": 3,
+      "partner": "CHN",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": true,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 예 — 기사는 미국이 대만의 방위력 강화를 위해 군사협력, 무기판매, 군사훈련 확대를 추진하는 내용으로, 중국-대만 간 안보 관계에 직접 영향을 미치는 사건을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 미국의 대만 방위 강화, 중국 견제, 군사 태세 구축에 관한 것으로 본질적으로 중국에 대한 위협/견제/대항 조치이며, 이는 갈등적·대립적 성격이므로 GoldsteinSc",
+      "unparseable": false,
+      "title": "House China Committee Urges Stronger Taiwan Defenses as US Expands Strategy Against Beijing | The Epoch Times",
+      "paragraph_1": "Washington is expanding its efforts to counter China across security, technology, industry, and human rights, with a new congressional report urging deeper military cooperation with Taiwan and a series of legislative and regulatory measures targeting Beijing.",
+      "paragraph_2": "On Dec. 17, the House Select Committee on the Chinese Communist Party (CCP) released a report outlining 10 recommendations to strengthen Taiwan’s defenses, institutionalize U.S. arms sales to the island, and expand security cooperation with Indo-Pacific allies."
+    },
+    {
+      "url": "https://news.webindia123.com/news/Articles/World/20261220/4535179.html",
+      "actor1": "CHINA",
+      "actor2": "TAIWAN",
+      "event_code": "090",
+      "goldstein": -2.0,
+      "mentions": 2,
+      "partner": "CHN",
+      "direction": "threat",
+      "verdict": "pass",
+      "article_fetched": false,
+      "text_len": 0,
+      "cond": {
+        "c1": null,
+        "c2": null,
+        "c3": null
+      },
+      "reason": null,
+      "unparseable": false,
+      "title": null,
+      "paragraph_1": null,
+      "paragraph_2": null
+    },
+    {
+      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869764",
+      "actor1": "CHINA",
+      "actor2": "TAIWAN",
+      "event_code": "042",
+      "goldstein": 1.9,
+      "mentions": 2,
+      "partner": "CHN",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": true,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 예 — 기사는 중국의 군함·전투기 운영, 군사 위협 행위 등 중국이 대만을 겨냥한 직접적인 안보 행위를 명시적으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 비판적이며, 중국의 군사적 위협과 위선을 강조하고 있어서 긍정적 코드(GoldsteinScale +1.9)와 불일치합니다. 최종: 아니오",
+      "unparseable": false,
+      "title": "EDITORIAL: A tale of four cities - Taipei Times",
+      "paragraph_1": "Taipei Mayor Chiang Wan-an (蔣萬安) on Wednesday last week hosted this year’s Taipei-Shanghai Twin-City Forum in Taipei. It was the second time Chiang hosted the forum in Taipei. The Chinese side was represented by Shanghai Vice Mayor Lu Shan (盧山), attending for the first time.",
+      "paragraph_2": "In terms of the forum’s political messaging and its assessment from within Taiwan, we have all been here before."
+    },
+    {
+      "url": "http://www.thepampanews.com/stories/gray-county-commission-accepts-donation-to-renovate-clyde-carruth-pavillion-bathrooms,188584",
+      "actor1": "UNITED STATES",
+      "actor2": "TAIWAN",
+      "event_code": "046",
+      "goldstein": 7.0,
+      "mentions": 1,
+      "partner": "USA",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": true,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사는 미국 텍사스주 Gray County의 지방 위원회 회의에서 주민들이 TSMC의 미국 진출을 언급하며 의견을 제시한 내용일 뿐, 대만과 미국 정부 간의 직접적인 국가급 행위나 상호작용(외교, 군사, 안보 관련)을 다루고 있지 않습니다. 조건2: 예 — 기사에서 TSMC의 미국 진출과 고용 창출 가능성에 대해 긍정적으로 논의하고 있어 협력적 논조와 일치합니다. 최종: ",
+      "unparseable": false,
+      "title": "Gray County Commission Accepts Donation to Renovate Clyde Carruth Pavillion Bathrooms | Pampa News",
+      "paragraph_1": "The Gray County Commissioners held their final meeting of 2026, beginning with public comments from Rick Amerson and Sena Brainard.",
+      "paragraph_2": "“TSMC manufactures the world’s most advanced computer chips. They are a Taiwan company, and they are expanding to the United States. They are building a major facility in Phoenix and they are looking to expand in Texas, specifically Brazos County. One week ago, nearly 1,000 residents turned out to oppose the project despite the promise of 2,100 permanent jobs paying an average of $133,000 a year. You need to be thinking about opportunities like TSMC instead of chasing data centers that contribute little permanent employment, yet receive substantial tax abatements. Maybe TSMC would consider Gray County for another facility, or even move the proposed Brazos County project here if it falls through. Think bigger. Investments that bring in lots of permanent jobs and lasting tax revenues, not just gigantic buildings and solar panels on farm land. The Celanese site is an ideal location for a company like TSMC. It has rail access, an interstate highway, aviation facilites, good schools, and possibilites for water. We have a lot to offer. We don’t have to pay companies to come here.”"
+    },
+    {
+      "url": "https://www.kjzz.org/business/2026-12-21/tsmc-announces-plans-to-build-factory-in-texas-in-addition-to-265-billion-phoenix-campus",
+      "actor1": "TAIWANESE",
+      "actor2": "TEXAS",
+      "event_code": "0311",
+      "goldstein": 5.2,
+      "mentions": 10,
+      "partner": "USA",
+      "direction": "response",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 848,
+      "cond": {
+        "c1": false,
+        "c2": true,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사는 대만 기업(TSMC)의 미국 내 사업 확장 계획을 다루고 있으며, 대만 정부와 미국(텍사스) 정부 간의 국가급 행위나 상호작용이 아니라 민간 기업의 경제활동입니다. 조건2: 예 — 기사의 논조는 TSMC의 투자 확대 발표로 경제협력 성격의 긍정적 내용이며, 이는 GoldsteinScale +5.2(협력적/긍정적)와 일치합니다. 최종: 아니오",
+      "unparseable": false,
+      "title": "TSMC announces plans to build factory in Texas in addition to $265 billion Phoenix campus",
+      "paragraph_1": "The Taiwanese computer chip manufacturer TSMC has officially announced plans to build an advanced semiconductor factory in Texas.",
+      "paragraph_2": "That development would be on top of the $265 billion campus the company is building in north Phoenix."
     },
     {
       "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
@@ -688,7 +987,7 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 대만 회사의 칩 밀수 행위와 미국 상무부의 제재 조치이며, 대만 정부와 미국 정부 간의 직접적인 국가급 행위(군사행동, 외교적 대응, 위협 등)가 아니라 개별 기업 및 범죄 적발에 관한 것입니다. 조건2: 아니오 — 기사의 실제 논조는 칩 밀수 적발, 규제 당국의 대응 지연 비판, 범죄 소추 등 갈등적·부정적 내용이므로, GoldsteinScale +7",
+      "reason": "조건1: 아니오 — 기사의 중심은 대만 기업(Long Wins Ltd.)의 불법 칩 밀수 행위와 미국 상무부의 제재 조치이며, 대만 정부와 미국 정부 간의 직접적인 국가급 행위(군사행동, 외교적 대응, 위협 등)가 아니라 제3국(중국)으로의 밀수 적발 사건이다. 조건2: 아니오 — GoldsteinScale +7.0(협력적/긍정적)은 기사의 실제 논조와 맞지 않으며, 기사는 칩 밀수, 제재,",
       "unparseable": false,
       "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News",
       "paragraph_1": "A Taiwanese company that the U.S. Department of Commerce added to its trade blacklist on Friday had been identified six months ago in a State Department cable as the hub of an alleged $200 million Nvidia chip smuggling network.",
@@ -708,10 +1007,10 @@
       "text_len": 2500,
       "cond": {
         "c1": false,
-        "c2": false,
+        "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 미국-중국 간 반도체 수출 협상을 다루고 있으며, 대만은 주요 행위자가 아니라 미국의 기술 통제 정책의 맥락에서만 간접적으로 언급됩니다. 조건2: 아니오 — 기사의 실제 논조는 \"말로만의 협력\"과 \"실제 행동 부재\", \"의회의 기술 통제 강화 압력\" 등 회의적이고 부정적인데, GDELT가 긍정적 코드(+3.4)를 부여한 것은 불일치합니다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사는 미국-중국 간 반도체 수출 협상을 다루고 있으며, 대만과 대만-미국 관계는 직접적인 주체나 대상이 아니라 반도체 산업 맥락에서만 간접적으로 언급됩니다. 조건2: 예 — 기사의 논조는 Trump의 중국에 대한 협력 제안, 양국 협력 의지, 긍정적 시장 반응 등을 다루고 있어 협력적/긍정적 방향과 일치합니다. 최종: 아니오",
       "unparseable": false,
       "title": "Donald Trump veut vendre davantage de puces à la Chine, mais ce n'est pas si simple",
       "paragraph_1": "Lors d'un dîner privé de deux heures et demie au complexe de Doral en Floride, Donald Trump a affirmé à Xi Jinping que les États-Unis étaient disposés à exporter davantage de puces électroniques vers la Chine.",
@@ -734,7 +1033,7 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 실제 주요 내용은 미국-중국 간의 대만 관련 발언 해석 분쟁이며, 대만과 미국 사이의 직접적인 국가 행위(군사행동, 위협, 협력 등)가 아니라 제3국(중국)이 개입된 외교적 해석 논쟁입니다. 조건2: 아니오 — 기사의 실제 논조는 미국이 중국의 대만 정책 해석을 \"부정확하다\"고 반박하고 있어 대립적·갈등적 성격을 띠고 있으나, GoldsteinScale +7.0은 ",
+      "reason": "조건1: 아니오 — 기사의 중심은 미국-중국 간 대만 정책 해석의 불일치 분쟁이며, 대만은 제3자로서 미국 관리의 발언 내용에 대한 분쟁에만 곁가지로 언급되고 있고, 대만을 겨냥한 직접적인 군사행동·위협·침범 등의 사건이 없습니다. 조건2: 아니오 — 기사의 실제 논조는 미국과 중국 간의 정책 불일치, 미국의 중국 계정 반박, 그리고 긴장 관계를 반영하고 있으나, Goldstein Scale",
       "unparseable": false,
       "title": "US official disputes China's account of Trump's Taiwan remarks to Xi - Focus Taiwan",
       "paragraph_1": "Washington, Dec. 17 (CNA) A U.S. State Department official has disputed Beijing's account of President Donald Trump's remarks on Taiwan during his latest meeting with Chinese President Xi Jinping (習近平), calling a quote attributed to the U.S. leader inaccurate.",
@@ -753,11 +1052,11 @@
       "article_fetched": true,
       "text_len": 2500,
       "cond": {
-        "c1": true,
+        "c1": false,
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 예 — 기사는 미국-대만 간의 직접적인 사건(대만 지도자에 대한 미국의 입장 표명)을 다루고 있으며, 대만이 중국의 readout에 대해 공식 반발함으로써 미국의 대만 정책이 대만의 안보 인식에 직접 영향을 미치는 상황입니다. 조건2: 아니오 — 기사의 실제 논조는 미국과 중국 간의 정책 해석을 둘러싼 갈등과 대만의 불만을 다루고 있으며, 이는 협력적/우호적 상호작용이 아니라 외교적",
+      "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 외교적 해석 불일치(대만에 대한 트럼프 발언 인용)이며, 대만은 중국의 주장에 대한 반박 입장만 제시되어 있을 뿐 미국-대만 간 직접적인 국가급 행위(군사행동, 무력시위, 영토침범, 직접 위협 등)가 없습니다. 조건2: 아니오 — 기사의 실제 논조는 미국이 중국의 대만 관련 발언을 \"부정확하다\"며 반박하고, 대만이 중국의 주장을 \"인지 조",
       "unparseable": false,
       "title": "\"Inaccurate Quote\": State Dept Breaks Silence, Pushes Back Against Beijing's Readout Of Trump-Xi Dinner | ZeroHedge",
       "paragraph_1": "The US State Department has in a rare moment broken silence on the Xi-Trump dinner that took place just after the G20 summit in Miami on Tuesday evening.",
@@ -777,10 +1076,10 @@
       "text_len": 2500,
       "cond": {
         "c1": false,
-        "c2": true,
+        "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 반도체 협력이며, 대만은 Trump이 \"대만 지도자를 지지하지 않는다\"고 발언한 맥락에서만 언급되어 있어, 대만-미국 간의 직접적인 국가급 행위(군사행동, 영토 침범, 위협 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 미국-중국 간 반도체 협력과 AI 협력에 관한 우호적 합의를 주로 다루고 있으며, 양수의 Goldst",
+      "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 반도체 협력이며, 대만은 Trump이 \"대만 지도자를 지지하지 않는다\"고 발언한 맥락에서만 언급되어 대만-미국 간의 직접적 국가 행위(군사행동, 무력시위, 영공침범 등)가 아닌 제3국(중국) 관계의 부수적 언급입니다. 조건2: 아니오 — 기사 논조는 대만에 대한 미국의 지지 철회, 중국에 대한 양보적 태도를 보여주는 부정적 맥락이지만, G",
       "unparseable": false,
       "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés",
       "paragraph_1": "Los presidentes de China y Estados Unidos, Xi Jinping y Donald Trump, acordaron cooperar en el sector de los semiconductores durante su encuentro en Miami, en el que el mandatario estadounidense aseguró que Washington no respalda las actuaciones del presidente taiwanés, Lai Ching-te, según la Cancillería china.",
@@ -800,10 +1099,10 @@
       "text_len": 2500,
       "cond": {
         "c1": false,
-        "c2": true,
+        "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 주된 내용은 미국-중국 간 반도체 협력 협의이며, 대만은 Trump의 대만 지도자 불지지 발언이라는 부수적 언급으로만 등장하므로 미국과 대만 간의 직접적 국가급 행위(군사행동, 위협, 무력시위 등)를 다루고 있지 않습니다. 조건2: 예 — 기사 내용(미국-중국 반도체 협력 합의)은 실제로 협력적이고 긍정적인 톤으로 작성되어 있으며, GoldsteinScale +3.",
+      "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 반도체 협력 합의이며, 대만은 Trump이 \"대만 대통령을 지지하지 않는다\"고 언급한 부수적 발언의 대상일 뿐 미국-대만 간의 직접적인 국가급 행위(군사행동, 외교교섭, 협력 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사에서 Trump이 대만 대통령을 지지하지 않는다는 발언은 대만에 대한 부정적/비우호적 입장 표현으로, Golds",
       "unparseable": false,
       "title": "Trump y Xi acordaron cooperar en semiconductores y Trump dijo que no respalda a Taiwán | Minuto30",
       "paragraph_1": null,
@@ -826,7 +1125,7 @@
         "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 미-중 간 반도체·AI 협력이며, 대만은 Trump이 \"Lai의 행위와 사상을 지지하지 않는다\"고 발언한 부분에서만 언급되어 미-대만 간의 직접적인 상호작용이 아닙니다. 조건2: 예 — 기사의 실제 논조는 미-중 협력(반도체 수출, AI 대화 메커니즘)에 초점을 맞추고 있으며 긍정적 톤을 유지하므로 GoldsteinScale +3.4와 일치합니다. 최종",
+      "reason": "조건1: 아니오 — 기사의 주요 내용은 미국-중국 간 반도체 협력 합의이며, 대만은 트럼프가 대만 총통을 지지하지 않는다는 발언의 맥락에서만 언급될 뿐 미국-대만 간의 직접적 행위나 상호작용이 아닙니다. 조건2: 예 — 기사 내용(반도체 협력, 정상회담, AI 협력 논의)은 실제로 협력적이고 우호적이며, +3.4의 긍정적 코드와 일치합니다. 최종: 아니오",
       "unparseable": false,
       "title": "Trump pacta con Xi cooperar en chips y no avala \"actos ni ideas\" del presidente taiwanés - El mundo | Diario La Prensa",
       "paragraph_1": "Los presidentes de China y Estados Unidos, Xi Jinping y Donald Trump, acordaron cooperar en el sector de los semiconductores durante su encuentro en Miami, en el que el mandatario estadounidense aseguró que Washington no respalda las actuaciones del presidente taiwanés, Lai Ching-te, según la Cancillería china.",
@@ -849,7 +1148,7 @@
         "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 미국-중국 간 무역협력과 G20 정상회담을 주요 내용으로 다루고 있으며, 대만은 대만 총통의 발언이 사진 캡션으로만 곁가지로 언급되어 있어 미국-대만 간의 직접적 국가 간 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 트럼프와 시진핑 간의 협력, 반도체 무역 협력 합의 등 우호적이고 협력적인 내용으로, +3.4의 긍정적 GoldsteinScale과 일치합니다",
+      "reason": "조건1: 아니오 — 기사는 Trump-Xi 간의 G20 정상회담과 반도체 무역협력을 주로 다루며, 대만은 대만 총통의 한마디 언급과 중국의 군사훈련 사진으로만 곁가지로 언급되어 있어 미국-대만 간의 직접적인 양자 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조(Trump-Xi 간 협력, 반도체 무역협력 합의)는 긍정적 톤과 일치합니다. 최종: 아니오",
       "unparseable": false,
       "title": "Donald Trump y Xi Jinping muestran su sintonía y acuerdan cooperar en el comercio de semiconductores tras encuentro en Miami",
       "paragraph_1": "Donald Trump y Xi Jinping durante la cumbre del G20 en Miami. Foto: EFE",
@@ -872,7 +1171,7 @@
         "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 대만 기업(기가바이트/기가컴퓨팅)의 AI 데이터센터 개설에 관한 것으로, 대만과 대만-미국 간의 국가급 행위자 사이의 안보·외교 사건이 아니라 순수 민간 기업의 비즈니스 활동입니다. 조건2: 예 — 기사의 실제 논조는 기업의 협력적 인프라 구축, 기술 혁신, 사업 확장으로 긍정적이며, GoldsteinScale +3.5(협력적/긍정적)와 일치합니다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사는 GIGABYTE(대만 기업)의 데이터센터 개설 사건으로, 대만 정부와 미국 정부 간의 직접적인 국가급 상호작용(군사행동, 외교분쟁, 안보위협 등)을 다루지 않으며, 제3국 사건에 불과합니다. 조건2: 예 — 기사의 실제 논조는 NVIDIA GPU를 활용한 AI 인프라 협력 및 경제적 협력으로 긍정적이며, 이는 GoldsteinScale +3.5(협력적/긍정적)와 일",
       "unparseable": false,
       "title": "GAIFA Computing Center Officially Opens as Giga Computing and GigatokeN Deepen Their AI Infrastructure and Compute Services Footprint",
       "paragraph_1": "PR Newswire 17 Dec 2026, 19:30 GMT+10",
@@ -895,11 +1194,34 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 주된 내용은 중국-대만 간의 갈등이며, 미국은 백악관 성명으로 현상 유지 입장을 표명하는 제3자 역할만 하므로 미국-대만 간 직접 사건이 아니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 대만 자치권 잠식, 군사적 도발, 영해 침범 등 갈등과 위협을 다루고 있으나, GDELT의 +7.4 점수는 협력적/긍정적 상호작용을 의미하므로 명백한 불일치다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사의 주요 내용은 중국이 대만의 자치권을 침식하고 있다는 것으로, 미국-대만 간의 직접적인 국가급 행위(협력, 지원, 위협 등)가 아니라 중국-대만 간의 사건이다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사적 도발, 영해 침범, 현상변경 시도 등 갈등적이고 위협적인 내용인데, GDELT가 +7.4의 긍정적 코드를 부여한 것과 명백히 불일치한다. 최종: 아니오",
       "unparseable": false,
       "title": "China Is Eroding Taiwan’s Self-Rule Without Going to War, UK Think Tank Warns | The Epoch Times",
       "paragraph_1": "China is gradually undermining Taiwan’s ability to govern itself without resorting to war, taking advantage of Western governments’ failure to clearly define the status quo they have pledged to uphold, a British think tank warned.",
       "paragraph_2": "Having made military operations beyond the Taiwan Strait’s unofficial dividing line routine, Beijing is increasingly challenging Taiwan’s authority to police its surrounding waters, according to a Dec. 18 report from London-based China Strategic Risks Institute (CSRI)."
+    },
+    {
+      "url": "https://focustaiwan.tw:443/society/202612210024",
+      "actor1": "AMERICAN INSTITUTE IN TAIWAN",
+      "actor2": "TAIPEI",
+      "event_code": "043",
+      "goldstein": 2.8,
+      "mentions": 4,
+      "partner": "USA",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": true,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 이 기사는 대만 국내의 타이베이 동물원과 대만 대학 병원 간의 의료협력 사건으로, 대만과 미국(또는 다른 국가) 간의 국가급 행위자 간 상호작용이 아닙니다. 조건2: 예 — 기사의 실제 논조는 의료 전문가 간의 협력을 통한 동물 구조라는 우호적이고 협력적인 내용으로, GoldsteinScale의 긍정적 점수(+2.8)와 일치합니다. 최종: 아니오",
+      "unparseable": false,
+      "title": "Doctors trained to treat newborns help save Taipei Zoo orangutan - Focus Taiwan",
+      "paragraph_1": "Taipei, Dec. 21 (CNA) A premature orangutan at Taipei Zoo has survived a life-threatening respiratory condition after veterinarians teamed up with doctors trained in human neonatal intensive care, the zoo said Monday.",
+      "paragraph_2": "The female Bornean orangutan, Yi Bao (乙寶), previously known as Da Bao (大寶), was discharged on Oct. 19 and moved to a conservation area of the zoo closed to visitors, where keepers continue to monitor her health and development, the zoo said in a statement."
     },
     {
       "url": "https://www.chennaionline.com/news/nvidia-ceo-admits-to-affairs-during-hearing/",
@@ -918,11 +1240,34 @@
         "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 중심은 Nvidia CEO의 개인적 윤리 문제와 미국 국내 보안 조사이며, 대만 정부나 대만-미국 정부 간 사건이 아니라 미국 기업과 개인에 관한 사건입니다. 조건2: 예 — 기사는 CEO의 허위 진술 의혹, 중국 정보기관 의심 인물과의 관계, 수출규제 위반 의혹 등을 다루고 있어 부정적/갈등적 논조와 일치합니다. 조건3: 해당 없음 — 조건1에서 이미 불합격. 최",
+      "reason": "조건1: 아니오 — 기사는 Nvidia CEO의 개인적 윤리 문제와 미국-중국 간 칩 수출 제재 논쟁을 다루고 있으며, 대만과 미국 정부/국가 간의 국가급 행위(군사행동, 외교 갈등, 위협, 제재 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 CEO의 거짓 증언, 개인적 비리, 국가안보 관련 기업의 책임 회피 등으로 미국 정부와의 관계에서 부정적이며, 갈등적/부정적 코드와",
       "unparseable": false,
       "title": "Nvidia CEO Admits to Affairs During Hearing – Chennaionline",
       "paragraph_1": "Nvidia CEO Jensen Huang has reportedly admitted to having relationships with multiple foreign women during a secret hearing with US lawmakers last week. The information was reported by sources familiar with the hearing, according to Reuters.",
       "paragraph_2": "A report published by The New York Times on December 15, 2026, stated that Huang acknowledged having a sexual relationship with a woman in Taiwan and at least one other foreign woman during his testimony. However, people familiar with the hearing did not reveal when these relationships took place. They described the relationships as possibly short-term."
+    },
+    {
+      "url": "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/",
+      "actor1": "UNITED STATES",
+      "actor2": "TAIWANESE",
+      "event_code": "043",
+      "goldstein": 2.8,
+      "mentions": 2,
+      "partner": "USA",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사는 젠슨 황(NVIDIA CEO)에 대한 미국 내 정치적 논쟁을 다루고 있으며, 대만 정부나 대만-미국 간 국가급 행위를 직접 다루지 않습니다. 조건2: 아니오 — 기사의 논조는 미국 내 \"witch hunt\"를 비판하는 부정적 내용이므로, GoldsteinScale +2.8(협력적/긍정적)과 불일치합니다. 최종: 아니오",
+      "unparseable": false,
+      "title": "The Jensen Huang Witch Hunt - The American Conservative",
+      "paragraph_1": "The Nvidia boss’s detractors rely on suspect premises to advance nefarious agendas.",
+      "paragraph_2": "The narrative against Jensen Huang increasingly resembles an old car in need of maintenance. That is to say, the more it whines, screeches and fumes, the more you suspect the wheels are about to fall off."
     },
     {
       "url": "https://www.geo.tv/latest/695289-nvidia-ceo-huang-acknowledges-more-affairs-with-foreigners",
@@ -938,10 +1283,10 @@
       "text_len": 2500,
       "cond": {
         "c1": false,
-        "c2": null,
+        "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 Nvidia CEO의 개인적 스캔들(부정행위, 외국인과의 관계)을 다루고 있으며, 대만은 Huang이 대만 여성과 관계를 가졌다는 배경으로만 언급될 뿐, 미국-대만 두 국가(정부/국가급 행위자) 간의 국가적 행위나 상호작용을 다루지 않습니다. 조건2: 해당 없음 조건3: 해당 없음 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사는 Nvidia CEO의 개인적 비행(외도)과 미국 국내 정치/규제 문제를 다루고 있으며, 대만은 단지 외도 대상 국가로만 언급될 뿐 대만-미국 두 국가 간의 정부급 행위나 국가 안보에 직접 영향을 주는 사건이 아닙니다. 조건2: 아니오 — 기사의 실제 내용은 미국 기업 CEO의 개인적 스캔들(외도, 도덕성 문제)이며, GDELT의 \"갈등적/부정적\" 코드는 대만-미국 ",
       "unparseable": false,
       "title": "Nvidia CEO Huang 'acknowledges' more affairs with foreigners",
       "paragraph_1": "Published December 16, 2026",
@@ -961,10 +1306,10 @@
       "text_len": 2500,
       "cond": {
         "c1": false,
-        "c2": true,
+        "c2": null,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 NVIDIA CEO 개인의 사적 스캔들(외국 여성들과의 성관계)을 다루고 있으며, 미국 의회의 국가안보 조사 맥락에서 대만이 언급되지만, 대만 정부나 대만-미국 두 국가 간의 직접적인 국가급 행위(외교, 군사, 무력시위 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 부정적/갈등적이며(스캔들, 국가안보 우려, 의회의 엄격한 질문 등), GDELT의",
+      "reason": "조건1: 아니오 — 기사는 NVIDIA CEO 개인의 사생활 스캔들과 미국 의회의 국가안보 조사를 다루고 있으며, 대만 정부나 대만-미국 정부 간 행위(군사행동, 외교 접촉, 정책 결정 등)를 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1 불충족으로 평가 대상이 아닙니다. 조건3: 해당 없음 — 조건1 불충족으로 평가 대상이 아닙니다. 최종: 아니오",
       "unparseable": false,
       "title": "Jensen Huang's New Sex Scandal: More Foreign Affairs Trigger Fresh US Security Fears for NVIDIA Again | IBTimes UK",
       "paragraph_1": "NVIDIA chief executive Jensen Huang is facing fresh scrutiny after reportedly acknowledging sexual relationships with women from Taiwan and Slovenia during classified congressional testimony, deepening a scandal that has put his judgement, corporate oversight and America's AI security under the spotlight.",
@@ -987,7 +1332,7 @@
         "c2": true,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 이 기사는 대만 기업(TSMC)의 미국 텍사스 주 투자 사업 발표에 관한 것으로, 대만과 미국 정부 간의 직접적인 국가급 행위(외교, 군사, 안보 관련)가 아니라 민간 기업의 경제활동이 주제입니다. 조건2: 예 — 기사의 실제 논조는 경제협력, 투자 확대, 일자리 창출, 국가 안보 강화라는 명백히 협력적이고 긍정적인 내용으로, GoldsteinScale +2.8의 긍정적 ",
+      "reason": "조건1: 아니오 — 기사는 미국(텍사스주) 정부와 대만 기업(TSMC) 간의 경제 투자 협력을 다루고 있으며, 대만 국가/정부가 미국을 겨냥한 군사적·안보적 행위를 하지 않고 있으므로 국가 간 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 TSMC의 대규모 투자 발표, 일자리 창출, 경제 협력으로 명확히 긍정적이며, 이는 GoldsteinScale +2.8의 협력적/긍정적 분류와 일치",
       "unparseable": false,
       "title": "Texas Governor Abbott announces TSMC expansion in Brazos County with USD 22.6 billion investment",
       "paragraph_1": "New Delhi [India], December 16 (ANI): Taiwan Semiconductor Manufacturing Corporation (TSMC) selected Brazos County for a new semiconductor manufacturing campus, representing a USD 22.6 billion investment that will create 2,099 jobs in the first phase, according to the Office of the c.",
@@ -1007,13 +1352,13 @@
       "text_len": 2500,
       "cond": {
         "c1": false,
-        "c2": true,
-        "c3": null
+        "c2": false,
+        "c3": false
       },
-      "reason": "조건1: 아니오 — 기사는 미국의 개인 기업인 Nvidia CEO의 개인적 비위(외도)에 관한 것으로, 대만과 미국 정부·국가 간의 직접적인 국가급 행위(군사행동, 외교적 갈등, 위협 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 CEO의 도덕적 비위와 국가안보 위험에 대한 비판으로, GoldsteinScale의 \"갈등적/부정적\" 방향과 일치합니다. 조건3: 해당 없음 —",
+      "reason": "조건1: 아니오 — 기사는 미국의 Nvidia CEO 개인의 외교관 스캔들을 다루고 있으며, 대만 정부와 미국 정부 간의 국가급 행위나 상호작용이 아니라 제3자(개인)의 행동에 대한 미국 의회의 조사일 뿐입니다. 조건2: 아니오 — 기사의 실제 논조는 미국 내 개인의 도덕적 문제와 국가안보 취약점에 관한 것이며, 대만-미국 간의 갈등·위협·충돌을 다루지 않습니다. 조건3: 아니오 — 부정적 ",
       "unparseable": false,
       "title": "Jensen Huang faces scrutiny over more affairs | The Straits Times",
-      "paragraph_1": "Sign up now: Get ST's newsletters delivered to your inbox",
+      "paragraph_1": "Your 2026 recap is here: Explore ST Rewind now",
       "paragraph_2": "Jensen Huang did not identify the women he had sex with, and officials appear to know little about them."
     },
     {
@@ -1033,172 +1378,11 @@
         "c2": false,
         "c3": false
       },
-      "reason": "조건1: 아니오 — 기사는 미국 기업 CEO의 개인적 성적 비위에 관한 것이며, 대만 정부와 미국 정부 간의 국가급 행위나 상호작용이 아니라 제3자인 개인의 사건을 언급한 것에 불과합니다. 조건2: 아니오 — 기사의 논조는 미국 내 개인의 성적 스캔들과 국가안보 위험을 다루는 것으로, 대만-미국 간의 갈등·충돌·위협과는 무관합니다. 조건3: 아니오 — 기사에서 대만과 미국 간의 직접적인 행위",
+      "reason": "조건1: 아니오 — 기사는 미국 내 개인(Jensen Huang CEO)의 개인적 성적 행위에 관한 것이며, 대만과 미국 정부/국가 간의 국가급 행위나 상호작용이 아니라 미국 의회의 개인 감시 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 개인의 도덕적 문제와 국가안보 위험 가능성에 관한 것으로, \"갈등적/부정적\"이라는 코드가 대만-미국 국가 관계의 갈등을 나타내지 않습니다. 조건3: ",
       "unparseable": false,
       "title": "Jensen Huang admitted sex with more foreign women",
       "paragraph_1": "SAN FRANCISCO -- Jensen Huang, the CEO of Nvidia, admitted at a closed-door congressional hearing last week to having sex with more foreign nationals than he had previously acknowledged, including at least one woman who was in Taiwan, according to people familiar with his presentation.",
       "paragraph_2": "Members of Congress are now scrutinizing Huang’s testimony in a classified session with the House Intelligence Committee and asking additional questions about whether his conduct opened him up to potential blackmail or left him even more vulnerable to foreign intelligence agencies."
-    },
-    {
-      "url": "https://news.webindia123.com/news/Articles/World/20261218/4534593.html",
-      "actor1": "TAIWAN",
-      "actor2": "CHINA",
-      "event_code": "112",
-      "goldstein": -2.0,
-      "mentions": 10,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "pass",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": true,
-        "c2": true,
-        "c3": true
-      },
-      "reason": null,
-      "unparseable": false,
-      "title": "China accused of using local establishments to infiltrate Taiwans military bases",
-      "paragraph_1": "NSB Director-General Tsai Ming-yen stated that the bureau had mobilised police and military personnel to conduct regular inspections and patrols at these establishments, which include underground money lenders and restaurants. The inspections followed a nationwide assessment of military and coast guard facilities conducted early last year. Tsai stated that the establishments could provide opportunities for Chinese operatives to cultivate relationships with military personnel or exploit their financial difficulties to obtain classified information. As cited by Taipei Times, an incident involved a master sergeant at a southern air force base who was allegedly pressured over an NT$5,000 loan to hand over his military identification, duty roster and plans for the Han Kuang military exercises. The NSB is also investigating 47 Global Navigation Satellite System real-time kinematic stations whose coverage extends to approximately 70 military installations, including Ching Chuan Kang Air Base in Taichung. Tsai stated that authorities had identified all station locations and initiated joint inspections. According to the Taipei Times, security officials have raised concerns that the technology could potentially assist Chinese missile and drone targeting. However, GEODNET, the California- and Singapore-based company involved, has denied connections with China's military. The bureau is examining whether local collaborators could be helping Beijing identify military targets through the positioning network, Taipei Times reported. Tsai also accused Beijing of deploying coordinated online influence operations during Taiwan's recent elections. He stated that artificial intelligence-generated videos, graphics and fake social media accounts were used to target voters and attack a Democratic Progressive Party candidate. The NSB is developing artificial intelligence tools to identify suspicious accounts and trace disinformation networks ahead of Taiwan's 2028 presidential election, the report added. (ANI)",
-      "paragraph_2": "NSB Director-General Tsai Ming-yen stated that the bureau had mobilised police and military personnel to conduct regular inspections and patrols at these establishments, which include underground money lenders and restaurants. The inspections followed a nationwide assessment of military and coast guard facilities conducted early last year."
-    },
-    {
-      "url": "https://www.theepochtimes.com/us/house-china-committee-urges-stronger-taiwan-defenses-as-us-expands-strategy-against-beijing-6139025",
-      "actor1": "TAIWAN",
-      "actor2": "CHINESE",
-      "event_code": "020",
-      "goldstein": 3.0,
-      "mentions": 3,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": true,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 예 — 기사는 미국의 대만 방위 강화 권고안을 다루고 있으며, 이는 중국의 대만 군사공격 억지를 목표로 하는 대만-중국 간 직접적인 안보 사항입니다. 조건2: 아니오 — 기사의 실제 내용은 미국이 중국에 대항하여 대만의 군사력을 강화하고 억지력을 구축하려는 것으로, 중국-대만 간의 갈등/대립 구도이므로 \"+3.0(협력적/긍정적)\" 코드와 불일치합니다. 최종: 아니오",
-      "unparseable": false,
-      "title": "House China Committee Urges Stronger Taiwan Defenses as US Expands Strategy Against Beijing | The Epoch Times",
-      "paragraph_1": "Washington is expanding its efforts to counter China across security, technology, industry, and human rights, with a new congressional report urging deeper military cooperation with Taiwan and a series of legislative and regulatory measures targeting Beijing.",
-      "paragraph_2": "On Dec. 17, the House Select Committee on the Chinese Communist Party (CCP) released a report outlining 10 recommendations to strengthen Taiwan’s defenses, institutionalize U.S. arms sales to the island, and expand security cooperation with Indo-Pacific allies."
-    },
-    {
-      "url": "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
-      "actor1": "CHINESE",
-      "actor2": "TAIWAN",
-      "event_code": "190",
-      "goldstein": -10.0,
-      "mentions": 6,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": false
-      },
-      "reason": "조건1: 아니오 — 기사의 중심은 대만-일본 간의 경제협력 협정이며, 중국의 반발은 제3자의 반응으로만 나타날 뿐 대만-중국 간의 직접적인 행위(군사행동, 위협, 충돌 등)가 아닙니다. 조건2: 예 — 기사는 중국의 입장에서 이 협정을 \"타격\"이자 \"기술 야심을 복잡하게 한다\"고 표현하며 부정적 논조를 일관되게 유지합니다. 조건3: 아니오 — 기사의 부정적 논조는 대만과 중국 간의 직접 행위",
-      "unparseable": false,
-      "title": "Taiwan–Japan Economic Pact Complicates Beijing’s Tech Ambitions: Analysts | The Epoch Times",
-      "paragraph_1": "Taiwan and Japan’s new economic pact is a blow to Beijing that could limit its access to cutting-edge chips and reduce its sway over technology rules in the Indo-Pacific, analysts say.",
-      "paragraph_2": "The pact, officially called the Economic Framework Arrangement, was signed in Tokyo on Dec. 16, according to Taiwan’s Office of Trade Negotiations."
-    },
-    {
-      "url": "https://www.hngn.com/articles/274145/20261216/trump-tells-xi-he-doesnt-back-taiwan-leader-beijing-says.htm",
-      "actor1": "BEIJING",
-      "actor2": "TAIWAN",
-      "event_code": "111",
-      "goldstein": -2.0,
-      "mentions": 8,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": false
-      },
-      "reason": "조건1: 아니오 — 기사의 중심은 트럼프-시진핑 양자 대화이며, 대만은 그 대화의 주제로만 언급될 뿐 대만과 중국 간의 직접적인 행위(군사행동, 위협, 충돌 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(미국의 대만 정책 약화 가능성, 중국의 일방적 해석 시도 등이 긴장 상황으로 보도됨). 조건3: 아니오 — 부정적 논조의 주체가 대만 또는 중국이 아니",
-      "unparseable": false,
-      "title": "Trump Tells Xi He Doesn't Back Taiwan Leader, Beijing Says",
-      "paragraph_1": "President Donald Trump told Chinese President Xi Jinping that U.S. policy on Taiwan \"has not changed\" and that Washington \"does not support the views and actions of the leader of the Taiwan region,\" according to China's official account of a private dinner the two leaders held Tuesday night to close the Group of 20 summit in Florida. The readout from the state news agency Xinhua also said Trump told Xi the United States was \"willing to export more chips to China.\" The White House had not confirmed either statement by Wednesday morning, and neither side announced an extension of the trade truce that expires on Jan. 10.",
-      "paragraph_2": "The dinner at Trump National Doral Miami lasted a little over two and a half hours, from about 6:24 p.m. to 9 p.m. Eastern time, according to a White House official. It was closed to the press, and neither leader made opening remarks or took questions. Trump greeted Xi at the clubhouse entrance, called him \"my friend,\" and posed with him on a red carpet before they went inside. Xi was the only foreign leader Trump hosted for a private dinner during the two-day summit. It was their fourth in-person meeting this year, after Trump's state visit to Beijing in May, Xi's visit to Washington in September and the Asia-Pacific Economic Cooperation summit in Shenzhen in November."
-    },
-    {
-      "url": "https://news.webindia123.com/news/Articles/World/20261220/4535179.html",
-      "actor1": "CHINA",
-      "actor2": "TAIWAN",
-      "event_code": "090",
-      "goldstein": -2.0,
-      "mentions": 2,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "pass",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": true,
-        "c2": true,
-        "c3": true
-      },
-      "reason": null,
-      "unparseable": false,
-      "title": "Taiwan detects five PLAN vessels, one official ship around its territory",
-      "paragraph_1": "https://x.com/MoNDefense/status/2134454241230221711 In a post on X, the ministry said no Chinese People's Liberation Army (PLA) aircraft were detected operating around Taiwan during the reported timeframe, and therefore no flight path illustration was released. \"The ROC Armed Forces have monitored the situation and responded,\" the ministry stated. Earlier on December 7, Taiwan's Ministry of National Defence (MND) detected three sorties of Chinese People's Liberation Army (PLA) aircraft, six vessels of the People's Liberation Arm Navy (PLAN) and two official ships operating around Taiwan up until 6 am (UTC+8). According to an official update shared by the Ministry of National Defence (MND) on X, two of the three PLA aircraft sorties crossed the median line and entered the northern part of Taiwan's Air Defence Identification Zone (ADIZ). \"3 sorties of PLA aircraft, 6 PLAN vessels and 2 official ships operating around Taiwan detected up until 6 a.m. (UTC+8) today. 2 out of 3 sorties crossed the median line and entered Taiwan's northern part ADIZ. #ROCArmed Forces have monitored the situation and responded,\" the post read. The MND said the Republic of China Armed Forces monitored the situation and responded. On December 6, the MND detected two sorties of PLA aircraft, seven PLAN vessels and one official ship operating around Taiwan up until 6 am (UTC + 8) \"2 sorties of PLA aircraft, 7 PLAN vessels and 1 official ship operating around Taiwan detected up until 6 a.m. (UTC + 8) today. 1 out of 2 sorties entered Taiwan's northern part ADIZ. #ROCArmed Forces have monitored the situation and responded,\" MND said in a post on X. Of the two aircraft sorties detected on that day, one entered the northern part of Taiwan's ADIZ. (ANI)",
-      "paragraph_2": "https://x.com/MoNDefense/status/2134454241230221711"
-    },
-    {
-      "url": "http://en.people.cn/n3/2026/1221/c90000-20531236.html",
-      "actor1": "WASHINGTON",
-      "actor2": "TAIWAN",
-      "event_code": "161",
-      "goldstein": -4.0,
-      "mentions": 7,
-      "partner": "USA",
-      "direction": "threat",
-      "verdict": "pass",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": false
-      },
-      "reason": null,
-      "unparseable": false,
-      "title": "Why the US is bound to 'abandon Taiwan' - People's Daily Online",
-      "paragraph_1": "Taiwan independence Illustration: Xia Qing/GT",
-      "paragraph_2": "\"They're made in Taiwan, to be exact - they're made in China.\" Shortly after stating that the US \"does not support the views and actions of the leader of the Taiwan region,\" the White House dealt another sharp blow to the \"Taiwan independence\" separatist forces. On December 18 local time, while discussing semiconductor export controls, US President Donald Trump repeatedly emphasized that the chips are produced in China. Even when a reporter at the scene interjected to clarify that they are \"made in Taiwan,\" Trump reiterated his original assertion."
-    },
-    {
-      "url": "https://www.the-messenger.com/news/world/article_e1721888-8553-53e0-9e2a-09af305efd51.html",
-      "actor1": "CHINA",
-      "actor2": "TAIWAN",
-      "event_code": "046",
-      "goldstein": 7.0,
-      "mentions": 42,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사의 중심은 트럼프의 발언 해석과 미국 정책 논쟁이며, 대만-중국 간 직접적인 군사행동, 위협, 영토침범 등 구체적 국가간 사건이 아니라 언어적 표현과 정책 의도에 대한 분석이다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이지 않으며, 정책 불명확성, 중국 국영매체의 대만 독립 세력 압박 주장, 대만의 반박 등 긴장 상황을 담고 있어 +7.0의 협력적/긍정적 코드와 ",
-      "unparseable": false,
-      "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy | World | the-messenger.com",
-      "paragraph_1": "BEIJING (AP) — U.S. President Donald Trump described chips manufactured in Taiwan as “made in China .”",
-      "paragraph_2": "His choice of words has left some wondering whether it was a slip of the tongue or a sign of a shift in how his administration views Taiwan , the self-governing island that China claims as its own."
     },
     {
       "url": "https://www.wnem.com/2026/12/17/thursday-dec-17-5-things-you-need-know/",
@@ -1217,7 +1401,7 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 미시간 주의 날씨 예보에 관한 로컬 뉴스일 뿐 대만과 NVIDIA(또는 미국) 간의 국가급 행위나 안보 관련 사건을 다루고 있지 않습니다. 조건2: 아니오 — 기사 내용이 국제관계나 양국 상호작용과 무관하므로 협력적/긍정적 논조 판단 자체가 불가능합니다. 최종: 아니오",
+      "reason": "조건1: 아니오 — 기사는 미시간 주의 날씨 예보일 뿐 대만과 NVIDIA(미국) 간의 국가급 행위나 안보 관련 사건을 전혀 다루고 있지 않습니다. 조건2: 아니오 — 기사에 대만-미국 간 상호작용 내용이 없어 논조 일치 여부를 평가할 수 없습니다. 최종: 아니오",
       "unparseable": false,
       "title": "Thursday, Dec. 17: 5 things you need to know",
       "paragraph_1": "SAGINAW, Mich. (WNEM) - Good morning Mid-Michigan, prepare for another round of snow Thursday. There will be accumulation, but it won’t be to the extent of Monday’s totals.",
@@ -1240,7 +1424,7 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 중심은 트럼프-시진핑 회담에서의 발언 인용 오류에 대한 미국-중국 간의 외교적 논쟁이며, 대만은 제3자로서 그 논쟁의 대상(화제)일 뿐 대만과 미국 사이의 직접적인 국가 간 행위(군사행동, 정책변화, 공식 성명 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 부정확한 인용, 외교적 오해, 입장 차이를 다루는 갈등·대립적 성격이므로 Gol",
+      "reason": "조건1: 아니오 — 기사는 미국-중국 간의 대만 관련 성명 불일치를 다루고 있으며, 대만과 대만-미국 사이의 직접적인 국가급 행위(군사행동, 위협, 침범 등)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 중국에 대한 정정·반박(inaccurate quote), 양국 간의 불신과 해석 차이, 긴장 상황을 다루고 있으므로 갈등적/부정적이며, +0.4의 긍정적 코드와 불",
       "unparseable": false,
       "title": "US official tells VOA Beijing inaccurately quoted Trump on Taiwan",
       "paragraph_1": "Editor's note: this story was translated from the original VOA Mandarin article .",
@@ -1255,65 +1439,19 @@
       "mentions": 1,
       "partner": "USA",
       "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
+      "verdict": "pass",
+      "article_fetched": false,
+      "text_len": 0,
       "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": false
-      },
-      "reason": "조건1: 아니오 — 기사의 중심은 미국-중국 간의 정상회담 해석 불일치이며, 대만은 중국의 왜곡된 표현을 사후에 비판하는 제3자 입장으로만 등장하고 대만-미국 간의 직접적인 행위나 상호작용이 없습니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(중국의 주장 왜곡, 대만의 반박, 미-중 간 입장 차이 분쟁). 조건3: 아니오 — 부정적 논조는 중국-미국 간의 해석 불일치에서 비롯되",
-      "unparseable": false,
-      "title": "\"Didn't really talk about Taiwan\": Trump downplays Beijing's readout of Xi dinner",
-      "paragraph_1": "Speaking alongside South Korean President Lee Jae Myung during a working visit at his Mar-a-Lago residence on Friday, Trump was asked by a reporter whether China's account of the G20 dinner meeting, which stated the US does not support the claims and actions of the leader of the Taiwan region, was accurate. \"Well, we haven't reallywe didn't really talk about Taiwan almost at all,\" Trump said. \"It was a subject thatit's kind of amazing when you think about it, because it's always been a big topic of conversation. We spent very little time talking about Taiwan.\" While brushing off the extent of the conversation with Xi, Trump emphasised a broader desire for global stability. \"But we do like seeing peace,\" he added. \"I like seeing peace, peacefully in the world, and I think we'll have it.\" Trumps comments follow a Friday pushback from the US State Department, which disputed the Chinese Foreign Ministry's summary of the Dec. 15 dinner in Miami. Officials in Taipei also dismissed Beijing's framing, with Taiwan's Mainland Affairs Council stating it was not the first time China had used \"imprecise, loosely translated or distorted\" language to characterise US policy. When pressed earlier on Friday about whether the readout referred to Taiwanese President Lai Ching-te and represented a new US commitment, Chinese Foreign Ministry spokesperson Guo Jiakun stood by Beijing's version of the meeting. \"President Xi Jinping elaborated on the position on the Taiwan question. President Trump said the U.S. policy on Taiwan has not changed and the United States does not support the views and actions of the leader of the Taiwan region. Weve put out a readout and have nothing to add,\" Guo said. This comes after Taiwan accused Beijing of manipulating statements attributed to Trump during his meeting with Xi Jinping, stating that China is misrepresenting Washingtons position on Taiwan to influence public opinion and create confusion, according to a report by Focus Taiwan. Liang Wen-chieh, deputy head and spokesperson of Taiwans Mainland Affairs Council (MAC), described Chinas account of Trumps remarks as a distortion or overinterpretation during a news briefing in Taipei. The controversy followed a statement released by Chinas state-run Xinhua News Agency after a dinner hosted by Trump for Xi, on the sidelines of the G20 summit in Miami. According to the media outlet, Trump stated that US policy towards Taiwan remained unchanged and that Washington did not support the views and actions of Taiwans leader, Lai Ching-te, as cited by Focus Taiwan. Liang cited Trumps comments and the absence of any reference to Taiwan in the White House fact sheet on the summit to challenge Beijings version. However, he did not confirm whether Taipei had formally sought clarification from Washington. According to Focus Taiwan, the MAC spokesperson also highlighted a change in Beijings language compared with its account of the previous Trump-Xi meeting during the APEC summit in Shenzhen. That statement had claimed Trump said the US did not support Taiwan independence, a claim not publicly confirmed by the White House. Liang suggested Beijing was attempting to secure political gains on Taiwan before the newly elected US Congress takes office in January, following the Republican Partys loss of control of both chambers to Democrats in the midterm elections. (ANI)",
-      "paragraph_2": "Speaking alongside South Korean President Lee Jae Myung during a working visit at his Mar-a-Lago residence on Friday, Trump was asked by a reporter whether China's account of the G20 dinner meeting, which stated the US does not support the claims and actions of the leader of the Taiwan region, was accurate."
-    },
-    {
-      "url": "https://www.hindustantimes.com/world-news/us-news/taiwan-is-taiwan-taipei-hits-back-at-trump-over-chips-are-made-in-china-remark-101797691414033.html",
-      "actor1": "TAIPEI",
-      "actor2": "THE US",
-      "event_code": "010",
-      "goldstein": 0.0,
-      "mentions": 1,
-      "partner": "USA",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2364,
-      "cond": {
-        "c1": true,
-        "c2": false,
+        "c1": null,
+        "c2": null,
         "c3": null
       },
-      "reason": "조건1: 예 — 대만 외교부가 미국 대통령의 발언에 직접 반박하는 공식 성명을 발표했으므로, 대만과 미국 두 국가 간의 직접적인 외교적 상호작용 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 대만이 미국 대통령의 발언을 \"오류적 서사\"로 규탄하고, 전문가들이 미국의 대만에 대한 신뢰성 훼손을 우려하는 갈등/분쟁 성격이므로, 긍정적 협력 코드(+0.0)와 불일치합니다. 최종: 아니오",
+      "reason": null,
       "unparseable": false,
-      "title": "'Taiwan is Taiwan': Taipei hits back at Trump over ‘chips are made in China’ remark | Hindustan Times",
-      "paragraph_1": "President Donald Trump named China as the global center of semiconductor manufacturing, in a subtle blow to Taiwan’s reputation as a global chipmaking hub and status as a self-governing democracy.",
-      "paragraph_2": "“Chips are made in China,” Trump told reporters Friday at his residence in Florida, repeating the claim multiple times. “The chips are made in the country that everyone’s talking about. They’re made in Taiwan, to be exact. They’re made in China.”"
-    },
-    {
-      "url": "https://www.riotimesonline.com/latin-america-chip-supply-chain-tsmc-texas-nearshoring-2026/",
-      "actor1": "TAIWAN",
-      "actor2": "THE US",
-      "event_code": "010",
-      "goldstein": 0.0,
-      "mentions": 1,
-      "partner": "USA",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 주로 라틴 아메리카의 반도체 산업 참여 가능성을 다루며, 대만-미국 간 직접적인 국가급 행위(위협, 군사행동, 안보 영향)가 아닌 TSMC의 상업적 투자 계획만 언급하고 있다. 조건2: 예 — 기사의 논조는 TSMC의 미국 투자, 라틴 아메리카의 반도체 산업 육성 등 경제협력을 긍정적으로 다루고 있으며, Goldstein Scale +0.0(협력적/긍정적)과 일치한",
-      "unparseable": false,
-      "title": "Can Latin America Win a Place in the Chip Supply Chain?",
-      "paragraph_1": "On the evidence so far, Latin America can compete mainly for the final steps of chipmaking: assembly, testing and packaging. The most advanced factories are being built in the United States.",
-      "paragraph_2": "On Thursday, 17 December 2026, Taiwan’s TSMC told the US Securities and Exchange Commission (SEC), America’s market regulator, that it plans a US$22.6 billion chip plant in Texas. Brazil has written tax breaks for chip packaging into law, and Mexico has set a goal to multiply its chip output."
+      "title": null,
+      "paragraph_1": null,
+      "paragraph_2": null
     },
     {
       "url": "https://www.freepressjournal.in/tech/nvidia-ceo-jensen-huang-admits-to-having-sex-with-more-foreign-women-list-includes-one-woman-in-taiwan",
@@ -1332,632 +1470,34 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 NVIDIA CEO의 개인적 외도와 의회 증언 관련 의혹이며, 대만과 미국 정부/국가 간의 국가급 행위나 상호작용이 아니라 개인의 사적 관계에 관한 것입니다. 조건2: 아니오 — 기사의 실제 논조는 CEO의 의회 위증 가능성, 중국 정보기관과의 접촉 우려 등 부정적이고 논쟁적인 내용인데, GoldsteinScale +0.0으로 협력적/긍정적으로 코딩된 ",
+      "reason": "조건1: 아니오 — 기사는 NVIDIA CEO의 개인적 성적 관계에 관한 것으로, 대만과 미국 정부 간 국가급 행위(외교, 군사, 안보 정책 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 CEO의 의혹, 의회 증언 모순, 대중보안 우려 등 부정적 내용이므로 긍정적 코드(GoldsteinScale +0.0)와 불일치합니다. 최종: 아니오",
       "unparseable": false,
       "title": "Nvidia CEO Jensen Huang Admits To Sexual Relationships With More Foreign Women, Including One In Taiwan",
       "paragraph_1": "Nvidia chief executive Jensen Huang has told a classified congressional hearing that he had sexual relationships with more foreign nationals than he had previously disclosed, including at least one woman in Taiwan. The disclosure has prompted lawmakers to re-examine his earlier statements to Congress.",
       "paragraph_2": "The New York Times reported, citing people briefed on the closed-door session, that Huang made the admission to the House Intelligence Committee last week. The sources did not say when the encounters took place, but said Huang gave the impression they were short-lived. He reportedly offered few details and did not name the women, and US officials appear to know little about them. The Times said the sources spoke on condition of anonymity because the hearing was classified."
     },
     {
-      "url": "https://www.levelup.com/noticias/gta-6-es-uno-de-los-mejores-titulos-del-ano-pero-sufrio-mas-censura-en-este-pais-y-sus-fans-quieren-boicotearlo-por-un-detalle-de-su-mundo-abierto/",
-      "actor1": "CHINESE",
-      "actor2": "TAIWAN",
-      "event_code": "163",
-      "goldstein": -8.0,
-      "mentions": 10,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": false
-      },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 비디오 게임(GTA 6)의 검열과 게이머들의 반응이며, 중국 정부와 대만 정부 간의 직접적인 국가급 행위(군사행동, 외교적 조치, 공식 위협 등)가 아니라 게임 콘텐츠의 검열 정책에 관한 것입니다. 조건2: 아니오 — 기사의 실제 내용은 게임 검열이라는 행정 조치이며, 중국-대만 간의 직접적인 갈등 행위(위협, 제재, 군사 행동)가 아니므로 부정적 코드",
-      "unparseable": false,
-      "title": "GTA 6 es uno de los mejores títulos del año, pero sufrió más censura en este país y sus fans quieren boicotearlo por un detalle de su mundo abierto | LEVEL UP",
-      "paragraph_1": "A Grand Theft Auto VI ( GTA 6 ) le bastaron unos días para convertirse en uno de los juegos más populares y aclamados de la historia. Sin embargo, no todos los fans de la franquicia están contentos con el título de Rockstar Games , que recientemente sufrió más censura en un país y fue blanco de un intento de boicot.",
-      "paragraph_2": "Desde sus orígenes, la saga ha protagonizado diversas polémicas en todo el mundo. GTA 6 no fue la excepción, pues fue prohibido en algunos países o parte de su contenido fue censurado . Recientemente, el título provocó el descontento de miles de jugadores y las autoridades de una región por un pequeño, pero significativo detalle de su mundo abierto."
-    },
-    {
-      "url": "https://www.slashgear.com/2340833/harbor-freight-tools-made-in-america/",
-      "actor1": "TAIWAN",
-      "actor2": "CHINA",
-      "event_code": "061",
-      "goldstein": 6.4,
-      "mentions": 10,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": null,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 Harbor Freight 도구의 제조 출처에 대한 소비자 가이드일 뿐, 대만과 중국(정부/국가급 행위자) 간의 국가 차원 사건이나 상호작용을 다루지 않습니다. 조건2: 해당 없음 — 조건1이 거짓이므로 평가 대상이 아닙니다. 최종: 아니오",
-      "unparseable": false,
-      "title": "Does Harbor Freight Sell Any American-Made Tools?",
-      "paragraph_1": "You know the song and dance by now: Tools are being manufactured and assembled elsewhere to lower production costs and take advantage of the massive global supply chain. In fact, most of the tools and products available at Harbor Freight are imported from places like China, Taiwan, and Vietnam. But what if you're interested in supporting domestic brands? Are there any American-made tools available at Harbor Freight, and what are they? The short answer is yes, there is a small selection of domestically manufactured products, including some tools. But to find them, let's just say it's going to be a bit more challenging than simply grabbing the first item you see off the shelf.",
-      "paragraph_2": "Harbor Freight's selection of house brands — which includes Pittsburgh, ICON, Bauer, Hercules, Chicago Electric, and Central Machinery — are primarily manufactured elsewhere; that's part of what makes them so affordable. The company cuts out the middle man and buys directly from the manufacturer. For instance, ICON products are generally adorned with a \"Made in Taiwan\" label . However, you may be able to find a handful of tools from those brands with a \"Made in USA\" label."
-    },
-    {
-      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
-      "actor1": "TAIWAN",
-      "actor2": "CHINA",
-      "event_code": "061",
-      "goldstein": 6.4,
-      "mentions": 5,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사의 주된 내용은 미국 상무부의 수출통제 집행 실패에 관한 것이며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 위협 등)가 아니라 제3국(미국)의 정책 문제를 대만 주재 미국 외교관이 보고한 것입니다. 조건2: 아니오 — 기사의 실제 논조는 칩 밀수, 수출통제 실패, 보안 위협 등 충돌적·부정적 성격의 내용이므로, GoldsteinScale +6",
-      "unparseable": false,
-      "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News",
-      "paragraph_1": "State Department officials in Taiwan were sounding alarms six months ago over what they deemed the failure by the Commerce Department to police \"industrial-scale\" smuggling of sensitive chip exports to China, a cable reviewed by CBS News reveals.",
-      "paragraph_2": "The June 2026 diplomatic communication was widely circulated and included a bluntly worded section titled: \"No U.S. Export Control Enforcement, No Fear.\" It described how checks on highly sensitive Nvidia chip exports had become so lax in the last two years that smugglers had grown emboldened and were running a \"systemic, industrial-scale diversion network.\""
-    },
-    {
-      "url": "https://redstate.com/jenniferoo/2026/12/17/state-department-alarm-bells-were-ignored-on-nvidia-chips-being-diverted-to-china-n2210566",
-      "actor1": "TAIWAN",
-      "actor2": "CHINA",
-      "event_code": "061",
-      "goldstein": 6.4,
-      "mentions": 5,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 미국 상무부의 수출통제 집행 실패에 관한 것이며, 대만-중국 간 직접적인 국가급 행위(군사행동, 외교적 대응 등)가 아니라 대만을 거쳐 중국으로 반도체가 밀수되는 제3국(미국) 관련 사건의 부수적 배경으로만 대만이 언급되어 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국 정부의 수출통제 집행 부실, 칩 밀수 적발 실패, 보안 위협 등 부정적 내용",
-      "unparseable": false,
-      "title": "REPORT: Commerce Failed to Act on State Dept. Cable Documenting Massive China Chip Smuggling Network – RedState",
-      "paragraph_1": "Commerce Secretary Howard Lutnick is scheduled to testify on Thursday before the Senate Banking Committee on what Lutnick knew about Nvidia chips ending up in the hands of China. There have been a multitude of troubling revelations about both Lutnick personally and Commerce's enforcement of export controls published ahead of that testimony.",
-      "paragraph_2": "One of the latest, a report about a State Department diplomatic communique reviewed by CBS News, is raising more than a few eyebrows ."
-    },
-    {
-      "url": "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676",
-      "actor1": "TAIWAN",
-      "actor2": "UNITED STATES",
-      "event_code": "061",
-      "goldstein": 6.4,
-      "mentions": 8,
+      "url": "https://www.hindustantimes.com/world-news/us-news/taiwan-is-taiwan-taipei-hits-back-at-trump-over-chips-are-made-in-china-remark-101797691414033.html",
+      "actor1": "TAIPEI",
+      "actor2": "THE US",
+      "event_code": "010",
+      "goldstein": 0.0,
+      "mentions": 1,
       "partner": "USA",
       "direction": "response",
       "verdict": "flagged",
       "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 싱가포르의 수출 통계를 다루고 있으며, 대만과 미국 간의 직접적인 국가급 행위(군사행동, 외교적 상호작용, 안보 관련 행동)를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 경제 데이터(수출 증감)를 보도하는 것으로, 긍정적 코드(GoldsteinScale +6.4)와 일치합니다. 최종: 아니오",
-      "unparseable": false,
-      "title": "Singapore's non-oil exports rise 28.3% in November as AI-related demand fuels electronics growth - CNA",
-      "paragraph_1": "Electronics exports surged 149.2% while non-electronics shipments fell 10.2%.",
-      "paragraph_2": "Cranes at Pulau Brani port terminal stand against the skyline in Singapore on Feb 25, 2025. (File photo: AFP/Roslan Rahman)"
-    },
-    {
-      "url": "https://www.asiaone.com:443/world/trumps-made-china-comments-taiwanese-chips-raise-questions-about-us-policy",
-      "actor1": "CHINESE",
-      "actor2": "TAIWAN",
-      "event_code": "046",
-      "goldstein": 7.0,
-      "mentions": 3,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 주로 트럼프 대통령의 언급과 그에 대한 해석을 다루고 있으며, 중국-대만 간의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)가 아니라 미국 대통령의 발언과 그 정책적 의미에 관한 보도입니다. 조건2: 아니오 — 기사의 실제 논조는 긴장과 갈등을 담고 있습니다(중국의 \"대만 독립 분리주의 세력에 대한 타격\", 대만의 \"밀어붙임\", 정책 방향의 불확실성 등)는 ",
-      "unparseable": false,
-      "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about US policy, World News - AsiaOne",
-      "paragraph_1": "BEIJING — US President Donald Trump described chips manufactured in Taiwan as \"made in China.\"",
-      "paragraph_2": "His choice of words has left some wondering whether it was a slip of the tongue or a sign of a shift in how his administration views Taiwan, the self-governing island that China claims as its own."
-    },
-    {
-      "url": "https://www.straitstimes.com/asia/se-asia/taiwan-says-it-reached-agreement-with-china-on-new-airport-to-ensure-flight-safety",
-      "actor1": "CHINA",
-      "actor2": "TAIPEI",
-      "event_code": "080",
-      "goldstein": 5.0,
-      "mentions": 3,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "pass",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": true,
-        "c2": true,
-        "c3": null
-      },
-      "reason": null,
-      "unparseable": false,
-      "title": "Taiwan-China airport safety agreement over Kinmen flights | The Straits Times",
-      "paragraph_1": "Your 2026 recap is here: Explore ST Rewind now",
-      "paragraph_2": "The construction site of the Xiamen section of the Xiamen-Kinmen bridge, which will link Xiamen island to the new Xiamen Xiang’an International Airport."
-    },
-    {
-      "url": "https://timesofindia.indiatimes.com/world/us/our-taiwan-policy-unchanged-us-rejects-chinas-inaccurate-account-of-trump-xi-talks/articleshow/136837091.cms",
-      "actor1": "CHINESE",
-      "actor2": "TAIWAN",
-      "event_code": "042",
-      "goldstein": 1.9,
-      "mentions": 6,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "pass",
-      "article_fetched": false,
-      "text_len": 0,
-      "cond": {
-        "c1": null,
-        "c2": null,
-        "c3": null
-      },
-      "reason": null,
-      "unparseable": false,
-      "title": null,
-      "paragraph_1": null,
-      "paragraph_2": null
-    },
-    {
-      "url": "https://www.inquisitr.com/us-disputes-china-trump-taiwan-quote/",
-      "actor1": "TAIWAN",
-      "actor2": "BEIJING",
-      "event_code": "016",
-      "goldstein": -2.0,
-      "mentions": 10,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "pass",
-      "article_fetched": false,
-      "text_len": 0,
-      "cond": {
-        "c1": null,
-        "c2": null,
-        "c3": null
-      },
-      "reason": null,
-      "unparseable": true,
-      "title": "Just a moment...",
-      "paragraph_1": null,
-      "paragraph_2": null
-    },
-    {
-      "url": "https://news.az/news/taipei-and-shanghai-hold-annual-forum-amid-rgional-tensions",
-      "actor1": "TAIWAN",
-      "actor2": "BEIJING",
-      "event_code": "016",
-      "goldstein": -2.0,
-      "mentions": 8,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": false
-      },
-      "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 타이베이와 상하이 간 포럼의 실질적 내용과 대만-중국 간 직접적 갈등 행위 여부를 확인할 수 없습니다. 조건2: 아니오 — 제목의 \"regional tensions\" 표현만으로는 기사의 실제 논조가 갈등적인지, 아니면 긴장 속에서의 협력(포럼 개최)을 다루고 있는지 판단할 수 없습니다. 조건3: 아니오 — 기사 본문이 불완전하여 부정적 논조의 출",
-      "unparseable": false,
-      "title": "Taipei and Shanghai hold annual forum amid rgional tensions | News.az",
-      "paragraph_1": null,
-      "paragraph_2": null
-    },
-    {
-      "url": "https://focustaiwan.tw:443/society/202612210024",
-      "actor1": "AMERICAN INSTITUTE IN TAIWAN",
-      "actor2": "TAIPEI",
-      "event_code": "043",
-      "goldstein": 2.8,
-      "mentions": 4,
-      "partner": "USA",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 이 기사는 대만 국립대학 병원의 의료진이 대만 동물원의 오랑우탄을 치료한 사건으로, 대만과 미국 정부/국가 간의 국가급 행위자 사건이 아니라 의료 기술 협력에 관한 개별 사례입니다. 조건2: 예 — 기사의 실제 논조는 의료 전문가들 간의 협력을 통한 생명 구조로, GoldsteinScale의 긍정적 코드와 일치합니다. 최종: 아니오",
-      "unparseable": false,
-      "title": "Doctors trained to treat newborns help save Taipei Zoo orangutan - Focus Taiwan",
-      "paragraph_1": "Taipei, Dec. 21 (CNA) A premature orangutan at Taipei Zoo has survived a life-threatening respiratory condition after veterinarians teamed up with doctors trained in human neonatal intensive care, the zoo said Monday.",
-      "paragraph_2": "The female Bornean orangutan, Yi Bao (乙寶), previously known as Da Bao (大寶), was discharged on Oct. 19 and moved to a conservation area of the zoo closed to visitors, where keepers continue to monitor her health and development, the zoo said in a statement."
-    },
-    {
-      "url": "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/",
-      "actor1": "UNITED STATES",
-      "actor2": "TAIWANESE",
-      "event_code": "043",
-      "goldstein": 2.8,
-      "mentions": 2,
-      "partner": "USA",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 젠슨 황(개인 사업가)과 미국 언론/정치인의 갈등을 다루고 있으며, 대만 정부나 대만-미국 국가 간 사건이 아니라 미국-중국 간 첩보 의혹과 엔비디아 경영진 개인을 겨냥한 미국 내부 논쟁입니다. 조건2: 아니오 — 기사의 실제 논조는 젠슨 황에 대한 \"마녀사냥\"과 미국 언론의 부정확한 보도를 비판하는 갈등적/부정적 내용이므로, GoldsteinScale +2.8(협",
-      "unparseable": false,
-      "title": "The Jensen Huang Witch Hunt - The American Conservative",
-      "paragraph_1": "The Nvidia boss’s detractors rely on suspect premises to advance nefarious agendas.",
-      "paragraph_2": "The narrative against Jensen Huang increasingly resembles an old car in need of maintenance. That is to say, the more it whines, screeches and fumes, the more you suspect the wheels are about to fall off."
-    },
-    {
-      "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869764",
-      "actor1": "TAIWAN",
-      "actor2": "CHINA",
-      "event_code": "043",
-      "goldstein": 2.8,
-      "mentions": 2,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
+      "text_len": 2364,
       "cond": {
         "c1": true,
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 예 — 기사는 대만-중국 간 직접적인 안보 사건(중국 군함·전투기의 대만 주변 작전)을 중심으로 다루고 있으며, 이는 대만의 안보에 직접 영향을 주는 군사 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 비판적이고 회의적입니다(포럼의 \"실질 부족\", \"위선성 노출\", 군사 위협 계속 등을 지적). GoldsteinScale +2.8(협력적/긍정적)은 기사의 실제 내용과 불일치합니",
+      "reason": "조건1: 예 — 대만 외교부가 미국 대통령의 발언에 대해 직접 \"오류\"라고 반박하며 대만과 미국 간의 직접적인 외교적 상호작용이 명확히 드러난다. 조건2: 아니오 — 기사의 실제 논조는 대만이 미국 대통령의 발언을 비판하고 대만 관리들이 미국의 신뢰성에 대해 우려를 표하는 갈등/긴장 상황인데, CAMEO 코드 +0.0은 이를 협력적/긍정적으로 분류하여 명백히 불일치한다. 최종: 아니오",
       "unparseable": false,
-      "title": "EDITORIAL: A tale of four cities - Taipei Times",
-      "paragraph_1": "Taipei Mayor Chiang Wan-an (蔣萬安) on Wednesday last week hosted this year’s Taipei-Shanghai Twin-City Forum in Taipei. It was the second time Chiang hosted the forum in Taipei. The Chinese side was represented by Shanghai Vice Mayor Lu Shan (盧山), attending for the first time.",
-      "paragraph_2": "In terms of the forum’s political messaging and its assessment from within Taiwan, we have all been here before."
-    },
-    {
-      "url": "https://www.advance.hr/telegrafska-zica/azija/tajvan/2026/12/21/trump-tajvanske-cipove-proglasio-kineskima-iz-tajpeja-mu-porucili-tajvan-je-tajvan",
-      "actor1": "UNITED STATES",
-      "actor2": "TAIWAN",
-      "event_code": "054",
-      "goldstein": 6.0,
-      "mentions": 4,
-      "partner": "USA",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 1073,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사의 핵심은 트럼프가 대만 칩을 중국 칩으로 표현한 발언과 그에 대한 대만의 외교적 반박이며, 이는 미국-대만 간의 직접적인 국가급 행위(군사행동, 위협, 안보 침해 등)가 아니라 언론 보도에 대한 의견 차이입니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 발언이 대만-미국 관계에 부정적 영향을 미치는 \"논란의 소지가 있는\" 내용이며, 이는 협력적/긍정적 성격과 ",
-      "unparseable": false,
-      "title": "Trump tajvanske čipove proglasio kineskima, iz Tajpeja mu poručili \"Tajvan je Tajvan\" | advance.hr",
-      "paragraph_1": "Američki predsjednik Donald Trump izazvao je brojne kritike nakon što je, govoreći o američkim ograničenjima izvoza naprednih čipova u Kinu, u nekoliko navrata izjednačio Tajvan i kontinentalnu Kinu. \"Da budem precizan, proizvode se na Tajvanu. Proizvode se u Kini\", rekao je novinarima u petak u Mar-a-Lagu, ocijenivši kako je \"prilično ludo\" ograničavati izvoz čipova u zemlju koja ih proizvodi.",
-      "paragraph_2": "\"Tajvan je Tajvan\" , odgovorilo je tajvansko ministarstvo vanjskih poslova, ističući kako oznaka \"Made in Taiwan\" znači upravo to – proizvedeno na Tajvanu. William Yang, analitičar Međunarodne krizne skupine, upozorio je da Trumpove riječi ostavljaju dojam da Washington priznaje Tajvan kao dio Kine."
-    },
-    {
-      "url": "https://www.livemint.com/news/world/okinawa-at-the-centre-of-china-taiwan-tensions-why-japan-is-expanding-its-military-presence-11797859801942.html",
-      "actor1": "THE US",
-      "actor2": "TAIWAN",
-      "event_code": "052",
-      "goldstein": 3.5,
-      "mentions": 6,
-      "partner": "USA",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 일본의 군사 증강과 오키나와 군사 전개에 관한 것이며, 미국-대만 간의 직접적인 국가급 행위(미사일 발사, 무력시위, 영공·영해 침범, 위협, 훈련 등)를 다루고 있지 않고 대만은 사건의 맥락에서만 언급될 뿐입니다. 조건2: 아니오 — 기사는 중국의 대만 공격 가능성, 군사적 긴장, 갈등 우려 등 충돌과 위협의 맥락을 다루고 있으나, GoldsteinS",
-      "unparseable": false,
-      "title": "Okinawa at the centre of China-Taiwan tensions: Why Japan is expanding its military presence | Today News",
-      "paragraph_1": "Japan is accelerating its military build-up across the strategically important Okinawa island chain as concerns grow over a possible Chinese military move against Taiwan, bringing the southwestern Japanese islands closer to the centre of an increasingly tense regional security environment.",
-      "paragraph_2": "Okinawa, located near Taiwan and the East China Sea, is becoming a critical component of Tokyo's defence strategy, serving as a military outpost for Japan and a major staging ground for US forces in the region."
-    },
-    {
-      "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-      "actor1": "NVIDIA",
-      "actor2": "TAIWAN",
-      "event_code": "036",
-      "goldstein": 4.0,
-      "mentions": 4,
-      "partner": "USA",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 주로 반도체 산업의 수익 성장과 미국의 수출 규제라는 글로벌 차원의 사건을 다루고 있으며, 대만(TSMC 언급)과 대만-미국 간의 직접적인 국가급 상호작용(군사행동, 외교 갈등, 안보 위협 등)을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 논조는 불확실성, 수출 규제 강화, 소비자 수요 감소 등 부정적 요소들을 강조하고 있으며, +4.0의 긍정적 코드와 불일",
-      "unparseable": false,
-      "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
-      "paragraph_1": "AI silicon delivers 81% revenue growth, but tighter US export controls and falling consumer demand lie ahead",
-      "paragraph_2": "The chipmaking industry logged a huge rise in revenue last quarter thanks to AI, but a bumpier road lies ahead thanks to growing US export restrictions and high prices killing consumer demand."
-    },
-    {
-      "url": "https://www.openpr.com/news/4721555/3d-ic-market-projected-to-reach-usd-81-73-billion-by-2035-growing",
-      "actor1": "UNITED STATES",
-      "actor2": "TAIWAN",
-      "event_code": "020",
-      "goldstein": 3.0,
-      "mentions": 5,
-      "partner": "USA",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 글로벌 3D IC 시장 전망에 관한 산업 분석이며, 대만과 미국 정부/국가급 행위자 간의 직접적인 사건(군사행동, 외교적 대응, 안보 관련 행위)을 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 산업 협력, 공급망 통합, 기술 협력 등 경제적 협력 내용으로 긍정적이며, GoldsteinScale +3.0(협력적/긍정적)과 일치합니다. 최종: 아니오",
-      "unparseable": false,
-      "title": "3D IC Market Projected to Reach USD 81.73 Billion by 2035, Growing",
-      "paragraph_1": "Polaris Market Research has released a new industry study estimating the global 3D IC market at USD 20.60 billion in 2026, with the market on track to touch USD 81.73 billion by 2035 at a CAGR of 16.4% across the forecast window.",
-      "paragraph_2": "Demand for 3D integrated circuits is being pulled forward by AI accelerators and data center servers, which need far more memory bandwidth than planar packaging can supply. Foundries, memory makers and outsourced packaging providers are stacking memory and logic vertically to raise bandwidth while limiting board area and power draw, and packaging capacity is increasingly being sited alongside fabs."
-    },
-    {
-      "url": "https://www.koreaherald.com/article/10976433",
-      "actor1": "UNITED STATES",
-      "actor2": "TAIWAN",
-      "event_code": "051",
-      "goldstein": 3.4,
-      "mentions": 4,
-      "partner": "USA",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 트럼프 대통령의 언어 선택에 대한 정책 해석 논쟁이며, 미국과 대만 간의 직접적인 국가급 행위(군사행동, 외교조치, 안보 직접 영향 등)를 다루고 있지 않다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 모호한 발언으로 인한 대만 정책 불확실성, 중국의 긍정적 해석, 대만의 방어적 반발 등 긴장 상황을 다루고 있으며, GoldsteinScale +3",
-      "unparseable": false,
-      "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - The Korea Herald",
-      "paragraph_1": null,
-      "paragraph_2": null
-    },
-    {
-      "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-4-21-a-m-est/article_7b17eb06-cc6b-5cdf-95ab-9d63b45bcb63.html",
-      "actor1": "UNITED STATES",
-      "actor2": "TAIWAN",
-      "event_code": "051",
-      "goldstein": 3.4,
-      "mentions": 4,
-      "partner": "USA",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": null,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 이스라엘-미국, 미국 국내 사건, 태평양 북서부 날씨 등을 다루고 있으며, 대만과 미국 간의 국가급 행위나 상호작용을 전혀 언급하지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오",
-      "unparseable": false,
-      "title": "AP News Summary at 4:17 p.m. EST | Nation & World | hngnews.com",
-      "paragraph_1": "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
-      "paragraph_2": "JERUSALEM (AP) — Israel's new prime minister, Gadi Eisenkot, meets U.S. President Donald Trump on Tuesday in Florida. This is his first major international appearance since taking office on Dec. 10. Eisenkot, a former military chief, leads a fragile government after ousting Benjamin Netanyahu. He aims to restore bipartisan U.S. support and address Israel's international isolation. The meeting is expected to cover contentious issues like Iran and Gaza. Eisenkot has said Israel supports the U.S. ceasefire plan for Gaza and plans to eliminate Hamas' military capabilities. Domestically, his government is reversing some of Netanyahu's unpopular policies, including judicial reforms."
-    },
-    {
-      "url": "https://www.newsday.com/news/nation/china-taiwan-trump-us-chips-ai-r77152",
-      "actor1": "CHINA",
-      "actor2": "TAIWAN",
-      "event_code": "046",
-      "goldstein": 7.0,
-      "mentions": 10,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 Trump의 언어 선택에 대한 해석과 미국 정책 방향에 대한 논의이며, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 협력 등)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이지 않으며, Trump의 발언이 대만 독립 세력에 대한 타격이 될 수 있다는 우려와 정책 변화의 가능성을 다루고 있어 미중 갈등 맥락이 담겨 있습니다. 최종",
-      "unparseable": false,
-      "title": "Trump's 'made in China' comments on Taiwanese chips raise questions about US policy - Newsday",
-      "paragraph_1": "In this Jan. 11, 2017 file photo, President-elect Donald Trump speaks during a news conference in the lobby of Trump Tower in New York. China's Foreign Ministry has rejected President-elect Donald Trump's suggestion that he might use support of Taiwan as a bargaining chip in future negotiations between the two sides. Credit: AP/Evan Vucci",
-      "paragraph_2": "BEIJING — U.S. President Donald Trump described chips manufactured in Taiwan as “made in China.”"
-    },
-    {
-      "url": "https://www.newsweek.pl/swiat/chiny-przechytrzyly-trumpa-chodzi-o-komunikat-na-temat-tajwanu/jg710yh",
-      "actor1": "CHINA",
-      "actor2": "TAIWAN",
-      "event_code": "054",
-      "goldstein": 6.0,
-      "mentions": 10,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 미국-중국 간 외교적 커뮤니케이션 불일치에 관한 것으로, 중국-대만 간 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)를 다루지 않고 있습니다. 조건2: 아니오 — 기사의 논조는 중국이 미국을 \"속였다(przechytrzyły)\"고 표현하며 비판적이고 부정적이지만, GDELT 코드는 협력적/긍정적(+6.0)으로 분류되어 있어 불일치합니다. 최종: 아니오",
-      "unparseable": false,
-      "title": "Chiny przechytrzyły Trumpa. Chodzi o komunikat na temat Tajwanu | Newsweek",
-      "paragraph_1": "Donald Trump powinien martwić się tym, że Xi Jinping przejrzał jego obsesję na punkcie spotkań na szczycie, które amerykański prezydent traktuje nie jako środek do celu, lecz cel sam w sobie. Dla niego liczy się więc samo spotkanie i wymiana uprzejmości pomiędzy przywódcami.",
-      "paragraph_2": "P rzez medioznawców Barack Obama uznawany jest za pierwszego amerykańskiego prezydenta ery mediów społecznościowych. Trudno jednak zaprzeczyć, że Donald Trump jest jednym z najbardziej medialnie świadomych przywódców naszych czasów."
-    },
-    {
-      "url": "https://www.kmib.co.kr/article/20261221501331",
-      "actor1": "CHINA",
-      "actor2": "TAIWAN",
-      "event_code": "080",
-      "goldstein": 5.0,
-      "mentions": 10,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사의 주요 내용은 중국 관영매체의 주장과 미국의 반박이며, 대만-중국 간 직접적인 군사행동, 위협, 영토침범 등 국가급 행위자 간의 사건이 아니라 중국이 미국의 대만 정책을 평가하는 논평에 불과합니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 대만 위협, 미국의 대만 포기 주장, 통일 필연성 강조 등 본질적으로 충돌적이고 위협적인 내용이므로 긍정적 협력 내용과 불일",
-      "unparseable": false,
-      "title": "中 “대만은 美의 바둑돌⋯사석으로 전락할 것” - 국민일보",
-      "paragraph_1": "중국 관영매체가 도널드 트럼프 미국 대통령의 최근 대만 관련 발언을 근거로 미국이 결국 대만을 포기할 수밖에 없다고 주장했다.",
-      "paragraph_2": "중국 관영 환구시보는 21일 ‘미국이 대만을 포기할 수밖에 없는 이유’라는 제목의 사설에서 “현실이 변화하면서 미국의 인식도 바뀌고 있다. 미국이 대만을 포기하는 것은 필연이며 의심할 여지가 없다”고 밝혔다."
-    },
-    {
-      "url": "https://www.justsecurity.org/180050/early-edition-december-21-2026/",
-      "actor1": "CHINA",
-      "actor2": "TAIWAN",
-      "event_code": "037",
-      "goldstein": 5.0,
-      "mentions": 6,
-      "partner": "CHN",
-      "direction": "threat",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": null,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 미국-이란 전쟁, 사우디-후티 갈등, 이스라엘-가자 분쟁 등을 다루고 있으며, 중국과 대만 간의 직접적인 사건이나 행위를 전혀 다루고 있지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오",
-      "unparseable": false,
-      "title": "Early Edition: December 21, 2026",
-      "paragraph_1": "Editor’s Note: Just Security’s Early Edition newsletter will be on hiatus starting Dec. 23, 2026, returning on Monday, Jan. 4, 2027. We look forward to being back with you on our regular schedule in 2027.",
-      "paragraph_2": "Sign up to receive the Early Edition in your inbox here ."
-    },
-    {
-      "url": "https://nypost.com/2026/12/21/business/nvidia-ceo-jensen-huang-apologizes-to-staff-again-after-chinese-spy-sex-scandal-i-let-you-down/",
-      "actor1": "TAIPEI",
-      "actor2": "CHINESE",
-      "event_code": "186",
-      "goldstein": -10.0,
-      "mentions": 8,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": null,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 Nvidia CEO의 개인적 부정행위와 미국 정부의 대응을 다루고 있으며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 위협 등)를 다루고 있지 않습니다. 조건2: 예|아니오 — 적용 불가 (조건1 불충족) 조건3: 예|아니오 — 적용 불가 (조건1 불충족) 최종: 아니오",
-      "unparseable": false,
-      "title": "Nvidia CEO Jensen Huang apologizes to staff again after Chinese spy sex scandal: 'I let you down'",
-      "paragraph_1": "Nvidia CEO Jensen Huang told employees Monday that he had let them down and vowed to tighten safeguards at the AI chip giant after his affair with a woman US officials have linked to Chinese intelligence briefly cost him his job.",
-      "paragraph_2": "“The last several weeks have been incredibly difficult for you and humbling for me,” Huang wrote in a year-end memo obtained by the New York Times."
-    },
-    {
-      "url": "https://www.bostonglobe.com/2026/12/21/nation/trump-taiwan-chips-comments/",
-      "actor1": "TAIWAN",
-      "actor2": "CHINA",
-      "event_code": "046",
-      "goldstein": 7.0,
-      "mentions": 8,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": false,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 미국 트럼프 대통령의 발언에 대한 대만과 중국의 외교적 반응을 다루고 있으며, 대만과 중국 간의 직접적인 군사행동, 위협, 영토침범 등 국가 간 실질적 행위가 아니라 제3국(미국)의 발언에 대한 반응으로서의 외교적 성명에 불과합니다. 조건2: 아니오 — 기사의 실제 논조는 미국의 대만 정책 입장 변화 가능성에 대한 우려, 중국의 긍정적 해석, 대만의 반발 등 갈등적",
-      "unparseable": false,
-      "title": "Trump's comments on Taiwanese chips raise questions",
-      "paragraph_1": "BEIJING (AP) — U.S. President Donald Trump described chips manufactured in Taiwan as “made in China.”",
-      "paragraph_2": "His choice of words has left some wondering whether it was a slip of the tongue or a sign of a shift in how his administration views Taiwan, the self-governing island that China claims as its own."
-    },
-    {
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/21/2003869861",
-      "actor1": "TAICHUNG",
-      "actor2": "CHINESE",
-      "event_code": "120",
-      "goldstein": -4.0,
-      "mentions": 10,
-      "partner": "CHN",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 대만 내 지방자치 행정(台中高等法院의 창화현의원 선서식 허가 거부)을 다루고 있으며, 대만 정부와 중국 정부 간의 국가급 행위나 상호작용이 아니다. 조건2: 예 — 법원의 항소 기각이라는 부정적 판정 내용이 \"갈등적/부정적\" 코드와 논조가 일치한다. 조건3: 예|아니오 — 조건1에서 이미 대만-중국 간 국가급 사건이 아니므로 조건3을 평가할 대상이 없다. 최종: 아",
-      "unparseable": false,
-      "title": "Court rejects detained Changhua speaker’s swearing-in request - Taipei Times",
-      "paragraph_1": "The Taichung branch of the High Court today rejected an appeal by Chinese Nationalist Party (KMT) Changhua County Council Speaker Hsieh Dien-lin (謝典霖) to attend his swearing-in ceremony with an escort, issuing a final ruling that cannot be appealed further.",
-      "paragraph_2": "Hsieh, who is being held incommunicado in a case involving alleged corruption and other offenses, won re-election as a county councilor last month and plans to seek another term as speaker."
-    },
-    {
-      "url": "https://focustaiwan.tw:443/business/202612210022",
-      "actor1": "TAIPEI",
-      "actor2": "MICRON TECHNOLOGY INC",
-      "event_code": "030",
-      "goldstein": 4.0,
-      "mentions": 10,
-      "partner": "USA",
-      "direction": "response",
-      "verdict": "flagged",
-      "article_fetched": true,
-      "text_len": 2500,
-      "cond": {
-        "c1": false,
-        "c2": true,
-        "c3": null
-      },
-      "reason": "조건1: 아니오 — 기사는 대만과 미국 정부 간의 국가급 행위가 아닌, 대만 기업(GlobalWafers)과 미국 기업(Micron Technology)의 민간 경제거래(채권 발행 및 공급계약)를 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 두 기업 간의 협력적이고 긍정적인 경제 파트너십을 설명하고 있으며, 이는 GoldsteinScale +4.0(협력적/긍정적)과 일치합니다. 최종",
-      "unparseable": false,
-      "title": "GlobalWafers shareholders approve sale of bonds to Micron - Focus Taiwan",
-      "paragraph_1": "Taipei, Dec. 21 (CNA) Shareholders of Taiwan-based GlobalWafers Co., the world's third-largest silicon wafer supplier, on Monday approved a plan for the company to issue up to US$500 million in unsecured corporate convertible bonds through a private placement with U.S. memory chipmaker Micron Technology Inc. as the sole subscriber.",
-      "paragraph_2": "The approval was made in an extraordinary general meeting (EGM) of shareholders in Hsinchu."
+      "title": "'Taiwan is Taiwan': Taipei hits back at Trump over ‘chips are made in China’ remark | Hindustan Times",
+      "paragraph_1": "President Donald Trump named China as the global center of semiconductor manufacturing, in a subtle blow to Taiwan’s reputation as a global chipmaking hub and status as a self-governing democracy.",
+      "paragraph_2": "“Chips are made in China,” Trump told reporters Friday at his residence in Florida, repeating the claim multiple times. “The chips are made in the country that everyone’s talking about. They’re made in Taiwan, to be exact. They’re made in China.”"
     },
     {
       "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-rejects-trumps-remarks-on-made-in-china-ai-chips/articleshow/136872939.cms",
@@ -1983,6 +1523,98 @@
       "paragraph_2": null
     },
     {
+      "url": "https://www.riotimesonline.com/latin-america-chip-supply-chain-tsmc-texas-nearshoring-2026/",
+      "actor1": "TAIWAN",
+      "actor2": "THE US",
+      "event_code": "010",
+      "goldstein": 0.0,
+      "mentions": 1,
+      "partner": "USA",
+      "direction": "response",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": true,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사는 TSMC의 미국 내 칩 공장 건설 계획과 라틴아메리카의 칩 공급망 참여를 다루고 있으며, 대만과 미국 정부 간의 직접적인 국가급 행위(외교, 군사, 안보 관련 상호작용)를 다루지 않습니다. 조건2: 예 — 기사의 논조는 TSMC의 미국 투자와 경제협력에 관한 긍정적인 내용으로, GoldsteinScale +0.0의 협력적/긍정적 분류와 일치합니다. 최종: 아니오",
+      "unparseable": false,
+      "title": "Can Latin America Win a Place in the Chip Supply Chain?",
+      "paragraph_1": "On the evidence so far, Latin America can compete mainly for the final steps of chipmaking: assembly, testing and packaging. The most advanced factories are being built in the United States.",
+      "paragraph_2": "On Thursday, 17 December 2026, Taiwan’s TSMC told the US Securities and Exchange Commission (SEC), America’s market regulator, that it plans a US$22.6 billion chip plant in Texas. Brazil has written tax breaks for chip packaging into law, and Mexico has set a goal to multiply its chip output."
+    },
+    {
+      "url": "https://www.levelup.com/noticias/gta-6-es-uno-de-los-mejores-titulos-del-ano-pero-sufrio-mas-censura-en-este-pais-y-sus-fans-quieren-boicotearlo-por-un-detalle-de-su-mundo-abierto/",
+      "actor1": "CHINESE",
+      "actor2": "TAIWAN",
+      "event_code": "163",
+      "goldstein": -8.0,
+      "mentions": 10,
+      "partner": "CHN",
+      "direction": "threat",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": true,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사의 중심은 비디오 게임(GTA 6)의 검열 및 플레이어들의 보이콧 시도이며, 대만과 중국 정부/국가 간의 직접적인 국가급 행위(군사행동, 외교충돌, 위협 등)를 다루고 있지 않습니다. 조건2: 예 — 기사는 중국의 검열 강화, 플레이어들의 보이콧 위협, 콘텐츠 제한 등을 부정적으로 묘사하고 있어 갈등적/부정적 논조와 일치합니다. 조건3: 해당 없음 — 조건1이 충족되지",
+      "unparseable": false,
+      "title": "GTA 6 es uno de los mejores títulos del año, pero sufrió más censura en este país y sus fans quieren boicotearlo por un detalle de su mundo abierto | LEVEL UP",
+      "paragraph_1": "A Grand Theft Auto VI ( GTA 6 ) le bastaron unos días para convertirse en uno de los juegos más populares y aclamados de la historia. Sin embargo, no todos los fans de la franquicia están contentos con el título de Rockstar Games , que recientemente sufrió más censura en un país y fue blanco de un intento de boicot.",
+      "paragraph_2": "Desde sus orígenes, la saga ha protagonizado diversas polémicas en todo el mundo. GTA 6 no fue la excepción, pues fue prohibido en algunos países o parte de su contenido fue censurado . Recientemente, el título provocó el descontento de miles de jugadores y las autoridades de una región por un pequeño, pero significativo detalle de su mundo abierto."
+    },
+    {
+      "url": "https://www.slashgear.com/2340833/harbor-freight-tools-made-in-america/",
+      "actor1": "TAIWAN",
+      "actor2": "CHINA",
+      "event_code": "061",
+      "goldstein": 6.4,
+      "mentions": 10,
+      "partner": "CHN",
+      "direction": "response",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 이 기사는 Harbor Freight의 공구 제조 출처에 관한 소비자 정보 기사일 뿐, 대만과 중국 정부 간의 국가급 행위나 사건(군사행동, 외교적 상호작용, 안보 관련 사건)을 다루고 있지 않습니다. 조건2: 아니오 — 기사의 실제 내용은 무역·제조업과 관련된 중립적 정보이며, 대만-중국 간 협력이나 우호적 상호작용을 다루지 않습니다. 최종: 아니오",
+      "unparseable": false,
+      "title": "Does Harbor Freight Sell Any American-Made Tools?",
+      "paragraph_1": "You know the song and dance by now: Tools are being manufactured and assembled elsewhere to lower production costs and take advantage of the massive global supply chain. In fact, most of the tools and products available at Harbor Freight are imported from places like China, Taiwan, and Vietnam. But what if you're interested in supporting domestic brands? Are there any American-made tools available at Harbor Freight, and what are they? The short answer is yes, there is a small selection of domestically manufactured products, including some tools. But to find them, let's just say it's going to be a bit more challenging than simply grabbing the first item you see off the shelf.",
+      "paragraph_2": "Harbor Freight's selection of house brands — which includes Pittsburgh, ICON, Bauer, Hercules, Chicago Electric, and Central Machinery — are primarily manufactured elsewhere; that's part of what makes them so affordable. The company cuts out the middle man and buys directly from the manufacturer. For instance, ICON products are generally adorned with a \"Made in Taiwan\" label . However, you may be able to find a handful of tools from those brands with a \"Made in USA\" label."
+    },
+    {
+      "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/",
+      "actor1": "TAIWAN",
+      "actor2": "CHINA",
+      "event_code": "061",
+      "goldstein": 6.4,
+      "mentions": 5,
+      "partner": "CHN",
+      "direction": "response",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사는 미국 상무부의 수출통제 집행 실패를 다루는 것이며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 외교행동, 정책결정 등)가 아니라 제3국(미국)의 정책과 민간 기업들의 불법 밀수 활동에 관한 것입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적/부정적입니다(칩 밀수, 수출통제 위반, 안보 위협 등을 비판하는 내용)인데 GoldsteinScale +6.",
+      "unparseable": false,
+      "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News",
+      "paragraph_1": "State Department officials in Taiwan were sounding alarms six months ago over what they deemed the failure by the Commerce Department to police \"industrial-scale\" smuggling of sensitive chip exports to China, a cable reviewed by CBS News reveals.",
+      "paragraph_2": "The June 2026 diplomatic communication was widely circulated and included a bluntly worded section titled: \"No U.S. Export Control Enforcement, No Fear.\" It described how checks on highly sensitive Nvidia chip exports had become so lax in the last two years that smugglers had grown emboldened and were running a \"systemic, industrial-scale diversion network.\""
+    },
+    {
       "url": "https://seekingalpha.com/news/4683646-state-dept-cable-revealed-systemic-industrial-scale-diversion-of-nvidia-chips-to-china---cbs-news",
       "actor1": "TAIWAN",
       "actor2": "CHINA",
@@ -1999,11 +1631,80 @@
         "c2": false,
         "c3": null
       },
-      "reason": "조건1: 아니오 — 기사는 미국 국무부가 엔비디아 칩의 중국으로의 불법 반출을 적발한 사건을 다루고 있으며, 대만과 중국 간의 직접적인 국가급 행위나 상호작용이 아니라 미국-중국 간의 기술 수출통제 문제입니다. 조건2: 아니오 — 기사의 실제 논조는 \"불법 반출\", \"산업 규모의 우회\" 등 중국의 규제 위반을 비판하는 부정적·갈등적 내용인데, GDELT가 +6.4의 협력적/긍정적 코드를 부여",
+      "reason": "조건1: 아니오 — 기사는 미국 국무부의 대중국 반도체 수출 통제 및 적발 사건을 다루고 있으며, 대만과 중국 간의 직접적인 국가급 행위나 상호작용이 아니라 미국-중국 간의 경제/기술 관계에 관한 사건입니다. 조건2: 아니오 — 기사의 실제 내용은 미국이 중국으로의 불법적 칩 반출을 적발하고 이를 문제 삼는 \"갈등/통제/감시\" 성격이므로, +6.4의 긍정적 코드와 명백히 불일치합니다. 최종:",
       "unparseable": false,
       "title": "State Dept. cable revealed \"systemic, industrial-scale diversion\" of Nvidia chips to China - CBS News",
       "paragraph_1": null,
       "paragraph_2": null
+    },
+    {
+      "url": "https://redstate.com/jenniferoo/2026/12/17/state-department-alarm-bells-were-ignored-on-nvidia-chips-being-diverted-to-china-n2210566",
+      "actor1": "TAIWAN",
+      "actor2": "CHINA",
+      "event_code": "061",
+      "goldstein": 6.4,
+      "mentions": 5,
+      "partner": "CHN",
+      "direction": "response",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": false,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사는 미국 상무부의 수출통제 집행 실패와 칩 밀수를 다루는 것으로, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 위협, 군사훈련 등)를 다루지 않으며, 대만은 미국 국무부 관리들의 경고 보고 주체로만 언급되고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 미국 행정부의 수출통제 집행 실패, 칩 밀수, 보안 문제를 비판하는 갈등적/부정적 내용이므",
+      "unparseable": false,
+      "title": "REPORT: Commerce Failed to Act on State Dept. Cable Documenting Massive China Chip Smuggling Network – RedState",
+      "paragraph_1": "Commerce Secretary Howard Lutnick is scheduled to testify on Thursday before the Senate Banking Committee on what Lutnick knew about Nvidia chips ending up in the hands of China. There have been a multitude of troubling revelations about both Lutnick personally and Commerce's enforcement of export controls published ahead of that testimony.",
+      "paragraph_2": "One of the latest, a report about a State Department diplomatic communique reviewed by CBS News, is raising more than a few eyebrows ."
+    },
+    {
+      "url": "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676",
+      "actor1": "TAIWAN",
+      "actor2": "UNITED STATES",
+      "event_code": "061",
+      "goldstein": 6.4,
+      "mentions": 8,
+      "partner": "USA",
+      "direction": "response",
+      "verdict": "flagged",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": false,
+        "c2": true,
+        "c3": null
+      },
+      "reason": "조건1: 아니오 — 기사는 싱가포르의 수출 통계를 다루고 있으며, 대만과 미국 간의 직접적인 국가급 행위(군사행동, 외교충돌, 위협 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 내용은 무역·경제협력에 관한 긍정적인 내용으로, +6.4의 협력적 코드와 일치합니다. 최종: 아니오",
+      "unparseable": false,
+      "title": "Singapore's non-oil exports rise 28.3% in November as AI-related demand fuels electronics growth - CNA",
+      "paragraph_1": "Electronics exports surged 149.2% while non-electronics shipments fell 10.2%.",
+      "paragraph_2": "Cranes at Pulau Brani port terminal stand against the skyline in Singapore on Feb 25, 2025. (File photo: AFP/Roslan Rahman)"
+    },
+    {
+      "url": "https://news.webindia123.com/news/Articles/World/20261218/4534593.html",
+      "actor1": "TAIWAN",
+      "actor2": "CHINA",
+      "event_code": "112",
+      "goldstein": -2.0,
+      "mentions": 10,
+      "partner": "CHN",
+      "direction": "response",
+      "verdict": "pass",
+      "article_fetched": true,
+      "text_len": 2500,
+      "cond": {
+        "c1": true,
+        "c2": true,
+        "c3": true
+      },
+      "reason": null,
+      "unparseable": false,
+      "title": "China accused of using local establishments to infiltrate Taiwans military bases",
+      "paragraph_1": "NSB Director-General Tsai Ming-yen stated that the bureau had mobilised police and military personnel to conduct regular inspections and patrols at these establishments, which include underground money lenders and restaurants. The inspections followed a nationwide assessment of military and coast guard facilities conducted early last year. Tsai stated that the establishments could provide opportunities for Chinese operatives to cultivate relationships with military personnel or exploit their financial difficulties to obtain classified information. As cited by Taipei Times, an incident involved a master sergeant at a southern air force base who was allegedly pressured over an NT$5,000 loan to hand over his military identification, duty roster and plans for the Han Kuang military exercises. The NSB is also investigating 47 Global Navigation Satellite System real-time kinematic stations whose coverage extends to approximately 70 military installations, including Ching Chuan Kang Air Base in Taichung. Tsai stated that authorities had identified all station locations and initiated joint inspections. According to the Taipei Times, security officials have raised concerns that the technology could potentially assist Chinese missile and drone targeting. However, GEODNET, the California- and Singapore-based company involved, has denied connections with China's military. The bureau is examining whether local collaborators could be helping Beijing identify military targets through the positioning network, Taipei Times reported. Tsai also accused Beijing of deploying coordinated online influence operations during Taiwan's recent elections. He stated that artificial intelligence-generated videos, graphics and fake social media accounts were used to target voters and attack a Democratic Progressive Party candidate. The NSB is developing artificial intelligence tools to identify suspicious accounts and trace disinformation networks ahead of Taiwan's 2028 presidential election, the report added. (ANI)",
+      "paragraph_2": "NSB Director-General Tsai Ming-yen stated that the bureau had mobilised police and military personnel to conduct regular inspections and patrols at these establishments, which include underground money lenders and restaurants. The inspections followed a nationwide assessment of military and coast guard facilities conducted early last year."
     }
   ]
 }
