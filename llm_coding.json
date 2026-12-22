@@ -1,23 +1,30 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T08:00:07.602870",
+ "generated_at": "2026-12-22T20:02:47.123295",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 4,
- "n_coded": 4,
- "n_relevant": 0,
+ "n_articles": 23,
+ "n_coded": 20,
+ "n_relevant": 2,
  "stats": {
-  "api_calls": 4,
+  "api_calls": 19,
   "api_failures": 0,
-  "unparseable": 0,
+  "unparseable": 3,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 33108,
-  "input_uncached": 900,
+  "cache_read": 198648,
+  "input_uncached": 3308,
   "folded": 0
  },
  "articles": {
+  "https://dotchuoinon.com/2026/12/21/u-s-china-economic-and-security-review-commission-2026-annual-report-chapter-9-taiwan-a-crucial-window-for-a-critical-partner/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "U.S. – China Economic And Security Review Commission (2026 Annual Report) (Chapter 9) Taiwan: A Crucial Window for a Critical Partner | Đọt Chuối Non"
+  },
   "https://executivedigest.sapo.pt/china-pede-ao-japao-postura-correta-para-impulsionar-cooperacao-economica/": {
    "tags": {
     "v1": "no"
@@ -25,12 +32,19 @@
    "mentions": 10,
    "title": "China pede ao Japão \"postura correta\" para impulsionar cooperação económica"
   },
-  "https://dotchuoinon.com/2026/12/21/u-s-china-economic-and-security-review-commission-2026-annual-report-chapter-9-taiwan-a-crucial-window-for-a-critical-partner/": {
+  "https://www.bankingnews.gr/diethni/articles/918680/naryshkin-svr-ypegrapsan-ten-autokatastrophe-tous-osoi-skopeuoun-na-metatrapoun-se-antirosika-progephyromata-proeidopoieseis-gia-armenia-moldabia-kai-taiban": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "U.S. – China Economic And Security Review Commission (2026 Annual Report) (Chapter 9) Taiwan: A Crucial Window for a Critical Partner | Đọt Chuối Non"
+   "title": "Naryshkin: «Υπέγραψαν την αυτοκαταστροφή τους όσοι μετατραπούν σε αντιρωσικά προγεφυρώματα» – Προειδοποιήσεις για Αρμενία, Μολδαβία και... Ταϊβάν!"
+  },
+  "https://targetednews.com/pr_disp.php?pr_id=9940627": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Targeted News Service"
   },
   "https://www.kjzz.org/business/2026-12-21/tsmc-announces-plans-to-build-factory-in-texas-in-addition-to-265-billion-phoenix-campus": {
    "tags": {
@@ -39,12 +53,120 @@
    "mentions": 10,
    "title": "TSMC announces plans to build factory in Texas in addition to $265 billion Phoenix campus"
   },
+  "https://www.naturalnews.com/2026-12-22-trumps-made-in-china-remark-crisis-of-confidence.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Trump’s “made in China” Taiwan remark sparks crisis of confidence in U.S. commitment   â NaturalNews.com"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869953": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Groups call for campaign fundraising transparency - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869952": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Parties criticize police killer ruling - Taipei Times"
+  },
+  "https://canadianinquirer.net/2026/12/22/canada-takes-cautious-stance-on-taiwan-trade-deal-as-china-pushes-back/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Canada takes cautious stance on Taiwan trade deal as China pushes back - Philippine Canadian Inquirer Nationwide Filipino Newspaper"
+  },
+  "https://www.mvariety.com/views/columnists/when-the-world-sees-our-strategic-value-why-can-t-we-see-our-own/article_5ffb17cf-1b83-44b8-a4ec-f9df9465d005.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "When the world sees our strategic value, why can’t we see our own? | Columnists | mvariety.com"
+  },
+  "https://phayul.com/2026/12/chinas-ethnic-unity-law-institutionalise-forced-assimilation-tibetan-parliament-speaker-in-taiwan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "China’s ethnic unity law institutionalise forced assimilation: Tibetan Parliament Speaker in Taiwan - Phayul"
+  },
+  "https://www.delfi.lt/en/politics/any-change-in-relations-with-china-will-come-in-next-few-months-nauseda-120351844": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Nausėda expects shift in Lithuania-China ties within months - Delfi EN"
+  },
+  "http://www.japanherald.com/news/279519242/taiwan-warns-of-chinese-infiltration-risks-seeks-stricter-political-donation-laws": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Taiwan warns of Chinese infiltration risks, seeks stricter political donation laws"
+  },
+  "https://www.aljazeera.net/politics/2026/12/22/%D8%A8%D9%88%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D9%83%D9%8A%D9%81-%D9%8A%D9%86%D8%A7%D9%81%D8%B3-%D8%A8%D9%8A%D8%AF%D9%88": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "بوصلة الصين نحو الفضاء.. كيف ينافس \"بيدو\" نظام الملاحة الأمريكي؟ | سياسة | الجزيرة نت"
+  },
+  "https://www.theepochtimes.com/china/us-adds-10-taiwanese-companies-2-individuals-to-export-control-entity-list-6139411": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "160",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "US Adds 10 Taiwanese Companies, 2 Individuals to Export Control Entity List | The Epoch Times"
+  },
+  "https://news.webindia123.com/news/Articles/World/20261222/4536426.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan warns of Chinese infiltration risks, seeks stricter political donation laws"
+  },
+  "https://nypost.com/2026/12/22/business/nvidias-jensen-huang-says-hes-100-back-after-disastrous-capitol-hill-testimony/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Nvidia's Jensen Huang says he's '100% back' after disastrous Capitol Hill testimony"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869955": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Kinmen-Xiamen links will harm security, groups say - Taipei Times"
+  },
   "http://www.thepampanews.com/stories/gray-county-commission-accepts-donation-to-renovate-clyde-carruth-pavillion-bathrooms,188584": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
    "title": "Gray County Commission Accepts Donation to Renovate Clyde Carruth Pavillion Bathrooms | Pampa News"
+  },
+  "https://news.mail.ru/society/73478553/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Итоги мая 2026 года: главные события в России и мире - Новости Mail"
   }
  }
 }
