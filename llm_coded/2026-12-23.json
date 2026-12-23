@@ -1,20 +1,20 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T07:53:14.140013",
+ "generated_at": "2026-12-23T19:44:28.153430",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 12,
- "n_coded": 10,
- "n_relevant": 4,
+ "n_articles": 31,
+ "n_coded": 31,
+ "n_relevant": 9,
  "stats": {
-  "api_calls": 12,
+  "api_calls": 21,
   "api_failures": 0,
-  "unparseable": 2,
+  "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 121396,
-  "input_uncached": 3843,
+  "cache_read": 220720,
+  "input_uncached": 4036,
   "folded": 0
  },
  "articles": {
@@ -107,6 +107,178 @@
    },
    "mentions": 2,
    "title": "'Confused old man' Trump's mental decline now a national security threat: columnist - Raw Story"
+  },
+  "http://www.philippinetimes.com/news/279519889/pla-prepares-for-a-taiwan-hellscape": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 20,
+   "title": "PLA prepares for a Taiwan \"Hellscape\""
+  },
+  "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 10,
+   "title": "Trump and Xi are rewriting the rules on Taiwan as China ramps up reunification strategy - ABC News"
+  },
+  "https://whmp.com/news/030030-trumps-made-in-china-comments-on-taiwanese-chips-raise-questions-about-us-policy/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy | WHMP 101.5 / 1400 AM"
+  },
+  "https://biz.heraldcorp.com/article/10979073": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "‘중국에 충성표시’ 군인 최대 징역 7년 처하나…“심각한 위험” 대만, 법안 추진 - 헤럴드경제"
+  },
+  "https://www.etoday.co.kr/news/view/2664812": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "트럼프, 대중 반도체 수출통제 강화법에 제동…“대규모 무역전쟁 우려” - 이투데이"
+  },
+  "http://www.southeastasiapost.com/news/279519244/taiwan-accuses-china-of-misusing-un-resolution-to-push-one-china-narrative": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Taiwan accuses China of misusing UN resolution to push 'one China' narrative"
+  },
+  "http://www.hongkongherald.com/news/279520373/mainland-says-one-country-two-systems-success-in-macao-offers-example-for-taiwan": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Mainland says \"one country, two systems\" success in Macao offers example for Taiwan"
+  },
+  "https://english.news.cn/20261223/ba63891e43114478819919413fa30149/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Mainland says \"one country, two systems\" success in Macao offers example for Taiwan-Xinhua"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003870000": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "China’s warming ties with North Korea - Taipei Times"
+  },
+  "http://www.thetibetpost.com/news/exile/tibetan-and-taiwanese-leaders-declare-tibet%E2%80%99s-future-must-be-decided-by-its-people": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Tibetan and Taiwanese Leaders Declare Tibet’s Future Must Be Decided by Its People - Tibet Post International"
+  },
+  "https://chicago.suntimes.com/food-drink/2026/12/23/best-things-we-ate-around-chicago-in-2026-hooligan-casa-yari-garuda-pizza-matta": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "The best things we ate around Chicago in 2026 - Chicago Sun-Times"
+  },
+  "http://www.tnledger.com/editorial/Article.aspx?id=211514": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "The Nashville Ledger"
+  },
+  "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869993": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Mexico aims to keep Taiwan servers from inflating its US trade surplus - Taipei Times"
+  },
+  "https://www.alo.rs/vesti/svet/17110653/putin-ima-sve-adute-kina-mora-cvrsto-da-stoji-uz-rusiju-zbog-ovoga.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Putin ima sve adute: Kina mora čvrsto da stoji uz Rusiju zbog ovoga | Svet | Alo"
+  },
+  "https://www.lefigaro.fr/conjoncture/la-chine-frappe-des-firmes-japonaises-de-72-millions-d-euros-d-amende-pour-exportation-illegale-d-un-metal-strategique-20261223": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "La Chine frappe des firmes japonaises de 72 millions d'euros d'amende pour exportation illégale d’un métal stratégique"
+  },
+  "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Chinese State Ships Now Spend Six Times Longer on Luzon Strait Subsea Cables | Hellenic Shipping News Worldwide"
+  },
+  "https://www.ghanamma.com/2026/12/23/the-taiwan-trigger-takaichis-defence-gamble-and-kims-warning/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "The Taiwan Trigger: Takaichi’s Defence Gamble and Kim’s Warning – Ghanamma.com"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/24/2003869997": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "What Made in Taiwan represents - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/24/2003870025": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Remote Japanese isle growing in importance - Taipei Times"
+  },
+  "https://tibet.net/speaker-dolma-tsering-teykhang-meets-taiwanese-legislators-and-representative-of-the-tibet-religious-foundation-in-taiwan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Speaker Dolma Tsering Teykhang Meets Taiwanese Legislators and Representative of the Tibet Religious Foundation in Taiwan – Central Tibetan Administration"
+  },
+  "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869988": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "US chip curbs’ impact on Taiwan limited: Stan Shih - Taipei Times"
   }
  }
 }
