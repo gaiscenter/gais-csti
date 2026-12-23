@@ -1,13 +1,25 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "mode": "shadow",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "cells": {
   "USA_threat": {
-   "value": 0.381,
-   "raw": 1.3333,
+   "value": 1.2,
+   "raw": 7.2,
+   "e": 1,
+   "mentions": 10
+  },
+  "CHN_threat": {
+   "value": 0.8816,
+   "raw": 3.0857,
    "e": 2,
-   "mentions": 12
+   "mentions": 14
+  },
+  "USA_response": {
+   "value": -0.6667,
+   "raw": -4.0,
+   "e": 1,
+   "mentions": 6
   }
  }
 }

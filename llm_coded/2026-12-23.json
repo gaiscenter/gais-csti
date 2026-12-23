@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T07:53:14.140013",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 12,
+ "n_coded": 10,
+ "n_relevant": 4,
+ "stats": {
+  "api_calls": 12,
+  "api_failures": 0,
+  "unparseable": 2,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 121396,
+  "input_uncached": 3843,
+  "folded": 0
+ },
+ "articles": {
+  "https://news.webindia123.com/news/Articles/World/20261223/4536464.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "PLA prepares for a Taiwan \"Hellscape\""
+  },
+  "https://executivedigest.sapo.pt/pequim-aponta-macau-como-exemplo-para-aplicacao-de-um-pais-dois-sistemas-a-taiwan/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Pequim aponta Macau como exemplo para aplicação de \"um país, dois sistemas\" a Taiwan"
+  },
+  "https://openthemagazine.com/world/taiwan-conflict-what-is-the-us-hellscape-strategy-that-china-fears": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "US 'Hellscape' Strategy: How America Plans to Counter China's Taiwan Invasion"
+  },
+  "http://www.taiwansun.com/news/279519889/pla-prepares-for-a-taiwan-hellscape": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "PLA prepares for a Taiwan \"Hellscape\""
+  },
+  "https://openthemagazine.com/world/nvidia-ceo-jensen-huang-says-he-is-100-back-expresses-shame-over-past-affairs": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Nvidia CEO Jensen Huang Reflects on Personal Mistakes, Vows to Be a Better Leader and Family Man"
+  },
+  "http://www.beijingbulletin.com/news/279519242/taiwan-warns-of-chinese-infiltration-risks-seeks-stricter-political-donation-laws": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Taiwan warns of Chinese infiltration risks, seeks stricter political donation laws"
+  },
+  "https://www.winnipegfreepress.com/opinion/analysis/2026/12/23/in-2027-all-thats-certain-is-uncertainty": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "In 2027, all that’s certain is uncertainty – Winnipeg Free Press"
+  },
+  "https://www.kxxv.com/news/local-news/in-your-neighborhood/brazos-county/tsmc-proposes-35-mile-pipeline-to-supply-water-to-college-station-site-raising-concerns-among-landowners": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "TSMC proposes 35-mile water pipeline as local landowners raise concerns"
+  },
+  "https://tibet.net/chinas-ethnic-unity-law-is-uniting-the-very-groups-it-wants-to-suppress/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China’s ‘Ethnic Unity’ Law Is Uniting the Very Groups It Wants to Suppress – Central Tibetan Administration"
+  },
+  "https://www.rawstory.com/trump-decline-2678821374/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "'Confused old man' Trump's mental decline now a national security threat: columnist - Raw Story"
+  }
+ }
+}
