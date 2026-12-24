@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T07:55:04.463946",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 6,
+ "n_coded": 5,
+ "n_relevant": 2,
+ "stats": {
+  "api_calls": 6,
+  "api_failures": 0,
+  "unparseable": 1,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 55180,
+  "input_uncached": 5013,
+  "folded": 0
+ },
+ "articles": {
+  "https://biz.heraldcorp.com/article/10979426": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "AI 열풍에 아시아로 몰린 글로벌 뭉칫돈…돈방석 앉은 ‘월가’ - 헤럴드경제"
+  },
+  "https://lenta.ru/news/2026/12/24/kitay-nachal-spetsoperatsiyu-u-beregov-tayvanya/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Китай начал спецоперацию у берегов Тайваня: Политика: Мир: Lenta.ru"
+  },
+  "https://focustaiwan.tw/politics/202612240005": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Trump walks back remarks, says chips 'all come out of Taiwan' - Focus Taiwan"
+  },
+  "http://www.chinanationalnews.com/news/279521925/china-launches-maritime-enforcement-operation-east-of-taiwan-conducts-sea-rescue-drill": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "China launches maritime enforcement operation east of Taiwan, conducts sea rescue drill"
+  },
+  "https://www.naturalnews.com/2026-12-23-trump-made-china-gaffe-taiwan-policy-pivot.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 2,
+   "title": "Trump’s “Made in China” Gaffe Sparks Fears of U.S. Policy Pivot on Taiwan   â NaturalNews.com"
+  }
+ }
+}
