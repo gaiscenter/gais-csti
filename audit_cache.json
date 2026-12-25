@@ -1,7 +1,7 @@
 {
   "date": "2026-12-25",
   "prompt_version": 3,
-  "saved_at": "2026-12-25T08:07:06.238898",
+  "saved_at": "2026-12-25T19:28:11.989767",
   "entries": {
     "https://dnevnik.hr/vijesti/svijet/rat-od-kojeg-strahuje-cijeli-svijet-kuha-u-jos-jednom-opasnom-zaristu-na-istoku---1022997.html|128|neg": {
       "ok": true,
@@ -855,6 +855,160 @@
         "c2": null,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 대만 국내 정치 자금법 개정 논의이며, 대만-중국 두 국가 간의 직접적인 정부/국가급 행위나 상호작용을 다루지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111|172|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan bars China drones from its supply chain - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan is to fully exclude Chinese-made drones and components from its government procurement supply chain from 2028, the Executive Yuan’s Public Construction Commission said.",
+      "paragraph_2": "Government data showed that Taiwan’s drone exports have grown for four consecutive years, with export value reaching a record NT$10.21 billion (US$308.99 million) from January to October, surpassing NT$10 billion in a calendar year for the first time.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 대만 정부(행정원 공공건설위원회)가 중국산 드론과 부품을 공급망에서 배제하는 일방적 행정조치를 취하고 있으며, 이는 중국을 명시적으로 겨냥한 대만의 국가급 행위입니다. 조건2: 예 — 기사의 실제 내용은 대만이 중국산 제품을 배제하고 규제를 강화하는 것으로, GoldsteinScale -5.0의 갈등적/부정적 평가와 일치합니다. 조건3: 예 — 부정적 논조는 대만 정부(행정원"
+      }
+    },
+    "http://www.bignewsnetwork.com/news/279524564/taiwan-rejects-china-one-country-two-systems-model-warns-against-beijing-control|0841|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan rejects China's \"one country, two systems\" model, warns against Beijing's control",
+      "text_len": 2335,
+      "paragraph_1": "Taipei [Taiwan], December 25 (ANI): Taiwan has rejected China's proposed 'one country, two systems' framework, warning that Beijing would not allow Taiwan to retain its democratic freedoms, political participation and normal electoral system following unification, according to a report by Taipei Times.",
+      "paragraph_2": "Mainland Affairs Council (MAC) Deputy Minister and spokesperson Liang Wen-chieh stated that Taiwan would not become another Hong Kong or Macau under the framework, pointing to the erosion of political freedoms in the two territories under Chinese rule.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 대만(Taipei/MAC)과 중국(Beijing) 간의 직접적인 정치-안보 쟁점(통일 모델, 정치체제, 자유 보장)을 놓고 대만이 중국의 주장을 명시적으로 거부하고 경고하는 국가급 행위자 간 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 대만의 강한 거부, 중국 정책에 대한 비판, 홍콩·마카오의 자유 침해 지적 등 명백히 대립적·갈등적이므로, +7.0의 긍정적 코드와 근"
+      }
+    },
+    "https://www.thehindu.com/news/international/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders/article71857149.ece|128|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan condemns China maritime drills, urges ships to disregard orders - The Hindu",
+      "text_len": 2500,
+      "paragraph_1": "You don’t have any Active Subscription.",
+      "paragraph_2": "Subscribed with another email? Logout and Login with that one.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국이 대만 동쪽 해역에서 \"특별 법집행\" 작전과 훈련을 실시한 것으로, 대만의 안보에 직접 영향을 주는 군사적 행위이며, 대만이 이에 대응하여 선박들에게 중국의 해상교통 통제 명령을 거부하도록 촉구하는 등 양국 간의 직접적인 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국의 군사훈련과 해상통제를 \"갈등적/부정적\"으로 묘사하고 있으며(긴장 고조, 괴롭힘, 권력 확대 등)"
+      }
+    },
+    "https://slguardian.org/taiwan-challenges-beijings-maritime-orders-as-chinese-operations-raise-regional-tensions/|016|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan Challenges Beijing’s Maritime Orders as Chinese Operations Raise Regional Tensions – Sri Lanka Guardian",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan on Thursday urged ships operating in waters surrounding the island to reject Chinese maritime traffic control orders, following a Chinese government operation and rescue exercises east of Taiwan that have heightened tensions over control of strategically important regional waterways.",
+      "paragraph_2": "China’s Ministry of Transport launched what Beijing described as a special law enforcement operation alongside rescue drills on Wednesday, according to state broadcaster CCTV. Chinese authorities presented the activities as a response to what they characterised as unilateral moves by Japan and the Philippines to initiate negotiations over maritime boundaries east of Taiwan.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국의 해상 교통통제 및 훈련 작전이 대만을 겨냥한 일방적 행위이며, 대만의 안보와 해상 관할권에 직접 영향을 주는 사건이다. 조건2: 예 — 기사의 논조는 중국의 해상 통제 명령, 군사훈련, 해상 간섭을 \"가짜 법집행, 진정한 권력 확대와 진정한 괴롭힘\"으로 묘사하며 명확히 갈등적이고 부정적이다. 조건3: 예 — 부정적 논조는 중국의 해상 작전과 대만의 이에 대한 거부·경고"
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110|100|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "China state ship patrols intensify: study - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Chinese government vessels have shifted from low-frequency patrols to sustained, high-intensity activity around Taiwan since June, an analysis by a think tank affiliated with the Ministry of National Defense said.",
+      "paragraph_2": "If the pattern continues, Beijing might increasingly rely on a persistent maritime presence — rather than large-scale military exercises alone — to pressure Taiwan, placing a greater burden on the nation’s surveillance and response capabilities, wrote Lieutenant Colonel Chen Kuan-hao (陳冠豪), a visiting military fellow at the Institute for National Defense and Security Research.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국 정부 선박의 대만 주변 고강도 순찰 활동은 대만의 안보에 직접 영향을 주는 중국의 일방적 행위이며, 이는 대만과 중국 두 국가 간의 직접적인 사건입니다. 조건2: 예 — 기사의 실제 논조는 중국의 해상 순찰 강화를 \"압력\"과 \"괴롭힘\"으로 묘사하고 있으며, 이는 GoldsteinScale -5.0의 갈등적/부정적 평가와 일치합니다. 조건3: 예 — 부정적 논조는 중국의 "
+      }
+    },
+    "https://chicago.suntimes.com/columnists/2026/12/25/trumps-mental-health-national-security-threat-epstein-nvidia-mona-charen|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump's declining mental health is a national security threat - Chicago Sun-Times",
+      "text_len": 2500,
+      "paragraph_1": "Why are we asking for donations? Why are we asking for donations? This site is free thanks to our community of supporters. Voluntary donations from readers like you keep our news accessible for everyone. Donation Options",
+      "paragraph_2": "President Donald Trump speaks during an afternoon signing ceremony for a bipartisan five-year farm bill, at his Mar-a-Lago estate in Palm Beach, Florida Wednesday.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국 대통령 트럼프의 정신 건강을 다루는 미국 국내 정치 논평일 뿐, 중국-대만 간의 직접적인 군사행동, 위협, 영토분쟁 또는 양자 간 상호작용을 전혀 다루고 있지 않습니다. 조건2: 아니오 — 기사의 논조는 비판적이고 부정적이므로 협력적/긍정적 방향과 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://biz.chosun.com/international/international_general/2026/12/20/2V7KQDIEXFCDHADQW7DLOYK53A/|110|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "대만, 트럼프 ‘반도체 생산지 중국산’ 발언에 반발 - 조선비즈",
+      "text_len": 836,
+      "paragraph_1": "도널드 트럼프 미국 대통령이 대만에서 생산되는 반도체를 중국산이라고 언급한 것에 대해 대만 정부가 공개적으로 반발했다.",
+      "paragraph_2": "20일 대만 중앙통신사 등에 따르면 대만 외교부는 입장문을 통해 \"중화민국 대만과 중화인민공화국은 서로 종속되지 않는다\"며 \"대만은 대만, 대만산(Made in Taiwan)은 대만산\"이라고 강조했다.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 핵심 사건은 미국 트럼프 대통령의 발언이고, 대만-중국 간 직접적인 군사행동·위협·제재·충돌이 아니라 제3국(미국) 대통령의 발언에 대한 대만의 공식 반발일 뿐입니다. 조건2: 예 — 기사의 논조는 대만과 미국 간의 불일치, 중국의 주장과 미국의 반박 등으로 긴장 관계를 드러내고 있어 \"갈등적/부정적\" 코드와 일치합니다. 조건3: 아니오 — 부정적 논조의 원인이 미"
+      }
+    },
+    "http://www.reflector.com/news/national/us-state-department-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with/article_828af006-e139-543e-a1c9-4cda52ab828d.html|112|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi | National | reflector.com",
+      "text_len": 1905,
+      "paragraph_1": "President Donald Trump greets China's President Xi Jinping before a dinner after the G20 Summit at Trump National Doral Miami, Tuesday, Dec. 15, 2026, in Doral, Fla.",
+      "paragraph_2": "WASHINGTON (AP) — The U.S. State Department on Friday disputed China’s account of President Donald Trump's remarks on Taiwan earlier this week.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 미국 국무부와 중국 외교부 간의 대만 관련 발언 해석 분쟁이며, 대만-중국 간 직접적인 군사행동, 위협, 침범 등 국가 간 대립적 행위가 아니라 제3국(미국)을 통한 외교적 설명 차이이다. 조건2: 예 — 중국의 \"의도적 왜곡\" 주장, 국무부의 중국 발언 \"부정확\" 판단, 대만의 \"정보 조작\" 비난 등 기사 전반에 걸쳐 대립적이고 부정적인 논조가 일관되게 나"
+      }
+    },
+    "https://www.theamericanconservative.com/the-jensen-huang-witch-hunt/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "The Jensen Huang Witch Hunt - The American Conservative",
+      "text_len": 2500,
+      "paragraph_1": "The Nvidia boss’s detractors rely on suspect premises to advance nefarious agendas.",
+      "paragraph_2": "The narrative against Jensen Huang increasingly resembles an old car in need of maintenance. That is to say, the more it whines, screeches and fumes, the more you suspect the wheels are about to fall off.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 젠슨 황(개인 사업가)과 미국 언론/정치인들의 갈등을 다루고 있으며, 대만 정부나 대만-미국 국가 간 사건을 직접 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 비판적/갈등적(언론의 \"witch hunt\", 허위보도, 경제적 피해)이므로 긍정적 코드(+2.8)와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.theepochtimes.com/us/house-china-committee-urges-stronger-taiwan-defenses-as-us-expands-strategy-against-beijing-6139025|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "House China Committee Urges Stronger Taiwan Defenses as US Expands Strategy Against Beijing | The Epoch Times",
+      "text_len": 2500,
+      "paragraph_1": "Washington is expanding its efforts to counter China across security, technology, industry, and human rights, with a new congressional report urging deeper military cooperation with Taiwan and a series of legislative and regulatory measures targeting Beijing.",
+      "paragraph_2": "On Dec. 17, the House Select Committee on the Chinese Communist Party (CCP) released a report outlining 10 recommendations to strengthen Taiwan’s defenses, institutionalize U.S. arms sales to the island, and expand security cooperation with Indo-Pacific allies.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 미국이 대만을 겨냥한 군사력 강화, 무기판매 제도화, 군사훈련 확대 등의 행위를 직접 추진하는 내용으로, 대만의 안보에 직접 영향을 주는 미국-대만 간 양자 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국에 대한 \"억지력(deterrence)\" 강화, 중국의 대만 군사공격 방지를 목표로 하는 것으로, 본질적으로 중국에 대한 대항/위협의 성격을 띠고 있으며, 이는 긍정"
+      }
+    },
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-rejects-trumps-remarks-on-made-in-china-ai-chips/articleshow/136872939.cms|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan rejects Trump's remarks on 'made in China' AI chips",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 대만-미국 간 직접적인 국가급 행위(정책, 성명, 군사행동 등)가 실제로 다루어지고 있는지 확인할 수 없습니다. 조건2: 아니오 — 기사 제목(\"Taiwan rejects Trump's remarks\")은 대만이 트럼프의 발언을 \"거부\"하는 대립적 논조를 시사하므로, GoldsteinScale +0.0(협력적/긍정적)과 불일치합니다. 최종: 아니"
       }
     }
   }

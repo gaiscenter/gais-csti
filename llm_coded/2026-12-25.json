@@ -1,20 +1,20 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T08:07:15.881908",
+ "generated_at": "2026-12-25T19:28:21.822463",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 6,
- "n_coded": 6,
- "n_relevant": 4,
+ "n_articles": 14,
+ "n_coded": 14,
+ "n_relevant": 11,
  "stats": {
-  "api_calls": 6,
+  "api_calls": 8,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 55180,
-  "input_uncached": 902,
+  "cache_read": 77252,
+  "input_uncached": 1171,
   "folded": 0
  },
  "articles": {
@@ -79,6 +79,97 @@
    },
    "mentions": 2,
    "title": "Japan's Pacifism Dies As Tokyo Eyes Nuclear Subs And Missile Launchers | ZeroHedge"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870111": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "160",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Taiwan bars China drones from its supply chain - Taipei Times"
+  },
+  "https://slguardian.org/taiwan-challenges-beijings-maritime-orders-as-chinese-operations-raise-regional-tensions/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "Taiwan Challenges Beijing’s Maritime Orders as Chinese Operations Raise Regional Tensions – Sri Lanka Guardian"
+  },
+  "https://english.aawsat.com/world/5356738-taiwan-condemns-china-maritime-drills-urges-ships-disregard-orders": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "Taiwan Condemns China Maritime Drills, Urges Ships to Disregard Orders"
+  },
+  "https://alquds.com/ar/posts/532348-taiwan-warns-ships-chinese-orders": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "military",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "تايوان تحذر السفن من الامتثال لأوامر صينية بمراقبة الملاحة | جريدة القدس"
+  },
+  "http://www.bignewsnetwork.com/news/279524564/taiwan-rejects-china-one-country-two-systems-model-warns-against-beijing-control": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Taiwan rejects China's \"one country, two systems\" model, warns against Beijing's control"
+  },
+  "https://www.thehindu.com/news/international/taiwan-condemns-china-maritime-drills-urges-ships-to-disregard-orders/article71857149.ece": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "military",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Taiwan condemns China maritime drills, urges ships to disregard orders - The Hindu"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870110": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "China state ship patrols intensify: study - Taipei Times"
+  },
+  "https://chicago.suntimes.com/columnists/2026/12/25/trumps-mental-health-national-security-threat-epstein-nvidia-mona-charen": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump's declining mental health is a national security threat - Chicago Sun-Times"
   }
  }
 }
