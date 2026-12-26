@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T07:47:43.879067",
+  "generated_at": "2026-12-26T18:20:51.141290",
   "query_date": "2026-12-26",
-  "total_rows": 122,
+  "total_rows": 123,
   "dates": [
     "11-26",
     "11-27",
@@ -100,7 +100,7 @@
       0.3836,
       1.5915,
       0.7273,
-      0.0988
+      0.3333
     ],
     "CHN_response": [
       -1.4432,
@@ -133,7 +133,7 @@
       -1.4442,
       0.4938,
       2.6524,
-      1.0046
+      0.5714
     ],
     "USA_threat": [
       -2.2534,
@@ -166,7 +166,7 @@
       -1.3449,
       1.1588,
       -0.0329,
-      -0.0511
+      -0.25
     ],
     "USA_response": [
       -1.1294,
@@ -203,9 +203,9 @@
     ]
   },
   "current": {
-    "CHN_threat": 0.0988,
-    "CHN_response": 1.0046,
-    "USA_threat": -0.0511,
+    "CHN_threat": 0.3333,
+    "CHN_response": 0.5714,
+    "USA_threat": -0.25,
     "USA_response": 0.5542
   },
   "level": {
@@ -248,7 +248,7 @@
           0.3836,
           1.5915,
           0.7273,
-          0.0988
+          0.3333
         ],
         "CHN_response": [
           -1.4432,
@@ -281,7 +281,7 @@
           -1.4442,
           0.4938,
           2.6524,
-          1.0046
+          0.5714
         ],
         "USA_threat": [
           -2.2534,
@@ -314,7 +314,7 @@
           -1.3449,
           1.1588,
           -0.0329,
-          -0.0511
+          -0.25
         ],
         "USA_response": [
           -1.1294,
@@ -351,9 +351,9 @@
         ]
       },
       "current": {
-        "CHN_threat": 0.0988,
-        "CHN_response": 1.0046,
-        "USA_threat": -0.0511,
+        "CHN_threat": 0.3333,
+        "CHN_response": 0.5714,
+        "USA_threat": -0.25,
         "USA_response": 0.5542
       },
       "level": {
@@ -528,7 +528,7 @@
           -0.0012,
           -0.6501,
           0.1975,
-          -0.9714
+          -0.4766
         ],
         "CHN_response": [
           0.0124,
@@ -561,7 +561,7 @@
           -1.6692,
           0.4224,
           2.0092,
-          -0.7619
+          -0.2213
         ],
         "USA_threat": [
           -3.2322,
@@ -594,7 +594,7 @@
           2.3177,
           -2.1143,
           -0.5,
-          -0.0511
+          -0.5429
         ],
         "USA_response": [
           -3.7738,
@@ -627,13 +627,12 @@
           4.1067,
           -0.0889,
           1.1084,
-          1.1429
+          0.3677
         ]
       },
       "carried_forward": {
-        "CHN_threat": true,
-        "CHN_response": true,
-        "USA_response": true
+        "USA_response": true,
+        "USA_threat": true
       }
     },
     "military": {
@@ -1471,8 +1470,8 @@
         ]
       },
       "carried_forward": {
-        "CHN_threat": true,
         "USA_threat": true,
+        "CHN_threat": true,
         "CHN_response": true
       }
     },
@@ -2042,8 +2041,8 @@
     "window_days": 30,
     "run_date": "2026-12-26",
     "events": {
-      "total_events_matched": 3908,
-      "total_mentions_matched": 16252,
+      "total_events_matched": 3924,
+      "total_mentions_matched": 16354,
       "military_events": 85,
       "military_mentions": 341,
       "supply_events": 75,
@@ -2052,13 +2051,13 @@
       "diplomatic_mentions": 1788,
       "by_partner": {
         "CHN": {
-          "events_all": 2634,
+          "events_all": 2645,
           "events_military": 83,
           "events_supply": 45,
           "events_diplomatic": 341
         },
         "USA": {
-          "events_all": 1274,
+          "events_all": 1279,
           "events_military": 2,
           "events_supply": 30,
           "events_diplomatic": 153
@@ -2075,77 +2074,81 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-26",
-      "checked": 49,
-      "flagged": 43,
+      "checked": 57,
+      "flagged": 48,
       "flagged_urls": [
-        "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869885",
-        "https://focustaiwan.tw:443/politics/202612190008",
-        "https://econotimes.com/Trump-s-Taiwan-Chip-Remarks-Draw-Response-From-Island-s-Foreign-Ministry-1788163",
-        "http://www.taiwansun.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
-        "https://openthemagazine.com/world/taiwan-conflict-what-is-the-us-hellscape-strategy-that-china-fears",
-        "https://news.webindia123.com/news/Articles/World/20261219/4534798.html",
-        "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398",
-        "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
-        "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5678155",
-        "http://www.philippinetimes.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
-        "https://www.naturalnews.com/2026-12-22-trumps-made-in-china-remark-crisis-of-confidence.html",
-        "https://www.justsecurity.org/180050/early-edition-december-21-2026/",
-        "https://biz.chosun.com/international/international_general/2026/12/20/2V7KQDIEXFCDHADQW7DLOYK53A/",
-        "https://www.theepochtimes.com/china/china-is-eroding-taiwans-self-rule-without-going-to-war-uk-think-tank-warns-6138915",
-        "https://targetednews.com/pr_disp.php?pr_id=9940627",
-        "https://focustaiwan.tw:443/society/202612210024",
-        "http://eng.chinamil.com.cn/2025xb/O_251451/16507035.html",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869953",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5679807",
-        "https://focustaiwan.tw/politics/202612190008",
-        "https://www.manilatimes.net/2026/12/19/world/us-challenges-chinas-account-of-trump-xi-dinner-remarks-on-taiwan/2494607",
         "https://www.nippon.com/en/articles/-/59273",
-        "https://www.koreaherald.com/article/10976433",
-        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869783",
         "https://www.theepochtimes.com/china/taiwan-says-trump-xi-summit-offered-little-substance-warns-beijing-is-distorting-us-policy-6139185",
-        "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
-        "https://www.freepressjournal.in/business/india-imposes-five-year-anti-dumping-duties-on-mobile-covers-pcb-tools-from-china",
-        "https://focustaiwan.tw/politics/202612260005",
-        "https://www.eurasiareview.com/26122026-chinas-information-manipulation-hits-japan-philippines-taiwan-researchers-say/",
-        "http://www.tnledger.com/editorial/Article.aspx?id=211514",
-        "https://www.asiaone.com:443/world/trumps-made-china-comments-taiwanese-chips-raise-questions-about-us-policy",
-        "https://www.hindustantimes.com/world-news/us-news/taiwan-is-taiwan-taipei-hits-back-at-trump-over-chips-are-made-in-china-remark-101797691414033.html",
-        "https://www.prokerala.com/news/articles/a1850894.html",
-        "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
-        "https://www.moneycontrol.com/world/us-state-dept-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with-xi-jinping-article-14107384.html",
-        "http://www.bignewsnetwork.com/news/279515140/trump-sparks-backlash-by-referring-to-taiwan-as-china",
-        "https://www.theepochtimes.com/us/house-china-committee-urges-stronger-taiwan-defenses-as-us-expands-strategy-against-beijing-6139025",
-        "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869764",
+        "http://eng.chinamil.com.cn/2025xb/O_251451/16507035.html",
+        "https://focustaiwan.tw/politics/202612190008",
+        "https://www.moneycontrol.com/world/trump-xi-power-games-the-friendship-the-trade-war-and-the-battle-for-global-power-explained-article-14111691.html",
+        "https://www.periodistadigital.com/tecnologia/20261226/xi-vs-trump-china-pronostica-caos-economico-mundial-ley-chips-eeuu-noticia-689405280257/",
+        "https://econotimes.com/Trump-s-Taiwan-Chip-Remarks-Draw-Response-From-Island-s-Foreign-Ministry-1788163",
+        "https://www.naturalnews.com/2026-12-22-trumps-made-in-china-remark-crisis-of-confidence.html",
         "https://www.ibtimes.co.uk/taiwan-rejects-trump-made-china-semiconductors-1840124",
-        "https://www.winnipegfreepress.com/opinion/analysis/2026/12/23/in-2027-all-thats-certain-is-uncertainty",
         "https://biz.heraldcorp.com/article/10979426",
-        "https://www.voanews.com/a/us-uk-and-taiwan-urge-jimmy-lai-s-release-after-reports-of-hospitalization-20261225/8240127.html"
+        "https://www.newsweek.com/china-may-owe-uyghur-muslims-2-billion-in-reparations-12860168",
+        "https://www.manilatimes.net/2026/12/19/world/us-challenges-chinas-account-of-trump-xi-dinner-remarks-on-taiwan/2494607",
+        "https://targetednews.com/pr_disp.php?pr_id=9940627",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5678155",
+        "https://www.moneycontrol.com/world/us-state-dept-disputes-china-s-account-of-trump-s-taiwan-remarks-at-dinner-with-xi-jinping-article-14107384.html",
+        "https://www.winnipegfreepress.com/opinion/analysis/2026/12/23/in-2027-all-thats-certain-is-uncertainty",
+        "https://news.webindia123.com/news/Articles/World/20261219/4534798.html",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869953",
+        "https://www.eurasiareview.com/26122026-chinas-information-manipulation-hits-japan-philippines-taiwan-researchers-say/",
+        "https://focustaiwan.tw:443/politics/202612190008",
+        "https://www.hindustantimes.com/world-news/us-news/taiwan-is-taiwan-taipei-hits-back-at-trump-over-chips-are-made-in-china-remark-101797691414033.html",
+        "https://www.freepressjournal.in/business/india-imposes-five-year-anti-dumping-duties-on-mobile-covers-pcb-tools-from-china",
+        "http://www.bignewsnetwork.com/news/279515140/trump-sparks-backlash-by-referring-to-taiwan-as-china",
+        "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/",
+        "https://www.theepochtimes.com/us/house-china-committee-urges-stronger-taiwan-defenses-as-us-expands-strategy-against-beijing-6139025",
+        "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
+        "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
+        "https://www.theepochtimes.com/china/china-is-eroding-taiwans-self-rule-without-going-to-war-uk-think-tank-warns-6138915",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/20/2003869764",
+        "https://openthemagazine.com/world/taiwan-conflict-what-is-the-us-hellscape-strategy-that-china-fears",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5679807",
+        "https://www.prokerala.com/news/articles/a1850894.html",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/27/2003870143",
+        "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+        "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398",
+        "https://www.justsecurity.org/180050/early-edition-december-21-2026/",
+        "https://www.voanews.com/a/us-uk-and-taiwan-urge-jimmy-lai-s-release-after-reports-of-hospitalization-20261225/8240127.html",
+        "http://www.taiwansun.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
+        "https://www.koreaherald.com/article/10976433",
+        "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869885",
+        "http://www.tnledger.com/editorial/Article.aspx?id=211514",
+        "https://focustaiwan.tw:443/society/202612210024",
+        "https://www.asiaone.com:443/world/trumps-made-china-comments-taiwanese-chips-raise-questions-about-us-policy",
+        "https://vz.ru/news/2026/12/26/1494185.html",
+        "https://focustaiwan.tw/politics/202612260005",
+        "http://www.philippinetimes.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
+        "https://biz.chosun.com/international/international_general/2026/12/20/2V7KQDIEXFCDHADQW7DLOYK53A/",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869783"
       ],
-      "corrections_applied": 12,
+      "corrections_applied": 13,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 48,
+      "api_calls": 10,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 86234,
-        "output_tokens": 13012,
+        "input_tokens": 19139,
+        "output_tokens": 2684,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 0,
+      "cache_hits": 46,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.USA_threat",
         "military.CHN_response",
-        "overall.CHN_response",
-        "overall.CHN_threat",
         "overall.USA_response",
+        "overall.USA_threat",
         "supply.CHN_response",
         "supply.CHN_threat",
         "supply.USA_threat"
       ],
-      "carried_forward_count": 8
+      "carried_forward_count": 7
     }
   },
   "partner_names": {
@@ -2155,9 +2158,42 @@
   "note": "CSTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
     "overall": {
-      "CHN_threat": [],
-      "CHN_response": [],
-      "USA_response": []
+      "CHN_threat": [
+        {
+          "url": "https://english.news.cn/20261226/ca60d91c534b4635879014669a45028c/c.html",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "CHINA",
+          "actor2": "TAIWAN",
+          "event_code": "090",
+          "title": "Explainer: How bridges, ferries, pipelines reshape ties across Taiwan Strait-Xinhua",
+          "days_ago": 0
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "https://sofokleous10.gr/2026/12/26/%CE%B7-%CF%84%CE%B1%CF%8A%CE%B2%CE%AC%CE%BD-%CE%BA%CE%B1%CE%BB%CE%B5%CE%AF-%CF%84%CE%B1-%CE%B5%CE%BC%CF%80%CE%BF%CF%81%CE%B9%CE%BA%CE%AC-%CF%80%CE%BB%CE%BF%CE%AF%CE%B1-%CE%BD%CE%B1-%CE%B1%CE%B3%CE%BD/",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "TAIPEI",
+          "actor2": "CHINA",
+          "event_code": "110",
+          "title": "Η Ταϊβάν καλεί τα εμπορικά πλοία να αγνοήσουν τις εντολές του Πεκίνου - sofokleous10.gr",
+          "days_ago": 0
+        },
+        {
+          "url": "https://newpost.gr/eidiseis/i-taivan-zitei-apo-ta-emporika-ploia-na-agnooyn-tis-kinezikes-entoles/",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "TAIPEI",
+          "actor2": "CHINA",
+          "event_code": "110",
+          "title": "Ταϊβάν: Καλεί τα εμπορικά πλοία να αγνοούν τις κινεζικές εντολές",
+          "days_ago": 0
+        }
+      ],
+      "USA_response": [],
+      "USA_threat": []
     },
     "diplomatic": {
       "CHN_threat": [
@@ -2194,6 +2230,7 @@
           "days_ago": 2
         }
       ],
+      "USA_threat": [],
       "USA_response": [
         {
           "url": "https://economictimes.indiatimes.com/tech/artificial-intelligence/taiwan-rejects-trumps-remarks-on-made-in-china-ai-chips/articleshow/136872939.cms",
@@ -2205,10 +2242,10 @@
           "title": "Taiwan rejects Trump remarks on made in China chips: Taiwan rejects Trump's remarks on 'made in China' AI chips - The Economic Times",
           "days_ago": 7
         }
-      ],
-      "USA_threat": []
+      ]
     },
     "military": {
+      "CHN_response": [],
       "CHN_threat": [
         {
           "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-rozpochav-morsku-operatsiyu-na-skhid-vid-tayvanyu-shcho-vidbuvayetsya-24-12-2026.html",
@@ -2230,25 +2267,42 @@
           "title": "Taiwan detects five PLAN vessels, one official ship around its territory",
           "days_ago": 6
         }
-      ],
-      "CHN_response": []
+      ]
     },
     "supply": {
-      "CHN_threat": [],
       "USA_threat": [],
+      "CHN_threat": [],
       "CHN_response": []
     }
   },
   "commentary": {
-    "ko": "중국에서 대만으로의 관계에서 군사 채널이 주도적으로 움직였다. 2일 전 중국이 대만 동쪽에서 해상 작전을 개시했다는 보도와 1일 전 중국 공선의 순찰 활동이 강화되었다는 보도가 긴장을 높였으나, 어제 군사 채널 수치는 전날 대비 하락하며 협력 쪽으로 이동했다. 대만에서 중국으로의 관계는 전반적으로 협력 기조를 유지하고 있으며, 미국과의 관계도 양방향 모두 안정적이다.",
-    "en": "In the China-to-Taiwan channel, military activity drove the most significant movement. Reports from two days ago of a Chinese naval operation east of Taiwan and reports from one day ago of intensified Chinese state ship patrols elevated tensions, yet the military channel index declined the following day, shifting toward cooperation. The Taiwan-to-China relationship maintains an overall cooperative orientation, while bilateral ties with the United States remain stable in both directions.",
-    "zh": "中國對臺灣方向關係中，軍事管道成為主要推動因素。兩天前中國在臺灣東方啟動海上作戰、一天前中國公船巡邏強化的報導提升了緊張度，惟昨日軍事管道數值較前日下滑，趨向協力方向。臺灣對中國方向關係整體保持協力態勢，與美國的雙向關係均維持穩定。",
+    "ko": "중국에서 대만으로의 관계가 군사·외교 채널에서 긴장을 보였다. 군사 채널은 어제 대비 하락했으나, 2일 전 중국의 대만 동쪽 해상 작전 관련 보도와 1일 전 중국 공선의 순찰 강화 연구 결과가 긴장을 더했다. 외교 채널은 보합을 나타냈으나 중국의 국가 선박 순찰 강화 보도가 긴장을 기여했다. 대만에서 중국으로의 관계는 전체 채널에서 어제 대비 큰 폭으로 하락했으며, 대만이 상선들에게 베이징의 명령을 무시하도록 촉구한 오늘의 보도 2건이 긴장을 더했다. 대만-미국 관계는 전반적으로 안정적이다.",
+    "en": "The China→Taiwan relationship showed tension in military and diplomatic channels. The military channel declined from the previous day, though reports from two days ago on Chinese naval operations east of Taiwan and yesterday's study on intensified Chinese state ship patrols added tension. The diplomatic channel remained flat, with China's state ship patrol report contributing to tension. The Taiwan→China relationship dropped significantly from the previous day across the overall channel; today's reports of Taiwan urging commercial vessels to disregard Beijing's orders added tension. Taiwan-US relations remain stable overall.",
+    "zh": "中國→臺灣的關係在軍事及外交管道出現緊張。軍事管道相較前日下降，但兩日前中國在臺灣東方海上作戰的報導及昨日中國公船巡邏強化研究結果增加了緊張。外交管道保持持平，中國國家船隻巡邏強化報導助長緊張。臺灣→中國的關係在全體管道相較前日大幅下降；今日臺灣敦促商船忽視北京命令的報導兩則增加了緊張。臺灣—美國關係整體保持穩定。",
     "sources": [
       {
         "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-rozpochav-morsku-operatsiyu-na-skhid-vid-tayvanyu-shcho-vidbuvayetsya-24-12-2026.html",
         "title": "Китай розпочав морську операцію на схід від Тайваню – подробиці | OBOZ.UA",
         "actor1": "CHINA",
         "actor2": "TAIWAN"
+      },
+      {
+        "url": "https://english.news.cn/20261226/ca60d91c534b4635879014669a45028c/c.html",
+        "title": "Explainer: How bridges, ferries, pipelines reshape ties across Taiwan Strait-Xinhua",
+        "actor1": "CHINA",
+        "actor2": "TAIWAN"
+      },
+      {
+        "url": "https://sofokleous10.gr/2026/12/26/%CE%B7-%CF%84%CE%B1%CF%8A%CE%B2%CE%AC%CE%BD-%CE%BA%CE%B1%CE%BB%CE%B5%CE%AF-%CF%84%CE%B1-%CE%B5%CE%BC%CF%80%CE%BF%CF%81%CE%B9%CE%BA%CE%AC-%CF%80%CE%BB%CE%BF%CE%AF%CE%B1-%CE%BD%CE%B1-%CE%B1%CE%B3%CE%BD/",
+        "title": "Η Ταϊβάν καλεί τα εμπορικά πλοία να αγνοήσουν τις εντολές του Πεκίνου - sofokleous10.gr",
+        "actor1": "TAIPEI",
+        "actor2": "CHINA"
+      },
+      {
+        "url": "https://newpost.gr/eidiseis/i-taivan-zitei-apo-ta-emporika-ploia-na-agnooyn-tis-kinezikes-entoles/",
+        "title": "Ταϊβάν: Καλεί τα εμπορικά πλοία να αγνοούν τις κινεζικές εντολές",
+        "actor1": "TAIPEI",
+        "actor2": "CHINA"
       },
       {
         "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684090",
@@ -2264,7 +2318,7 @@
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-26T07:50:34.755640",
+    "generated_at": "2026-12-26T18:22:06.063888",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }

@@ -1,20 +1,20 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T07:50:29.292575",
+ "generated_at": "2026-12-26T18:21:59.016081",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 2,
- "n_coded": 2,
- "n_relevant": 0,
+ "n_articles": 10,
+ "n_coded": 10,
+ "n_relevant": 2,
  "stats": {
-  "api_calls": 2,
+  "api_calls": 8,
   "api_failures": 0,
   "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 11036,
-  "input_uncached": 224,
+  "cache_read": 77252,
+  "input_uncached": 1156,
   "folded": 0
  },
  "articles": {
@@ -31,6 +31,72 @@
    },
    "mentions": 8,
    "title": "China’s Information Manipulation Hits Japan, Philippines, Taiwan, Researchers Say - Eurasia Review"
+  },
+  "https://vz.ru/news/2026/12/26/1494185.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Китай завершил правоохранительную операцию к востоку от Тайваня ::  Новости дня  / ВЗГЛЯД"
+  },
+  "https://sofokleous10.gr/2026/12/26/%CE%B7-%CF%84%CE%B1%CF%8A%CE%B2%CE%AC%CE%BD-%CE%BA%CE%B1%CE%BB%CE%B5%CE%AF-%CF%84%CE%B1-%CE%B5%CE%BC%CF%80%CE%BF%CF%81%CE%B9%CE%BA%CE%AC-%CF%80%CE%BB%CE%BF%CE%AF%CE%B1-%CE%BD%CE%B1-%CE%B1%CE%B3%CE%BD/": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 10,
+   "title": "Η Ταϊβάν καλεί τα εμπορικά πλοία να αγνοήσουν τις εντολές του Πεκίνου - sofokleous10.gr"
+  },
+  "https://newpost.gr/eidiseis/i-taivan-zitei-apo-ta-emporika-ploia-na-agnooyn-tis-kinezikes-entoles/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Ταϊβάν: Καλεί τα εμπορικά πλοία να αγνοούν τις κινεζικές εντολές"
+  },
+  "https://english.news.cn/20261226/ca60d91c534b4635879014669a45028c/c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Explainer: How bridges, ferries, pipelines reshape ties across Taiwan Strait-Xinhua"
+  },
+  "https://www.periodistadigital.com/tecnologia/20261226/xi-vs-trump-china-pronostica-caos-economico-mundial-ley-chips-eeuu-noticia-689405280257/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Xi vs Trump: China pronostica un caos económico mundial por la ley sobre chips de EEUU - Periodista Digital"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/27/2003870143": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Space with democratic features - Taipei Times"
+  },
+  "https://www.moneycontrol.com/world/trump-xi-power-games-the-friendship-the-trade-war-and-the-battle-for-global-power-explained-article-14111691.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "TRUMP-XI POWER GAMES: The Friendship, The Trade War and the Battle for Global Power | Explained"
+  },
+  "https://www.newsweek.com/china-may-owe-uyghur-muslims-2-billion-in-reparations-12860168": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China May Owe Uyghur Muslims $2 Billion in Reparations - Newsweek"
   }
  }
 }
