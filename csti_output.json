@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T07:45:33.124996",
+  "generated_at": "2026-12-27T18:35:22.417702",
   "query_date": "2026-12-27",
-  "total_rows": 121,
+  "total_rows": 123,
   "dates": [
     "11-27",
     "11-28",
@@ -100,7 +100,7 @@
       1.5915,
       0.7273,
       0.3333,
-      1.5
+      -0.1545
     ],
     "CHN_response": [
       0.4028,
@@ -133,7 +133,7 @@
       0.4938,
       2.6524,
       0.5714,
-      0.3333
+      0.75
     ],
     "USA_threat": [
       -0.165,
@@ -166,7 +166,7 @@
       1.1588,
       -0.0329,
       -0.25,
-      -0.2621
+      -0.2715
     ],
     "USA_response": [
       -1.4129,
@@ -199,14 +199,14 @@
       2.0534,
       1.1084,
       0.5542,
-      0.5406
+      0.1839
     ]
   },
   "current": {
-    "CHN_threat": 1.5,
-    "CHN_response": 0.3333,
-    "USA_threat": -0.2621,
-    "USA_response": 0.5406
+    "CHN_threat": -0.1545,
+    "CHN_response": 0.75,
+    "USA_threat": -0.2715,
+    "USA_response": 0.1839
   },
   "level": {
     "CHN_threat": "mod",
@@ -248,7 +248,7 @@
           1.5915,
           0.7273,
           0.3333,
-          1.5
+          -0.1545
         ],
         "CHN_response": [
           0.4028,
@@ -281,7 +281,7 @@
           0.4938,
           2.6524,
           0.5714,
-          0.3333
+          0.75
         ],
         "USA_threat": [
           -0.165,
@@ -314,7 +314,7 @@
           1.1588,
           -0.0329,
           -0.25,
-          -0.2621
+          -0.2715
         ],
         "USA_response": [
           -1.4129,
@@ -347,14 +347,14 @@
           2.0534,
           1.1084,
           0.5542,
-          0.5406
+          0.1839
         ]
       },
       "current": {
-        "CHN_threat": 1.5,
-        "CHN_response": 0.3333,
-        "USA_threat": -0.2621,
-        "USA_response": 0.5406
+        "CHN_threat": -0.1545,
+        "CHN_response": 0.75,
+        "USA_threat": -0.2715,
+        "USA_response": 0.1839
       },
       "level": {
         "CHN_threat": "mod",
@@ -528,7 +528,7 @@
           -0.6501,
           1.0734,
           -0.4035,
-          1.3827
+          -1.8372
         ],
         "CHN_response": [
           0.6397,
@@ -554,14 +554,14 @@
           -1.1373,
           1.1871,
           1.2864,
-          0.6686,
+          0.7043,
           -2.056,
           -0.2918,
           -1.6692,
           0.4224,
           2.0092,
           -0.2213,
-          0.3333
+          0.0181
         ],
         "USA_threat": [
           -2.6671,
@@ -594,7 +594,7 @@
           -2.1143,
           -0.5,
           -0.5429,
-          -0.2621
+          -0.8781
         ],
         "USA_response": [
           -2.3611,
@@ -627,8 +627,12 @@
           -0.0889,
           1.1084,
           0.3677,
-          0.5406
+          -0.9167
         ]
+      },
+      "carried_forward": {
+        "USA_threat": true,
+        "USA_response": true
       }
     },
     "military": {
@@ -664,7 +668,7 @@
           1.8046,
           1.0864,
           0.5091,
-          0.2067
+          0.267
         ],
         "CHN_response": [
           1.6667,
@@ -767,7 +771,7 @@
         ]
       },
       "current": {
-        "CHN_threat": 0.2067,
+        "CHN_threat": 0.267,
         "CHN_response": -0.0667,
         "USA_threat": 0.0,
         "USA_response": 0.0
@@ -1363,7 +1367,7 @@
           -1.8286,
           -1.7808,
           -1.5086,
-          -1.0879
+          -2.8444
         ],
         "CHN_response": [
           -1.2333,
@@ -1396,7 +1400,7 @@
           -2.1143,
           -1.2579,
           -1.0417,
-          -0.8575
+          -1.0667
         ],
         "USA_threat": [
           0.0,
@@ -1429,7 +1433,7 @@
           -2.1143,
           -2.5547,
           -1.869,
-          -1.5748
+          -1.0667
         ],
         "USA_response": [
           -1.0667,
@@ -1467,8 +1471,8 @@
       },
       "carried_forward": {
         "CHN_threat": true,
-        "USA_threat": true,
-        "CHN_response": true
+        "CHN_response": true,
+        "USA_threat": true
       }
     },
     "diplomatic": {
@@ -1784,7 +1788,7 @@
           0.1461,
           1.4286,
           -0.9714,
-          -0.3942
+          -1.275
         ],
         "CHN_response": [
           0.0,
@@ -1888,8 +1892,8 @@
       },
       "carried_forward": {
         "CHN_response": true,
-        "USA_response": true,
-        "USA_threat": true
+        "USA_threat": true,
+        "USA_response": true
       }
     },
     "cyber": {
@@ -2039,25 +2043,25 @@
     "window_days": 30,
     "run_date": "2026-12-27",
     "events": {
-      "total_events_matched": 3765,
-      "total_mentions_matched": 15682,
+      "total_events_matched": 3813,
+      "total_mentions_matched": 15936,
       "military_events": 85,
       "military_mentions": 341,
-      "supply_events": 68,
-      "supply_mentions": 315,
-      "diplomatic_events": 485,
-      "diplomatic_mentions": 1756,
+      "supply_events": 74,
+      "supply_mentions": 407,
+      "diplomatic_events": 488,
+      "diplomatic_mentions": 1766,
       "by_partner": {
         "CHN": {
-          "events_all": 2559,
+          "events_all": 2591,
           "events_military": 83,
-          "events_supply": 44,
-          "events_diplomatic": 341
+          "events_supply": 49,
+          "events_diplomatic": 344
         },
         "USA": {
-          "events_all": 1206,
+          "events_all": 1222,
           "events_military": 2,
-          "events_supply": 24,
+          "events_supply": 25,
           "events_diplomatic": 144
         }
       }
@@ -2072,63 +2076,76 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-27",
-      "checked": 37,
-      "flagged": 30,
+      "checked": 48,
+      "flagged": 41,
       "flagged_urls": [
-        "https://biz.chosun.com/international/international_general/2026/12/20/2V7KQDIEXFCDHADQW7DLOYK53A/",
+        "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
+        "https://www.voanews.com/a/us-uk-and-taiwan-urge-jimmy-lai-s-release-after-reports-of-hospitalization-20261225/8240127.html",
         "http://eng.chinamil.com.cn/2025xb/O_251451/16507035.html",
+        "https://www.winnipegfreepress.com/opinion/analysis/2026/12/23/in-2027-all-thats-certain-is-uncertainty",
+        "https://www.taipeitimes.com/News/editorials/archives/2026/12/28/2003870188",
+        "http://www.philippinetimes.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
+        "https://econotimes.com/Trump-s-Taiwan-Chip-Remarks-Draw-Response-From-Island-s-Foreign-Ministry-1788163",
+        "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/",
+        "https://biz.chosun.com/international/international_general/2026/12/20/2V7KQDIEXFCDHADQW7DLOYK53A/",
+        "https://news.az/news/which-wars-could-break-out-in-2027-six-global-flashpoints-that-could-reshape-the-world",
+        "https://24tv.ua/military/bezpilotni-narko-submarini-yak-ssha-hochut-dopomogti-tayvanyu_n3233890",
+        "https://www.asiaone.com:443/world/trumps-made-china-comments-taiwanese-chips-raise-questions-about-us-policy",
+        "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
+        "https://www.thetimes.com/comment/columnists/article/pacific-great-diplomatic-game-9vfgkhjvj",
+        "https://www.whmi.com/news/fox/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
+        "http://www.taiwansun.com/news/279527205/how-bridges-ferries-pipelines-reshape-ties-across-taiwan-strait",
+        "https://www.justsecurity.org/180050/early-edition-december-21-2026/",
+        "https://focustaiwan.tw/business/202612270008",
+        "http://www.taiwansun.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
+        "https://24tv.ua/military/ru/bespilotnye-narko-podvodnye-lodki-kak-ssha-namereny-pomoch-tajvanju-v-sluchae-vojny-s-kitaem_n3233893",
+        "https://www.ibtimes.co.uk/taiwan-rejects-trump-made-china-semiconductors-1840124",
+        "https://www.dailymirror.lk/international/Chinas-information-manipulation-hits-Japan-Philippines-Taiwan-researchers-say/107-358076",
         "https://www.koreaherald.com/article/10976433",
         "https://www.nippon.com/en/articles/-/59273",
+        "https://focustaiwan.tw/politics/202612240005",
+        "http://www.tnledger.com/editorial/Article.aspx?id=211514",
+        "https://openthemagazine.com/world/taiwan-conflict-what-is-the-us-hellscape-strategy-that-china-fears",
+        "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869885",
+        "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
         "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869953",
-        "https://www.justsecurity.org/180050/early-edition-december-21-2026/",
-        "http://www.taiwansun.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
-        "https://www.voanews.com/a/us-uk-and-taiwan-urge-jimmy-lai-s-release-after-reports-of-hospitalization-20261225/8240127.html",
-        "https://targetednews.com/pr_disp.php?pr_id=9940627",
-        "https://www.theepochtimes.com/china/taiwan-says-trump-xi-summit-offered-little-substance-warns-beijing-is-distorting-us-policy-6139185",
         "https://www.eurasiareview.com/26122026-chinas-information-manipulation-hits-japan-philippines-taiwan-researchers-say/",
         "https://www.freepressjournal.in/business/india-imposes-five-year-anti-dumping-duties-on-mobile-covers-pcb-tools-from-china",
-        "https://www.ibtimes.co.uk/taiwan-rejects-trump-made-china-semiconductors-1840124",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5679807",
-        "https://openthemagazine.com/world/taiwan-conflict-what-is-the-us-hellscape-strategy-that-china-fears",
-        "https://econotimes.com/Trump-s-Taiwan-Chip-Remarks-Draw-Response-From-Island-s-Foreign-Ministry-1788163",
-        "http://www.taiwansun.com/news/279527205/how-bridges-ferries-pipelines-reshape-ties-across-taiwan-strait",
-        "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
-        "https://www.asiaone.com:443/world/trumps-made-china-comments-taiwanese-chips-raise-questions-about-us-policy",
         "https://www.naturalnews.com/2026-12-22-trumps-made-in-china-remark-crisis-of-confidence.html",
-        "http://www.bignewsnetwork.com/news/279515140/trump-sparks-backlash-by-referring-to-taiwan-as-china",
-        "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/",
-        "https://www.theepochtimes.com/world/taiwan-japan-economic-pact-complicates-beijings-tech-ambitions-analysts-6139313",
-        "https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869885",
-        "http://www.tnledger.com/editorial/Article.aspx?id=211514",
-        "http://www.philippinetimes.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
+        "https://focustaiwan.tw:443/society/202612210024",
         "https://biz.heraldcorp.com/article/10979426",
-        "https://www.winnipegfreepress.com/opinion/analysis/2026/12/23/in-2027-all-thats-certain-is-uncertainty",
-        "https://focustaiwan.tw/politics/202612240005",
-        "https://focustaiwan.tw:443/society/202612210024"
+        "https://news.ltn.com.tw/news/focus/breakingnews/5679807",
+        "http://www.bignewsnetwork.com/news/279515140/trump-sparks-backlash-by-referring-to-taiwan-as-china",
+        "https://www.theepochtimes.com/china/taiwan-says-trump-xi-summit-offered-little-substance-warns-beijing-is-distorting-us-policy-6139185",
+        "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196",
+        "https://targetednews.com/pr_disp.php?pr_id=9940627",
+        "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702"
       ],
-      "corrections_applied": 10,
+      "corrections_applied": 13,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 34,
+      "api_calls": 14,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 62607,
-        "output_tokens": 8959,
+        "input_tokens": 25778,
+        "output_tokens": 3407,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 0,
+      "cache_hits": 33,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
         "diplomatic.CHN_response",
         "diplomatic.USA_response",
         "diplomatic.USA_threat",
         "military.CHN_response",
+        "overall.USA_response",
+        "overall.USA_threat",
         "supply.CHN_response",
         "supply.CHN_threat",
         "supply.USA_threat"
       ],
-      "carried_forward_count": 7
+      "carried_forward_count": 9
     }
   },
   "partner_names": {
@@ -2137,32 +2154,6 @@
   },
   "note": "CSTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
-    "overall": {
-      "CHN_response": [
-        {
-          "url": "https://www.stoxos.gr/2026/12/blog-post_6170.html",
-          "goldstein": -2.0,
-          "mentions": 10,
-          "actor1": "TAIPEI",
-          "actor2": "CHINA",
-          "event_code": "110",
-          "title": "Νέα εστία γεωπολιτικής έντασης... Η Ταϊβάν καλεί τα εμπορικά πλοία να αγνοήσουν τις εντολές του Πεκίνου - Εφημερίδα \"Στόχος\" - Stoxos newspaper",
-          "days_ago": 0
-        }
-      ],
-      "CHN_threat": [
-        {
-          "url": "https://www.thetimes.com/comment/columnists/article/pacific-great-diplomatic-game-9vfgkhjvj",
-          "goldstein": -4.0,
-          "mentions": 6,
-          "actor1": "BEIJING",
-          "actor2": "TAIWAN",
-          "event_code": "161",
-          "title": "Verifying Device",
-          "days_ago": 0
-        }
-      ]
-    },
     "diplomatic": {
       "CHN_threat": [
         {
@@ -2187,13 +2178,13 @@
         }
       ],
       "CHN_response": [],
-      "USA_response": [],
-      "USA_threat": []
+      "USA_threat": [],
+      "USA_response": []
     },
     "supply": {
       "CHN_threat": [],
-      "USA_threat": [],
-      "CHN_response": []
+      "CHN_response": [],
+      "USA_threat": []
     },
     "military": {
       "CHN_threat": [
@@ -2208,41 +2199,77 @@
           "days_ago": 3
         },
         {
-          "url": "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
-          "goldstein": 3.4,
-          "mentions": 4,
-          "actor1": "BEIJING",
+          "url": "https://news.webindia123.com/news/Articles/World/20261220/4535179.html",
+          "goldstein": -2.0,
+          "mentions": 2,
+          "actor1": "CHINA",
           "actor2": "TAIWAN",
-          "event_code": "051",
+          "event_code": "090",
           "title": null,
-          "days_ago": 4
+          "days_ago": 7
         }
       ],
       "CHN_response": []
+    },
+    "overall": {
+      "CHN_response": [
+        {
+          "url": "https://focustaiwan.tw/politics/202612270005",
+          "goldstein": -2.0,
+          "mentions": 20,
+          "actor1": "TAIWAN",
+          "actor2": "CHINA",
+          "event_code": "111",
+          "title": "Taiwan condemns China's maritime operations in waters to its east - Focus Taiwan",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.stoxos.gr/2026/12/blog-post_6170.html",
+          "goldstein": -2.0,
+          "mentions": 10,
+          "actor1": "TAIPEI",
+          "actor2": "CHINA",
+          "event_code": "110",
+          "title": "Νέα εστία γεωπολιτικής έντασης... Η Ταϊβάν καλεί τα εμπορικά πλοία να αγνοήσουν τις εντολές του Πεκίνου - Εφημερίδα \"Στόχος\" - Stoxos newspaper",
+          "days_ago": 0
+        }
+      ],
+      "CHN_threat": [
+        {
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870206",
+          "goldstein": 3.4,
+          "mentions": 2,
+          "actor1": "CHINA",
+          "actor2": "TAINAN",
+          "event_code": "051",
+          "title": null,
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/28/2003870189",
+          "goldstein": 0.0,
+          "mentions": 8,
+          "actor1": "CHINESE",
+          "actor2": "TAIWAN",
+          "event_code": "010",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "USA_threat": [],
+      "USA_response": []
     }
   },
   "commentary": {
-    "ko": "중국에서 대만으로의 긴장이 어제 대비 1.17 상승했다. 중국의 국가 선박 순찰 강화에 관한 보도와 베이징의 성명이 외교 채널에서 각각 5.0, 5.0의 긴장을 기여했으며, 군사 채널에서는 대만 동쪽 해역 해상 작전 보도가 9.0의 긴장을 기여했다. 대만에서 중국으로의 긴장은 2.0 상승했는데, 대만이 상선들에게 베이징의 명령을 무시하도록 촉구한 것으로 보도되었다. 미국과의 관계는 양방향 모두 보합을 유지했다.",
-    "en": "China-to-Taiwan tension rose 1.17 points from the previous day, driven by reports of intensified Chinese state ship patrols and Beijing statements contributing 5.0 and 5.0 points respectively in the diplomatic channel, while a military operation report east of Taiwan added 9.0 points to the military channel. Taiwan-to-China tension increased 2.0 points following reports that Taiwan called commercial vessels to disregard Beijing's orders. Relations with the United States remained flat in both directions.",
-    "zh": "中國對臺灣的緊張度較前日上升1.17點，中國國家船隻巡邏強化報導與北京聲明分別在外交管道貢獻5.0與5.0點緊張度，軍事管道則因臺灣東側海域海上作戰報導增加9.0點。臺灣對中國的緊張度上升2.0點，源自臺灣呼籲商船忽視北京命令的報導。與美國的關係雙向均持平。",
+    "ko": "중국-대만 관계에서 군사 채널이 가장 큰 움직임을 보였다. 중국의 대만 동쪽 해역 해상 작전이 군사 채널의 긴장을 높였다. 중국→대만 외교 채널도 상승했는데, 중국 공선의 순찰 강화에 관한 연구 보도가 이를 견인했다. 한편 중국→대만 전체 채널은 어제 대비 하락하여 협력 방향으로 움직였고, 대만→중국 전체 채널은 보합을 유지했다. 대만-미국 관계는 모든 채널에서 측정된 변화가 없었다.",
+    "en": "In China-Taiwan relations, the military channel showed the largest movement. China's maritime operations east of Taiwan heightened military channel tension. The China→Taiwan diplomatic channel also rose, driven by reports of intensified Chinese state ship patrols. Meanwhile, the China→Taiwan overall channel declined from yesterday, moving toward cooperation, while the Taiwan→China overall channel remained flat. US-Taiwan relations saw no measured changes across all channels.",
+    "zh": "中國-臺灣關係中，軍事管道出現最大幅度變動。中國在臺灣東側海域的海上作戰提高了軍事管道的緊張度。中國→臺灣外交管道亦升高，由中國公船巡邏強化的研究報導所帶動。同時，中國→臺灣整體管道相較昨日下降，趨向合作方向，而臺灣→中國整體管道維持保合。臺灣-美國關係在所有管道上均無測得變化。",
     "sources": [
       {
         "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-rozpochav-morsku-operatsiyu-na-skhid-vid-tayvanyu-shcho-vidbuvayetsya-24-12-2026.html",
         "title": "Китай розпочав морську операцію на схід від Тайваню – подробиці | OBOZ.UA",
         "actor1": "CHINA",
         "actor2": "TAIWAN"
-      },
-      {
-        "url": "https://www.thetimes.com/comment/columnists/article/pacific-great-diplomatic-game-9vfgkhjvj",
-        "title": "Verifying Device",
-        "actor1": "BEIJING",
-        "actor2": "TAIWAN"
-      },
-      {
-        "url": "https://www.stoxos.gr/2026/12/blog-post_6170.html",
-        "title": "Νέα εστία γεωπολιτικής έντασης... Η Ταϊβάν καλεί τα εμπορικά πλοία να αγνοήσουν τις εντολές του Πεκίνου - Εφημερίδα \"Στόχος\" - Stoxos newspaper",
-        "actor1": "TAIPEI",
-        "actor2": "CHINA"
       },
       {
         "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684090",
@@ -2255,10 +2282,22 @@
         "title": "China state ship patrols intensify: study - Taipei Times",
         "actor1": "CHINA",
         "actor2": "TAIWAN"
+      },
+      {
+        "url": "https://focustaiwan.tw/politics/202612270005",
+        "title": "Taiwan condemns China's maritime operations in waters to its east - Focus Taiwan",
+        "actor1": "TAIWAN",
+        "actor2": "CHINA"
+      },
+      {
+        "url": "https://www.stoxos.gr/2026/12/blog-post_6170.html",
+        "title": "Νέα εστία γεωπολιτικής έντασης... Η Ταϊβάν καλεί τα εμπορικά πλοία να αγνοήσουν τις εντολές του Πεκίνου - Εφημερίδα \"Στόχος\" - Stoxos newspaper",
+        "actor1": "TAIPEI",
+        "actor2": "CHINA"
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-27T07:47:36.460476",
+    "generated_at": "2026-12-27T18:37:12.185624",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }

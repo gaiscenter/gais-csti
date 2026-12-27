@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "prompt_version": 3,
-  "saved_at": "2026-12-27T07:47:22.454361",
+  "saved_at": "2026-12-27T18:36:17.827553",
   "entries": {
     "https://www.stoxos.gr/2026/12/blog-post_6170.html|110|neg": {
       "ok": true,
@@ -477,6 +477,202 @@
         "c2": false,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 대만 국내의 정치 선거 자금 투명성 문제를 다루고 있으며, 대만과 중국 정부 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 위협 등)를 다루지 않습니다. 조건2: 아니오 — 조건1이 충족되지 않으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.dailymirror.lk/international/Chinas-information-manipulation-hits-Japan-Philippines-Taiwan-researchers-say/107-358076|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "China’s information manipulation hits Japan, Philippines, Taiwan, researchers say  - International | Daily Mirror",
+      "text_len": 2500,
+      "paragraph_1": "Middleast Lankadeepa",
+      "paragraph_2": "Eurasia Review - China is seeking to destabilize first island chain governments, using cognitive warfare tactics to undermine trust in democratically elected leaders, according to new research. Researchers examined posts in Chinese, English and Japanese on China-affiliated social media accounts from November 2025 to September 2026 and found 33% of the content showed coordinated, inauthentic behavior and 21% of the posts were duplicates. China-manipulated information targeting Japan, the Philippines and Taiwan shared similar narratives and tactics, including distorting history to discredit defense policies and encouraging distrust in allies, according to an analysis by the Institute for National Defense and Security Research (INDSR), a Taiwan-based think tank; Japan Nexus Intelligence, a Tokyo-based research company; and We Protect Our Seas Foundation, a Philippine nongovernment agency. China’s information manipulation exploits internal discontent, amplifying criticism against governments to smear political leaders and cast doubt on international partnerships, researchers said. China aims to expand its political influence in the first island chain and prevent Manila, Taipei and Tokyo from taking joint action to counter Beijing, Wu Tsung-han, an assistant research fellow at the INDSR, said in December 2026. Beijing’s information manipulation continued after Chinese Communist Party General Secretary Xi Jinping met with United States President Donald Trump in Florida in mid-December 2026. Afterward, China’s Foreign Affairs Ministry claimed that President Trump said the U.S. didn’t support the policies of Taiwan President Lai Ching-te. “That is an inaccurate quote from ​China’s foreign ministry,” the U.S. State Department said. “Our policy on Taiwan has not changed. We continue standing with friends and allies ​across the Indo-Pacific to advance our shared prosperity, security and values — that ​includes Taiwan.” Taipei accused Beijing of “deliberately distorting the facts” about U.S. policy toward Taiwan, the self-governed island that China threatens to annex by force. Taiwan is part of the chain of archipelagoes nearest China’s east coast that stretches from Japan to Indonesia and is a vital line of defense for the U.S. and its Allies and Partners. China-originated information manipulation, amplified on social media, threatens democratic societies because it can deepen social divides, weaken regional cooperation, muddle issues and allow Beijing to evade responsibility, Wu said, according to The Taipei Times newspaper. Among researchers’ findings: Beijing’s targeting of Taiwan focused on questioning whether Taipei’s international partners would honor their security guarantees in a crisis. China targeted Japanese Prime Minister Sanae Takaichi after she indicated in November 2025 that Tokyo could view a Taiwan contingency as a national threat. China’s tactics shifted in early 2026 to manipulate Japanese society’s internal disagreements and it repeated the same messages relentlessly. China’s cognitive warfare is expected to intensify in 2027, the 100th anniversary of the founding of the Chinese People’s Liberation Army, and in advance of Taiwan’s 2028 presidential election. First island chain democracies face common challenges countering information manipulation, the Atlantic Council, a U.S.-based think tank, said in December 2026. The legal protections that enshrine free speech can also complicate detecting, monitoring and responding to information manipulation. The council convened more than 50 government, defense, civil society and industry representatives from Australia, Japan, the Philippines, the Republic of Korea (ROK), Taiwan and the U.S. in August 2026 “to advance cooperation and align perspectives among first island chain Allies and Partners.” Education is key, experts said. “Participants emphasized that public awareness and buy-in are critical to galvanizing political action and ensuring the necessary resources are devoted to counter foreign, malign influence operations,” the council reported. “This should include not only raising awareness within each country’s populace about the threat and aims of foreign influence operations but also connecting civil society organizations across borders.” Similarly, the analysis by INDSR and its partner agencies recommends that civil society cooperate in researching information manipulation, with collaboration potentially expanding to include the ROK and other like-minded countries.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 정보 조작이 대만을 겨냥한 인지 전쟁 전술로, 대만의 안보와 민주적 신뢰를 직접 훼손하려는 일방적 행위를 명시적으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 정보 조작, 허위 정보 확산, 신뢰 훼손 등 대만에 대한 적대적이고 위협적인 행위를 비판하는 부정적 내용이지만, GDELT는 이를 긍정적 코드(+3.4)로 분류했습니다. 최종: 아니오"
+      }
+    },
+    "https://focustaiwan.tw:443/society/202612210024|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Doctors trained to treat newborns help save Taipei Zoo orangutan - Focus Taiwan",
+      "text_len": 2500,
+      "paragraph_1": "Taipei, Dec. 21 (CNA) A premature orangutan at Taipei Zoo has survived a life-threatening respiratory condition after veterinarians teamed up with doctors trained in human neonatal intensive care, the zoo said Monday.",
+      "paragraph_2": "The female Bornean orangutan, Yi Bao (乙寶), previously known as Da Bao (大寶), was discharged on Oct. 19 and moved to a conservation area of the zoo closed to visitors, where keepers continue to monitor her health and development, the zoo said in a statement.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만 국립대학 병원의 의료진이 대만 동물원의 오랑우탄을 치료한 사건으로, 대만-미국 간 국가급 행위자의 직접적 상호작용이 아니라 개인 의료 전문가의 기술 적용 사례입니다. 조건2: 예 — 기사의 실제 논조는 의료 협력과 인도적 성과에 관한 긍정적 내용으로, 부여된 GoldsteinScale +2.8(협력적/긍정적)과 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://focustaiwan.tw/business/202612270008|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "U.S. imports from Taiwan top China's for 1st time in 34 years - Focus Taiwan",
+      "text_len": 1801,
+      "paragraph_1": "Los Angeles, Dec. 26 (CNA) Taiwan became the third-largest source of U.S. goods imports in the 12 months through October 2026, overtaking China for the first time in 34 years, according to U.S. Census Bureau data.",
+      "paragraph_2": "The United States imported US$293.3 billion in goods from Taiwan between November 2025 and October 2026 on a customs basis, slightly more than the US$289.5 billion from China, according to figures the bureau released in early December.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-대만, 미국-중국 간의 무역 통계를 다루고 있으며, 대만과 중국 간의 직접적인 국가급 행위(군사행동, 외교 갈등, 안보 위협 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 대만의 수출 증가와 무역 성장을 긍정적으로 보도하는 경제 협력/우호적 내용으로, 양수 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "US imports from Taiwan top China’s decades later - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan became the third-largest source of US goods imports in the 12 months through October, overtaking China for the first time in 34 years, US Census Bureau data showed.",
+      "paragraph_2": "The US imported US$293.3 billion in goods from Taiwan between November last year and October on a customs basis, slightly more than the US$289.5 billion from China, figures released by the bureau this month showed.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국의 수입 통계와 대만의 현금 지급 정책이며, 중국 해안경비대의 해역 진입 언급은 부수적이고 대만-중국 간 직접적 군사행동이나 안보 위협으로 보기 어렵습니다. 조건2: 아니오 — 기사에 포함된 중국 해안경비대의 \"특별 해양법집행작전\"은 대만의 주장으로는 국제법 위반으로 묘사되는 갈등 사항이며, 긍정적/협력적 논조와 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://news.webindia123.com/news/Articles/World/20261223/4536464.html|051|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "PLA prepares for a Taiwan Hellscape",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 실제 내용을 확인할 수 없으며, 제목만으로는 베이징-대만 간 직접 상호작용 사건인지 판단할 수 없습니다. 조건2: 아니오 — 제목 \"PLA prepares for a Taiwan Hellscape\"는 위협적이고 부정적인 뉘앙스를 나타내므로, GoldsteinScale +3.4(협력적/긍정적)와 명백히 불일치합니다. 최종: 아니오"
+      }
+    },
+    "https://24tv.ua/military/ru/bespilotnye-narko-podvodnye-lodki-kak-ssha-namereny-pomoch-tajvanju-v-sluchae-vojny-s-kitaem_n3233893|033|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Беспилотные нарко-подводные лодки – как США намерены помочь Тайваню в случае войны с Китаем",
+      "text_len": 2024,
+      "paragraph_1": "Нарко-подводные лодки / Defense Express",
+      "paragraph_2": "В США взяли на вооружение необычную идею наркоторговцев – малозаметные полупогруженные суда. Их планируют использовать для доставки необходимых грузов на острова, которые могут оказаться в морской блокаде в случае полномасштабной войны с Китаем.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국이 대만을 중국의 해상 봉쇄에 대비하기 위해 군사 물자 수송 능력을 제공하려는 계획을 다루고 있으며, 이는 대만-중국 간 직접적인 안보 갈등 시나리오를 상정한 대만 겨냥 행위입니다. 조건2: 아니오 — 기사 내용은 중국의 해상 봉쇄, 전쟁 시나리오, 탐지 회피 등 적대적·방어적 군사 준비를 다루고 있으며, 이는 갈등/위협의 성격이므로 GoldsteinScale +5"
+      }
+    },
+    "https://focustaiwan.tw/politics/202612270005|111|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan condemns China's maritime operations in waters to its east - Focus Taiwan",
+      "text_len": 2347,
+      "paragraph_1": "Taipei, Dec. 27 (CNA) Taiwan on Sunday condemned China's latest \"special maritime enforcement operations\" in waters east of Taiwan last week, saying they involved harassment of vessels exercising freedom of navigation.",
+      "paragraph_2": "China's Ministry of Transport announced Saturday that it had concluded a four-day special maritime traffic law enforcement operation that began Wednesday.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국 해안경비대의 대만 동쪽 해역 단속 작전이 대만의 항행자유 행사를 방해하는 일방적 군사/행정 행위로서 대만의 안보에 직접 영향을 미치는 대만-중국 간 사건이다. 조건2: 예 — 기사의 실제 논조는 중국의 해상 단속 작전을 \"괴롭힘\", \"국제협약 위반\", \"회색지대 전술\"로 비판하는 명백한 갈등적/부정적 내용이며, GoldsteinScale -2.0과 일치한다. 조건3: 예"
+      }
+    },
+    "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Why Taiwan matters to US security as China's military threat looms | Fox News",
+      "text_len": 2500,
+      "paragraph_1": "Former Deputy National Security Advisor Victoria Coates joins ‘Sunday Morning Futures’ to discuss China’s military exercises in Taiwan, broader threats to U.S. national security and more.",
+      "paragraph_2": "KAOHSIUNG, Taiwan: Some senior U.S. officials have pointed to 2027 as a potentially pivotal year for Taiwan’s security. The U.S. Intelligence Community’s 2026 Annual Threat Assessment , however, assessed that China had no plan to invade next year and no fixed timeline for doing so. The threat of a Chinese invasion nevertheless remains real.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 예 — 기사는 중국의 대만에 대한 군사 위협, 군사 훈련, 침략 가능성 등 대만-중국 간의 직접적인 안보 대립을 중심으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사 위협에 대한 우려와 경고이지만, CAMEO 120과 -4.0 코드가 \"대만이 중국을 겨냥한 갈등적 행위\"를 의미하므로 방향이 불일치합니다. 조건3: 아니오 — 기사의 부정적 논조는 중국의 군사 "
+      }
+    },
+    "http://www.asiabulletin.com/news/279528059/taiwan-slams-china-over-maritime-operations-accuses-beijing-of-harassing-vessels-in-waters-east-of-island|112|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Taiwan slams China over maritime operations, accuses Beijing of harassing vessels in waters east of island",
+      "text_len": 2500,
+      "paragraph_1": "ANI 27 Dec 2026, 21:38 GMT+10",
+      "paragraph_2": "Taipei [Taiwan], December 27 (ANI): Taiwan has condemned China's special maritime enforcement operations in waters east of the island, accusing Chinese personnel of harassing vessels exercising freedom of navigation and violating international conventions, according to a report by Focus Taiwan.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 중국의 해상 집행 활동과 대만의 대응(순찰선 파견, 무선 경고)이 대만-중국 두 국가 간 직접적인 안보 관련 행위(영해 침범, 무력시위)이며 대만의 안보에 직접 영향을 미칩니다. 조건2: 예 — 기사의 실제 논조는 중국의 해상 활동을 \"괴롭힘\", \"국제협약 위반\", \"회색지대 전술\"로 묘사하고 있으며, 이는 갈등적/부정적 성격과 일치합니다. 조건3: 예 — 부정적 논조의 주체"
+      }
+    },
+    "https://news.az/news/which-wars-could-break-out-in-2027-six-global-flashpoints-that-could-reshape-the-world|090|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Which wars could break out in 2027? Six global flashpoints that could reshape the world  | News.az",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 2027년 발생 가능한 여러 분쟁 시나리오를 나열하는 예측 기사이며, 대만-중국 간 실제 사건이 아니라 \"Could China attempt to seize control of Taiwan?\"이라는 가상의 가능성만 언급하고 있습니다. 조건2: 예 — 기사의 전체 논조는 잠재적 군사 충돌과 지정학적 위협에 초점을 맞추고 있어 부정적/갈등적 성격과 일치합니다. 조건3:"
+      }
+    },
+    "https://www.thetimes.com/comment/columnists/article/pacific-great-diplomatic-game-9vfgkhjvj|161|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "A great diplomatic game is playing out in the Pacific",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 대만과 중국 간의 직접적인 국가급 행위(군사행동, 위협, 침범 등)를 다루고 있는지 확인할 수 없습니다. 조건2: 아니오 — 기사 본문 내용이 없어 실제 논조가 \"갈등적/부정적\"인지 확인할 수 없습니다. 조건3: 아니오 — 기사 본문이 제공되지 않아 부정적 논조의 출처(두 나라 간 행위 vs 제3자 반응)를 판단할 수 없습니다. 최종: 아니오"
+      }
+    },
+    "https://www.taipeitimes.com/News/editorials/archives/2026/12/28/2003870188|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Richard D. Fisher, Jr. On Taiwan: Ocean Waves Meet Heavy Seas - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "As most citizens of Taiwan are aware, ocean waves bring weather, both good and bad. They also understand that the often-harsh weather around Taiwan can severely limit Chinese Communist Party (CCP) and People’s Liberation Army (PLA) attempts to mount an invasion or impose a blockade.",
+      "paragraph_2": "This is but one hopeful analogy to be drawn from legislator and civil defense activist Puma Shen (沈伯洋) and his failed run for mayor of Taipei. His campaign had the unexpected effect of launching the positive “Ocean Wave” political movement, which achieved considerable success by seeking to transcend Taiwan’s traditional Blue-Green political divide through policy and comity.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 대만의 정치인 Puma Shen과 그의 \"Ocean Wave\" 운동, 그리고 중국의 주하이 에어쇼를 다루고 있으며, 미국과 대만 사이의 직접적인 국가 간 행위(군사행동, 위협, 협력 등)를 다루지 않습니다. 조건2: 해당 없음 — 조건1에서 이미 기사가 미-대만 국가 간 사건을 다루지 않음이 확인되었습니다. 조건3: 해당 없음 — 조건1에서 이미 기사가 미-대"
+      }
+    },
+    "https://24tv.ua/military/bezpilotni-narko-submarini-yak-ssha-hochut-dopomogti-tayvanyu_n3233890|023|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Безпілотні нарко-субмарини – як США хочуть допомогти Тайваню у разі війни з Китаєм",
+      "text_len": 1965,
+      "paragraph_1": "Нарко-субмарини / Defense Express",
+      "paragraph_2": "У США взяли на озброєння незвичну ідею наркоторговців — малопомітні напівзанурені судна. Їх планують використовувати для доставки необхідних вантажів на острови, які можуть опинитися в морській блокаді в разі повномасштабної війни з Китаєм.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 미국이 중국의 해상봉쇄를 대비하여 대만에 물자를 공급하기 위한 군사기술(자율 반잠수함)을 개발하는 것으로, 대만의 안보에 직접 영향을 주는 미국의 일방적 군사 대비 행위입니다. 조건2: 아니오 — 기사는 중국의 해상봉쇄 위협에 대비한 군사기술 개발을 다루고 있으므로, 본질적으로 갈등/위협 대비 내용이지만 GoldsteinScale +3.4는 협력적/긍정적으로 코딩되어 있어 불"
+      }
+    },
+    "https://www.whmi.com/news/fox/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china|013|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Radio Station WHMI 93.5 FM — Livingston County Michigan News, Weather, Traffic, Sports, School Updates, and the Best Classic Hit",
+      "text_len": 2500,
+      "paragraph_1": "KAOHSIUNG, Taiwan: Some senior U.S. officials have pointed to 2027 as a potentially pivotal year for Taiwan’s security. The U.S. Intelligence Community’s Taiwan .",
+      "paragraph_2": "Analysts told Fox News Digital that the security of independently ruled Taiwan is essential to American interests because of the island’s semiconductor industry, strategic location and democratic system of government. Whether those interests justify sending Americans to war remains a harder question.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-대만 간의 직접적인 국가 행위(군사작전, 무력시위, 영토침범 등)를 다루지 않으며, 대신 대만의 전략적 중요성에 대한 미국 전문가들의 분석과 의견만 담고 있습니다. 조건2: 예 — 기사의 논조는 대만의 민주주의 체제, 반도체 산업의 중요성, 전략적 가치를 긍정적으로 평가하며 미국의 대만 지지를 정당화하는 내용으로, 양수의 협력적/우호적 성격과 일치합니다. 최종"
       }
     }
   }
