@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "prompt_version": 3,
-  "saved_at": "2026-12-28T08:53:10.617786",
+  "saved_at": "2026-12-28T23:31:49.353543",
   "entries": {
     "https://mkd.mk/svet/belata-kukja-do-republikancite-kineski-napad-na-tajvan-kje-bide-neizbezhen/|180|neg": {
       "ok": false,
@@ -813,6 +813,384 @@
         "c2": true,
         "c3": null,
         "reason": "조건1: 아니오 — 기사는 미국 월가의 투자은행들이 아시아(한국, 대만, 일본 등) 시장의 AI 투자 열풍으로 수익을 얻는 경제 현상을 다루고 있으며, 미국 정부와 대만 정부 간의 직접적인 국가 행위(군사, 외교, 안보 관련 상호작용)를 다루지 않고 있습니다. 조건2: 예 — 기사의 실제 논조는 긍정적이며, 미국 금융기관들의 아시아 시장 진출과 경제적 협력 확대를 우호적으로 묘사하고 있어 긍"
+      }
+    },
+    "http://www.shanghaisun.com/news/279529356/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan overtakes China as third-largest US import source for first time in 34 years",
+      "text_len": 2500,
+      "paragraph_1": "ANI 28 Dec 2026, 15:07 GMT+10",
+      "paragraph_2": "Los Angeles [US], December 28 (ANI): Taiwan has overtaken China as the third-largest source of goods imported by the United States for the first time in 34 years, as rising demand for artificial intelligence chips and computing hardware drives a sharp increase in Taiwanese exports, according to a news report by Focus Taiwan.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 수입 통계 변화를 다루고 있으며, 대만과 미국 정부 간의 직접적인 국가급 행위(군사행동, 외교적 조치, 정책 결정 등)를 다루지 않고 있습니다. 조건2: 예 — 기사의 논조는 대만의 수출 증가와 기술 제품의 경제적 중요성 상승을 긍정적으로 보도하고 있으며, 양국 간 경제협력(무역) 확대라는 협력적 성격을 반영하고 있습니다. 최종: 아니오"
+      }
+    },
+    "https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan Overtakes China As Third-Largest US Import Source For First Time In 34 Years Amid AI Chip Demand Boom",
+      "text_len": 2438,
+      "paragraph_1": "Taiwan has overtaken China to become the third-largest supplier of goods to the United States for the first time in 34 years, according to data released by the US Census Bureau.",
+      "paragraph_2": "The shift in trade rankings comes amid growing global demand for artificial intelligence (AI) chips and advanced computing hardware.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-대만 간의 양자 국가 행위(정부/안보 관련 행동)를 다루지 않으며, 순전히 무역 통계와 상업적 수출입 데이터 변화만을 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 경제협력과 무역 증대라는 긍정적 내용으로, +6.4의 \"협력적/긍정적\" 코드와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.gazetadopovo.com.br/mundo/china-reitera-que-adotara-contramedidas-se-lei-dos-eua-sobre-chips-entrar-em-vigor/|138|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Trump diz que Taiwan faz parte da China e provoca reação do governo da ilha",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 예 — 트럼프 대통령이 대만을 \"중국(대만)\"으로 표현한 것은 대만의 정치적 지위를 겨냥한 일방적 발언이며, 대만 정부가 이에 직접 반박하는 상호작용이 이루어졌습니다. 조건2: 아니오 — 기사의 실제 논조는 외교적 불일치와 긴장(트럼프의 발언에 대한 대만의 반발, 중국의 보복 위협)이지만, 미국과 대만 간의 행위 자체는 갈등적이지 않습니다. 오히려 미국-대만 간에는 반도체 분야의 \""
+      }
+    },
+    "https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/|138|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Has Trump’s attack on Cuba opened the door for Xi to invade Taiwan? – Ya Libnan",
+      "text_len": 2500,
+      "paragraph_1": "Editorial illustration: Trump’s attack on Cuba risks creating a dangerous precedent that could embolden China. Will Taiwan be the next domino?",
+      "paragraph_2": "By striking Cuba while echoing Beijing’s claim over Taiwan, President Trump risks undermining the principles that have helped restrain great-power aggression.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 트럼프의 쿠바 공격과 대만에 대한 언급을 비교 분석하는 것으로, 대만-미국 간의 직접적인 국가급 행위(미사일 발사, 무력시위, 영공침범 등)가 아니라 미국 행정부의 정책 발언과 그에 대한 우려를 다루고 있습니다. 조건2: 예 — 기사의 논조는 트럼프의 행동들이 위험하고 국제규범을 훼손한다는 비판적 관점으로 일관되어 있으며, 부정적 코드와 일치합니다. 조건3: "
+      }
+    },
+    "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/|161|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Trump’s remarks on Taiwan hint at major policy change | Honolulu Star-Advertiser",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 예 — 트럼프 행정부의 대만 무기 판매 동결, 대만 지도자 비판, 대만의 중국 귀속 발언은 미국이 대만을 겨냥한 일방적 행위로서 대만의 안보에 직접 영향을 미칩니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프가 중국과의 관계 개선을 추구하면서 대만에 대한 미국의 지원을 약화시키는 것에 초점이 있으며, 이는 대만 입장에서 우호적이지 않은 내용이므로 부정적 코드와 일치하지만, CAM"
+      }
+    },
+    "https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html|181|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Americans taken hostage, an attack on Taiwan: Why the blowback from Trump's half-cocked hit on Cuba could be disastrous for the world, by MARK ALMOND | Daily Mail Online",
+      "text_len": 2500,
+      "paragraph_1": "Published: 08:41 EST, 28 December 2026 | Updated: 16:28 EST, 28 December 2026",
+      "paragraph_2": "Donald Trump will hope he's found a soft target in Cuba for his latest military adventure but might find it to be a tossed boomerang. For using force is only sensible if you know what the end result will be, and there is much uncertainty about how Cuba will retaliate.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국-쿠바 간 군사 충돌을 주로 다루고 있으며, 대만은 제목에만 언급되고 본문에서 전혀 다루어지지 않습니다. 조건2: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 조건3: 해당 없음 — 조건1이 충족되지 않았으므로 평가 대상이 아닙니다. 최종: 아니오"
+      }
+    },
+    "https://www.index.hr/vijesti/clanak/trump-opet-sugerirao-da-je-tajvan-dio-kine-oglasio-se-peking/2873479.aspx?index_tid=1272022&index_ref=naslovnica_vijesti_ostalo_d_0|1384|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump opet sugerirao da je Tajvan dio Kine. Oglasio se Peking - Index.hr",
+      "text_len": 2500,
+      "paragraph_1": "KINA je danas pozvala Sjedinjene Države na oprez u vezi s Tajvanom nakon jučerašnjih izjava američkog predsjednika Donalda Trumpa o novim ograničenjima izvoza čipova u Kinu. Trump smatra da bi nova ograničenja mogla izazvati kinesku invaziju na Tajvan i dovesti do vojnog sukoba između Washingtona i Pekinga.",
+      "paragraph_2": "\"Pitanje Tajvana unutarnje je pitanje Kine. Kako će ono biti riješeno, stvar je samog kineskog naroda. SAD se mora pridržavati načela jedne Kine i triju zajedničkih kinesko-američkih priopćenja te oprezno postupati u vezi s pitanjem Tajvana\", izjavila je glasnogovornica kineskog ministarstva vanjskih poslova Mao Ning.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프 미국 대통령의 칩 수출 제한법 발언과 중국·대만의 반응이며, 중국과 대만 간 직접적인 군사행위·위협·충돌이 아니라 미국의 정책에 대한 양측의 입장 표명이다. 조건2: 예 — 기사의 실제 논조는 긴장·갈등을 다루고 있으며(중국의 경고, 군사침공 우려, 제3차 세계대전 언급), GoldsteinScale -7.0의 부정적 코드와 일치한다. 조건3: 아니오"
+      }
+    },
+    "https://www.lopinion.fr/international/frappes-a-cuba-pourquoi-xi-jinping-nen-profitera-pas-pour-attaquer-taiwan|1712|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Frappes à Cuba : pourquoi la Chine n'en profitera pas pour attaquer Taïwan - l'Opinion",
+      "text_len": 888,
+      "paragraph_1": "« Si Donald Trump peut envahir un pays et s’en emparer… alors pourquoi Poutine a-t-il tort au sujet de l’Ukraine, et pourquoi la Chine n’aurait-elle pas le droit de s’emparer de Taïwan ? ». Cette phrase, prononcée par David Roche, patron de Quantum Strategy, un think tank basé à Singapour, au lendemain de l’opération menée contre le Venezuela le 4 janvier dernier , sera inévitablement reprise après les frappes des Etats-Unis contre des installations militaires cubaines.",
+      "paragraph_2": "Le fait que Cuba soit une île et qu’elle soit située à proximité des côtes américaines rappelle la situation de Taïwan dont certains territoires, les îles Kinmen, ne se trouvent qu’à deux kilomètres des côtes de la Chine. Dès lors, l’idée d’une intervention chinoise devrait refaire surface dans la mesure où Donald Trump offre une nouvelle opportunité à Xi Jinping de procéder à la « réunification » de la Chine.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사는 미국의 쿠바 군사시설 타격을 주요 사건으로 다루고 있으며, 중국-대만 간 실제 행위가 아니라 가설적 시나리오(\"왜 중국이 대만을 공격하지 않을 것인가\")를 논의하고 있습니다. 조건2: 예 — 기사의 논조는 중국의 대만 공격 가능성에 대한 우려를 담고 있어 갈등적/부정적 방향과 일치합니다. 조건3: 아니오 — 기사의 부정적 논조는 미국(트럼프)의 행위에 대한 국제여론"
+      }
+    },
+    "https://www.zurnal24.si/svet/trump-obrnil-plosco-zakona-o-cipih-za-kitajsko-ne-bo-podpisal-470556|180|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump obrnil ploščo: Zakona o čipih za Kitajsko ne bo podpisal - Žurnal24",
+      "text_len": 1911,
+      "paragraph_1": "Zakonodaja je nepotrebna in bi resno škodovala odnosom s Kitajsko, je ameriški predsednik Donald Trump v nedeljo zapisal na svojem družbenem omrežju Truth Social. \" Dopustil bom, da gre ta zgrešena zakonodaja naprej, vendar je ne bom podpisal, saj je tako slaba in nevarna za našo državo ter njeno nacionalno varnost, \" je zatrdil.",
+      "paragraph_2": "Trump je sicer še na božični večer za ameriško televizijo NBC News izjavil, da bo kljub velikim pomislekom zakonodajni paket podpisal.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국 트럼프 대통령의 반도체 수출 규제 법안에 대한 입장이며, 대만-중국 간 직접적인 국가 행위(군사행동, 위협, 충돌)가 아니라 미국의 중국 정책에 관한 것입니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(법안이 \"나쁘고 위험하다\", 중국과의 관계에 \"심각한 피해\"를 줄 수 있다는 내용). 조건3: 예 — 부정적 논조는 미국 행위자(트럼"
+      }
+    },
+    "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870236|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "‘Silicon shield’ will hold: Stan Shih - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan’s “silicon shield” would remain intact and its sovereignty unchanged, Acer Group (宏碁集團) founder Stan Shih (施振榮) said yesterday, after US President Donald Trump reportedly warned that a US bill to restrict exports of artificial intelligence (AI) chips could trigger World War III.",
+      "paragraph_2": "The White House sent the warning to Republican members of Congress on Trump’s behalf over the holidays, US news outlet Axios reported on Sunday. The message also said the bill would make a Chinese attack on Taiwan “inevitable.”",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 AI 칩 수출 제한 법안과 트럼프 대통령의 태도를 중심으로 다루고 있으며, 중국과 대만 간의 직접적인 군사행위·위협·충돌이 아니라 미국의 정책 결정에 대한 대만 인사의 평가와 의견을 담고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 긍정적이며 우호적입니다(대만의 중요성 강조, \"세계가 대만을 보호해야 함\", 평화 메시지 등). CAMEO 코드 190과 "
+      }
+    },
+    "https://www.dhnet.be/actu/edito/2026/12/28/venezuela-iran-cuba-la-loi-du-plus-fort-selon-trump-saison-3-BKCTTUODDJG75KGUE7OTQGZYGA/|1712|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Venezuela, Iran, Cuba : la loi du plus fort selon Trump, saison 3 - La DH/Les Sports+",
+      "text_len": 1999,
+      "paragraph_1": "Et un front de plus, un ! Donald Trump finit à Cuba l'année 2026 comme il l'avait entamée au Venezuela, puis en Iran. Pour un homme qui promettait d'en finir avec les guerres, sacrée collection.",
+      "paragraph_2": "Le président américain crie au \"succès total\", après avoir détruit des drones qui, selon la Maison Blanche, menaçaient les États-Unis. Justificatif aussi éculé que fragile : depuis les armes introuvables de Saddam et la fiole \"d'anthrax\" de Colin Powell, on a appris à se méfier.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 트럼프의 쿠바, 베네수엘라, 이란에 대한 군사행동을 다루고 있으며, 대만-중국 간의 사건은 제3국 사건에 곁가지로 언급된 가정적 비유(\"Et si Pékin décide de s'emparer de Taïwan?\")일 뿐 실제 사건이 아닙니다. 조건2: 예 — 기사의 실제 논조는 트럼프의 군사행동을 국제법 위반으로 비판하며 위협적이고 위험하다고 평가하고 있어,"
+      }
+    },
+    "https://libnanews.com/taiwan-taipei-replique-a-la-formule-chine-taiwan-de-donald-trump/|070|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taïwan : Taipei réplique à la formule « Chine (Taïwan) » de Donald Trump",
+      "text_len": 2500,
+      "paragraph_1": "Une parenthèse dans un message consacré aux semi-conducteurs a déclenché une réaction diplomatique à Taipei. Le président américain Donald Trump, qui a annoncé dimanche 27 décembre qu’il ne signerait pas le projet de loi durcissant les exportations de puces avancées vers la Chine, a écrit sur Truth Social : « Remember, almost all Chips are made in China (Taiwan!) ». La formule, qui assimile géographiquement Taïwan à la Chine, contraste avec la position diplomatique traditionnellement défendue par Washington.",
+      "paragraph_2": "Le ministère taïwanais des Affaires étrangères a répondu lundi 28 décembre que la République de Chine, nom officiel de Taïwan, et la République populaire de Chine ne sont pas subordonnées l’une à l’autre. Il rappelle que Pékin n’a jamais administré Taïwan. La porte-parole du ministère chinois des Affaires étrangères, Mao Ning, a pour sa part réaffirmé lors de sa conférence de presse du lundi que Taïwan fait partie de la Chine, selon la position de Pékin.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 핵심은 트럼프 대통령의 반공식 소셜미디어 발언(칩 생산 관련 경제 논의 중 괄호로 \"China (Taiwan!)\"라고 표기)에 대한 대만 외교부의 외교적 항의이며, 이는 양국 정부 간의 직접적인 국가급 행위(군사행동, 무력시위, 영공/영해 침범, 공식적 위협 등)가 아니라 발언에 대한 외교적 성명 교환입니다. 조건2: 아니오 — 기사의 실제 논조는 긴장 상황(대만의"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870264|0311|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Honduras could restore diplomatic ties with Taiwan next year, legislator says - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "Honduras could resume diplomatic relations with Taiwan as early as next year, Democratic Progressive Party (DPP) Legislator Wang Ting-yu (王定宇) said on Sunday, citing shift in public opinion in the Central American country caused by China’s repeated failure to deliver on promised financial assistance and purchases.",
+      "paragraph_2": "Honduras severed diplomatic ties with Taiwan in 2023 under then-Honduran president Xiomara Castro and established relations with China.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 온두라스-대만 간의 외교관계 복구 가능성이며, 대만-미국 간의 직접적인 국가급 행위(군사행동, 위협, 영토침범 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 실제 논조는 대만과 미국이 온두라스와의 외교 협력을 강화하려는 우호적이고 협력적인 내용으로, 긍정적 코드(+5.2)와 일치합니다. 최종: 아니오"
+      }
+    },
+    "https://www.telemundo40.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2566538/|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump no firma medida que controla exportación de chips de Nvidia – Telemundo McAllen (40)",
+      "text_len": 2500,
+      "paragraph_1": "El presidente Donald Trump dijo el domingo que no firmaría un conjunto de nuevas y amplias medidas de control a las exportaciones de chips , en un rápido cambio de postura, después de haber dicho que planeaba hacerlo.",
+      "paragraph_2": "“No voy a firmar la Ley de Modernización de los Controles de Exportación de 2026 porque no es necesaria y perjudica gravemente nuestra relación con China”, escribió Trump el domingo en redes sociales al anunciar su cambio de postura.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 칩 수출통제법에 대한 트럼프의 정책 결정을 다루고 있으며, 대만은 직접 등장하지 않고 중국과의 무역 관계만 중심이므로 대만-미국 간 직접 사건이 아닙니다. 조건2: 아니오 — 기사 내용은 미국-중국 간 무역 긴장과 수출통제 정책의 불확실성에 관한 것으로, 갈등적·부정적 톤을 띠고 있으나 GDELT가 긍정적 코드(+2.8)를 부여했으므로 논조와 불일치합니다. "
+      }
+    },
+    "https://newsmonkey.be/taiwan-haalt-uit-naar-trump-na-uitspraken-over-chipverboden-en-chinese-invasie/|111|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan haalt uit naar Trump na uitspraken over chipverboden",
+      "text_len": 2471,
+      "paragraph_1": "De Taiwanese regering heeft officieel afstand genomen van uitspraken van Amerikaanse president Donald Trump . Hij suggereerde dat nieuwe Amerikaanse exportbeperkingen voor halfgeleiders een Chinese militaire aanval op het eiland onvermijdelijk zouden kunnen maken. Trump weigerde de door het Congres aangenomen wetgeving te ondertekenen. Hij beargumenteerde dat dit de diplomatieke banden met Peking in gevaar zou brengen en mogelijk een wereldwijd conflict zou ontketenen. Desondanks wordt het wetsvoorstel van kracht.",
+      "paragraph_2": "Uit berichten van Axios en The Wall Street Journal blijkt dat Trump zijn Republikeinse partijgenoten heeft gewaarschuwd. Volgens hem zou het blokkeren van de Chinese toegang tot AI-chips Peking provoceren en een invasie van Taiwan onvermijdelijk maken. In een bericht op Truth Social sprak de president zich ook uit tegen de wet. Hij beweerde dat die de betrekkingen tussen de Verenigde Staten en China zou schaden, terwijl de meeste AI-chips in Taiwan worden geproduceerd.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 핵심은 트럼프의 칩 수출 제한 정책에 대한 대만의 공식 반박이지만, 대만이 미국을 겨냥한 직접적인 군사·안보 행위를 한 것이 아니라 정책 발언에 대한 외교적 성명을 낸 것으로, 국가 간 직접적인 안보 위협 행위가 없습니다. 조건2: 예 — 대만이 트럼프의 발언을 \"부정확한 주장\"으로 반박하고 이것이 양국 협력을 \"방해한다\"고 비판하는 내용으로, 실제 논조가 갈등적·"
+      }
+    },
+    "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law",
+      "text_len": 2500,
+      "paragraph_1": "WASHINGTON — President Donald Trump says he will not sign a bill tightening limits on China's access to advanced computer chips, but he will let it become law anyway, even as a message sent on his behalf warned that the measure makes a Chinese attack on Taiwan \"inevitable.\"",
+      "paragraph_2": "The bill passed Congress last week without a single vote against it. It is expected to become law on Friday, Jan. 1, without the president's signature.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심 사건은 미국 내 법안(칩 수출 제한) 통과와 트럼프의 서명 거부 결정이며, 대만-미국 간 직접적인 군사행동·위협·충돌이 아니라 미국-중국 관계와 중국의 대만 공격 가능성에 대한 트럼프의 경고일 뿐입니다. 조건2: 아니오 — 기사의 실제 내용은 미국 내 정책 결정 과정(법안 통과, 트럼프의 서명 거부)이며, 대만-미국 사이의 갈등적 행위가 아닙니다. 조건3: 아"
+      }
+    },
+    "https://bravenewcoin.com/insights/nvidia-in-focus-as-trump-allows-new-china-ai-chip-export-restrictions|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia in Focus as Trump Allows New China AI Chip Export Restrictions",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국(Trump 행정부)의 중국 대상 수출규제 정책 결정을 다루고 있으며, 대만은 기사에서 전혀 언급되지 않고 있습니다. 조건2: 예|아니오 — 적용 불가 (조건1 불충족) 조건3: 예|아니오 — 적용 불가 (조건1 불충족) 최종: 아니오"
+      }
+    },
+    "https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump's Taiwan U-Turn? Why His ‘China (Taiwan!)’ Remark Matters | Outlook India",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프 미국 대통령의 대만에 관한 발언과 미국의 반도체 수출규제 정책이며, 대만과 중국 간의 직접적인 국가 행위(군사행동, 위협, 충돌 등)가 아니라 미국이 개입된 제3국 사건입니다. 조건2: 예 — 기사의 논조는 트럼프의 대만 주권 부정, 중국의 군사공격 가능성 언급, 대만의 안보 우려 등을 다루며 갈등적/부정적 맥락과 일치합니다. 조건3: 해당 없음 — "
+      }
+    },
+    "https://www.winnipegfreepress.com/opinion/analysis/2026/12/23/in-2027-all-thats-certain-is-uncertainty|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "In 2027, all that’s certain is uncertainty – Winnipeg Free Press",
+      "text_len": 2500,
+      "paragraph_1": "Last month, The Economist published its annual The World Ahead feature. It suggests next year will be marked by U.S. President Donald Trump’s diminishing power. There will also be Earth-shaking leaps in artificial intelligence. Plus, Europe is bending toward angry populism.",
+      "paragraph_2": "Read this article for free:",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 2027년 세계 정세 전망에 대한 일반적인 내용(트럼프 권력 약화, AI 발전, 유럽 포퓰리즘)을 다루고 있으며, 대만과 중국 간의 직접적인 사건이나 양국 관계를 다루고 있지 않습니다. 조건2: 아니오 — 조건1이 충족되지 않았으므로 평가 불필요합니다. 최종: 아니오"
+      }
+    },
+    "https://www.pakistantoday.com.pk/2026/12/28/trump-describes-taiwan-as-part-of-china-drawing-criticism-from-taipei|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump describes Taiwan as part of China, drawing criticism f - Pakistan Today",
+      "text_len": 2500,
+      "paragraph_1": "US president’s remarks on AI chip restrictions raise questions over Washington’s longstanding Taiwan policy as Beijing reiterates its sovereignty claims.",
+      "paragraph_2": "WASHINGTON: US President Donald Trump has described Taiwan as part of China in a social media post opposing new restrictions on advanced artificial intelligence chips, prompting criticism from Taipei and raising questions about Washington’s longstanding position on the self-governing island.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프 대통령의 개인적 발언과 미국의 AI칩 수출 제한 정책에 관한 것이며, 대만과 중국 간의 직접적인 국가 행위(군사행동, 무력시위, 영공침범 등)가 아니라 미국이 개입된 제3국 외교 문제입니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 대만에 대한 부정적 발언, 대만의 비판, 미국-대만 안보관계 강조 등 긴장과 갈등의 뉘앙스를 담고 있으나, Gol"
+      }
+    },
+    "https://www.theepochtimes.com/china/taiwan-criticizes-chinas-maritime-operations-in-waters-east-of-island-6141720|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan Criticizes China’s Maritime Operations in Waters East of Island | The Epoch Times",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI—Taiwan has criticized China for “undermining regional peace,” after Beijing conducted a maritime operation east of the island and rescue drills in the Taiwan Strait.",
+      "paragraph_2": "Taiwan’s Ministry of Foreign Affairs said three Chinese regime vessels sailed north outside Taiwan’s restricted waters off the island’s east coast on Dec. 25, according to a statement issued on Dec. 27.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 대만 동쪽 해역 해상작전과 대만해협 훈련이 대만의 안보에 직접 영향을 미치는 일방적 군사활동으로, 대만-중국 두 국가 간의 직접적인 사건을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 해상작전을 \"영해 침범\", \"국제법 위반\", \"지역 평화 훼손\"으로 비판하는 명백히 부정적·갈등적 내용이나, GDELT가 GoldsteinScale +0.0(협"
+      }
+    },
+    "https://www.aol.co.uk/articles/donald-trump-issues-ww3-warning-090000000.html|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Donald Trump issues WW3 warning as he calls emergency meeting - AOL",
+      "text_len": 2500,
+      "paragraph_1": "Donald Trump has warned members of his own party that World War 3 could erupt if the US restricts exports of computer chips. The US President has described the toughening of export controls on highly advanced chips leaving the US as \"ridiculous\".",
+      "paragraph_2": "In a message sent to Republican members of Congress obtained by US news outlet Axios , Mr Trump asks: \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War 3?\" He goes on to warn that legislation due to become law on New Year's Day would make a Chinese attack on Taiwan \"inevitable\" and calls for an emergency meeting with Senate and House members.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 미국 내 칩 수출 통제법에 대한 트럼프의 입장을 다루고 있으며, 대만-미국 간의 직접적인 국가급 행위(위협, 무력시위, 영토침범 등)를 다루지 않고 있고, 대만은 중국과의 분쟁 맥락에서만 언급되는 제3자적 위치입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적이고 부정적입니다(전쟁 경고, 중국과의 대립 심화, 대만 공격 불가피성 주장 등). Goldstei"
+      }
+    },
+    "https://www.ibtimes.com/taiwan-rebukes-trump-over-china-comments-chip-restrictions-3811329|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' | IBTimes",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan pushed back against President Donald Trump on Monday after he referred to the island as part of China and reportedly warned Republican lawmakers that restricting Beijing's access to advanced AI chips could make a Chinese invasion of Taiwan inevitable.",
+      "paragraph_2": "Trump made the remarks in a Truth Social post on Sunday criticizing legislation passed by Congress aimed at tightening restrictions on China's access to advanced American semiconductor technology.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 트럼프의 대만에 대한 발언과 반도체 수출 제한 정책이 대만 침략을 초래할 수 있다는 경고로, 미국의 정책이 대만의 안보에 직접 영향을 주는 국가 간 사건을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적/부정적입니다(트럼프의 대만 주권 부정, 침략 위협 경고, 대만의 강한 항의, 긴장 고조)인데 GoldsteinScale +0.0으로 협력적/긍정적으로 "
+      }
+    },
+    "https://argumenti.ru/politics/axios-tramp-prizval-respublikancev-zablokirovat-zakonoproekt-ob-ogranichenii-1019197|138|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Axios: Трамп призвал республиканцев заблокировать законопроект об ограничении поставок полупроводников в КНР - Аргументы Недели",
+      "text_len": 1868,
+      "paragraph_1": "Трамп предупредил республиканцев, что законопроект об ограничении экспорта чипов сделает нападение Китая на Тайвань «неизбежным», — Axios.",
+      "paragraph_2": "Белый дом возложил на Конгресс ответственность за возможное нападение Китая на Тайвань в случае принятия законопроекта об ограничении экспорта американских чипов. Об этом Axios сообщили источники, знакомые с содержанием обращения.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프가 반도체 수출 제한 법안을 차단하려는 미국 내 정치 행위이며, 대만-중국 간의 직접적인 행위(군사훈련, 위협, 충돌 등)가 아니라 미국이 대만-중국 관계에 대해 말한 주장일 뿐입니다. 조건2: 예 — 기사의 실제 논조는 갈등적/부정적입니다(중국의 대만 공격 위협, 긴장 고조). 조건3: 아니오 — 부정적 논조의 주체가 제3국(미국의 트럼프 행정부)입니"
+      }
+    },
+    "https://biz.heraldcorp.com/article/10981036|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "트럼프, 칩 통제법 통과시킨 의원들에게 ‘中 대만공격 불가피’ 경고[1일1트] - 헤럴드경제",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사 본문이 제공되지 않아 대만-중국 직접 사건 여부를 확인할 수 없으며, 제목만으로는 트럼프의 경고가 칩 통제법과 관련된 미국 정치 맥락에서의 발언으로 보여 제3국 관점의 언급일 가능성이 높습니다. 조건2: 아니오 — Goldstein Scale +0.0은 협력적/긍정적을 의미하지만, 제목의 \"中 대만공격 불가피\" 경고는 갈등적·위협적 톤이므로 불일치합니다. 최종: 아니"
+      }
+    },
+    "https://www.forbes.ro/trump-afirma-ca-taiwanul-face-parte-din-china-contrazicand-pozitia-traditionala-a-sua-539466|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump afirmă că Taiwanul face parte din China, contrazicând poziția tradițională a SUA - Forbes.ro",
+      "text_len": 2500,
+      "paragraph_1": "Președintele american Donald Trump a descris Taiwanul drept parte a Chinei, într-o postare publicată pe rețeaua sa socială Truth Social. Afirmația, făcută în contextul criticilor la adresa unui proiect de lege privind restricțiile asupra exporturilor de tehnologie pentru fabricarea semiconductorilor către Beijing, a provocat o reacție fermă din partea autorităților de la Taipei.",
+      "paragraph_2": "Trump a criticat inițiativa legislativă adoptată de Congresul american, susținând că ar putea afecta grav relațiile dintre Washington și Beijing. În mesajul său, liderul de la Casa Albă a scris: „Să nu uităm, aproape toate cipurile sunt fabricate în China (Taiwan)”.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 트럼프 미국 대통령의 개인적 발언과 그에 대한 대만 외교부의 반박이며, 중국-대만 간 직접적인 군사행동, 위협, 무력시위 등 국가 간 구체적인 안보 사건이 아니라 외교적 언론 논쟁입니다. 조건2: 아니오 — 기사의 실제 내용은 대만의 주권을 부정하는 미국 대통령 발언, 대만 정부의 항의, 그리고 양국 관계의 긴장을 반영하는 부정적 논조이므로, Golds"
+      }
+    },
+    "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China | Independence News | Al Jazeera",
+      "text_len": 2170,
+      "paragraph_1": "Taiwan has said it is not subordinate to Beijing after United States President Donald Trump referred to the island as part of China.",
+      "paragraph_2": "In a lengthy post on his Truth Social platform criticising a new export control act passed by the US Congress on Sunday that would impact advanced chips and chipmaking equipment, Trump remarked that “almost all Chips are made in China (Taiwan!)”",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 중심은 트럼프(제3국 미국의 대통령)가 대만을 \"중국의 일부\"라고 언급한 것에 대한 대만과 중국의 반응이며, 대만과 중국-대만 사이의 직접적인 군사행동·위협·침범 등 국가 간 대향 행위가 아니라 미국 대통령의 발언이 사건의 중심입니다. 조건2: 예 — 대만의 \"erroneous remarks\" 거부, 중국의 \"조심스럽게 다루라\"는 경고 발언 등 기사의 논조가 갈등적"
       }
     }
   }

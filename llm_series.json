@@ -47,7 +47,7 @@
   "generated_at": "2026-11-12T10:28:28"
  },
  "_meta": {
-  "updated_at": "2026-12-28T08:55:59.794018",
+  "updated_at": "2026-12-28T23:36:41.602693",
   "note": "날짜별 LLM 코딩 지수. llm_index.json 은 그날치만 담고 매 실행 덮이므로, 전환 후 그래프가 쓸 과거는 이 파일에만 있다. 날짜마다 codebook_fingerprint 를 적어 방법론 전환일을 남긴다."
  },
  "2026-08-14": {
@@ -6408,39 +6408,77 @@
  "2026-12-28": {
   "cells": {
    "CHN_threat": {
-    "value": 0.7543,
-    "raw": 2.64,
-    "e": 2,
-    "mentions": 10
+    "value": 1.589,
+    "raw": 2.1187,
+    "e": 15,
+    "mentions": 91
+   },
+   "USA_response": {
+    "value": 0.8021,
+    "raw": 1.4706,
+    "e": 6,
+    "mentions": 34
    },
    "USA_threat": {
-    "value": 0.419,
-    "raw": 1.4667,
-    "e": 2,
-    "mentions": 6
+    "value": 0.1956,
+    "raw": 0.2933,
+    "e": 10,
+    "mentions": 30
+   },
+   "CHN_response": {
+    "value": -0.0,
+    "raw": -0.0,
+    "e": 1,
+    "mentions": 2
    }
   },
   "channels": {
+   "military": {
+    "CHN_threat": {
+     "value": 2.7,
+     "raw": 7.2,
+     "e": 3,
+     "mentions": 11
+    }
+   },
    "diplomatic": {
     "CHN_threat": {
-     "value": -0.0,
-     "raw": -0.0,
-     "e": 1,
-     "mentions": 4
+     "value": 0.0918,
+     "raw": 0.1429,
+     "e": 9,
+     "mentions": 56
     },
     "USA_threat": {
      "value": -0.0,
      "raw": -0.0,
-     "e": 1,
-     "mentions": 4
+     "e": 9,
+     "mentions": 28
+    },
+    "USA_response": {
+     "value": 0.8395,
+     "raw": 1.8889,
+     "e": 4,
+     "mentions": 18
     }
    },
    "economic": {
     "CHN_threat": {
-     "value": 0.7333,
+     "value": 1.65,
      "raw": 4.4,
+     "e": 3,
+     "mentions": 24
+    },
+    "USA_response": {
+     "value": 0.2857,
+     "raw": 1.0,
+     "e": 2,
+     "mentions": 16
+    },
+    "CHN_response": {
+     "value": -0.0,
+     "raw": -0.0,
      "e": 1,
-     "mentions": 6
+     "mentions": 2
     },
     "USA_threat": {
      "value": 0.7333,
@@ -6450,12 +6488,12 @@
     }
    }
   },
-  "n_articles": 49,
-  "n_coded": 47,
-  "n_relevant": 4,
+  "n_articles": 132,
+  "n_coded": 124,
+  "n_relevant": 32,
   "codebook_fingerprint": "c7f5b2daf3d781e5",
   "model": "claude-haiku-4-5-20251001",
   "mode": "shadow",
-  "generated_at": "2026-12-28T08:55:59.791705"
+  "generated_at": "2026-12-28T23:36:41.597610"
  }
 }

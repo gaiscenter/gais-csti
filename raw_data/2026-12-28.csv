@@ -1,126 +1,356 @@
 ﻿date,actor1,actor2,event_code,goldstein,mentions,is_military,is_supply,is_diplomatic,url
-2026-12-28,CHINESE,TAIWAN,180,-9.0,6,False,False,False,https://www.inewsgr.com/500/o-trab-den-ypografei-ton-nomo-gia-ta-chips-AI-alla-tha-ischysei.htm
+2026-12-28,THE US,TAIWAN,138,-7.0,10,False,False,False,https://www.gazetadopovo.com.br/mundo/china-reitera-que-adotara-contramedidas-se-lei-dos-eua-sobre-chips-entrar-em-vigor/
+2026-12-28,THE US,TAIWAN,110,-2.0,10,False,False,False,https://www.gazetadopovo.com.br/mundo/china-reitera-que-adotara-contramedidas-se-lei-dos-eua-sobre-chips-entrar-em-vigor/
+2026-12-28,CHINA,TAIWAN,016,-2.0,2,False,False,False,https://www.nbclosangeles.com/news/national-international/trump-calls-taiwan-part-china/3986855/
+2026-12-28,CHINA,TAIWAN,016,-2.0,2,False,False,False,https://www.nbcnewyork.com/news/national-international/trump-calls-taiwan-part-china/6589282/
+2026-12-28,TAIWAN,NEW YORK,010,0.0,1,False,False,False,https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201/
+2026-12-28,TAIWAN,NEW YORK,010,0.0,1,False,False,False,https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201/
+2026-12-28,TAIWAN,LOS ANGELES,129,-5.0,1,False,False,False,https://www.nbclosangeles.com/news/national-international/trump-calls-taiwan-part-china/3986855/
+2026-12-28,TAIWAN,BEIJING,040,1.0,7,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWAN,CHINA,154,-7.2,1,True,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWANESE,CHINA,138,-7.0,2,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWANESE,CHINA,138,-7.0,4,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWANESE,CHINA,138,-7.0,2,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWANESE,UNITED STATES,138,-7.0,2,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,AMERICAN,TAIWANESE,110,-2.0,1,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,AMERICAN,TAIWANESE,110,-2.0,4,False,False,True,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,UNITED STATES,TAIWAN,110,-2.0,2,False,False,True,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,BEIJING,TAIWAN,040,1.0,7,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,UNITED STATES,TAIWAN,161,-4.0,8,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,BEIJING,TAIWAN,040,1.0,1,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWAN,UNITED STATES,010,0.0,4,False,False,True,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWAN,BEIJING,040,1.0,1,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWAN,CHINA,154,-7.2,1,True,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWANESE,UNITED STATES,138,-7.0,2,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,AMERICAN,TAIWANESE,110,-2.0,1,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWAN,CHINA,138,-7.0,2,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWAN,UNITED STATES,138,-7.0,2,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,TAIWANESE,UNITED STATES,138,-7.0,4,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,UNITED STATES,TAIWAN,161,-4.0,2,False,False,False,https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/
+2026-12-28,CHINA,TAIWAN,016,-2.0,2,False,False,False,https://www.nbcsandiego.com/news/national-international/trump-calls-taiwan-part-china/4118730/
+2026-12-28,TAIWAN,SAN DIEGO,129,-5.0,1,False,False,False,https://www.nbcsandiego.com/news/national-international/trump-calls-taiwan-part-china/4118730/
+2026-12-28,CHINA,TAIWAN,051,3.4,2,False,False,False,https://www.administradores.com.br/noticias/trump-diz-que-taiwan-e-parte-da-china-e-governo-da-ilha-reage-a-declaracao
+2026-12-28,BEIJING,TAIWAN,051,3.4,6,False,False,False,https://www.administradores.com.br/noticias/trump-diz-que-taiwan-e-parte-da-china-e-governo-da-ilha-reage-a-declaracao
+2026-12-28,TAIPEI,CHINA,010,0.0,3,False,False,False,https://libnanews.com/beyrouth-aoun-defend-lautorite-de-letat-cuba-rompt-avec-washington-lessentiel-du-28-decembre-a-18-h/
+2026-12-28,BEIJING,TAIWAN,110,-2.0,10,False,False,False,https://frognews.bg/novini/silnite-pravoto-vazmojnite-posleditsi-taivan-prez-prizmata-kuba-ukraina.html
+2026-12-28,TAIWAN,CHINESE,010,0.0,2,False,False,False,https://www.pakistantoday.com.pk/2026/12/28/trump-describes-taiwan-as-part-of-china-drawing-criticism-from-taipei
+2026-12-28,TAIWAN,CHINESE,010,0.0,6,True,False,False,https://www.pakistantoday.com.pk/2026/12/28/trump-describes-taiwan-as-part-of-china-drawing-criticism-from-taipei
+2026-12-28,TAIWAN,CHINESE,010,0.0,2,False,False,False,https://www.pakistantoday.com.pk/2026/12/28/trump-describes-taiwan-as-part-of-china-drawing-criticism-from-taipei
+2026-12-28,TAIWAN,CHINA,111,-2.0,2,False,False,False,https://www.linternaute.com/actualite/depeches/11338607-taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise/
+2026-12-28,TAIWAN,CHINA,120,-4.0,2,False,False,False,https://www.linternaute.com/actualite/depeches/11338607-taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise/
+2026-12-28,TAIWAN,CHINESE,111,-2.0,6,False,False,False,https://www.linternaute.com/actualite/depeches/11338607-taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise/
+2026-12-28,TAIWAN,CHINA,111,-2.0,2,False,False,False,https://www.linternaute.com/actualite/depeches/11338607-taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise/
+2026-12-28,CHINA,TAIWAN,016,-2.0,2,False,False,False,https://www.nbcconnecticut.com/news/national-international/trump-calls-taiwan-part-china/3809269/
+2026-12-28,TAIWAN,CONNECTICUT,129,-5.0,1,False,False,False,https://www.nbcconnecticut.com/news/national-international/trump-calls-taiwan-part-china/3809269/
+2026-12-28,TAIWAN,CONNECTICUT,129,-5.0,1,False,False,False,https://www.nbcconnecticut.com/news/national-international/trump-calls-taiwan-part-china/3809269/
+2026-12-28,UNITED STATES,TAIWAN,111,-2.0,2,False,False,False,https://newsroomamerica.com/a/YpnjmD3fw4U46VFQXkc7UXvbxpx/trump_warned_cuba_would_face_a_crippling_devastating_and_overwhelming_attack_if_it_retaliates_as_governments_around_the_world_condemned_the_operation.html
+2026-12-28,UNITED STATES,TAIWAN,010,0.0,2,False,False,False,https://newsroomamerica.com/a/YpnjmD3fw4U46VFQXkc7UXvbxpx/trump_warned_cuba_would_face_a_crippling_devastating_and_overwhelming_attack_if_it_retaliates_as_governments_around_the_world_condemned_the_operation.html
+2026-12-28,UNITED STATES,TAIWAN,111,-2.0,2,False,False,False,https://newsroomamerica.com/a/YpnjmD3fw4U46VFQXkc7UXvbxpx/trump_warned_cuba_would_face_a_crippling_devastating_and_overwhelming_attack_if_it_retaliates_as_governments_around_the_world_condemned_the_operation.html
+2026-12-28,UNITED STATES,TAIWAN,010,0.0,2,False,False,False,https://newsroomamerica.com/a/YpnjmD3fw4U46VFQXkc7UXvbxpx/trump_warned_cuba_would_face_a_crippling_devastating_and_overwhelming_attack_if_it_retaliates_as_governments_around_the_world_condemned_the_operation.html
+2026-12-28,BEIJING,TAIWAN,130,-4.4,6,False,False,False,https://www.manilatimes.net/2026/12/29/world/asia-oceania/taiwan-slams-trumps-remarks-on-china-invasion/2498139
+2026-12-28,UNITED STATES,TAIWAN,010,0.0,1,False,False,False,https://el-balad.com/17080562
+2026-12-28,UNITED STATES,TAIWAN,010,0.0,1,False,False,False,https://el-balad.com/17080562
+2026-12-28,UNITED STATES,TAIWAN,013,0.4,2,False,False,False,https://el-balad.com/17080562
+2026-12-28,UNITED STATES,TAIWAN,013,0.4,2,False,False,False,https://el-balad.com/17080562
+2026-12-28,AMERICAN,TAIWAN,010,0.0,2,False,False,False,https://el-balad.com/17080562
+2026-12-28,UNITED STATES,TAIWAN,013,0.4,2,False,False,False,https://el-balad.com/17080562
+2026-12-28,TAIWAN,CHINA,016,-2.0,2,False,False,False,https://el-balad.com/17080562
+2026-12-28,UNITED STATES,TAIWAN,013,0.4,2,False,False,False,https://el-balad.com/17080562
+2026-12-28,CHINA,TAIWAN,040,1.0,2,False,False,False,https://2paragraphs.com/2026/12/trump-tells-gop-lawmakers-taiwan-is-part-of-china-whether-you-like-it-or-not-republican-warns-u-s-looks-weak/
+2026-12-28,TAIWAN,CHINA,040,1.0,1,False,False,False,https://2paragraphs.com/2026/12/trump-tells-gop-lawmakers-taiwan-is-part-of-china-whether-you-like-it-or-not-republican-warns-u-s-looks-weak/
+2026-12-28,TAIWAN,CHINA,111,-2.0,2,False,False,False,https://2paragraphs.com/2026/12/trump-tells-gop-lawmakers-taiwan-is-part-of-china-whether-you-like-it-or-not-republican-warns-u-s-looks-weak/
+2026-12-28,CHINA,TAIWAN,016,-2.0,1,False,False,False,https://www.nbcdfw.com/news/national-international/trump-calls-taiwan-part-china/4122402/
+2026-12-28,CHINA,TAIWAN,040,1.0,6,False,False,False,https://2paragraphs.com/2026/12/trump-tells-gop-lawmakers-taiwan-is-part-of-china-whether-you-like-it-or-not-republican-warns-u-s-looks-weak/
+2026-12-28,TAIWAN,CHINA,040,1.0,1,False,False,False,https://2paragraphs.com/2026/12/trump-tells-gop-lawmakers-taiwan-is-part-of-china-whether-you-like-it-or-not-republican-warns-u-s-looks-weak/
+2026-12-28,TAIWAN,CHINA,040,1.0,8,False,False,False,https://politicalwire.com/2026/12/28/taiwan-rebukes-trump-for-suggesting-its-part-of-china/
+2026-12-28,TAIWAN,CHINA,040,1.0,2,False,False,False,https://politicalwire.com/2026/12/28/taiwan-rebukes-trump-for-suggesting-its-part-of-china/
+2026-12-28,CHINA,TAIWAN,1712,-9.2,2,False,False,False,https://www.dhnet.be/actu/edito/2026/12/28/venezuela-iran-cuba-la-loi-du-plus-fort-selon-trump-saison-3-BKCTTUODDJG75KGUE7OTQGZYGA/
+2026-12-28,BEIJING,TAIWAN,1712,-9.2,6,False,False,False,https://www.dhnet.be/actu/edito/2026/12/28/venezuela-iran-cuba-la-loi-du-plus-fort-selon-trump-saison-3-BKCTTUODDJG75KGUE7OTQGZYGA/
+2026-12-28,CHINA,TAIWAN,016,-2.0,1,False,False,False,https://www.nbcchicago.com/news/national-international/trump-calls-taiwan-part-china/4033594/
+2026-12-28,TAIPEI,CHINA,016,-2.0,1,False,False,False,https://www.tamilguardian.com/content/taiwan-taiwan-taipei-rejects-trumps-claim-island-part-china
+2026-12-28,TAIWAN,CHINA,051,3.4,6,False,False,False,https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases
+2026-12-28,TAIPEI,CHINA,090,-2.0,1,False,False,False,https://www.breitbart.com/tech/2026/12/28/singapore-files-charges-against-megaspeed-the-company-at-the-heart-of-jensen-huangs-china-spy-scandal/
+2026-12-28,TAIWAN,CHINESE,120,-4.0,6,False,False,False,https://www.thehindu.com/news/top-news-of-the-day-sheikh-hasina-denied-entry-into-bangladesh-us-hit-military-targets-in-cuba-and-more/article71865164.ece
+2026-12-28,TAIPEI,CHINA,090,-2.0,1,False,False,False,https://www.breitbart.com/tech/2026/12/28/singapore-files-charges-against-megaspeed-the-company-at-the-heart-of-jensen-huangs-china-spy-scandal/
+2026-12-28,CHINESE,TAIWAN,190,-10.0,7,False,False,False,https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870236
+2026-12-28,TAIPEI,CHINA,010,0.0,8,False,False,False,https://cyprusnews.eu/strategist/i-taivan-apanta-ston-trab-gia-tin-kyriarchia-kai-ti-synergasia-sta-tsip/
 2026-12-28,TAIWAN,CHINA,120,-4.0,10,False,False,False,https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms
-2026-12-28,TAIWAN,CHINA,163,-8.0,10,False,True,False,https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms
-2026-12-28,CHINA,TAIWAN,020,3.0,5,False,False,False,https://www.latintimes.com/taiwan-honduras-relations-asfura-china-ties-603482
-2026-12-28,TAIWAN,CHINA,051,3.4,2,False,False,False,https://www.lalibre.be/international/asie/2026/12/28/taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise-N7XGCZPWPZH67H5XJ5WD5GSQAY/
-2026-12-28,TAIPEI,BEIJING,051,3.4,6,False,False,False,https://www.lalibre.be/international/asie/2026/12/28/taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise-N7XGCZPWPZH67H5XJ5WD5GSQAY/
 2026-12-28,CHINA,TAIWAN,138,-7.0,10,False,False,False,https://www.sozcu.com.tr/abd-baskani-nin-gizli-yazisi-ortaya-cikti-3-dunya-savasi-na-sebep-olacak-p394205
-2026-12-28,CHINA,TAIWAN,051,3.4,8,False,False,False,https://www.sozcu.com.tr/abd-baskani-nin-gizli-yazisi-ortaya-cikti-3-dunya-savasi-na-sebep-olacak-p394205
-2026-12-28,CHINA,TAIWAN,051,3.4,2,False,False,False,https://www.sozcu.com.tr/abd-baskani-nin-gizli-yazisi-ortaya-cikti-3-dunya-savasi-na-sebep-olacak-p394205
-2026-12-28,CHINA,TAIWAN,130,-4.4,1,False,False,False,https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law
-2026-12-28,CHINA,TAIWAN,130,-4.4,1,False,False,False,https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law
+2026-12-28,THE US,TAIWAN,061,6.4,20,False,True,False,http://www.shanghaisun.com/news/279529356/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years
+2026-12-28,CHINESE,TAIWAN,180,-9.0,8,False,False,False,https://www.zurnal24.si/svet/trump-obrnil-plosco-zakona-o-cipih-za-kitajsko-ne-bo-podpisal-470556
+2026-12-28,CHINA,TAIWAN,110,-2.0,1,False,False,False,https://www.dutchnews.nl/2026/12/trump-refuses-to-sign-chip-bill-hitting-asml-but-wont-block-it/
+2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://www.rawstory.com/trump-china-2678865816/
+2026-12-28,CHINESE,TAIWAN,138,-7.0,8,False,False,False,https://politicalwire.com/2026/12/27/trump-warns-chip-bill-could-lead-to-world-war-iii/
+2026-12-28,CHINA,TAIWAN,014,0.0,1,False,False,False,https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+2026-12-28,CHINA,TAIWAN,111,-2.0,1,False,False,False,https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+2026-12-28,CHINESE,TAIWAN,040,1.0,8,False,False,False,https://www.ddaily.co.kr:443/page/view/2026122806441209488
+2026-12-28,TAIWAN,CHINA,015,0.0,5,False,False,False,https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846
+2026-12-28,TAIPEI,CHINA,010,0.0,2,False,False,False,https://cyprusnews.eu/strategist/i-taivan-apanta-ston-trab-gia-tin-kyriarchia-kai-ti-synergasia-sta-tsip/
+2026-12-28,TAIWAN,CHINA,163,-8.0,10,False,True,False,https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms
+2026-12-28,TAIWAN,CHINA,061,6.4,10,False,True,False,http://www.shanghaisun.com/news/279529356/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years
+2026-12-28,TAIWAN,CHINA,061,6.4,10,False,True,False,http://www.shanghaisun.com/news/279529356/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years
+2026-12-28,TAIWAN,CHINA,015,0.0,5,False,False,False,https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846
+2026-12-28,TAIWAN,CHINA,020,3.0,10,False,False,False,https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846
+2026-12-28,TAIWAN,CHINESE,120,-4.0,8,False,False,False,https://www.koreatimes.com/article/11636988
+2026-12-28,TAIWAN,UNITED STATES,111,-2.0,2,False,False,False,https://newsmonkey.be/taiwan-haalt-uit-naar-trump-na-uitspraken-over-chipverboden-en-chinese-invasie/
+2026-12-28,TAIWAN,CHINA,051,3.4,2,False,False,False,https://www.martinique.franceantilles.fr/actualite/international/taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise-1104414.php
 2026-12-28,TAIWAN,CHINA,051,3.4,2,False,False,True,https://www.tf1info.fr/international/restriction-des-exportations-de-puces-donald-trump-juge-la-loi-extremement-dangereuse-mais-la-laissera-entrer-en-vigueur-2485129.html
 2026-12-28,REUTERS,TAIWAN,111,-2.0,10,False,False,False,https://www.delo.si/novice/svet/trump-ne-bo-podpisal-zakona-o-strozjih-omejitvah-izvoza-cipov
-2026-12-28,CHINESE,TAIWAN,180,-9.0,6,False,False,False,https://www.dnews.gr/eidhseis/kosmos/630736/o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan
-2026-12-28,CHINESE,TAIWAN,180,-9.0,2,False,False,False,https://www.dnews.gr/eidhseis/kosmos/630736/o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan
-2026-12-28,CHINA,TAIWAN,138,-7.0,6,False,False,False,https://24tv.ua/geopolitics/konflikt-kitayu-tayvani-tramp-poperediv-pro-zagrozu-napadu-ostriv_n3234119
-2026-12-28,CHINA,TAIWAN,138,-7.0,4,False,False,False,https://24tv.ua/geopolitics/konflikt-kitayu-tayvani-tramp-poperediv-pro-zagrozu-napadu-ostriv_n3234119
-2026-12-28,BEIJING,TAIWAN,060,6.0,8,False,False,False,https://rtcg.me/vijesti/dw/917679/sad-i-kina-2027-najbolji-neprijatelji.html
-2026-12-28,CHINA,TAIWAN,060,6.0,2,False,False,False,https://rtcg.me/vijesti/dw/917679/sad-i-kina-2027-najbolji-neprijatelji.html
 2026-12-28,TAIPEI,BEIJING,016,-2.0,1,False,False,False,http://www.thejakartapost.com/world/2026/12/28/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion
-2026-12-28,BEIJING,TAIWAN,060,6.0,10,False,False,False,https://www.dw.com/sr/sad-i-kina-2027-najbolji-neprijatelji/a-80289679
-2026-12-28,CHINA,TAIWAN,110,-2.0,1,False,False,False,https://www.dutchnews.nl/2026/12/trump-refuses-to-sign-chip-bill-hitting-asml-but-wont-block-it/
+2026-12-28,TAIWAN,CHINA,014,0.0,2,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2026/12/28/2003870227
+2026-12-28,CHINA,TAIWAN,190,-10.0,2,False,False,False,https://www.almontasaf.net/news156300.html
 2026-12-28,CHINA,TAIPEI,050,3.5,2,False,False,False,https://focustaiwan.tw:443/politics/202612280007
 2026-12-28,TAIWAN,UNITED STATES,016,-2.0,4,False,False,False,https://punchng.com/taiwan-rejects-trumps-claim-of-imminent-chinese-invasion/
-2026-12-28,TAIWAN,CHINA,014,0.0,8,False,False,False,https://focustaiwan.tw/politics/202612280007
-2026-12-28,TAIWAN,CHINA,014,0.0,8,False,False,False,https://focustaiwan.tw:443/politics/202612280007
-2026-12-28,TAIWAN,CHINA,014,0.0,2,False,False,False,https://focustaiwan.tw:443/politics/202612280007
-2026-12-28,TAIWAN,CHINA,014,0.0,2,False,False,False,https://focustaiwan.tw/politics/202612280007
-2026-12-28,CHINA,TAIPEI,050,3.5,8,False,False,False,https://focustaiwan.tw:443/politics/202612280007
+2026-12-28,CHINA,TAIWAN,061,6.4,7,False,True,False,https://www.tanea.gr/2026/12/27/world/axios-o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan/
+2026-12-28,CHINESE,TAIWAN,180,-9.0,8,False,False,False,https://mkd.mk/svet/belata-kukja-do-republikancite-kineski-napad-na-tajvan-kje-bide-neizbezhen/
+2026-12-28,CHINA,TAIWAN,138,-7.0,2,False,False,False,https://www.alternet.org/trump-chip-llegislation/
+2026-12-28,TAIWAN,BEIJING,015,0.0,2,False,False,False,https://www.alternet.org/trump-chip-llegislation/
+2026-12-28,TAIWAN,CHINA,020,3.0,2,False,False,False,https://www.alternet.org/trump-chip-llegislation/
+2026-12-28,CHINESE,TAIWAN,090,-2.0,4,False,False,False,https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html
+2026-12-28,CHINA,TAIWAN,090,-2.0,4,True,False,False,https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html
+2026-12-28,CHINA,TAIWAN,120,-4.0,2,False,False,False,https://www.eurasiareview.com/28122026-the-next-war-may-be-closer-than-we-think-analysis/
 2026-12-28,CHINA,TAIWAN,130,-4.4,1,False,False,False,https://www.digitaljournal.com/article/asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law/
-2026-12-28,CHINA,TAIWAN,130,-4.4,1,False,False,False,https://www.digitaljournal.com/article/asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law/
-2026-12-28,TAIWAN,CHINA,010,0.0,10,False,False,False,https://www.index.hr/vijesti/clanak/trump-ponovno-sugerirao-da-je-tajvan-dio-kine-oglasio-se-tajvan/2873258.aspx
-2026-12-28,UNITED STATES,TAIWAN,010,0.0,10,False,False,True,https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html
-2026-12-28,UNITED STATES,TAIWAN,111,-2.0,2,False,False,True,https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html
-2026-12-28,UNITED STATES,TAIWAN,111,-2.0,8,False,False,True,https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html
-2026-12-28,CHINA,TAIWAN,015,0.0,2,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
-2026-12-28,TAIWAN,CHINA,040,1.0,2,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
 2026-12-28,TAIWAN,CHINA,040,1.0,4,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
 2026-12-28,TAIWAN,CHINESE,120,-4.0,6,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
 2026-12-28,TAIWAN,UNITED STATES,120,-4.0,4,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
-2026-12-28,TAIPEI,BEIJING,016,-2.0,1,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
-2026-12-28,TAIPEI,BEIJING,016,-2.0,4,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
-2026-12-28,CHINA,TAIWAN,111,-2.0,2,False,False,False,https://theconservativetreehouse.com/blog/2026/12/27/president-trumps-decision-not-to-sign-export-control-act-puts-chinese-rare-earth-mineral-retaliation-squarely-on-shoulders-of-congress/
-2026-12-28,CHINA,TAIWAN,015,0.0,4,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
-2026-12-28,CHINA,TAIWAN,015,0.0,4,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
-2026-12-28,TAIPEI,BEIJING,016,-2.0,1,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
-2026-12-28,TAIWAN,CHINA,016,-2.0,2,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
-2026-12-28,TAIPEI,WASHINGTON,010,0.0,1,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
-2026-12-28,TAIWAN,CHINA,040,1.0,2,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
-2026-12-28,TAIWAN,CHINA,040,1.0,2,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
-2026-12-28,TAIPEI,WASHINGTON,010,0.0,7,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
 2026-12-28,CHINA,TAIWAN,020,3.0,4,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
 2026-12-28,TAIWAN,CHINA,138,-7.0,4,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
-2026-12-28,CHINA,TAIWAN,110,-2.0,2,False,False,True,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
-2026-12-28,CHINA,TAIWAN,020,3.0,4,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
-2026-12-28,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
-2026-12-28,CHINA,TAIWAN,110,-2.0,2,False,False,True,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
-2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
-2026-12-28,BEIJING,TAIWAN,010,0.0,4,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
-2026-12-28,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
-2026-12-28,TAIWAN,CHINA,138,-7.0,1,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
-2026-12-28,TAIWAN,CHINA,120,-4.0,1,False,False,False,https://www.fnnews.com/news/202612281151377418
-2026-12-28,CHINA,TAIWAN,050,3.5,4,False,False,False,https://www.myjoyonline.com/trump-calls-taiwan-part-of-china-in-social-media-post/
-2026-12-28,CHINA,TAIWAN,050,3.5,1,False,False,False,https://www.myjoyonline.com/trump-calls-taiwan-part-of-china-in-social-media-post/
-2026-12-28,UNITED STATES,TAIWAN,111,-2.0,10,False,False,False,https://www.ddaily.co.kr:443/page/view/2026122812323553257
 2026-12-28,CHINA,TAIWAN,015,0.0,7,False,False,False,https://yalibnan.com/2026/12/28/trump-refuses-to-sign-chip-bill-warns-it-could-lead-to-world-war-iii-axios/
 2026-12-28,CHINA,TAIWAN,111,-2.0,2,False,False,False,https://yalibnan.com/2026/12/28/trump-refuses-to-sign-chip-bill-warns-it-could-lead-to-world-war-iii-axios/
 2026-12-28,CHINA,TAIWAN,138,-7.0,2,False,False,False,https://yalibnan.com/2026/12/28/trump-refuses-to-sign-chip-bill-warns-it-could-lead-to-world-war-iii-axios/
 2026-12-28,CHINA,TAIWAN,190,-10.0,2,False,False,False,https://yalibnan.com/2026/12/28/trump-refuses-to-sign-chip-bill-warns-it-could-lead-to-world-war-iii-axios/
+2026-12-28,CHINA,TAIWAN,138,-7.0,2,False,False,False,https://unn.ua/news/tramp-poperedyv-pro-nemynuchu-viinu-mizh-kytaiem-i-taivanem-cherez-zakonoproiekt-konhresu-ssha-axios
+2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://jowhar.com/trump-says-he-wont-sign-chip-bill-but-will-let-it-proceed/
+2026-12-28,TAIWAN,CHINA,110,-2.0,5,False,False,False,https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/
+2026-12-28,CHINA,TAIWAN,016,-2.0,8,False,False,False,https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707
+2026-12-28,TAIWAN,CHINA,120,-4.0,2,False,False,False,https://www.arabtimesonline.com/news/taiwan-rejects-trumps-remarks-calling-island-part-of-china/
+2026-12-28,TAIWAN,CHINA,111,-2.0,2,False,False,False,https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101
+2026-12-28,TAIWAN,THE US,051,3.4,3,False,False,False,https://www.businesstoday.in/world/story/prc-never-ruled-taiwan-taipei-rejects-trumps-claim-that-island-is-part-of-china-575969-2026-12-28
+2026-12-28,TAIPEI,CHINA,100,-5.0,2,False,False,False,https://libnanews.com/taiwan-taipei-replique-a-la-formule-chine-taiwan-de-donald-trump/
+2026-12-28,TAIPEI,BEIJING,112,-2.0,1,False,False,False,https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post
+2026-12-28,TAIWAN,CHINA,051,3.4,1,False,False,False,https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post
+2026-12-28,CHINA,TAIWAN,010,0.0,1,False,False,False,https://www.lbc.co.uk/article/trump-calls-taiwan-part-of-china-in-social-media-post-5HjdpyZ_2/
+2026-12-28,TAIWAN,CHINA,014,0.0,10,False,False,False,https://www.zerohedge.com/geopolitical/taiwan-fires-back-trump-over-erroneous-remarks-saying-island-belongs-china
+2026-12-28,TAIWAN,CHINA,051,3.4,2,False,False,False,https://www.lalibre.be/international/asie/2026/12/28/taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise-N7XGCZPWPZH67H5XJ5WD5GSQAY/
+2026-12-28,TAIPEI,BEIJING,051,3.4,6,False,False,False,https://www.lalibre.be/international/asie/2026/12/28/taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise-N7XGCZPWPZH67H5XJ5WD5GSQAY/
+2026-12-28,TAIWAN,CHINA,020,3.0,4,False,False,False,https://www.sigmalive.com/news/international/1343500/tramp-apokalese-tin-taivan-tmima-tis-kinas-antidraseis-stin-taipei
+2026-12-28,TAIWAN,CHINA,130,-4.4,2,False,False,False,https://www.sigmalive.com/news/international/1343500/tramp-apokalese-tin-taivan-tmima-tis-kinas-antidraseis-stin-taipei
+2026-12-28,TAIWAN,CHINA,014,0.0,8,False,False,False,https://focustaiwan.tw/politics/202612280007
+2026-12-28,BEIJING,TAIWAN,120,-4.0,1,False,False,False,https://www.eurasiareview.com/28122026-the-next-war-may-be-closer-than-we-think-analysis/
+2026-12-28,TAIPEI,BEIJING,016,-2.0,1,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
+2026-12-28,TAIPEI,BEIJING,016,-2.0,4,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
+2026-12-28,TAIWAN,CHINA,010,0.0,8,False,False,True,https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls
+2026-12-28,TAIWAN,CHINA,120,-4.0,8,False,False,True,https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls
+2026-12-28,TAIPEI,BEIJING,010,0.0,10,False,False,False,https://www.antena3.ro/externe/trump-numeste-taiwanul-parte-a-chinei-intr-o-postare-pe-retelele-sociale-816329.html
+2026-12-28,TAIWAN,CHINA,010,0.0,5,False,False,False,https://www.tamilguardian.com/content/taiwan-taiwan-taipei-rejects-trumps-claim-island-part-china
+2026-12-28,TAIWAN,CHINA,120,-4.0,2,False,False,False,https://www.arabtimesonline.com/news/taiwan-rejects-trumps-remarks-calling-island-part-of-china/
+2026-12-28,TAIWAN,BEIJING,130,-4.4,1,False,False,False,https://www.thepinknews.com/2026/12/28/trump-taiwan-part-of-china/
+2026-12-28,TAIWAN,CHINA,014,0.0,8,False,False,False,https://focustaiwan.tw:443/politics/202612280007
+2026-12-28,TAIWAN,CHINA,014,0.0,4,False,False,False,https://www.tamilguardian.com/content/taiwan-taiwan-taipei-rejects-trumps-claim-island-part-china
+2026-12-28,TAIWAN,CHINA,010,0.0,8,False,False,False,https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101
+2026-12-28,TAIWAN,CHINA,111,-2.0,8,False,False,False,https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101
+2026-12-28,TAIWANESE,CHINESE,010,0.0,2,True,False,False,https://www.theepochtimes.com/china/taiwan-criticizes-chinas-maritime-operations-in-waters-east-of-island-6141720
+2026-12-28,TAIWAN,CHINA,010,0.0,1,True,False,False,https://www.theepochtimes.com/china/taiwan-criticizes-chinas-maritime-operations-in-waters-east-of-island-6141720
+2026-12-28,CHINESE,TAIWAN,172,-5.0,1,False,False,False,https://newsmonkey.be/taiwan-haalt-uit-naar-trump-na-uitspraken-over-chipverboden-en-chinese-invasie/
+2026-12-28,TAIPEI,BEIJING,112,-2.0,1,False,False,False,https://www.lbc.co.uk/article/trump-calls-taiwan-part-of-china-in-social-media-post-5HjdpyZ_2/
+2026-12-28,BEIJING,TAIWAN,060,6.0,10,False,False,False,https://www.dw.com/sr/sad-i-kina-2027-najbolji-neprijatelji/a-80289679
+2026-12-28,CHINA,TAIWAN,015,0.0,2,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
+2026-12-28,TAIWAN,CHINA,040,1.0,2,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
+2026-12-28,UNITED STATES,TAIWAN,130,-4.4,1,False,False,False,https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071
+2026-12-28,CHINA,TAIWAN,015,0.0,2,False,False,False,https://www.prokerala.com/news/articles/a1854350.html
+2026-12-28,CHINA,TAIWAN,016,-2.0,1,False,False,False,https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707
+2026-12-28,TAIWAN,CHINA,120,-4.0,6,False,False,False,https://www.arabtimesonline.com/news/taiwan-rejects-trumps-remarks-calling-island-part-of-china/
+2026-12-28,TAIPEI,CHINA,016,-2.0,8,False,False,False,https://www.tamilguardian.com/content/taiwan-taiwan-taipei-rejects-trumps-claim-island-part-china
+2026-12-28,TAIWAN,CHINESE,046,7.0,1,False,False,False,https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/
+2026-12-28,TAIWAN,BEIJING,120,-4.0,7,False,False,False,https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/
+2026-12-28,CHINESE,TAIWAN,138,-7.0,1,False,False,False,https://economictimes.indiatimes.com/opinion/et-commentary/india-must-move-beyond-being-a-customer-in-the-global-chip-war/articleshow/137118213.cms
+2026-12-28,TAIWAN,CHINA,138,-7.0,2,False,False,True,https://argumenti.ru/politics/axios-tramp-prizval-respublikancev-zablokirovat-zakonoproekt-ob-ogranichenii-1019197
+2026-12-28,BEIJING,TAIWAN,120,-4.0,2,False,False,False,https://www.dailysabah.com/business/economy/trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law
+2026-12-28,BEIJING,TAIWAN,010,0.0,2,False,False,False,https://www.dailysabah.com/business/economy/trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law
+2026-12-28,TAIWAN,BEIJING,015,0.0,8,False,False,False,https://www.alternet.org/trump-chip-llegislation/
+2026-12-28,TAIWAN,CHINA,020,3.0,8,False,False,False,https://www.alternet.org/trump-chip-llegislation/
+2026-12-28,TAIWAN,CHINA,130,-4.4,1,False,False,False,https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/
+2026-12-28,TAIWAN,CHINA,010,0.0,10,False,False,False,https://www.index.hr/vijesti/clanak/trump-ponovno-sugerirao-da-je-tajvan-dio-kine-oglasio-se-tajvan/2873258.aspx
+2026-12-28,CHINA,TAIWAN,050,3.5,1,False,False,False,https://www.myjoyonline.com/trump-calls-taiwan-part-of-china-in-social-media-post/
+2026-12-28,TAIWANESE,CHINA,010,0.0,10,False,False,True,https://zyrtare.net/2026/12/shtepia-e-bardhe-paralajmeron-republikanet-ligji-per-cipat-e-ben-sulmin-ndaj-tajvanit-te-pashmangshem/
+2026-12-28,TAIWAN,BEIJING,030,4.0,2,False,False,False,https://www.globaltimes.cn/page/202612/1377023.shtml
+2026-12-28,TAIWAN,CHINA,120,-4.0,10,False,False,True,https://bravenewcoin.com/insights/nvidia-in-focus-as-trump-allows-new-china-ai-chip-export-restrictions
+2026-12-28,TAIWAN,CHINA,010,0.0,10,False,False,False,https://www.dw.com/id/trump-tolak-tanda-tangani-ruu-pembatasan-ekspor-cip-ke-cina/a-80303662
+2026-12-28,TAIWAN,CHINA,130,-4.4,4,False,False,False,https://www.index.hr/vijesti/clanak/trump-opet-sugerirao-da-je-tajvan-dio-kine-oglasio-se-peking/2873479.aspx?index_tid=1272022&index_ref=naslovnica_vijesti_ostalo_d_0
+2026-12-28,CHINA,TAIWAN,130,-4.4,2,False,False,True,https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china
+2026-12-28,TAIWAN,BEIJING,016,-2.0,8,False,False,False,https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china
+2026-12-28,TAIWAN,CHINA,120,-4.0,6,False,False,False,https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china
+2026-12-28,TAIWAN,UNITED STATES,120,-4.0,2,False,False,False,https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china
+2026-12-28,CHINA,TAIWAN,138,-7.0,4,False,False,False,https://ziare.com/sua/caramitru-vede-atacarea-cubei-greseala-majora-2056126
+2026-12-28,AMERICAN,TAIWAN,181,-9.0,2,False,False,False,https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html
+2026-12-28,CHINESE,TAIWAN,138,-7.0,2,False,False,False,https://www.hd.se/varlden/usa-s-angrepp-kan-utnyttjas-av-kina-och-ryssland/
+2026-12-28,CHINA,TAIWAN,130,-4.4,1,False,False,False,https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law
+2026-12-28,AMERICAN,TAIWAN,042,1.9,8,False,False,False,https://www.telemundo40.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2566538/
+2026-12-28,CHINA,TAIWAN,080,5.0,10,False,False,False,https://www.theglobeandmail.com/opinion/letters/article-canada-meddling-in-china-internal-affairs-being-needlessly-provocative/
+2026-12-28,TAIWAN,AMERICAN,040,1.0,10,False,False,False,https://www.lavanguardia.com/internacional/20261228/11718042/trump-afirma-taiwan-forma-parte-china.html
+2026-12-28,CHINESE,TAIWAN,138,-7.0,6,False,False,False,https://www.hd.se/varlden/usa-s-angrepp-kan-utnyttjas-av-kina-och-ryssland/
+2026-12-28,TAIWAN,CHINESE,130,-4.4,2,False,False,False,https://makfax.com.mk/svet/tramp-povtorno-sugerira-deka-tajvan-e-del-od-kina-peking-mu-odgovori/
+2026-12-28,CHINESE,TAIWAN,172,-5.0,1,False,False,False,https://newsmonkey.be/taiwan-haalt-uit-naar-trump-na-uitspraken-over-chipverboden-en-chinese-invasie/
+2026-12-28,TAIWAN,AMERICAN,111,-2.0,8,False,False,False,https://newsmonkey.be/taiwan-haalt-uit-naar-trump-na-uitspraken-over-chipverboden-en-chinese-invasie/
+2026-12-28,CHINESE,TAIWAN,046,7.0,1,False,False,False,https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/
+2026-12-28,WALL STREET JOURNAL,TAIWAN,138,-7.0,7,False,False,False,https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/
+2026-12-28,CHINA,TAIWAN,130,-4.4,1,False,False,False,https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law
+2026-12-28,CHINESE,TAIWAN,180,-9.0,6,False,False,False,https://www.dnews.gr/eidhseis/kosmos/630736/o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan
+2026-12-28,CHINESE,TAIWAN,180,-9.0,2,False,False,False,https://www.dnews.gr/eidhseis/kosmos/630736/o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan
+2026-12-28,BEIJING,TAIWAN,060,6.0,8,False,False,False,https://rtcg.me/vijesti/dw/917679/sad-i-kina-2027-najbolji-neprijatelji.html
+2026-12-28,THE US,TAIWAN,010,0.0,10,False,False,True,https://www.express.co.uk/news/world/2277402/donald-trump-ww3-warning
+2026-12-28,CHINA,TAIWAN,120,-4.0,1,False,False,False,https://www.dailysabah.com/business/economy/trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law
+2026-12-28,BEIJING,TAIWAN,120,-4.0,4,False,False,False,https://www.dailysabah.com/business/economy/trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law
+2026-12-28,CHINA,TAIWAN,061,6.4,1,False,True,False,https://www.tanea.gr/2026/12/27/world/axios-o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan/
+2026-12-28,CHINA,TAIWAN,138,-7.0,2,False,False,False,https://www.alternet.org/trump-chip-llegislation/
+2026-12-28,CHINA,TAIWAN,138,-7.0,6,False,False,False,https://www.alternet.org/trump-chip-llegislation/
+2026-12-28,CHINA,TAIWAN,111,-2.0,2,False,False,False,https://theconservativetreehouse.com/blog/2026/12/27/president-trumps-decision-not-to-sign-export-control-act-puts-chinese-rare-earth-mineral-retaliation-squarely-on-shoulders-of-congress/
+2026-12-28,CHINA,TAIWAN,050,3.5,4,False,False,False,https://www.myjoyonline.com/trump-calls-taiwan-part-of-china-in-social-media-post/
 2026-12-28,CHINA,TAIWAN,015,0.0,1,False,False,False,https://yalibnan.com/2026/12/28/trump-refuses-to-sign-chip-bill-warns-it-could-lead-to-world-war-iii-axios/
 2026-12-28,CHINESE,TAIWAN,190,-10.0,3,False,False,False,https://yalibnan.com/2026/12/28/trump-refuses-to-sign-chip-bill-warns-it-could-lead-to-world-war-iii-axios/
 2026-12-28,CHINA,TAIWAN,190,-10.0,2,False,False,False,https://yalibnan.com/2026/12/28/trump-refuses-to-sign-chip-bill-warns-it-could-lead-to-world-war-iii-axios/
-2026-12-28,CHINA,TAIWAN,138,-7.0,2,False,False,False,https://unn.ua/news/tramp-poperedyv-pro-nemynuchu-viinu-mizh-kytaiem-i-taivanem-cherez-zakonoproiekt-konhresu-ssha-axios
-2026-12-28,UNITED STATES,TAIWAN,130,-4.4,1,False,False,False,https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071
-2026-12-28,UNITED STATES,TAIWAN,130,-4.4,1,False,False,False,https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071
-2026-12-28,TAIWANESE,CHINA,010,0.0,10,False,False,True,https://zyrtare.net/2026/12/shtepia-e-bardhe-paralajmeron-republikanet-ligji-per-cipat-e-ben-sulmin-ndaj-tajvanit-te-pashmangshem/
-2026-12-28,CHINA,TAIWAN,015,0.0,2,False,False,False,https://www.prokerala.com/news/articles/a1854350.html
-2026-12-28,TAIWAN,BEIJING,030,4.0,2,False,False,False,https://www.globaltimes.cn/page/202612/1377023.shtml
 2026-12-28,BEIJING,TAIWAN,030,4.0,2,False,False,False,https://www.globaltimes.cn/page/202612/1377023.shtml
 2026-12-28,CHINA,TAIWAN,015,0.0,2,False,False,False,https://www.prokerala.com/news/articles/a1854350.html
-2026-12-28,CHINA,TAIWAN,015,0.0,3,False,False,False,https://www.prokerala.com/news/articles/a1854350.html
-2026-12-28,TAIWAN,THE US,110,-2.0,5,False,False,False,https://www.globaltimes.cn/page/202612/1377023.shtml
-2026-12-28,TAIWAN,WASHINGTON,160,-4.0,2,False,False,False,https://www.globaltimes.cn/page/202612/1377023.shtml
-2026-12-28,TAIWAN,WASHINGTON,160,-4.0,2,False,False,False,https://www.globaltimes.cn/page/202612/1377023.shtml
-2026-12-28,TAIWAN,CHINA,015,0.0,5,False,False,False,https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846
-2026-12-28,TAIWAN,CHINA,015,0.0,5,False,False,False,https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846
-2026-12-28,TAIWAN,CHINA,020,3.0,10,False,False,False,https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846
 2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://jowhar.com/trump-says-he-wont-sign-chip-bill-but-will-let-it-proceed/
-2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://jowhar.com/trump-says-he-wont-sign-chip-bill-but-will-let-it-proceed/
-2026-12-28,TAIWAN,CHINESE,120,-4.0,8,False,False,False,https://www.koreatimes.com/article/11636988
-2026-12-28,XI JINPING,TAIWAN,020,3.0,10,False,False,True,https://www.koreatimes.com/article/11636988
-2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://www.rawstory.com/trump-china-2678865816/
-2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://www.rawstory.com/trump-china-2678865816/
-2026-12-28,CHINESE,TAIWAN,180,-9.0,2,False,False,False,https://www.skaikritis.gr/trab-den-tha-ypograpsei-to-nomoschedio-gia-tis-exagoges-tsip-proeidopoiei-akomi-kai-gia-g%CE%84-pagkosmio-polemo/
-2026-12-28,CHINESE,TAIWAN,138,-7.0,8,False,False,False,https://politicalwire.com/2026/12/27/trump-warns-chip-bill-could-lead-to-world-war-iii/
-2026-12-28,CHINA,TAIWAN,061,6.4,7,False,True,False,https://www.tanea.gr/2026/12/27/world/axios-o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan/
-2026-12-28,CHINA,TAIWAN,061,6.4,1,False,True,False,https://www.tanea.gr/2026/12/27/world/axios-o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan/
-2026-12-28,CHINA,TAIWAN,014,0.0,1,False,False,False,https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
-2026-12-28,CHINA,TAIWAN,111,-2.0,1,False,False,False,https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
+2026-12-28,CHINESE,TAIWAN,1384,-7.0,20,False,False,False,https://www.index.hr/vijesti/clanak/trump-opet-sugerirao-da-je-tajvan-dio-kine-oglasio-se-peking/2873479.aspx?index_tid=1272022&index_ref=naslovnica_vijesti_ostalo_d_0
+2026-12-28,CHINA,TAIWAN,130,-4.4,8,False,False,True,https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china
+2026-12-28,CHINESE,TAIWAN,036,4.0,3,False,False,False,https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan
+2026-12-28,CHINESE,TAIWAN,111,-2.0,3,False,False,False,https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan
+2026-12-28,WASHINGTON,TAIWAN,020,3.0,1,False,False,False,https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/
 2026-12-28,UNITED STATES,TAIWAN,138,-7.0,18,False,False,False,https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect
 2026-12-28,THE WHITE HOUSE,TAIWAN,138,-7.0,6,False,False,True,https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect
+2026-12-28,UNITED STATES,TAIWAN,010,0.0,10,False,False,True,https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html
+2026-12-28,UNITED STATES,TAIWAN,111,-2.0,2,False,False,True,https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html
+2026-12-28,UNITED STATES,TAIWAN,111,-2.0,8,False,False,True,https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html
+2026-12-28,UNITED STATES,TAIWAN,130,-4.4,1,False,False,False,https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071
+2026-12-28,AMERICAN,TAIWAN,043,2.8,5,False,False,False,https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html
+2026-12-28,CHINA,TAIWAN,051,3.4,8,False,False,False,https://www.sozcu.com.tr/abd-baskani-nin-gizli-yazisi-ortaya-cikti-3-dunya-savasi-na-sebep-olacak-p394205
+2026-12-28,CHINESE,TAIWAN,138,-7.0,7,False,False,False,https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/morning-note-economia-e-finanza-dai-giornali-esteri-nRC_28122026_0948_138895643.html
+2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://www.rawstory.com/trump-china-2678865816/
 2026-12-28,CHINA,TAIWAN,014,0.0,4,False,False,False,https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
 2026-12-28,CHINA,TAIWAN,111,-2.0,3,False,False,False,https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
 2026-12-28,CHINA,TAIWAN,111,-2.0,1,False,False,False,https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/
-2026-12-28,UNITED STATES,TAIWAN,138,-7.0,6,False,False,False,https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect
-2026-12-28,CHINESE,TAIWAN,180,-9.0,8,False,False,False,https://mkd.mk/svet/belata-kukja-do-republikancite-kineski-napad-na-tajvan-kje-bide-neizbezhen/
-2026-12-28,CHINESE,TAIWAN,040,1.0,8,False,False,False,https://www.ddaily.co.kr:443/page/view/2026122806441209488
-2026-12-28,CHINA,TAIWAN,138,-7.0,2,False,False,False,https://www.alternet.org/trump-chip-llegislation/
-2026-12-28,TAIWAN,BEIJING,015,0.0,2,False,False,False,https://www.alternet.org/trump-chip-llegislation/
-2026-12-28,TAIWAN,BEIJING,015,0.0,8,False,False,False,https://www.alternet.org/trump-chip-llegislation/
-2026-12-28,TAIWAN,CHINA,020,3.0,2,False,False,False,https://www.alternet.org/trump-chip-llegislation/
-2026-12-28,TAIWAN,CHINA,020,3.0,8,False,False,False,https://www.alternet.org/trump-chip-llegislation/
-2026-12-28,CHINA,TAIWAN,138,-7.0,2,False,False,False,https://www.alternet.org/trump-chip-llegislation/
-2026-12-28,CHINA,TAIWAN,138,-7.0,6,False,False,False,https://www.alternet.org/trump-chip-llegislation/
-2026-12-28,CHINESE,TAIWAN,090,-2.0,4,False,False,False,https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html
-2026-12-28,CHINA,TAIWAN,090,-2.0,4,True,False,False,https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html
+2026-12-28,TAIWAN,CHINA,120,-4.0,1,False,False,False,https://www.fnnews.com/news/202612281151377418
+2026-12-28,XI JINPING,TAIWAN,020,3.0,10,False,False,True,https://www.koreatimes.com/article/11636988
+2026-12-28,CHINESE,TAIWAN,180,-9.0,6,False,False,False,https://primorske.si/svet/trump-ne-bo-podpisal-zakonodaje-o-strozjem-nadzoru-nad-izvozom-cipov-na-kitajsko/
+2026-12-28,CHINESE,TAIWAN,180,-9.0,2,False,False,False,https://primorske.si/svet/trump-ne-bo-podpisal-zakonodaje-o-strozjem-nadzoru-nad-izvozom-cipov-na-kitajsko/
+2026-12-28,FLORIDA,TAIWAN,040,1.0,2,False,False,False,https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/
+2026-12-28,TAIWAN,CHINA,130,-4.4,2,False,False,False,https://makfax.com.mk/svet/tramp-povtorno-sugerira-deka-tajvan-e-del-od-kina-peking-mu-odgovori/
+2026-12-28,TAIWAN,CHINESE,130,-4.4,4,False,False,False,https://makfax.com.mk/svet/tramp-povtorno-sugerira-deka-tajvan-e-del-od-kina-peking-mu-odgovori/
+2026-12-28,WASHINGTON,TAIWAN,020,3.0,1,False,False,False,https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/
+2026-12-28,CHINA,TAIWAN,138,-7.0,6,False,False,False,https://ziare.com/sua/caramitru-vede-atacarea-cubei-greseala-majora-2056126
+2026-12-28,WALL STREET JOURNAL,TAIWAN,138,-7.0,1,False,False,False,https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/
+2026-12-28,TAIWAN,FLORIDA,040,1.0,2,False,False,False,https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/
+2026-12-28,TAIWAN,FLORIDA,043,2.8,2,False,False,False,https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/
+2026-12-28,FLORIDA,TAIWAN,040,1.0,2,False,False,False,https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/
+2026-12-28,CHINA,TAIWAN,060,6.0,2,False,False,False,https://rtcg.me/vijesti/dw/917679/sad-i-kina-2027-najbolji-neprijatelji.html
+2026-12-28,CHINA,TAIWAN,051,3.4,2,False,False,False,https://www.sozcu.com.tr/abd-baskani-nin-gizli-yazisi-ortaya-cikti-3-dunya-savasi-na-sebep-olacak-p394205
+2026-12-28,THE US,TAIWAN,010,0.0,2,False,False,True,https://www.aol.co.uk/articles/donald-trump-issues-ww3-warning-090000000.html
+2026-12-28,CHINA,TAIWAN,138,-7.0,7,False,False,False,https://www.ynet.co.il/digital/technews/article/s18to51mml
+2026-12-28,CHINA,TAIWAN,015,0.0,3,False,False,False,https://www.prokerala.com/news/articles/a1854350.html
+2026-12-28,TAIWAN,THE US,110,-2.0,5,False,False,False,https://www.globaltimes.cn/page/202612/1377023.shtml
+2026-12-28,TAIWAN,WASHINGTON,160,-4.0,2,False,False,False,https://www.globaltimes.cn/page/202612/1377023.shtml
+2026-12-28,TAIWAN,CHINA,120,-4.0,2,False,False,False,https://article.wn.com/view/2026/12/28/Trump_calls_Taiwan_part_of_China_while_rejecting_US_chip_exp/
+2026-12-28,TAIWAN,CHINA,010,0.0,2,False,False,False,https://www.liputan6.com/bisnis/read/8361314/uu-ekspor-chip-ai-ke-china-berlaku-tanpa-tanda-tangan-trump
+2026-12-28,TAIWAN,BEIJING,016,-2.0,2,False,False,False,https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china
+2026-12-28,TAIWAN,UNITED STATES,120,-4.0,2,False,False,False,https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china
+2026-12-28,AMERICAN,TAIWAN,061,6.4,14,False,True,False,https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom
+2026-12-28,AMERICAN,TAIWAN,061,6.4,1,False,True,False,https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom
+2026-12-28,UNITED STATES,TAIWAN,010,0.0,2,False,False,False,https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china
+2026-12-28,CHINA,TAIWAN,010,0.0,8,False,False,False,https://www.irishtimes.com/world/2026/12/28/could-an-ai-chip-law-start-a-war-over-taiwan/
+2026-12-28,BEIJING,TAIWAN,015,0.0,8,False,False,False,https://www.irishtimes.com/world/2026/12/28/could-an-ai-chip-law-start-a-war-over-taiwan/
+2026-12-28,TAIWAN,CHINA,014,0.0,2,False,False,False,https://focustaiwan.tw:443/politics/202612280007
+2026-12-28,CHINA,TAIWAN,110,-2.0,2,False,False,True,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
+2026-12-28,CHINA,TAIWAN,020,3.0,4,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
+2026-12-28,CHINA,TAIWAN,110,-2.0,2,False,False,True,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
+2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://www.thealpenanews.com/opinion/editorials-and-columns/2026/12/trumps-mental-decline-is-a-national-security-issue/
+2026-12-28,BEIJING,TAIWAN,015,0.0,2,False,False,False,https://www.irishtimes.com/world/2026/12/28/could-an-ai-chip-law-start-a-war-over-taiwan/
+2026-12-28,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
+2026-12-28,TAIWAN,CHINA,010,0.0,2,False,False,False,https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101
+2026-12-28,CHINA,TAIWAN,010,0.0,1,False,False,False,https://www.thealpenanews.com/opinion/editorials-and-columns/2026/12/trumps-mental-decline-is-a-national-security-issue/
+2026-12-28,BEIJING,TAIPEI,100,-5.0,8,False,False,False,https://libnanews.com/taiwan-taipei-replique-a-la-formule-chine-taiwan-de-donald-trump/
+2026-12-28,TAIWAN,CHINA,051,3.4,1,False,False,False,https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post
+2026-12-28,CHINA,TAIWAN,020,3.0,5,False,False,False,https://www.latintimes.com/taiwan-honduras-relations-asfura-china-ties-603482
+2026-12-28,TAIWAN,UNITED STATES,010,0.0,2,False,False,False,https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256
+2026-12-28,TAIWAN,WASHINGTON,010,0.0,4,False,False,False,https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256
+2026-12-28,TAIWAN,CHINA,014,0.0,2,False,False,False,https://focustaiwan.tw/politics/202612280007
+2026-12-28,CHINA,TAIPEI,050,3.5,8,False,False,False,https://focustaiwan.tw:443/politics/202612280007
+2026-12-28,BEIJING,TAIWAN,120,-4.0,5,False,False,False,https://www.eurasiareview.com/28122026-the-next-war-may-be-closer-than-we-think-analysis/
+2026-12-28,CHINA,TAIWAN,130,-4.4,1,False,False,False,https://www.digitaljournal.com/article/asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law/
+2026-12-28,CHINA,TAIWAN,015,0.0,4,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
+2026-12-28,CHINA,TAIWAN,015,0.0,4,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
+2026-12-28,TAIPEI,BEIJING,016,-2.0,1,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
+2026-12-28,CHINA,TAIWAN,010,0.0,2,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
+2026-12-28,BEIJING,TAIWAN,010,0.0,4,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
+2026-12-28,CHINA,TAIWAN,051,3.4,1,False,False,False,https://www.tamilguardian.com/content/taiwan-taiwan-taipei-rejects-trumps-claim-island-part-china
+2026-12-28,A US,TAIWAN,013,0.4,2,False,False,False,https://www.tamilguardian.com/content/taiwan-taiwan-taipei-rejects-trumps-claim-island-part-china
+2026-12-28,CHINESE,TAIWAN,061,6.4,6,False,True,False,https://www.forbes.ro/trump-afirma-ca-taiwanul-face-parte-din-china-contrazicand-pozitia-traditionala-a-sua-539466
+2026-12-28,CHINA,TAIWAN,016,-2.0,1,False,False,False,https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707
+2026-12-28,BEIJING,TAIWAN,111,-2.0,3,False,False,False,https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707
+2026-12-28,BEIJING,TAIWAN,112,-2.0,4,False,False,False,https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707
+2026-12-28,CHINA,TAIPEI,043,2.8,2,False,False,False,http://www.taiwansun.com/news/279529605/taiwan-removes-47-china-linked-satellite-devices-citing-national-security-threats
+2026-12-28,TAIWAN,UNITED STATES,070,7.0,2,False,False,False,https://libnanews.com/taiwan-taipei-replique-a-la-formule-chine-taiwan-de-donald-trump/
+2026-12-28,TAIPEI,BEIJING,010,0.0,10,False,False,False,https://www.infomoney.com.br/mundo/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais/
+2026-12-28,TAIWAN,CHINESE,120,-4.0,6,False,False,False,https://article.wn.com/view/2026/12/28/Taiwan_rejects_reported_Trump_remarks_on_inevitable_Chinese__v/
+2026-12-28,CHINA,TAIPEI,050,3.5,1,False,False,False,https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870251
+2026-12-28,CHINA,TAIWAN,190,-10.0,1,False,False,False,https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870236
+2026-12-28,TAIWAN,THE US,0311,5.2,5,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870264
+2026-12-28,TAIPEI,BEIJING,112,-2.0,1,False,False,False,https://www.lbc.co.uk/article/trump-calls-taiwan-part-of-china-in-social-media-post-5HjdpyZ_2/
+2026-12-28,TAIWAN,UNITED STATES,013,0.4,2,False,False,False,https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256
+2026-12-28,TAIWAN,CHINA,016,-2.0,2,False,False,False,https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000
+2026-12-28,TAIPEI,WASHINGTON,010,0.0,1,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
+2026-12-28,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
+2026-12-28,TAIWAN,CHINA,138,-7.0,1,False,False,False,https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html
+2026-12-28,TAIWAN,CHINA,010,0.0,2,False,False,True,https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls
+2026-12-28,TAIWAN,CHINA,120,-4.0,2,False,False,True,https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls
+2026-12-28,CHINA,TAIWAN,010,0.0,1,False,False,False,https://www.newstribune.com/news/2026/dec/28/trump-calls-taiwan-part-of-china-in-social-media-post/
+2026-12-28,CHINA,TAIWAN,051,3.4,1,False,False,False,https://www.tamilguardian.com/content/taiwan-taiwan-taipei-rejects-trumps-claim-island-part-china
+2026-12-28,A US,TAIWAN,013,0.4,8,False,False,False,https://www.tamilguardian.com/content/taiwan-taiwan-taipei-rejects-trumps-claim-island-part-china
+2026-12-28,CHINA,TAIWAN,015,0.0,2,False,False,False,https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101
+2026-12-28,TAIWAN,THE US,051,3.4,2,False,False,False,https://www.businesstoday.in/world/story/prc-never-ruled-taiwan-taipei-rejects-trumps-claim-that-island-is-part-of-china-575969-2026-12-28
+2026-12-28,TAIPEI,CHINA,042,1.9,3,False,False,False,https://news.webindia123.com/news/Articles/World/20261228/4537560.html
+2026-12-28,CHINA,TAIPEI,043,2.8,3,False,False,False,https://news.webindia123.com/news/Articles/World/20261228/4537560.html
+2026-12-28,AMERICAN,TAIWAN,051,3.4,2,False,False,False,https://www.klcc.org/npr-news/2026-12-28/war-weary-americans-grow-less-willing-to-defend-taiwan-against-a-possible-chinese-attack
+2026-12-28,CHICAGO,TAIWAN,0874,10.0,2,False,False,False,https://www.klcc.org/npr-news/2026-12-28/war-weary-americans-grow-less-willing-to-defend-taiwan-against-a-possible-chinese-attack
+2026-12-28,AMERICAN,TAIWAN,051,3.4,3,False,False,False,https://www.klcc.org/npr-news/2026-12-28/war-weary-americans-grow-less-willing-to-defend-taiwan-against-a-possible-chinese-attack
+2026-12-28,TAIWAN,UNITED STATES,120,-4.0,2,False,False,False,https://article.wn.com/view/2026/12/28/Taiwan_rejects_reported_Trump_remarks_on_inevitable_Chinese__v/
+2026-12-28,AMERICAN,TAIWAN,040,1.0,10,False,False,False,https://www.lavanguardia.com/internacional/20261228/11718042/trump-afirma-taiwan-forma-parte-china.html
+2026-12-28,CHINA,TAIWAN,043,2.8,1,False,False,False,http://www.taiwansun.com/news/279529605/taiwan-removes-47-china-linked-satellite-devices-citing-national-security-threats
+2026-12-28,TAIWAN,CHINA,051,3.4,2,False,False,False,https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases
+2026-12-28,CHINA,TAIWAN,100,-5.0,6,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870264
+2026-12-28,CHINA,TAIWAN,100,-5.0,4,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870264
 2026-12-28,CHINESE,TAIWAN,180,-9.0,4,False,False,False,https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html
 2026-12-28,CHINA,TAIWAN,180,-9.0,4,True,False,False,https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html
-2026-12-28,CHINA,TAIWAN,120,-4.0,2,False,False,False,https://www.eurasiareview.com/28122026-the-next-war-may-be-closer-than-we-think-analysis/
-2026-12-28,BEIJING,TAIWAN,120,-4.0,1,False,False,False,https://www.eurasiareview.com/28122026-the-next-war-may-be-closer-than-we-think-analysis/
-2026-12-28,BEIJING,TAIWAN,120,-4.0,5,False,False,False,https://www.eurasiareview.com/28122026-the-next-war-may-be-closer-than-we-think-analysis/
-2026-12-28,TAIWAN,AMERICAN,043,2.8,8,False,False,False,https://www.telemundo52.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2929776/
-2026-12-28,AMERICAN,TAIWAN,042,1.9,8,False,False,False,https://www.telemundo40.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2566538/
+2026-12-28,UNITED STATES,TAIWAN,061,6.4,2,False,True,False,https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom
 2026-12-28,TAIWAN,AMERICAN,043,2.8,8,False,False,False,https://www.telemundo40.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2566538/
-2026-12-28,TAIWAN,CHINA,130,-4.4,1,False,False,False,https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/
+2026-12-28,CHINA,TAIWAN,1712,-9.2,8,False,False,False,https://www.lopinion.fr/international/frappes-a-cuba-pourquoi-xi-jinping-nen-profitera-pas-pour-attaquer-taiwan
+2026-12-28,CHINA,TAIWAN,010,0.0,10,False,False,False,https://www.ibtimes.com/trump-warns-ai-chip-restrictions-china-world-war-three-3811340
+2026-12-28,AMERICAN,TAIWAN,061,6.4,1,False,True,False,https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom
+2026-12-28,CHINESE,TAIWAN,180,-9.0,6,False,False,False,https://www.inewsgr.com/500/o-trab-den-ypografei-ton-nomo-gia-ta-chips-AI-alla-tha-ischysei.htm
+2026-12-28,UNITED STATES,TAIWAN,111,-2.0,10,False,False,False,https://www.ddaily.co.kr:443/page/view/2026122812323553257
+2026-12-28,CHINA,TAIWAN,1712,-9.2,2,False,False,False,https://www.lopinion.fr/international/frappes-a-cuba-pourquoi-xi-jinping-nen-profitera-pas-pour-attaquer-taiwan
+2026-12-28,TAIWAN,AMERICAN,043,2.8,8,False,False,False,https://www.telemundo52.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2929776/
+2026-12-28,TAIPEI,BEIJING,112,-2.0,1,False,False,False,https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post
+2026-12-28,CHINA,TAIWAN,138,-7.0,6,False,False,False,https://24tv.ua/geopolitics/konflikt-kitayu-tayvani-tramp-poperediv-pro-zagrozu-napadu-ostriv_n3234119
+2026-12-28,TAIWAN,CHINA,130,-4.4,2,False,False,False,https://www.sigmalive.com/news/international/1343500/tramp-apokalese-tin-taivan-tmima-tis-kinas-antidraseis-stin-taipei
+2026-12-28,TAIWAN,CHINA,051,3.4,2,False,False,False,https://www.larepubliquedespyrenees.fr:443/societe/afp/donald-trump-juge-la-loi-de-restriction-des-exportations-de-puces-extremement-dangereuse-32045341.php
+2026-12-28,UNITED STATES,TAIWAN,138,-7.0,6,False,False,False,https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect
+2026-12-28,TAIWAN,CHINA,040,1.0,2,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
+2026-12-28,TAIWAN,UNITED STATES,120,-4.0,2,False,False,False,https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101
+2026-12-28,TAIWAN,UNITED STATES,070,7.0,8,False,False,False,https://libnanews.com/taiwan-taipei-replique-a-la-formule-chine-taiwan-de-donald-trump/
+2026-12-28,TAIWAN,WASHINGTON,010,0.0,10,False,False,True,https://www.ibtimes.com/taiwan-rebukes-trump-over-china-comments-chip-restrictions-3811329
+2026-12-28,TAIWAN,WASHINGTON,010,0.0,1,False,False,False,https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256
+2026-12-28,TAIWAN,WASHINGTON,013,0.4,8,False,False,False,https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256
+2026-12-28,TAIPEI,WASHINGTON,010,0.0,7,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
+2026-12-28,TAIWAN,UNITED STATES,120,-4.0,4,False,False,False,https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101
+2026-12-28,CHINA,TAIWAN,138,-7.0,4,False,False,False,https://24tv.ua/geopolitics/konflikt-kitayu-tayvani-tramp-poperediv-pro-zagrozu-napadu-ostriv_n3234119
+2026-12-28,TAIPEI,BEIJING,051,3.4,6,False,False,False,https://www.larepubliquedespyrenees.fr:443/societe/afp/donald-trump-juge-la-loi-de-restriction-des-exportations-de-puces-extremement-dangereuse-32045341.php
+2026-12-28,CHINESE,TAIWAN,180,-9.0,2,False,False,False,https://www.skaikritis.gr/trab-den-tha-ypograpsei-to-nomoschedio-gia-tis-exagoges-tsip-proeidopoiei-akomi-kai-gia-g%CE%84-pagkosmio-polemo/
+2026-12-28,TAIWAN,CHINA,040,1.0,2,False,False,False,https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations
+2026-12-28,AMERICAN,TAIWAN,181,-9.0,3,False,False,False,https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html
+2026-12-28,TAIWAN,UNITED STATES,120,-4.0,2,False,False,False,https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101
+2026-12-28,TAIWAN,WASHINGTON,160,-4.0,2,False,False,False,https://www.globaltimes.cn/page/202612/1377023.shtml
+2026-12-28,TAIWAN,AMERICAN,042,1.9,5,False,False,False,https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html
+2026-12-28,TAIWAN,FLORIDA,040,1.0,2,False,False,False,https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/
+2026-12-28,TAIWAN,FLORIDA,043,2.8,2,False,False,False,https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/
+2026-12-28,AMERICAN,TAIWAN,051,3.4,2,False,False,False,https://www.klcc.org/npr-news/2026-12-28/war-weary-americans-grow-less-willing-to-defend-taiwan-against-a-possible-chinese-attack

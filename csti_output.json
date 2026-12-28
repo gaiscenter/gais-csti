@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:49:49.173661",
+  "generated_at": "2026-12-28T23:30:11.661366",
   "query_date": "2026-12-28",
   "total_rows": 123,
   "dates": [
@@ -100,7 +100,7 @@
       0.7273,
       0.3333,
       -0.1545,
-      1.0623
+      1.6642
     ],
     "CHN_response": [
       1.4568,
@@ -133,7 +133,7 @@
       2.6524,
       0.5714,
       0.75,
-      0.232
+      0.4515
     ],
     "USA_threat": [
       -1.3336,
@@ -166,7 +166,7 @@
       -0.0329,
       -0.25,
       -0.2715,
-      1.0492
+      0.9746
     ],
     "USA_response": [
       -0.125,
@@ -199,14 +199,14 @@
       1.1084,
       0.5542,
       0.1839,
-      0.6667
+      1.2496
     ]
   },
   "current": {
-    "CHN_threat": 1.0623,
-    "CHN_response": 0.232,
-    "USA_threat": 1.0492,
-    "USA_response": 0.6667
+    "CHN_threat": 1.6642,
+    "CHN_response": 0.4515,
+    "USA_threat": 0.9746,
+    "USA_response": 1.2496
   },
   "level": {
     "CHN_threat": "mod",
@@ -248,7 +248,7 @@
           0.7273,
           0.3333,
           -0.1545,
-          1.0623
+          1.6642
         ],
         "CHN_response": [
           1.4568,
@@ -281,7 +281,7 @@
           2.6524,
           0.5714,
           0.75,
-          0.232
+          0.4515
         ],
         "USA_threat": [
           -1.3336,
@@ -314,7 +314,7 @@
           -0.0329,
           -0.25,
           -0.2715,
-          1.0492
+          0.9746
         ],
         "USA_response": [
           -0.125,
@@ -347,14 +347,14 @@
           1.1084,
           0.5542,
           0.1839,
-          0.6667
+          1.2496
         ]
       },
       "current": {
-        "CHN_threat": 1.0623,
-        "CHN_response": 0.232,
-        "USA_threat": 1.0492,
-        "USA_response": 0.6667
+        "CHN_threat": 1.6642,
+        "CHN_response": 0.4515,
+        "USA_threat": 0.9746,
+        "USA_response": 1.2496
       },
       "level": {
         "CHN_threat": "mod",
@@ -528,7 +528,7 @@
           1.0734,
           -0.4035,
           1.2062,
-          1.5012
+          2.3865
         ],
         "CHN_response": [
           2.4819,
@@ -561,7 +561,7 @@
           2.0092,
           -0.2213,
           0.7872,
-          0.7192
+          0.8495
         ],
         "USA_threat": [
           -0.0521,
@@ -587,14 +587,14 @@
           -0.2256,
           -1.5625,
           2.1491,
-          -1.5862,
+          -1.4097,
           -2.6898,
           2.3177,
           -2.1143,
           -0.5,
           -0.5429,
           2.0983,
-          2.2653
+          0.7171
         ],
         "USA_response": [
           -0.9632,
@@ -627,11 +627,8 @@
           1.1084,
           0.3677,
           -0.2,
-          0.0815
+          0.1132
         ]
-      },
-      "carried_forward": {
-        "USA_threat": true
       }
     },
     "military": {
@@ -700,7 +697,7 @@
           -0.2253,
           -0.1348,
           -0.0667,
-          -0.0341
+          2.0571
         ],
         "USA_threat": [
           0.0,
@@ -771,13 +768,13 @@
       },
       "current": {
         "CHN_threat": 0.1341,
-        "CHN_response": -0.0341,
+        "CHN_response": 2.0571,
         "USA_threat": 0.0,
         "USA_response": 0.0
       },
       "level": {
         "CHN_threat": "mod",
-        "CHN_response": "mod",
+        "CHN_response": "high",
         "USA_threat": "mod",
         "USA_response": "mod"
       },
@@ -980,7 +977,7 @@
           -0.2696,
           -0.1333,
           -0.0683,
-          -0.0346
+          0.6545
         ],
         "USA_threat": [
           0.0,
@@ -1048,9 +1045,6 @@
           0.0,
           0.0
         ]
-      },
-      "carried_forward": {
-        "CHN_response": true
       }
     },
     "supply": {
@@ -1366,7 +1360,7 @@
           -1.7808,
           -1.5086,
           -4.2667,
-          -1.8286
+          -2.4
         ],
         "CHN_response": [
           0.0,
@@ -1399,7 +1393,7 @@
           -1.2579,
           -1.0417,
           -1.0667,
-          1.3333
+          -0.6
         ],
         "USA_threat": [
           0.0,
@@ -1432,7 +1426,7 @@
           -2.5547,
           -1.869,
           -1.0667,
-          -1.8306
+          -3.2
         ],
         "USA_response": [
           0.0,
@@ -1469,9 +1463,9 @@
         ]
       },
       "carried_forward": {
-        "CHN_response": true,
         "CHN_threat": true,
-        "USA_threat": true
+        "USA_threat": true,
+        "CHN_response": true
       }
     },
     "diplomatic": {
@@ -1573,7 +1567,7 @@
           -0.1585,
           -0.0641,
           -0.0158,
-          0.5834
+          0.2812
         ],
         "USA_response": [
           -0.3524,
@@ -1606,14 +1600,14 @@
           -0.1531,
           -0.0,
           -0.0388,
-          -0.0059
+          -0.0
         ]
       },
       "current": {
         "CHN_threat": 0.2381,
         "CHN_response": -0.0,
-        "USA_threat": 0.5834,
-        "USA_response": -0.0059
+        "USA_threat": 0.2812,
+        "USA_response": -0.0
       },
       "level": {
         "CHN_threat": "mod",
@@ -1752,7 +1746,7 @@
           true,
           true,
           true,
-          false
+          true
         ]
       },
       "series_raw": {
@@ -1787,7 +1781,7 @@
           1.4286,
           -0.9714,
           -1.275,
-          -0.5893
+          0.4583
         ],
         "CHN_response": [
           4.2725,
@@ -1820,7 +1814,7 @@
           -1.0012,
           -0.3845,
           -0.0,
-          -0.1619
+          1.2196
         ],
         "USA_threat": [
           -0.5833,
@@ -1853,7 +1847,7 @@
           -0.1283,
           -0.0315,
           1.1667,
-          1.0598
+          1.035
         ],
         "USA_response": [
           0.0,
@@ -1886,12 +1880,11 @@
           -0.1511,
           -0.0776,
           -0.0118,
-          0.0
+          -0.0
         ]
       },
       "carried_forward": {
-        "USA_threat": true,
-        "USA_response": true
+        "CHN_response": true
       }
     },
     "cyber": {
@@ -2041,26 +2034,26 @@
     "window_days": 30,
     "run_date": "2026-12-28",
     "events": {
-      "total_events_matched": 3837,
-      "total_mentions_matched": 15934,
-      "military_events": 79,
-      "military_mentions": 303,
-      "supply_events": 81,
-      "supply_mentions": 444,
-      "diplomatic_events": 499,
-      "diplomatic_mentions": 1828,
+      "total_events_matched": 4069,
+      "total_mentions_matched": 16809,
+      "military_events": 84,
+      "military_mentions": 314,
+      "supply_events": 89,
+      "supply_mentions": 508,
+      "diplomatic_events": 513,
+      "diplomatic_mentions": 1902,
       "by_partner": {
         "CHN": {
-          "events_all": 2619,
-          "events_military": 77,
-          "events_supply": 57,
-          "events_diplomatic": 352
+          "events_all": 2770,
+          "events_military": 82,
+          "events_supply": 60,
+          "events_diplomatic": 360
         },
         "USA": {
-          "events_all": 1218,
+          "events_all": 1299,
           "events_military": 2,
-          "events_supply": 24,
-          "events_diplomatic": 147
+          "events_supply": 29,
+          "events_diplomatic": 153
         }
       }
     },
@@ -2074,88 +2067,97 @@
     "audit": {
       "enabled": true,
       "date_audited": "2026-12-28",
-      "checked": 61,
-      "flagged": 55,
+      "checked": 75,
+      "flagged": 67,
       "flagged_urls": [
-        "https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations",
-        "https://focustaiwan.tw:443/society/202612210024",
-        "https://www.koreatimes.com/article/11636988",
-        "https://www.lalibre.be/international/asie/2026/12/28/taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise-N7XGCZPWPZH67H5XJ5WD5GSQAY/",
-        "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms",
-        "https://www.winnipegfreepress.com/opinion/analysis/2026/12/23/in-2027-all-thats-certain-is-uncertainty",
-        "https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html",
-        "https://www.tanea.gr/2026/12/27/world/axios-o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan/",
-        "https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071",
-        "https://www.inewsgr.com/27/Axios-o-trab-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip--i-kina-tha-epitethei-stin-taivan.htm",
-        "https://www.koreaherald.com/article/10976433",
-        "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/",
-        "https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html",
-        "http://www.philippinetimes.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
-        "https://www.dw.com/sr/sad-i-kina-2027-najbolji-neprijatelji/a-80289679",
-        "http://www.taiwansun.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
-        "https://www.naturalnews.com/2026-12-22-trumps-made-in-china-remark-crisis-of-confidence.html",
-        "https://www.ibtimes.co.uk/taiwan-rejects-trump-made-china-semiconductors-1840124",
-        "https://zyrtare.net/2026/12/shtepia-e-bardhe-paralajmeron-republikanet-ligji-per-cipat-e-ben-sulmin-ndaj-tajvanit-te-pashmangshem/",
-        "https://www.ddaily.co.kr:443/page/view/2026122812323553257",
-        "https://www.freepressjournal.in/business/india-imposes-five-year-anti-dumping-duties-on-mobile-covers-pcb-tools-from-china",
-        "https://rtcg.me/vijesti/dw/917679/sad-i-kina-2027-najbolji-neprijatelji.html",
-        "https://www.dnews.gr/eidhseis/kosmos/630736/o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan",
-        "https://www.delo.si/novice/svet/trump-ne-bo-podpisal-zakona-o-strozjih-omejitvah-izvoza-cipov",
-        "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
-        "https://www.alternet.org/trump-chip-llegislation/",
-        "https://www.telemundo52.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2929776/",
-        "https://politicalwire.com/2026/12/27/trump-warns-chip-bill-could-lead-to-world-war-iii/",
-        "https://24tv.ua/geopolitics/konflikt-kitayu-tayvani-tramp-poperediv-pro-zagrozu-napadu-ostriv_n3234119",
-        "https://focustaiwan.tw/business/202612270008",
-        "https://focustaiwan.tw/politics/202612240005",
-        "https://www.eurasiareview.com/26122026-chinas-information-manipulation-hits-japan-philippines-taiwan-researchers-say/",
-        "https://www.dailymirror.lk/international/Chinas-information-manipulation-hits-Japan-Philippines-Taiwan-researchers-say/107-358076",
-        "https://www.tf1info.fr/international/restriction-des-exportations-de-puces-donald-trump-juge-la-loi-extremement-dangereuse-mais-la-laissera-entrer-en-vigueur-2485129.html",
-        "https://www.voanews.com/a/us-uk-and-taiwan-urge-jimmy-lai-s-release-after-reports-of-hospitalization-20261225/8240127.html",
-        "https://openthemagazine.com/world/taiwan-conflict-what-is-the-us-hellscape-strategy-that-china-fears",
-        "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196",
-        "https://biz.heraldcorp.com/article/10979426",
         "https://mkd.mk/svet/belata-kukja-do-republikancite-kineski-napad-na-tajvan-kje-bide-neizbezhen/",
-        "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
-        "https://www.globaltimes.cn/page/202612/1377023.shtml",
-        "https://krcrtv.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
-        "https://www.justsecurity.org/180050/early-edition-december-21-2026/",
-        "https://punchng.com/taiwan-rejects-trumps-claim-of-imminent-chinese-invasion/",
-        "https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html",
-        "https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+        "https://www.naturalnews.com/2026-12-22-trumps-made-in-china-remark-crisis-of-confidence.html",
+        "https://www.dnews.gr/eidhseis/kosmos/630736/o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan",
+        "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
         "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869953",
-        "https://targetednews.com/pr_disp.php?pr_id=9940627",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5685339",
-        "https://www.sozcu.com.tr/abd-baskani-nin-gizli-yazisi-ortaya-cikti-3-dunya-savasi-na-sebep-olacak-p394205",
-        "https://24-ore.com/shtepia-e-bardhe-paralajmeron-republikanet-ligji-per-cipat-e-ben-sulmin-ndaj-tajvanit-te-pashmangshem/",
-        "https://www.inewsgr.com/500/o-trab-den-ypografei-ton-nomo-gia-ta-chips-AI-alla-tha-ischysei.htm",
+        "https://bravenewcoin.com/insights/nvidia-in-focus-as-trump-allows-new-china-ai-chip-export-restrictions",
+        "https://www.lopinion.fr/international/frappes-a-cuba-pourquoi-xi-jinping-nen-profitera-pas-pour-attaquer-taiwan",
         "https://www.asiaone.com:443/world/trumps-made-china-comments-taiwanese-chips-raise-questions-about-us-policy",
+        "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms",
+        "https://www.dailymirror.lk/international/Chinas-information-manipulation-hits-Japan-Philippines-Taiwan-researchers-say/107-358076",
+        "https://politicalwire.com/2026/12/27/trump-warns-chip-bill-could-lead-to-world-war-iii/",
+        "https://krcrtv.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+        "https://www.telemundo52.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2929776/",
+        "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870236",
+        "https://focustaiwan.tw/business/202612270008",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870264",
+        "https://www.hellenicshippingnews.com/chinese-state-ships-now-spend-six-times-longer-on-luzon-strait-subsea-cables/",
+        "https://www.winnipegfreepress.com/opinion/analysis/2026/12/23/in-2027-all-thats-certain-is-uncertainty",
+        "http://www.philippinetimes.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
+        "https://www.inewsgr.com/27/Axios-o-trab-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip--i-kina-tha-epitethei-stin-taivan.htm",
+        "https://www.sozcu.com.tr/abd-baskani-nin-gizli-yazisi-ortaya-cikti-3-dunya-savasi-na-sebep-olacak-p394205",
+        "https://www.voanews.com/a/us-uk-and-taiwan-urge-jimmy-lai-s-release-after-reports-of-hospitalization-20261225/8240127.html",
+        "https://www.koreatimes.com/article/11636988",
+        "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196",
         "https://www.telemundo40.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2566538/",
-        "http://www.tnledger.com/editorial/Article.aspx?id=211514"
+        "https://newsmonkey.be/taiwan-haalt-uit-naar-trump-na-uitspraken-over-chipverboden-en-chinese-invasie/",
+        "https://www.aol.co.uk/articles/donald-trump-issues-ww3-warning-090000000.html",
+        "https://biz.heraldcorp.com/article/10981036",
+        "https://www.ibtimes.com/taiwan-rebukes-trump-over-china-comments-chip-restrictions-3811329",
+        "https://www.dw.com/sr/sad-i-kina-2027-najbolji-neprijatelji/a-80289679",
+        "https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html",
+        "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101",
+        "https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5685339",
+        "https://www.theepochtimes.com/china/taiwan-criticizes-chinas-maritime-operations-in-waters-east-of-island-6141720",
+        "http://www.tnledger.com/editorial/Article.aspx?id=211514",
+        "https://www.forbes.ro/trump-afirma-ca-taiwanul-face-parte-din-china-contrazicand-pozitia-traditionala-a-sua-539466",
+        "https://biz.heraldcorp.com/article/10979426",
+        "https://www.freepressjournal.in/business/india-imposes-five-year-anti-dumping-duties-on-mobile-covers-pcb-tools-from-china",
+        "https://www.eurasiareview.com/26122026-chinas-information-manipulation-hits-japan-philippines-taiwan-researchers-say/",
+        "https://www.justsecurity.org/180050/early-edition-december-21-2026/",
+        "https://www.tf1info.fr/international/restriction-des-exportations-de-puces-donald-trump-juge-la-loi-extremement-dangereuse-mais-la-laissera-entrer-en-vigueur-2485129.html",
+        "https://focustaiwan.tw/politics/202612240005",
+        "https://openthemagazine.com/world/taiwan-conflict-what-is-the-us-hellscape-strategy-that-china-fears",
+        "https://news.webindia123.com/news/Articles/World/20261223/4536464.html",
+        "http://www.shanghaisun.com/news/279529356/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years",
+        "https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/",
+        "https://argumenti.ru/politics/axios-tramp-prizval-respublikancev-zablokirovat-zakonoproekt-ob-ogranichenii-1019197",
+        "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+        "https://www.koreaherald.com/article/10976433",
+        "https://targetednews.com/pr_disp.php?pr_id=9940627",
+        "https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls",
+        "https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom",
+        "https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html",
+        "https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html",
+        "https://zyrtare.net/2026/12/shtepia-e-bardhe-paralajmeron-republikanet-ligji-per-cipat-e-ben-sulmin-ndaj-tajvanit-te-pashmangshem/",
+        "https://www.zurnal24.si/svet/trump-obrnil-plosco-zakona-o-cipih-za-kitajsko-ne-bo-podpisal-470556",
+        "https://www.tanea.gr/2026/12/27/world/axios-o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan/",
+        "https://www.ibtimes.co.uk/taiwan-rejects-trump-made-china-semiconductors-1840124",
+        "https://libnanews.com/taiwan-taipei-replique-a-la-formule-chine-taiwan-de-donald-trump/",
+        "https://24-ore.com/shtepia-e-bardhe-paralajmeron-republikanet-ligji-per-cipat-e-ben-sulmin-ndaj-tajvanit-te-pashmangshem/",
+        "https://www.index.hr/vijesti/clanak/trump-opet-sugerirao-da-je-tajvan-dio-kine-oglasio-se-peking/2873479.aspx?index_tid=1272022&index_ref=naslovnica_vijesti_ostalo_d_0",
+        "https://focustaiwan.tw:443/society/202612210024",
+        "https://www.dhnet.be/actu/edito/2026/12/28/venezuela-iran-cuba-la-loi-du-plus-fort-selon-trump-saison-3-BKCTTUODDJG75KGUE7OTQGZYGA/",
+        "https://www.pakistantoday.com.pk/2026/12/28/trump-describes-taiwan-as-part-of-china-drawing-criticism-from-taipei",
+        "http://www.taiwansun.com/news/279519889/pla-prepares-for-a-taiwan-hellscape",
+        "https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html"
       ],
       "corrections_applied": 13,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 58,
+      "api_calls": 27,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 117701,
-        "output_tokens": 14988,
+        "input_tokens": 51582,
+        "output_tokens": 7377,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 0,
+      "cache_hits": 45,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
-        "diplomatic.USA_response",
-        "diplomatic.USA_threat",
-        "military.CHN_response",
-        "overall.USA_threat",
+        "diplomatic.CHN_response",
         "supply.CHN_response",
         "supply.CHN_threat",
         "supply.USA_threat"
       ],
-      "carried_forward_count": 7
+      "carried_forward_count": 4
     }
   },
   "partner_names": {
@@ -2165,25 +2167,69 @@
   "note": "CSTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
     "overall": {
+      "USA_threat": [
+        {
+          "url": "https://www.gazetadopovo.com.br/mundo/china-reitera-que-adotara-contramedidas-se-lei-dos-eua-sobre-chips-entrar-em-vigor/",
+          "goldstein": -7.0,
+          "mentions": 10,
+          "actor1": "THE US",
+          "actor2": "TAIWAN",
+          "event_code": "138",
+          "title": "Trump diz que Taiwan faz parte da China e provoca reação do governo da ilha",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/",
+          "goldstein": -4.0,
+          "mentions": 8,
+          "actor1": "UNITED STATES",
+          "actor2": "TAIWAN",
+          "event_code": "161",
+          "title": "Trump’s remarks on Taiwan hint at major policy change | Honolulu Star-Advertiser",
+          "days_ago": 0
+        }
+      ],
       "CHN_threat": [
         {
-          "url": "https://yalibnan.com/2026/12/28/trump-refuses-to-sign-chip-bill-warns-it-could-lead-to-world-war-iii-axios/",
-          "goldstein": -10.0,
-          "mentions": 3,
+          "url": "https://primorske.si/svet/trump-ne-bo-podpisal-zakonodaje-o-strozjem-nadzoru-nad-izvozom-cipov-na-kitajsko/",
+          "goldstein": -9.0,
+          "mentions": 6,
           "actor1": "CHINESE",
           "actor2": "TAIWAN",
-          "event_code": "190",
+          "event_code": "180",
           "title": null,
           "days_ago": 0
         },
         {
-          "url": "https://focustaiwan.tw:443/politics/202612280007",
-          "goldstein": 3.5,
-          "mentions": 8,
-          "actor1": "CHINA",
-          "actor2": "TAIPEI",
-          "event_code": "050",
+          "url": "https://www.inewsgr.com/500/o-trab-den-ypografei-ton-nomo-gia-ta-chips-AI-alla-tha-ischysei.htm",
+          "goldstein": -9.0,
+          "mentions": 6,
+          "actor1": "CHINESE",
+          "actor2": "TAIWAN",
+          "event_code": "180",
           "title": null,
+          "days_ago": 0
+        }
+      ],
+      "USA_response": [
+        {
+          "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/",
+          "goldstein": -7.0,
+          "mentions": 4,
+          "actor1": "TAIWANESE",
+          "actor2": "UNITED STATES",
+          "event_code": "138",
+          "title": "Trump’s remarks on Taiwan hint at major policy change | Honolulu Star-Advertiser",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000",
+          "goldstein": -4.0,
+          "mentions": 4,
+          "actor1": "TAIWAN",
+          "actor2": "UNITED STATES",
+          "event_code": "120",
+          "title": "Just a moment...",
           "days_ago": 0
         }
       ],
@@ -2199,49 +2245,79 @@
           "days_ago": 0
         },
         {
-          "url": "https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000",
-          "goldstein": -4.0,
-          "mentions": 6,
-          "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "120",
-          "title": "Just a moment...",
-          "days_ago": 0
-        }
-      ],
-      "USA_threat": [],
-      "USA_response": [
-        {
-          "url": "https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000",
-          "goldstein": -4.0,
+          "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/",
+          "goldstein": -7.0,
           "mentions": 4,
-          "actor1": "TAIWAN",
-          "actor2": "UNITED STATES",
-          "event_code": "120",
-          "title": "Just a moment...",
+          "actor1": "TAIWANESE",
+          "actor2": "CHINA",
+          "event_code": "138",
+          "title": "Trump’s remarks on Taiwan hint at major policy change | Honolulu Star-Advertiser",
           "days_ago": 0
         }
       ]
     },
-    "supply": {
-      "CHN_response": [],
-      "CHN_threat": [],
-      "USA_threat": []
-    },
-    "diplomatic": {
+    "military": {
       "CHN_response": [
         {
-          "url": "https://biz.heraldcorp.com/article/10981036",
-          "goldstein": 0.0,
-          "mentions": 6,
+          "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/",
+          "goldstein": -7.2,
+          "mentions": 1,
           "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "010",
-          "title": "트럼프, 칩 통제법 통과시킨 의원들에게 ‘中 대만공격 불가피’ 경고[1일1트] - 헤럴드경제",
-          "days_ago": 1
+          "actor2": "CHINA",
+          "event_code": "154",
+          "title": "Trump’s remarks on Taiwan hint at major policy change | Honolulu Star-Advertiser",
+          "days_ago": 0
         }
       ],
-      "USA_threat": [],
+      "CHN_threat": [
+        {
+          "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-rozpochav-morsku-operatsiyu-na-skhid-vid-tayvanyu-shcho-vidbuvayetsya-24-12-2026.html",
+          "goldstein": -9.0,
+          "mentions": 4,
+          "actor1": "CHINA",
+          "actor2": "TAIWAN",
+          "event_code": "180",
+          "title": "Китай розпочав морську операцію на схід від Тайваню – подробиці | OBOZ.UA",
+          "days_ago": 4
+        }
+      ]
+    },
+    "diplomatic": {
+      "USA_threat": [
+        {
+          "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/",
+          "goldstein": -2.0,
+          "mentions": 4,
+          "actor1": "AMERICAN",
+          "actor2": "TAIWANESE",
+          "event_code": "110",
+          "title": "Trump’s remarks on Taiwan hint at major policy change | Honolulu Star-Advertiser",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.express.co.uk/news/world/2277402/donald-trump-ww3-warning",
+          "goldstein": 0.0,
+          "mentions": 10,
+          "actor1": "THE US",
+          "actor2": "TAIWAN",
+          "event_code": "010",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "USA_response": [
+        {
+          "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/",
+          "goldstein": 0.0,
+          "mentions": 4,
+          "actor1": "TAIWAN",
+          "actor2": "UNITED STATES",
+          "event_code": "010",
+          "title": "Trump’s remarks on Taiwan hint at major policy change | Honolulu Star-Advertiser",
+          "days_ago": 0
+        }
+      ],
+      "CHN_response": [],
       "CHN_threat": [
         {
           "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684090",
@@ -2263,34 +2339,35 @@
           "title": "China state ship patrols intensify: study - Taipei Times",
           "days_ago": 3
         }
-      ],
-      "USA_response": []
+      ]
     },
-    "military": {
-      "CHN_threat": [
-        {
-          "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-rozpochav-morsku-operatsiyu-na-skhid-vid-tayvanyu-shcho-vidbuvayetsya-24-12-2026.html",
-          "goldstein": -9.0,
-          "mentions": 4,
-          "actor1": "CHINA",
-          "actor2": "TAIWAN",
-          "event_code": "180",
-          "title": "Китай розпочав морську операцію на схід від Тайваню – подробиці | OBOZ.UA",
-          "days_ago": 4
-        }
-      ],
+    "supply": {
+      "CHN_threat": [],
+      "USA_threat": [],
       "CHN_response": []
     }
   },
   "commentary": {
-    "ko": "중국에서 대만으로의 긴장 지수가 +1.06으로 올라갔다. 외교 채널에서 중국 국가선박의 순찰 활동이 강화되었다는 보도가 긴장을 높였다. 다만 대만에서 중국으로의 전체 채널 지수는 -0.52 하락하여 협력 방향으로 움직였으나, 같은 날 발표된 다른 성명에서는 긴장 요인이 담겨 있었다. 대만과 미국 사이의 관계는 대만 발 채널에서 소폭 상승했으나 전반적으로 안정적이다.",
-    "en": "China-to-Taiwan tensions rose to +1.06, driven by reports of intensified Chinese state ship patrols in the diplomatic channel. Taiwan-to-China overall tensions declined by 0.52 toward cooperation, though concurrent statements from Taiwan carried elements of heightened concern. Taiwan-U.S. relations showed minor upward movement in the Taiwan-initiated channel while remaining generally stable across both directions.",
-    "zh": "中國對臺灣的緊張指數上升至+1.06，外交管道因中國公務船隻巡弋活動強化的報導而推高。臺灣對中國的全體管道指數下降0.52，趨向協力方向，惟同日臺灣發表的另一項聲明仍含緊張要素。臺灣與美國的關係在臺灣發起管道呈小幅上升，整體維持穩定。",
+    "ko": "중국 → 대만 관계에서 긴장이 크게 높아졌다. 트럼프 대통령의 대만 발언이 미국 → 대만 채널의 긴장도 올렸고, 중국의 해상 작전과 국가 선박 순찰 강화 보도가 군사·외교 채널을 압박했다. 대만 → 중국 관계는 협력 방향으로 움직였으나, 대만 → 미국 채널의 긴장은 높아졌다.",
+    "en": "China-to-Taiwan tensions rose significantly, driven by Trump's remarks about Taiwan and reports of Chinese military operations and intensified state ship patrols affecting military and diplomatic channels. The US-to-Taiwan channel also showed increased tensions following Trump's statement. Taiwan-to-China relations moved toward cooperation, while Taiwan-to-US tensions increased.",
+    "zh": "中國→臺灣的關係緊張度大幅上升，受川普關於臺灣發言以及中國海上作戰和國家船隻巡邏強化報導的驅動，軍事與外交管道受壓。美國→臺灣管道在川普聲明後也呈現緊張升高。臺灣→中國關係朝協力方向發展，而臺灣→美國的緊張度則上升。",
     "sources": [
+      {
+        "url": "https://www.gazetadopovo.com.br/mundo/china-reitera-que-adotara-contramedidas-se-lei-dos-eua-sobre-chips-entrar-em-vigor/",
+        "title": "Trump diz que Taiwan faz parte da China e provoca reação do governo da ilha",
+        "actor1": "THE US",
+        "actor2": "TAIWAN"
+      },
       {
         "url": "https://www.obozrevatel.com/ukr/section-novosti-mir/news-kytay-rozpochav-morsku-operatsiyu-na-skhid-vid-tayvanyu-shcho-vidbuvayetsya-24-12-2026.html",
         "title": "Китай розпочав морську операцію на схід від Тайваню – подробиці | OBOZ.UA",
         "actor1": "CHINA",
+        "actor2": "TAIWAN"
+      },
+      {
+        "url": "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/",
+        "title": "Trump’s remarks on Taiwan hint at major policy change | Honolulu Star-Advertiser",
+        "actor1": "UNITED STATES",
         "actor2": "TAIWAN"
       },
       {
@@ -2303,7 +2380,7 @@
         "url": "https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000",
         "title": "Just a moment...",
         "actor1": "TAIWAN",
-        "actor2": "CHINESE"
+        "actor2": "UNITED STATES"
       },
       {
         "url": "https://news.ltn.com.tw/news/focus/breakingnews/5684090",
@@ -2319,7 +2396,7 @@
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2026-12-28T08:56:05.560289",
+    "generated_at": "2026-12-28T23:36:46.293919",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }
