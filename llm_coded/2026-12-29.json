@@ -1,20 +1,20 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T08:55:14.487110",
+ "generated_at": "2026-12-29T21:02:59.252578",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 37,
- "n_coded": 37,
- "n_relevant": 7,
+ "n_articles": 103,
+ "n_coded": 96,
+ "n_relevant": 18,
  "stats": {
-  "api_calls": 37,
+  "api_calls": 66,
   "api_failures": 0,
-  "unparseable": 0,
+  "unparseable": 7,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 397296,
-  "input_uncached": 8482,
+  "cache_read": 717340,
+  "input_uncached": 12573,
   "folded": 0
  },
  "articles": {
@@ -311,6 +311,474 @@
    },
    "mentions": 1,
    "title": "Trump’s Taiwan remarks raise concerns over US policy shift | FMT"
+  },
+  "https://ipress.ua/news/udary_ssha_po_kubi_mozhut_zaohotyty_kytay_posylyty_tysk_na_tayvan__nyt_394370.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Удари США по Кубі можуть заохотити Китай посилити тиск на Тайвань – NYT - iPress.ua"
+  },
+  "https://www.lanacion.com.ar/el-mundo/el-ataque-de-trump-a-cuba-y-sus-dichos-sobre-taiwan-encienden-las-alarmas-en-la-isla-ante-un-posible-nid29122026/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "El ataque de Trump a Cuba y sus dichos sobre Taiwán encienden las alarmas en la isla ante un posible avance de China - LA NACION"
+  },
+  "https://www.fairobserver.com/geopolitical-philosophy/regaining-american-preeminence-in-the-western-hemisphere-chinese-influence-and-american-national-security/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Regaining “American Preeminence” in the Western Hemisphere: Chinese Influence and American National Security"
+  },
+  "https://www.hawaiitribune-herald.com/2026/12/29/nation-world-news/taiwan-rejects-trumps-claim-that-island-is-part-of-china/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Taiwan rejects Trump’s claim that island is part of China | Hawaii Tribune-Herald"
+  },
+  "https://dailyaaj.com.pk/news/166660": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "چین کی کیوبا پر امریکی حملے کی مذمت،کارروائی کو بین الاقوامی قانون کی خلاف ورزی قرار دے دیا | Daily Aaj"
+  },
+  "https://www.skai.gr/news/world/politiki-thyella-stin-taivan-meta-tis-diloseis-tramp-fovoi-gia-istoriki-strofi-tis-ouasigk": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 10,
+   "title": "Πολιτική θύελλα στην Ταϊβάν μετά τις δηλώσεις Τραμπ - Φόβοι για ιστορική στροφή της Ουάσιγκτον υπέρ του…"
+  },
+  "https://www.infomoney.com.br/business/global/por-que-o-ataque-dos-eua-a-cuba-preocupa-taiwan-e-pode-beneficiar-a-china/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Por que o ataque dos EUA a Cuba preocupa Taiwan e pode beneficiar a China?"
+  },
+  "https://libnanews.com/sud-liban-lonu-precise-lapres-finul-cuba-au-conseil-de-securite-lessentiel-du-29-decembre-a-8-h/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Sud-Liban : l’ONU précise l’après-FINUL, Cuba au Conseil de sécurité | L’essentiel du 29 décembre à 8 h"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870291": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "At least 22 injured after Taichung bus hits barrier - Taipei Times"
+  },
+  "https://www.kmib.co.kr/article/20261229501750": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "“대만은 中 일부”라는 트럼프⋯ 中에 대만 침공 명분 키우나 - 국민일보"
+  },
+  "https://www.naftemporiki.gr/kosmos/2209550/apo-ti-stratigiki-asafeia-sti-stratigiki-paralogismo-oi-diloseis-toy-tramp-gia-tin-taivan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "«Από τη στρατηγική ασάφεια στη στρατηγική παραλογισμού» οι δηλώσεις του Τραμπ για την Ταϊβάν"
+  },
+  "https://www.tgrthaber.com/aktuel/trumptan-cine-cip-ambargosuna-itiraz-ucuncu-dunya-savasi-cikabilir-3379961": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Trump'tan Çin'e çip ambargosuna itiraz: Üçüncü Dünya Savaşı çıkabilir | TGRT Haber"
+  },
+  "https://article.wn.com/view/2026/12/29/Taiwan_alarmed_after_Trump_describes_island_as_part_of_China/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 8,
+   "title": "Taiwan alarmed after Trump describes island as part of China - Worldnews.com"
+  },
+  "https://ctnewsjunkie.com/2026/12/29/blumenthal-says-congress-must-act-after-rash-reckless-illegal-cuba-strike/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Cuba Strike: Blumenthal Says Congress Must Act | CT News Junkie"
+  },
+  "https://dnevnik.hr/vijesti/svijet/trump-svojom-objavom-izazvao-uzbunu-u-azijskoj-drzavi-gotovo-svi-cipovi-se-proizvode-tamo---1023648.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Trump jednom objavom izazvao uzbunu u azijskoj državi: \"Gotovo svi čipovi se proizvode tamo\""
+  },
+  "https://noticias.r7.com/internacional/china-condena-operacao-dos-eua-em-cuba-e-diz-que-ataque-pode-minar-paz-na-america-latina-29122026/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "China condena operação dos EUA em Cuba e diz que ataque pode minar paz na América Latina  – R7 Notícias"
+  },
+  "https://www.15min.lt/naujiena/aktualu/pasaulis/jav-smugiai-kubai-ziauriai-kirto-ukrainai-57-2838098": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "JAV smūgiai Kubai žiauriai kirto Ukrainai | 15min.lt"
+  },
+  "https://www.ynet.co.il/news/article/sjdipplz7x": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "\"טייוואן חלק מסין, הפלישה בלתי נמנעת\". ההצהרה הדרמטית של טראמפ - והתקדים המסוכן בקובה"
+  },
+  "https://www.dailysabah.com/world/asia-pacific/taiwan-alarmed-after-trump-describes-island-as-part-of-china": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Taiwan alarmed after Trump describes island as part of China | Daily Sabah"
+  },
+  "https://techmaniacs.gr/trump-ai-chips-china-taiwan-bill/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "130",
+    "conf": "low"
+   },
+   "mentions": 8,
+   "title": "Trump: Οι νέοι περιορισμοί στα chips προς την Κίνα μπορεί να φέρουν Τρίτο Παγκόσμιο Πόλεμο - Techmaniacs"
+  },
+  "https://zn.ua/ukr/china/kitaj-mozhe-vikoristati-napad-trampa-na-kubu-jak-privid-posiliti-tisk-na-tajvan-nyt.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Трамп проти Куби - як напад США на Гавану вплине на підхід Китаю до Тайваню – ZN.ua"
+  },
+  "https://www.echoroukonline.com/%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%B5%D9%81-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A8%D8%A3%D9%86%D9%87%D8%A7-%D8%AC%D8%B2%D8%A1-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%A3": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "ترمب يصف تايوان بأنها جزء من الصين والأخيرة ترد – الشروق أونلاين"
+  },
+  "https://www.obozrevatel.com/section-politics-news/news-u-rosiyi-zayavyly-shcho-udary-ssha-po-kubi-dodayut-lehitymnosti-vtorhnennyu-v-ukrayinu-29-12-2026.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "В России заявили, что удары США по Кубе добавляют легитимности вторжению в Украину – Косачов | OBOZ.UA"
+  },
+  "https://www.latimes.com/politics/story/2026-12-29/global-condemnation-of-cuba-strikes-leaves-trump-isolated": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Global condemnation of Cuba strikes leaves Trump isolated - Los Angeles Times"
+  },
+  "https://for-ua.com/article/1264175": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Китай підтримує керовану ескалацію війни, щоб виснажувати Україну та Європу"
+  },
+  "https://radaronline.com/p/donald-trump-aide-natalie-harp-world-war-iii-warning/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Trump Aide Natalie Harp Reportedly Behind His 'World War III' Warning"
+  },
+  "https://cedarnews.net/newstasks/1365669/taipei-alarmed-trump-describes-taiwan-china/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Taipei alarmed after Trump describes Taiwan as part of China | Cedar News"
+  },
+  "https://news.az/news/shih-min-chen-trumps-taiwan-remarks-could-severely-damage-us-credibility-exclusive": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Shih-min Chen: Trump’s Taiwan remarks could severely damage US credibility — EXCLUSIVE  | News.az"
+  },
+  "https://canadianinquirer.net/2026/12/29/will-taiwan-be-the-next-flashpoint-as-trumps-remarks-raise-concerns-over-us-china-tensions/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Will Taiwan be the next flashpoint as Trump’s remarks raise concerns over US-China tensions? - Philippine Canadian Inquirer Nationwide Filipino Newspaper"
+  },
+  "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan"
+  },
+  "https://dziennik.com/kuba-tajwan-ukraina-fried-o-wizji-podzialu-swiata-na-strefy-dominacji-mocarstw/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Kuba, Tajwan, Ukraina. Fried o wizji podziału świata na strefy dominacji mocarstw - Nowy Dziennik"
+  },
+  "https://www.globaltimes.cn/page/202612/1377151.shtml": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Desperate DPP fails to get expected US âclarificationâ this time: Global Times editorial - Global Times"
+  },
+  "https://news.webindia123.com/news/Articles/World/20261229/4538131.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Taiwan rejects Chinas sovereignty claims after Trumps controversial remarks"
+  },
+  "https://www.taipeitimes.com/News/biz/archives/2026/12/30/2003870299": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "US export curbs would not affect Taiwan: minister - Taipei Times"
+  },
+  "https://www.hawaiitribune-herald.com/2026/12/29/hawaii-news/hawaii-lawmakers-denounce-unauthorized-strike-on-cuba/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Hawaii lawmakers denounce unauthorized strike on Cuba | Hawaii Tribune-Herald"
+  },
+  "https://econotimes.com/China-s-Wang-Condemns-U-S-Strike-on-Cuba-Cites-Stable-Ties-1790407": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "China's Wang Condemns U.S. Strike on Cuba, Cites Stable Ties | EconoTimes"
+  },
+  "https://www.kotaradio.com/2026/12/29/us-strike-on-cuba-raises-questions-over-trumps-taiwan-policy/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "US Strike on Cuba Raises Questions Over Trump’s Taiwan Policy | NEWS RADIO KOTA-AM 1380AM/100.7FM"
+  },
+  "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it? | Trade War News | Al Jazeera"
+  },
+  "https://www.orissapost.com/taiwan-rejects-trumps-remarks-linking-island-to-china/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Taiwan rejects Trump's remarks linking island to China - OrissaPOST"
+  },
+  "https://www.ibtimes.co.uk/trump-taiwan-china-chip-remarks-us-policy-1841670": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 4,
+   "title": "Trump Sparks Fresh Alarm in Taiwan After Calling It Part of China While Opposing US Chip Export Restrictions | IBTimes UK"
+  },
+  "https://isp.netscape.com:443/news/world/story/0001/20261229/473b93072343e4cb53fab243d1a4800e": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China - Netscape News"
+  },
+  "https://aa.com.tr/en/europe/-any-attack-on-sovereign-nation-is-wrong-italian-defense-minister-on-us-strikes-on-cuba/4174599": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "‘Any attack on sovereign nation is wrong:’ Italian defense minister on US strikes on Cuba"
+  },
+  "https://www.newsweek.com/donald-trump-grants-chinas-greatest-wish-12887283": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Donald Trump Grants China’s Greatest Wish - Newsweek"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870321": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "DPP on Trump: Deeds not words - Taipei Times"
+  },
+  "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taipei alarmed after Trump describes Taiwan as part of China - ABC News"
+  },
+  "https://2paragraphs.com/2026/12/trumps-former-secretary-of-state-rejects-his-taiwan-claim-that-fundamentally-is-not-true/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump’s Former Secretary of State Rejects His Taiwan Claim: “That Fundamentally Is Not True”"
+  },
+  "https://www.br.az/politics/142025/pekin-oboznachil-krasnuyu-liniyu-v-otnosheniyah-s-tayvanem/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Пекин обозначил красную линию в отношениях с Тайванем"
+  },
+  "https://fakti.bg/world/1115694-tramp-predizvika-bezpokoistvo-v-taivan-s-iznenadvashto-izkazvane-za-statuta-na-ostrova": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Тръмп разтревожи Тайпе с думите, че Тайван е Китай"
+  },
+  "https://www.huffingtonpost.co.uk/entry/trump-cuba-rules-based-order-usa_uk_6b3364a6e4b01dd576d7a92f": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump’s Cuba Attack Another Step Toward Destroying Rules-Based Order US Created | HuffPost UK Politics"
+  },
+  "https://www.dailypress.net/opinion/local-columns/2026/12/trumps-mental-decline-is-a-national-security-issue/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump’s mental decline is a national security issue - Daily Press"
+  },
+  "https://www.dailymail.com/news/article-16399735/China-urges-Trump-stop-military-action-Cuba-warns-heading-dangerous-path.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Russia accuses US of 'neo-colonialism' and warns Cuba bombing could spark migration crisis as nations condemn military actions at emergency UN meeting | Daily Mail Online"
+  },
+  "https://www.newsday.com/news/nation/taiwan-us-china-trump-remarks-ai-semiconductor-s83551": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan pushes back against Trump's repeated suggestions the island is part of China - Newsday"
+  },
+  "http://www.thejakartapost.com/world/2026/12/29/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 2,
+   "title": "Trump's remarks raise concerns in Taiwan over US policy shift - Asia & Pacific - The Jakarta Post"
+  },
+  "https://fortune.com/2026/12/29/tsmc-ai-capex-estimate-2027/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027 | Fortune"
+  },
+  "https://cyprus-mail.com/2026/12/29/trumps-taiwan-remarks-spark-alarm-in-taipei": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Trump’s Taiwan remarks spark alarm over US policy"
+  },
+  "https://westfaironline.com/real-estate/mixed-use-office-park-in-scarsdale-goes-for-8-5m/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Mixed-use office park in Scarsdale goes for $8.5M - Westfair Communications"
+  },
+  "https://www.inquirer.com/news/nation-world/us-cuba-attack-taiwan-china-trump-xi-spheres-influence-20261229.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "In the U.S. strike on Cuba, unsettling signals for Taiwan"
+  },
+  "https://cyprusnews.eu/cnn-kosmos/do-trumps-cuba-strikes-send-a-message-to-china-on-taiwan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Do Trumpâs Cuba strikes send a message to China on Taiwan? - CyprusNews.eu"
+  },
+  "https://www.asiaone.com/asia/taiwan-pushes-back-against-trumps-repeated-suggestions-island-part-china": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Taiwan pushes back against Trump's repeated suggestions the island is part of China, Asia News - AsiaOne"
   }
  }
 }
