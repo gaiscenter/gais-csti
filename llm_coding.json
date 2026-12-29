@@ -1,275 +1,31 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T23:36:41.597610",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T08:55:14.487110",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 132,
- "n_coded": 124,
- "n_relevant": 32,
+ "n_articles": 37,
+ "n_coded": 37,
+ "n_relevant": 7,
  "stats": {
-  "api_calls": 85,
+  "api_calls": 37,
   "api_failures": 0,
-  "unparseable": 8,
+  "unparseable": 0,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 927024,
-  "input_uncached": 15864,
+  "cache_read": 397296,
+  "input_uncached": 8482,
   "folded": 0
  },
  "articles": {
-  "http://www.shanghaisun.com/news/279529356/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 20,
-   "title": "Taiwan overtakes China as third-largest US import source for first time in 34 years"
-  },
-  "https://www.index.hr/vijesti/clanak/trump-opet-sugerirao-da-je-tajvan-dio-kine-oglasio-se-peking/2873479.aspx?index_tid=1272022&index_ref=naslovnica_vijesti_ostalo_d_0": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 20,
-   "title": "Trump opet sugerirao da je Tajvan dio Kine. Oglasio se Peking - Index.hr"
-  },
-  "https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 18,
-   "title": "Trump abandons pledge to sign chip bill, leaving China export curbs to take effect"
-  },
-  "https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 14,
-   "title": "Taiwan Overtakes China As Third-Largest US Import Source For First Time In 34 Years Amid AI Chip Demand Boom"
-  },
-  "https://www.gazetadopovo.com.br/mundo/china-reitera-que-adotara-contramedidas-se-lei-dos-eua-sobre-chips-entrar-em-vigor/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Trump diz que Taiwan faz parte da China e provoca reação do governo da ilha"
-  },
-  "https://frognews.bg/novini/silnite-pravoto-vazmojnite-posleditsi-taivan-prez-prizmata-kuba-ukraina.html": {
+  "https://www.mediafax.ro/externe/opozitia-din-taiwan-ii-cere-explicatii-presedintelui-dupa-ce-trump-a-descris-insula-ca-parte-a-chinei-23866904": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "Силните, правото и възможните последици: Тайван през призмата на Куба и Украйна | Frognews"
+   "title": "Opoziția din Taiwan îi cere explicații președintelui după ce Trump a descris insula ca parte a Chinei"
   },
-  "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Donald Trump Taiwan China: Trump calls Taiwan part of China in social media post - The Economic Times"
-  },
-  "https://www.sozcu.com.tr/abd-baskani-nin-gizli-yazisi-ortaya-cikti-3-dunya-savasi-na-sebep-olacak-p394205": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "ABD Başkanı'nın gizli yazısı ortaya çıktı: '3. Dünya Savaşı'na sebep olacak' - Sözcü"
-  },
-  "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 10,
-   "title": "Just a moment..."
-  },
-  "https://www.koreatimes.com/article/11636988": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "“3차대전 벌어질 수도” 中반발에 칩통제법 서명서 물러선 트럼프"
-  },
-  "https://www.delo.si/novice/svet/trump-ne-bo-podpisal-zakona-o-strozjih-omejitvah-izvoza-cipov": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Trump ne bo podpisal zakona o strožjih omejitvah izvoza čipov"
-  },
-  "https://www.zerohedge.com/geopolitical/taiwan-fires-back-trump-over-erroneous-remarks-saying-island-belongs-china": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Taiwan Fires Back At Trump Over 'Erroneous Remarks' Saying Island Belongs To China | ZeroHedge"
-  },
-  "https://www.antena3.ro/externe/trump-numeste-taiwanul-parte-a-chinei-intr-o-postare-pe-retelele-sociale-816329.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Trump numește Taiwanul parte a Chinei, într-o postare pe rețelele sociale | Antena 3 CNN"
-  },
-  "https://www.dw.com/sr/sad-i-kina-2027-najbolji-neprijatelji/a-80289679": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "SAD i Kina 2027: krhko prijateljstvo"
-  },
-  "https://www.index.hr/vijesti/clanak/trump-ponovno-sugerirao-da-je-tajvan-dio-kine-oglasio-se-tajvan/2873258.aspx": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Trump ponovno sugerirao da je Tajvan dio Kine. Oglasio se Tajvan - Index.hr"
-  },
-  "https://zyrtare.net/2026/12/shtepia-e-bardhe-paralajmeron-republikanet-ligji-per-cipat-e-ben-sulmin-ndaj-tajvanit-te-pashmangshem/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "ShtÃ«pia e BardhÃ« paralajmÃ«ron republikanÃ«t: Ligji pÃ«r Ã§ipat e bÃ«n sulmin ndaj Tajvanit tÃ« pashmangshÃ«m - Zyrtare.net"
-  },
-  "https://bravenewcoin.com/insights/nvidia-in-focus-as-trump-allows-new-china-ai-chip-export-restrictions": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Nvidia in Focus as Trump Allows New China AI Chip Export Restrictions"
-  },
-  "https://www.dw.com/id/trump-tolak-tanda-tangani-ruu-pembatasan-ekspor-cip-ke-cina/a-80303662": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Trump Tak Teken RUU Pembatasan Ekspor Cip ke Cina"
-  },
-  "https://www.theglobeandmail.com/opinion/letters/article-canada-meddling-in-china-internal-affairs-being-needlessly-provocative/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Letters to the editor, Dec. 28: ‘Canada is meddling in China’s internal affairs and being needlessly provocative’  - The Globe and Mail"
-  },
-  "https://www.lavanguardia.com/internacional/20261228/11718042/trump-afirma-taiwan-forma-parte-china.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Trump afirma que Taiwán forma parte de China"
-  },
-  "https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Білий дім фактично визнав Тайвань частиною Китаю – Axios - Главком"
-  },
-  "https://www.infomoney.com.br/mundo/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Trump se refere a Taiwan como parte da China em publicação nas redes sociais"
-  },
-  "https://www.ibtimes.com/trump-warns-ai-chip-restrictions-china-world-war-three-3811340": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "Trump Warns Tighter Chip Controls With China Might Lead To World War III: Report | IBTimes"
-  },
-  "https://www.ddaily.co.kr:443/page/view/2026122812323553257": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 10,
-   "title": "GS25 내년 음료 승부수는?… “커피 말고 밀크티, 탄산 대신 웰니스” - 디지털데일리"
-  },
-  "https://www.ibtimes.com/taiwan-rebukes-trump-over-china-comments-chip-restrictions-3811329": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "economic",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 10,
-   "title": "Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' | IBTimes"
-  },
-  "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 8,
-   "title": "Trump’s remarks on Taiwan hint at major policy change | Honolulu Star-Advertiser"
-  },
-  "https://cyprusnews.eu/strategist/i-taivan-apanta-ston-trab-gia-tin-kyriarchia-kai-ti-synergasia-sta-tsip/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Î Î¤Î±ÏÎ²Î¬Î½ Î±ÏÎ±Î½ÏÎ¬ ÏÏÎ¿Î½ Î¤ÏÎ±Î¼Ï Î³Î¹Î± ÏÎ·Î½ ÎºÏÏÎ¹Î±ÏÏÎ¯Î± ÎºÎ±Î¹ ÏÎ· ÏÏÎ½ÎµÏÎ³Î±ÏÎ¯Î± ÏÏÎ± ÏÏÎ¹Ï - CyprusNews.eu"
-  },
-  "https://www.zurnal24.si/svet/trump-obrnil-plosco-zakona-o-cipih-za-kitajsko-ne-bo-podpisal-470556": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Trump obrnil ploščo: Zakona o čipih za Kitajsko ne bo podpisal - Žurnal24"
-  },
-  "https://politicalwire.com/2026/12/27/trump-warns-chip-bill-could-lead-to-world-war-iii/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Trump Warns Chip Bill Could Lead to World War III"
-  },
-  "https://www.ddaily.co.kr:443/page/view/2026122806441209488": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권은 안 써 자동 발효 가능성 - 디지털데일리"
-  },
-  "https://newsmonkey.be/taiwan-haalt-uit-naar-trump-na-uitspraken-over-chipverboden-en-chinese-invasie/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "economic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "Taiwan haalt uit naar Trump na uitspraken over chipverboden"
-  },
-  "https://mkd.mk/svet/belata-kukja-do-republikancite-kineski-napad-na-tajvan-kje-bide-neizbezhen/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Белата куќа до републиканците: Кинески напад на Тајван ќе биде неизбежен - МКД.МК"
-  },
-  "https://www.alternet.org/trump-chip-llegislation/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Trump’s leaked text blames Congress for potential China attack"
-  },
-  "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707": {
+  "https://www.bostonglobe.com/2026/12/28/nation/trump-policy-change-taiwan-china/": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
@@ -278,168 +34,97 @@
     "v5": "010",
     "conf": "high"
    },
-   "mentions": 8,
-   "title": "Trump calls Taiwan part of China and is met with pushback by the island"
+   "mentions": 10,
+   "title": "Trump’s remarks on Taiwan hint at major policy change"
   },
-  "https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101": {
+  "https://www.bjreview.com/World/202612/t20261217_800454142.html": {
    "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "economic",
-    "v5": "130",
-    "conf": "high"
+    "v1": "no"
    },
-   "mentions": 8,
-   "title": "Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law"
+   "mentions": 10,
+   "title": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability-- Beijing Review"
   },
-  "https://libnanews.com/taiwan-taipei-replique-a-la-formule-chine-taiwan-de-donald-trump/": {
+  "https://www.danas.rs/svet/sad-kina-zaostravanje-odnosa-2027/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Tokom 2026. godine Tramp i Si su se sastali čak četiri puta: SAD u 2027. idu na zaoštravanje odnosa sa Kinom, ovo su mogući razlozi - Svet - Dnevni list Danas"
+  },
+  "https://www.viva.co.id/berita/dunia/1953876-china-kecam-serangan-as-ke-kuba-hubungan-beijing-dan-washington-ikut-terancam": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "China Kecam Serangan AS ke Kuba, Hubungan Beijing dan Washington Ikut Terancam?"
+  },
+  "https://focustaiwan.tw:443/politics/202612290005": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
     "v4": "diplomatic",
-    "v5": "110",
+    "v5": "010",
     "conf": "high"
    },
    "mentions": 8,
-   "title": "Taïwan : Taipei réplique à la formule « Chine (Taïwan) » de Donald Trump"
+   "title": "'Taiwan is Taiwan,' Lai, Cho reiterate after Trump says it is part of China - Focus Taiwan"
   },
-  "https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 8,
-   "title": "Trump's Taiwan U-Turn? Why His ‘China (Taiwan!)’ Remark Matters | Outlook India"
-  },
-  "https://www.telemundo40.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2566538/": {
+  "https://www.newsweek.com/cuba-attack-china-taiwan-russia-ukraine-trump-12885350": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Trump no firma medida que controla exportación de chips de Nvidia – Telemundo McAllen (40)"
+   "title": "What Trump’s Cuba Attack Tells China About Taiwan and Russia About Ukraine - Newsweek"
   },
-  "https://rtcg.me/vijesti/dw/917679/sad-i-kina-2027-najbolji-neprijatelji.html": {
+  "https://www.ibtimes.com/trump-china-ai-chip-restrictions-law-3811336": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "SAD i Kina 2027: Najbolji neprijatelji :: DW :: RTCG - Radio Televizija Crne Gore - Nacionalni javni servis"
+   "title": "Trump Warns of Impact of Chip Bill on China Relations as Beijing Reportedly Considers Countermeasures | IBTimes"
   },
-  "https://www.irishtimes.com/world/2026/12/28/could-an-ai-chip-law-start-a-war-over-taiwan/": {
+  "https://www.theage.com.au/world/asia/trump-s-remarks-on-taiwan-hint-at-major-policy-change-20261229-p61p4j.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "Could an AI chip law start a war over Taiwan? – The Irish Times"
+   "title": "Trump’s remarks on Taiwan hint at major policy change"
   },
-  "https://www.ibtimes.co.uk/taiwan-rejects-trump-china-description-ai-chip-dispute-1841256": {
+  "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/trump-s-taiwan-remarks-raise-concerns-over-us-policy-shift": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Trump’s remarks raise concerns in Taiwan over US policy shift - Internazionale"
+  },
+  "https://www.brisbanetimes.com.au/world/asia/trump-s-remarks-on-taiwan-hint-at-major-policy-change-20261229-p61p4j.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Trump’s remarks on Taiwan hint at major policy change"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870285": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
-    "v4": "economic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 8,
-   "title": "'Taiwan Is Taiwan': Taipei Pushes Back After Trump Links Island to China in AI Chip Bill Dispute | IBTimes UK"
-  },
-  "https://www.lopinion.fr/international/frappes-a-cuba-pourquoi-xi-jinping-nen-profitera-pas-pour-attaquer-taiwan": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Frappes à Cuba : pourquoi la Chine n'en profitera pas pour attaquer Taïwan - l'Opinion"
-  },
-  "https://www.telemundo52.com/noticias/eeuu/trump-no-firmara-controles-exportaciones/2929776/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 8,
-   "title": "Trump no firma medida que controla exportación de chips de Nvidia – Telemundo 52"
-  },
-  "https://www.taipeitimes.com/News/biz/archives/2026/12/29/2003870236": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "‘Silicon shield’ will hold: Stan Shih - Taipei Times"
-  },
-  "https://www.tanea.gr/2026/12/27/world/axios-o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "Axios: Ο Τραμπ προειδοποιεί για Γ' Παγκόσμιο Πόλεμο με φόντο τα μικροτσίπ"
-  },
-  "https://news.az/news/trumps-comments-on-taiwan-stir-debate-over-us-china-relations": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "Trump’s comments on Taiwan stir debate over US-China relations | News.az"
-  },
-  "https://yalibnan.com/2026/12/28/trump-refuses-to-sign-chip-bill-warns-it-could-lead-to-world-war-iii-axios/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "Trump refuses to sign chip bill, warns it could lead to World War III, Axios – Ya Libnan"
-  },
-  "https://yalibnan.com/2026/12/28/has-trumps-attack-on-cuba-opened-the-door-for-xi-to-invade-taiwan/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "Has Trump’s attack on Cuba opened the door for Xi to invade Taiwan? – Ya Libnan"
-  },
-  "https://www.borsaitaliana.it/borsa/notizie/radiocor/finanza/dettaglio/morning-note-economia-e-finanza-dai-giornali-esteri-nRC_28122026_0948_138895643.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 7,
-   "title": "Morning note: economia e finanza dai giornali esteri - Borsa Italiana"
-  },
-  "https://www.ynet.co.il/digital/technews/article/s18to51mml": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 7,
-   "title": "טראמפ מזהיר: מלחמת השבבים עלולה להצית מלחמת עולם שלישית"
-  },
-  "https://www.administradores.com.br/noticias/trump-diz-que-taiwan-e-parte-da-china-e-governo-da-ilha-reage-a-declaracao": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
     "v4": "diplomatic",
     "v5": "010",
     "conf": "high"
    },
-   "mentions": 6,
-   "title": "Trump diz que Taiwan é parte da China e governo da ilha reage à declaração | Administradores"
+   "mentions": 8,
+   "title": "Lai says ‘Taiwan is Taiwan’ after Trump claims - Taipei Times"
   },
-  "https://www.pakistantoday.com.pk/2026/12/28/trump-describes-taiwan-as-part-of-china-drawing-criticism-from-taipei": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "Trump describes Taiwan as part of China, drawing criticism f - Pakistan Today"
-  },
-  "https://www.linternaute.com/actualite/depeches/11338607-taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise/": {
+  "https://news.az/news/which-wars-could-break-out-in-2027-and-where-are-the-greatest-risks-of-escalation": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 6,
-   "title": "Taïwan rejette des propos attribués à Trump sur une potentielle invasion chinoise"
+   "mentions": 7,
+   "title": "Which wars could break out in 2027, and where are the greatest risks of escalation? | News.az"
   },
-  "https://www.manilatimes.net/2026/12/29/world/asia-oceania/taiwan-slams-trumps-remarks-on-china-invasion/2498139": {
+  "https://www.morungexpress.com/taiwan-rebukes-trump-over-made-in-china-remark": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
@@ -449,474 +134,133 @@
     "conf": "high"
    },
    "mentions": 6,
-   "title": "Taiwan slams Trump’s ‘remarks’ on China invasion | The Manila Times"
+   "title": "Taiwan rebukes Trump over 'Made in China' remark | MorungExpress | morungexpress.com"
   },
-  "https://2paragraphs.com/2026/12/trump-tells-gop-lawmakers-taiwan-is-part-of-china-whether-you-like-it-or-not-republican-warns-u-s-looks-weak/": {
+  "https://www.lequotidien.lu/economie/trump-redoute-un-affrontement-avec-pekin/1694092": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Trump Tells GOP Lawmakers Taiwan Is Part of China “Whether You Like It or Not” — Republican Warns U.S. Looks Weak"
+   "title": "Trump redoute un affrontement avec Pékin"
   },
-  "https://www.dhnet.be/actu/edito/2026/12/28/venezuela-iran-cuba-la-loi-du-plus-fort-selon-trump-saison-3-BKCTTUODDJG75KGUE7OTQGZYGA/": {
+  "https://www.newspim.com/news/view/20261229000285": {
    "tags": {
     "v1": "no"
    },
    "mentions": 6,
-   "title": "Venezuela, Iran, Cuba : la loi du plus fort selon Trump, saison 3 - La DH/Les Sports+"
+   "title": "美 쿠바 공습에 중국이 불안할까, 대만이 더 불안할까"
   },
-  "https://www.tomshardware.com/tech-industry/taiwan-pulls-47-rooftop-satellite-antennas-over-china-missile-fears-stations-were-within-20-kilometers-of-about-70-military-bases": {
+  "https://news.webindia123.com/news/Articles/World/20261229/4537841.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "China takes every advantage in 2026"
+  },
+  "https://www.jpost.com:443/american-politics/article-919642": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Donald Trump raises alarms in Taipei over possible Washington policy shift | The Jerusalem Post"
+  },
+  "https://www.internazionale.it/ultime-notizie-reuters/2026/12/29/china-says-it-opposes-us-action-against-cuba": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "China condemns US strike on Cuba but hails steady ties with Washington - Internazionale"
+  },
+  "https://jang.com.pk/news/1646059": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "امریکا نے کیوبا کے خلاف طاقت کا من مانا استعمال کیا: چینی وزیرِ خارجہ"
+  },
+  "https://www.nbcphiladelphia.com/news/national-international/trump-calls-taiwan-part-china/4518298/": {
    "tags": {
     "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "Taiwan pulls 47 rooftop satellite antennas over China missile fears — stations were within 20 kilometers of about 70 military bases | Tom's Hardware"
-  },
-  "https://www.thehindu.com/news/top-news-of-the-day-sheikh-hasina-denied-entry-into-bangladesh-us-hit-military-targets-in-cuba-and-more/article71865164.ece": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 6,
-   "title": "The Hindu's Top news of the day for December 28, 2026 - The Hindu"
-  },
-  "https://www.arabnews.com/world/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion-3018000": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 6,
-   "title": "Just a moment..."
-  },
-  "https://www.lalibre.be/international/asie/2026/12/28/taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise-N7XGCZPWPZH67H5XJ5WD5GSQAY/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "\"Pourquoi vouloir chercher une querelle qui pourrait déboucher sur une troisième guerre mondiale?\": des propos attribués à Trump font bondir  - La Libre"
-  },
-  "https://ziare.com/sua/caramitru-vede-atacarea-cubei-greseala-majora-2056126": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Andrei Caramitru vede atacarea Cubei de către Statele Unite ca o greșeală majoră. ''Așa ceva nu se poate, nu există, decât dacă vrei să distrugi SUA''"
-  },
-  "https://www.hd.se/varlden/usa-s-angrepp-kan-utnyttjas-av-kina-och-ryssland/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "USA:s angrepp kan utnyttjas av Kina och Ryssland – HD"
-  },
-  "https://www.dnews.gr/eidhseis/kosmos/630736/o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "economic",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 6,
-   "title": "Ο Τραμπ προειδοποιεί για «Γ' Παγκόσμιο Πόλεμο» με φόντο τα μικροτσίπ: «Η Κίνα θα επιτεθεί στην Ταϊβάν» - Dnews"
-  },
-  "https://www.forbes.ro/trump-afirma-ca-taiwanul-face-parte-din-china-contrazicand-pozitia-traditionala-a-sua-539466": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
+    "v2": "USA",
     "v3": "threat",
     "v4": "diplomatic",
     "v5": "010",
     "conf": "high"
    },
-   "mentions": 6,
-   "title": "Trump afirmă că Taiwanul face parte din China, contrazicând poziția tradițională a SUA - Forbes.ro"
+   "mentions": 5,
+   "title": "Trump calls Taiwan part of China, and is met with pushback – NBC10 Philadelphia"
   },
-  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/29/2003870264": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Honduras could restore diplomatic ties with Taiwan next year, legislator says - Taipei Times"
-  },
-  "https://www.inewsgr.com/500/o-trab-den-ypografei-ton-nomo-gia-ta-chips-AI-alla-tha-ischysei.htm": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Ο Τραμπ δεν υπογράφει τον νόμο για τα chips AI, αλλά θα ισχύσει - o trab den ypografei ton nomo gia ta chips AI, alla tha ischysei"
-  },
-  "https://24tv.ua/geopolitics/konflikt-kitayu-tayvani-tramp-poperediv-pro-zagrozu-napadu-ostriv_n3234119": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Конфлікт Китаю і Тайвані - Трамп попередив про загрозу нападу на острів через законопроєкт"
-  },
-  "https://www.larepubliquedespyrenees.fr:443/societe/afp/donald-trump-juge-la-loi-de-restriction-des-exportations-de-puces-extremement-dangereuse-32045341.php": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 6,
-   "title": "Donald Trump juge la loi de restriction des exportations de puces \"extrêmement dangereuse\" - La République des Pyrénées.fr"
-  },
-  "https://www.eurasiareview.com/28122026-the-next-war-may-be-closer-than-we-think-analysis/": {
+  "https://www.oann.com/newsroom/taiwan-dismantles-47-satellite-positioning-antennas-over-suspected-china-links/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
-   "title": "The Next War May Be Closer Than We Think - Analysis - Eurasia Review"
+   "title": "Taiwan dismantles 47 satellite positioning antennas over suspected China links"
   },
-  "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/": {
+  "https://www.newsbomb.gr/kosmos/story/1786244/apo-tin-koyva-eos-tin-taivan-i-nea-taktiki-kai-i-geografia-tis-eksousias-tou-tramp": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
-   "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature | Fortune"
+   "title": "Από την Κούβα έως την Ταϊβάν: Η νέα τακτική και η γεωγραφία της εξουσίας του Τραμπ - Newsbomb"
   },
-  "https://www.globaltimes.cn/page/202612/1377023.shtml": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Trumpâs repeated references to Taiwan as part of China driven by political calculations but deal fresh blow to DPP authorities: experts - Global Times"
-  },
-  "https://www.dailymail.com/opinion/uk/article-16397583/Trump-Cuba-senile-hostages-war.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Americans taken hostage, an attack on Taiwan: Why the blowback from Trump's half-cocked hit on Cuba could be disastrous for the world, by MARK ALMOND | Daily Mail Online"
-  },
-  "https://www.latintimes.com/taiwan-honduras-relations-asfura-china-ties-603482": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 5,
-   "title": "Taiwan Signals Openness to Renewing Ties With Honduras as Shrimp Losses Fuel Push"
-  },
-  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/": {
+  "http://dailyreckoning.com/post/chinas-monopoly-vs-trumps-cards": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ | TechCrunch"
+   "title": "China’s Monopoly vs. Trump’s Cards | Daily Reckoning"
   },
-  "https://punchng.com/taiwan-rejects-trumps-claim-of-imminent-chinese-invasion/": {
+  "https://econotimes.com/Gordon-Chang-Says-Trump-Taiwan-Remarks-Weakened-Deterrence-1790325": {
    "tags": {
     "v1": "no"
    },
    "mentions": 4,
-   "title": "Taiwan rejects Trump claim of imminent Chinese invasion"
+   "title": "Gordon Chang Says Trump Taiwan Remarks Weakened Deterrence | EconoTimes"
   },
-  "https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "США та Китай: Трамп попередив про ризик Третьої світової війни"
-  },
-  "https://www.moneycontrol.com/world/trump-calls-taiwan-part-of-china-warns-us-ai-chip-curbs-could-spark-world-war-iii-article-14112213.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "Trump calls Taiwan part of China, warns US AI chip curbs could spark 'World War III'"
-  },
-  "https://www.sigmalive.com/news/international/1343500/tramp-apokalese-tin-taivan-tmima-tis-kinas-antidraseis-stin-taipei": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "Τραμπ: Αποκάλεσε την Ταϊβάν τμήμα της Κίνας – Αντιδράσεις στην Ταϊπέι - Sigmalive"
-  },
-  "https://www.dailysabah.com/business/economy/trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 4,
-   "title": "Trump won't sign China AI chip bill but will let it become law | Daily Sabah"
-  },
-  "https://www.myjoyonline.com/trump-calls-taiwan-part-of-china-in-social-media-post/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "Trump calls Taiwan part of China in social media post - MyJoyOnline"
-  },
-  "https://makfax.com.mk/svet/tramp-povtorno-sugerira-deka-tajvan-e-del-od-kina-peking-mu-odgovori/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 4,
-   "title": "Трамп повторно сугерира дека Тајван е дел од Кина, Пекинг му одговори"
-  },
-  "https://libnanews.com/beyrouth-aoun-defend-lautorite-de-letat-cuba-rompt-avec-washington-lessentiel-du-28-decembre-a-18-h/": {
+  "https://www.thealpenanews.com/opinion/editorials-and-columns/2026/12/trumps-mental-decline-is-a-national-security-issue-2/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 3,
-   "title": "Beyrouth : Aoun défend l’autorité de l’État, Cuba rompt avec Washington | L’essentiel du 28 décembre à 18 h"
-  },
-  "https://www.businesstoday.in/world/story/prc-never-ruled-taiwan-taipei-rejects-trumps-claim-that-island-is-part-of-china-575969-2026-12-28": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "response",
-    "v4": "diplomatic",
-    "v5": "110",
-    "conf": "high"
-   },
-   "mentions": 3,
-   "title": "'PRC never ruled Taiwan': Taipei rejects Trump’s claim that island is part of China - BusinessToday"
-  },
-  "https://www.prokerala.com/news/articles/a1854350.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "Trump warns chip curbs could spark World War III"
-  },
-  "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "Trump refuses to sign the AI chip bill but will let it become law"
-  },
-  "https://news.webindia123.com/news/Articles/World/20261228/4537560.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 3,
-   "title": "Taiwan removes 47 China-linked satellite devices, citing national security threats"
-  },
-  "https://www.klcc.org/npr-news/2026-12-28/war-weary-americans-grow-less-willing-to-defend-taiwan-against-a-possible-chinese-attack": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 3,
-   "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack"
-  },
-  "https://www.nbclosangeles.com/news/national-international/trump-calls-taiwan-part-china/3986855/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Trump calls Taiwan part of China, and is met with pushback – NBC Los Angeles"
-  },
-  "https://www.nbcnewyork.com/news/national-international/trump-calls-taiwan-part-china/6589282/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Trump calls Taiwan part of China, and is met with pushback – NBC New York"
-  },
-  "https://www.nbcsandiego.com/news/national-international/trump-calls-taiwan-part-china/4118730/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Trump calls Taiwan part of China, and is met with pushback – NBC 7 San Diego"
-  },
-  "https://www.nbcconnecticut.com/news/national-international/trump-calls-taiwan-part-china/3809269/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Trump calls Taiwan part of China, and is met with pushback – NBC Connecticut"
-  },
-  "https://newsroomamerica.com/a/YpnjmD3fw4U46VFQXkc7UXvbxpx/trump_warned_cuba_would_face_a_crippling_devastating_and_overwhelming_attack_if_it_retaliates_as_governments_around_the_world_condemned_the_operation.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Trump Says U.S. Precision Strike on Cuba Destroyed Drone and Missile Program — newsroomamerica.com"
-  },
-  "https://el-balad.com/17080562": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Taiwan rejects Trump claim it is part of China over chip bill"
-  },
-  "https://www.rawstory.com/trump-china-2678865816/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "'Absolutely appalling': Shock as Trump blurts out belligerent 'nonsense' on China threats - Raw Story"
-  },
-  "https://www.martinique.franceantilles.fr/actualite/international/taiwan-rejette-des-propos-attribues-a-trump-sur-une-potentielle-invasion-chinoise-1104414.php": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Taïwan rejette des propos attribués à Trump sur une potentielle invasion chinoise"
-  },
-  "https://www.tf1info.fr/international/restriction-des-exportations-de-puces-donald-trump-juge-la-loi-extremement-dangereuse-mais-la-laissera-entrer-en-vigueur-2485129.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Restriction des exportations de puces : Donald Trump juge la loi \"extrêmement dangereuse\" mais la laissera entrer en vigueur | TF1 Info"
-  },
-  "https://www.almontasaf.net/news156300.html": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "response",
-    "v4": "economic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "ترامب يحذر من حرب عالمية ثالثة بسبب قيود تصدير الرقائق إلى الصين | المنتصف نت"
-  },
-  "https://unn.ua/news/tramp-poperedyv-pro-nemynuchu-viinu-mizh-kytaiem-i-taivanem-cherez-zakonoproiekt-konhresu-ssha-axios": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "economic",
-    "v5": "130",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Трамп попередив про неминучу війну між Китаєм і Тайванем через законопроєкт Конгресу США – Axios | УНН"
-  },
-  "https://jowhar.com/trump-says-he-wont-sign-chip-bill-but-will-let-it-proceed/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Trump Says He Won’t Sign Chip Bill, But Will Let It Proceed - Jowhar News Leader | Somali News"
-  },
-  "https://www.theepochtimes.com/china/taiwan-criticizes-chinas-maritime-operations-in-waters-east-of-island-6141720": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
-   },
-   "mentions": 2,
-   "title": "Taiwan Criticizes China’s Maritime Operations in Waters East of Island | The Epoch Times"
-  },
-  "https://argumenti.ru/politics/axios-tramp-prizval-respublikancev-zablokirovat-zakonoproekt-ob-ogranichenii-1019197": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Axios: Трамп призвал республиканцев заблокировать законопроект об ограничении поставок полупроводников в КНР - Аргументы Недели"
-  },
-  "https://theconservativetreehouse.com/blog/2026/12/27/president-trumps-decision-not-to-sign-export-control-act-puts-chinese-rare-earth-mineral-retaliation-squarely-on-shoulders-of-congress/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "President Trump's Decision Not to Sign Export Control Act Puts Chinese \"Rare Earth Mineral\" Retaliation Squarely on Shoulders of Congress - The Last Refuge"
-  },
-  "https://www.aol.co.uk/articles/donald-trump-issues-ww3-warning-090000000.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Donald Trump issues WW3 warning as he calls emergency meeting - AOL"
-  },
-  "https://article.wn.com/view/2026/12/28/Trump_calls_Taiwan_part_of_China_while_rejecting_US_chip_exp/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Trump calls Taiwan part of China while rejecting US chip export bill: 'So bad and dangerous' - Worldnews.com"
-  },
-  "https://www.liputan6.com/bisnis/read/8361314/uu-ekspor-chip-ai-ke-china-berlaku-tanpa-tanda-tangan-trump": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "UU Ekspor Chip AI ke China Berlaku Tanpa Tanda Tangan Trump"
-  },
-  "https://www.thealpenanews.com/opinion/editorials-and-columns/2026/12/trumps-mental-decline-is-a-national-security-issue/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
    "title": "Trump’s mental decline is a national security issue - The Alpena News"
   },
-  "http://www.taiwansun.com/news/279529605/taiwan-removes-47-china-linked-satellite-devices-citing-national-security-threats": {
+  "https://www.ijpr.org/npr-news/2026-12-28/war-weary-americans-grow-less-willing-to-defend-taiwan-against-a-possible-chinese-attack": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack | Jefferson Public Radio"
+  },
+  "https://www.northerndailyleader.com.au/story/9415056/china-condemns-us-action-against-cuba/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "China condemns US action against Cuba | The Northern Daily Leader | Tamworth, NSW"
+  },
+  "https://vietnamnews.vn/economy/1806802/apec-2027-a-gateway-to-next-generation-investment.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "APEC 2027: A gateway to next-generation investment"
+  },
+  "https://www.sacurrent.com/news/texas-news/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Taiwan removes 47 China-linked satellite devices, citing national security threats"
+   "title": "Immigration crackdown undermines a $20 million bid to revive Texas fishery - San Antonio Current"
   },
-  "https://www.skaikritis.gr/trab-den-tha-ypograpsei-to-nomoschedio-gia-tis-exagoges-tsip-proeidopoiei-akomi-kai-gia-g%CE%84-pagkosmio-polemo/": {
+  "https://www.hindustantimes.com/ht-insight/international-affairs/china-demographic-decline-and-authoritarian-centralisation-101798048198650.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 2,
-   "title": "Τραμπ: Δεν θα υπογράψει το νομοσχέδιο για τις εξαγωγές τσιπ - Προειδοποιεί ακόμη και για Γ΄ Παγκόσμιο Πόλεμο"
+   "title": "China: Demographic decline and authoritarian centralisation | Hindustan Times"
   },
-  "https://www.rollingstone.com/politics/political-commentary/did-trump-just-trade-cuba-for-taiwan-strategy-1235684201/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Did Trump Just Trade Cuba for Taiwan?"
-  },
-  "https://www.nbcdfw.com/news/national-international/trump-calls-taiwan-part-china/4122402/": {
+  "https://www.thenews.com.pk/latest/1429482-alarm-bells-rise-in-taipei-after-president-donald-trumps-description-of-taiwan": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
@@ -925,126 +269,48 @@
     "v5": "010",
     "conf": "high"
    },
-   "mentions": 1,
-   "title": "Trump calls Taiwan part of China, and is met with pushback – NBC 5 Dallas-Fort Worth"
+   "mentions": 2,
+   "title": "Alarm bells rise in Taipei after President Donald Trump's description of Taiwan"
   },
-  "https://www.nbcchicago.com/news/national-international/trump-calls-taiwan-part-china/4033594/": {
+  "https://dunyanews.tv/en/World/990729-trumps-taiwan-remarks-raise-concerns-over-us-policy-shift": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump's Taiwan remarks raise concerns over US policy shift | Dunya News"
+  },
+  "https://www.watoday.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Semiconductors, soybeans and Taiwan: inside Trump’s U-turn on chip exports"
+  },
+  "https://www.yahoo.com/news/politics/articles/trumps-taiwan-remarks-raise-concerns-032837534.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Trump's remarks raise concerns in Taiwan over US policy shift"
+  },
+  "https://www.breitbart.com/asia/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/": {
    "tags": {
     "v1": "yes",
     "v2": "USA",
     "v3": "response",
     "v4": "diplomatic",
-    "v5": "010",
+    "v5": "110",
     "conf": "high"
    },
    "mentions": 1,
-   "title": "Trump calls Taiwan part of China, and is met with pushback – NBC Chicago"
+   "title": "Taiwan Challenges Trump After He Calls It Part of China in Post About Chips"
   },
-  "https://www.breitbart.com/tech/2026/12/28/singapore-files-charges-against-megaspeed-the-company-at-the-heart-of-jensen-huangs-china-spy-scandal/": {
+  "https://www.freemalaysiatoday.com/category/world/2026/12/29/trump-s-taiwan-remarks-raise-concerns-over-us-policy-shift": {
    "tags": {
     "v1": "no"
    },
    "mentions": 1,
-   "title": "Singapore Files Charges Against Megaspeed, the Company at the Heart of Jensen Huang's China Spy Scandal"
-  },
-  "https://www.dutchnews.nl/2026/12/trump-refuses-to-sign-chip-bill-hitting-asml-but-wont-block-it/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Trump refuses to sign chip bill hitting ASML, but won't block it - DutchNews.nl"
-  },
-  "http://www.thejakartapost.com/world/2026/12/28/taiwan-rejects-trumps-reported-remarks-on-chinese-invasion": {
-   "tags": {
-    "v1": "unjudgeable"
-   },
-   "mentions": 1,
-   "title": "Taiwan rejects Trump's reported remarks on Chinese invasion - Asia & Pacific - The Jakarta Post"
-  },
-  "https://tribune.com.pk/story/2647844/trump-calls-taiwan-part-of-china-in-social-media-post": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "Trump calls Taiwan part of China in social media post"
-  },
-  "https://www.lbc.co.uk/article/trump-calls-taiwan-part-of-china-in-social-media-post-5HjdpyZ_2/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "CHN",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "low"
-   },
-   "mentions": 1,
-   "title": "Trump calls Taiwan part of China in social media post | LBC"
-  },
-  "https://www.thepinknews.com/2026/12/28/trump-taiwan-part-of-china/": {
-   "tags": {
-    "v1": "yes",
-    "v2": "USA",
-    "v3": "threat",
-    "v4": "diplomatic",
-    "v5": "010",
-    "conf": "high"
-   },
-   "mentions": 1,
-   "title": "Trump calls Taiwan part of China in AI chips rant, and Taiwan hits back | PinkNews"
-  },
-  "https://telecom.economictimes.indiatimes.com/news/policy/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law/137095071": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Trump Chip Export Control Bill: Trump Won’t Sign Chip Export Control Bill but Will Let It Become Law, ETTelecom"
-  },
-  "https://nypost.com/2026/12/28/tech/trumps-china-comments-about-taiwan-chips-spark-policy-debate/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Trump's China comments about Taiwan chips spark policy debate"
-  },
-  "https://economictimes.indiatimes.com/opinion/et-commentary/india-must-move-beyond-being-a-customer-in-the-global-chip-war/articleshow/137118213.cms": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "India semiconductor industry: India must move beyond being a customer in the global chip war - The Economic Times"
-  },
-  "https://www.spokesman.com/stories/2026/dec/27/trump-will-not-sign-china-ai-chip-bill-but-will-le/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Trump will not sign China AI chip bill but will let it become law"
-  },
-  "https://www.ewn.co.za/2026/12/28/trump-says-he-wont-sign-chip-export-control-bill-but-will-allow-it-to-become-law": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Trump says he won't sign chip export control bill, but will allow it to become law"
-  },
-  "https://www.fnnews.com/news/202612281151377418": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "\"3차대전 벌어질 수도\" 中반발에 칩통제법 서명서 물러선 트럼프 [이석우의 글로벌 24] - 파이낸셜뉴스"
-  },
-  "https://www.newstribune.com/news/2026/dec/28/trump-calls-taiwan-part-of-china-in-social-media-post/": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 1,
-   "title": "Trump calls Taiwan part of China in social media post | Jefferson City News Tribune"
+   "title": "Trump’s Taiwan remarks raise concerns over US policy shift | FMT"
   }
  }
 }
