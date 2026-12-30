@@ -1,0 +1,425 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T08:43:11.238090",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 45,
+ "n_coded": 44,
+ "n_relevant": 19,
+ "stats": {
+  "api_calls": 45,
+  "api_failures": 0,
+  "unparseable": 1,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 485584,
+  "input_uncached": 7374,
+  "folded": 0
+ },
+ "articles": {
+  "https://focustaiwan.tw/politics/202612300011": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 20,
+   "title": "China developing military options to achieve Taiwan unification: Pentagon - Focus Taiwan"
+  },
+  "https://focustaiwan.tw:443/politics/202612300004": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 16,
+   "title": "Outgoing congresswoman highlights U.S. support for Taiwan after Trump remarks - Focus Taiwan"
+  },
+  "https://www.tribuneindia.com/news/world/chinas-support-for-pak-post-pahalgam-attack-undercut-effort-to-improve-relations-with-india-pentagon-report/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 15,
+   "title": "China's support for Pak post Pahalgam attack undercut effort to improve relations with India: Pentagon Report - The Tribune"
+  },
+  "https://english.news.cn/20261230/3843664888a94903a41b916e14b9f7a4/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "DPP's attempt to seek \"Taiwan independence\" with foreign support is wishful thinking: mainland spokesperson-Xinhua"
+  },
+  "http://eng.chinamil.com.cn/2025xb/V_251452/16508608.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "DPP's attempt to seek \"Taiwan independence\" with foreign support is wishful thinking: mainland spokesperson - China Military"
+  },
+  "https://executivedigest.sapo.pt/pentagono-alerta-para-avancos-chineses-na-preparacao-de-ataque-a-taiwan/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Pentágono alerta para avanços chineses na preparação de ataque a Taiwan"
+  },
+  "https://www.etoday.co.kr/news/view/2667017": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "트럼프의 ‘中 대만’ 발언에 쿠바 공습까지⋯대만 안보 불안 고조 [美 쿠바 공격] - 이투데이"
+  },
+  "https://www.index.hr/vijesti/clanak/kina-optuzila-tajvan-da-zbog-sada-ugrozava-vlastitu-industriju-cipova/2874166.aspx": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Kina optužila Tajvan da zbog SAD-a ugrožava vlastitu industriju čipova - Index.hr"
+  },
+  "https://www.in.gr/2026/12/30/world/i-epithesi-ton-ipa-stin-kouva-xarizei-epixeirimata-stin-kina-gia-tin-taivan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Η επίθεση των ΗΠΑ στην Κούβα, χαρίζει επιχειρήματα στην Κίνα για την Ταϊβάν | in.gr"
+  },
+  "https://www.insight.co.kr/news/587962": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "라이칭더 대만 총통 “대만은 대만”... 트럼프 ‘중국 일부’ 발언에 정면 반박"
+  },
+  "https://www.lavanguardia.com/internacional/20261230/11719284/china-taiwan-trump-quimera-independencia.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China dice que la independencia de Taiwán es una “quimera” tras las palabras de Trump"
+  },
+  "https://www.bursa.ro/dpa-pentagonul-china-isi-dezvolta-capacitatea-de-a-invada-taiwanul-chiar-si-in-cazul-unei-interventii-americane-81795169": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "dpa: Pentagonul - China îşi dezvoltă capacitatea de a invada Taiwanul chiar şi în cazul unei intervenţii americane"
+  },
+  "https://www.bursa.ro/reuters-china-acuza-taiwanul-ca-isi-sacrifica-interesele-industriei-de-cipuri-pentru-a-sprijini-sua-09595165": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Reuters: China acuză Taiwanul că îşi sacrifică interesele industriei de cipuri pentru a sprijini SUA"
+  },
+  "https://www.rtp.pt/noticias/mundo/pentagono-alerta-para-avancos-chineses-na-preparacao-de-ataque-a-taiwan_n1788508": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Pentágono alerta para avanços chineses na preparação de ataque a Taiwan"
+  },
+  "https://fr.euronews.com/2026/12/30/taiwan-est-taiwan-lile-replique-aux-declarations-de-trump-sur-son-appartenance-a-la-chine": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "« Taïwan est Taïwan » : l'île réplique aux déclarations de Trump sur son appartenance à la Chine | Euronews"
+  },
+  "https://ksevradio.com/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China blames Taiwan for betraying its own interests over US chip bill - KSEV Radio 700"
+  },
+  "http://www.indiagazette.com/news/279532808/china-support-for-pak-post-pahalgam-attack-undercut-effort-to-improve-relations-with-india-pentagon-report": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "China's support for Pak post Pahalgam attack undercut effort to improve relations with India: Pentagon Report"
+  },
+  "https://www.wsls.com/news/national/2026/12/29/two-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport"
+  },
+  "https://www.munhwa.com:443/article/11642318": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "힘으로 누르는 美… “中에 ‘대만 침공’ 빌미” | 문화일보"
+  },
+  "https://cedarnews.net/newstasks/1370013/2-taiwanese-military-jets-catch-fire-colliding/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson, Arizona International Airport"
+  },
+  "https://www.abc.com.py/internacionales/2026/12/30/el-pentagono-advierte-de-los-avances-militares-de-china-para-un-posible-ataque-a-taiwan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "El Pentágono advierte de los avances militares de China para un posible ataque a Taiwán - Mundo - ABC Color"
+  },
+  "https://www.freemalaysiatoday.com/category/business/2026/12/30/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China blames Taiwan for betraying its own interests over US chip bill | FMT"
+  },
+  "https://www.donga.com/news/article/all/20261230/135287706/2": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "트럼프 ‘대만은 中의 일부’ 취지 잇단 발언에 라이칭더 “대만해협 평화, 세계 안보와 직결”｜동아일보"
+  },
+  "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "AP News Summary at 1:44 a.m. EST | Nation/World | gazettextra.com"
+  },
+  "https://www.digi24.ro/stiri/externe/sua/atacul-sua-asupra-cubei-si-ecoul-in-asia-cum-ar-putea-beijingul-sa-foloseasca-strategia-lui-donald-trump-miza-taiwanului-4098801": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Atacul SUA asupra Cubei și ecoul în Asia: cum ar putea Beijingul să folosească strategia lui Donald Trump. Miza Taiwanului | Digi24"
+  },
+  "https://www.donga.com/news/Inter/article/all/20261230/135291394/1": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "美 쿠바 공습에 불안한 대만…中에 침공 명분 줄까 우려｜동아일보"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870345": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Police question gang members at CUPP ‘reunification’ event - Taipei Times"
+  },
+  "https://noticiassin.com/mundo/2026/12/30/taiwan-defiende-que-su-democracia-impulsa-la-industria-de-la-ia-2197790/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "TaiwÃ¡n defiende que su democracia impulsa la industria de la IA"
+  },
+  "https://www.tribuneindia.com/news/usa-news/2-taiwanese-military-jets-catch-fire-after-colliding-at-tucson-international-airport-in-us/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "2 Taiwanese military jets catch fire after colliding at Tucson International Airport in US - The Tribune"
+  },
+  "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Trump's Cuba Strike Raises Taiwan Questions"
+  },
+  "https://avenuemail.in/chip-diplomacy-heats-up-as-taiwan-counters-trump-remarks/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "economic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 4,
+   "title": "Chip diplomacy heats up as Taiwan counters Trump remarks"
+  },
+  "https://www.kosovarja-ks.com/en/2026/12/china-nears-completion-military-runway-disputed-south-china-sea/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "China nears completion of new military runway in disputed South China Sea - Kosovarja"
+  },
+  "https://www.freepressjournal.in/india/beijing-tried-to-mend-ties-with-india-but-backed-pakistan-in-aftermath-of-2025-pahalgam-attack-pentagon-report": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Beijing Tried To Mend Ties With India But Backed Pakistan In Aftermath Of 2025 Pahalgam Attack: Pentagon Report"
+  },
+  "https://www.noise11.com/news/suki-ewers-mazzy-star-dies-20261230": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Suki Ewers Dies Aged 66, Mazzy Star Co-Founder — Noise11 Music News | News |"
+  },
+  "https://theshillongtimes.com/2026/12/30/world-watch-980/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 3,
+   "title": "World Watch | The Shillong Times"
+  },
+  "https://www.euronews.com/2026/12/30/lithuanias-china-reset-risks-coming-at-taiwans-expense": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Lithuania’s China reset risks coming at Taiwan’s expense  | Euronews"
+  },
+  "http://www.bignewsnetwork.com/news/279532852/china-calls-taiwan-independence-a-dead-end-warns-against-seeking-foreign-support-amid-tensions": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "China calls Taiwan independence a 'dead end', warns against seeking foreign support amid tensions"
+  },
+  "https://news.webindia123.com/news/Articles/World/20261230/4538360.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China's support for Pak post Pahalgam attack undercut effort to improve relations with India: Pentagon Report"
+  },
+  "https://whbl.com/2026/12/29/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "China blames Taiwan for betraying its own interests over US chip bill | 1330 & 101.5 WHBL"
+  },
+  "https://www.adn.com/nation-world/2026/12/29/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China - Anchorage Daily News"
+  },
+  "https://politicalwire.com/2026/12/29/pentagon-says-chinas-military-skills-advanced/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Pentagon Says China’s Military Skills Advanced"
+  },
+  "https://www.euronews.com/2026/12/30/taiwan-says-trumps-repeated-suggestions-the-island-is-part-of-china-hurt-chip-supply-chain": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "Taiwan says Trump's repeated suggestions the island is part of China hurt chip supply chain efforts | Euronews"
+  },
+  "https://www.breitbart.com/politics/2026/12/28/singapore-files-charges-against-megaspeed-the-company-at-the-heart-of-jensen-huangs-china-spy-scandal/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Singapore Files Charges Against Megaspeed, the Company at the Heart of Jensen Huang's China Spy Scandal"
+  },
+  "https://www.breitbart.com/politics/2026/12/28/taiwan-argues-back-after-trump-calls-it-part-of-china-in-post-opposing-export-controls-on-ai-chips/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "Taiwan Challenges Trump After He Calls It Part of China in Post About Chips"
+  }
+ }
+}
