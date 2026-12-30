@@ -1,20 +1,20 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T08:43:11.238090",
+ "generated_at": "2026-12-30T20:32:15.426765",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 45,
- "n_coded": 44,
- "n_relevant": 19,
+ "n_articles": 123,
+ "n_coded": 115,
+ "n_relevant": 42,
  "stats": {
-  "api_calls": 45,
+  "api_calls": 79,
   "api_failures": 0,
-  "unparseable": 1,
+  "unparseable": 8,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 485584,
-  "input_uncached": 7374,
+  "cache_read": 860808,
+  "input_uncached": 18219,
   "folded": 0
  },
  "articles": {
@@ -420,6 +420,618 @@
    },
    "mentions": 1,
    "title": "Taiwan Challenges Trump After He Calls It Part of China in Post About Chips"
+  },
+  "https://www.bankingnews.gr/diethni/articles/919930/geopolitikos-seismos-o-trump-chtypa-ten-kouba-kai-stelnei-menyma-sten-kina-gia-taiban-senario-anatropes-tou-21ou-aiona%20title=": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 20,
+   "title": "Γεωπολιτικός σεισμός: Ο Trump χτυπά την Κούβα και στέλνει μήνυμα στην Κίνα για την Ταϊβάν – Σενάριο … ανατροπής του 21ου αιώνα"
+  },
+  "https://www.bankingnews.gr/diethni/articles/919938/trump-strikes-cuba-and-sends-a-message-to-china-over-taiwan-a-21st-century-overthrow-scenario%20title=": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 16,
+   "title": "Trump strikes Cuba and sends a message to China over Taiwan - A 21st-century overthrow scenario"
+  },
+  "https://www.zerohedge.com/technology/50-thailand-asias-data-center-fire-sale-gets-price-tag-and-taiwans-server-makers-get": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "50% Off In Thailand: Asia's Data Center Fire Sale Gets A Price Tag, And Taiwan's Server Makers Get Stuck With The Servers | ZeroHedge"
+  },
+  "https://www.eltiempo.com/mundo/asia/el-pentagono-alerta-sobre-los-preparativos-militares-de-china-para-una-posible-invasion-de-taiwan-por-que-declaraciones-de-trump-elevan-la-tension-3612787": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "El Pentágono alerta sobre los preparativos militares de China para una posible invasión de Taiwán: ¿por qué declaraciones de Trump elevan la tensión?"
+  },
+  "https://vesti-ua.net/news/world/293718-udary-ssha-po-kube-slomali-tabu-v-the-telegraph-ocenili-riski-dlja-tajvanja.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Удары США по Кубе сломали табу: в The Telegraph оценили риски для Тайваня"
+  },
+  "https://www.walla.co.il:443/news/world/383968699": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "הפנטגון מזהיר: סין מגבירה את ההיערכות לפלישה לטייוואן ולעימות עם ארה\"ב | וואלה חדשות"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870349": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China continuing to prepare for potential Taiwan invasion: US report - Taipei Times"
+  },
+  "https://www.larazon.es/internacional/china-tilda-quimera-independencia-taiwan-palabras-trump-isla_202612306b34bf4eca3ee244ee0fd952.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China tilda de \"quimera\" la independencia de Taiwán, tras las palabras de Trump sobre la isla"
+  },
+  "https://www.naidunia.com/world-pentagon-2026-report-china-backing-of-pakistan-during-operation-sindoor-set-back-efforts-8487395": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "ऑपरेशन सिंदूर में पाकिस्तान का साथ चीन को पड़ा भारी, पेंटागन की रिपोर्ट में भारत-चीन रिश्तों पर बड़ा खुलासा"
+  },
+  "https://news.webindia123.com/news/Articles/World/20261230/4538664.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Xis control-driven policies weaken Chinas economy, fuel financial risks"
+  },
+  "https://www.stripes.com/theaters/asia_pacific/2026-12-30/china-russia-navy-miyako-tsushima-japan-drone-23900857.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Russian, Chinese navies, planes make year-end appearances near Okinawa and Taiwan | Stars and Stripes"
+  },
+  "https://www.15min.lt/naujiena/aktualu/pasaulis/pentagonas-augant-susirupinimui-del-taivano-kinija-pernai-didino-karinius-pajegumus-57-2839224": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Pentagonas: augant susirūpinimui dėl Taivano, Kinija pernai didino karinius pajėgumus | 15min.lt"
+  },
+  "https://www.hani.co.kr/arti/international/international_general/1294391.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "미국의 쿠바 공습, 대만에 번진 위기감…‘중국도 대만에 같은 조처 가능성’"
+  },
+  "http://www.bignewsnetwork.com/news/279533376/1st-ld-writethru-dpp-attempt-to-seek-taiwan-independence-with-foreign-support-is-wishful-thinking-mainland-spokesperson": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "1st LD-Writethru: DPP's attempt to seek \"Taiwan independence\" with foreign support is wishful thinking: mainland spokesperson"
+  },
+  "https://www.hani.co.kr/arti/international/america/1294365.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "미 국방부 보고서, ‘2027년 대만 침공 역량’ 삭제…트럼프 기조 맞물렸나"
+  },
+  "https://english.news.cn/20261230/df70eb53bed44327b8944f99e63f7ead/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "DPP's attempt to seek \"Taiwan independence\" with foreign support is wishful thinking: mainland spokesperson-Xinhua"
+  },
+  "http://www.philippinetimes.com/news/279533376/1st-ld-writethru-dpp-attempt-to-seek-taiwan-independence-with-foreign-support-is-wishful-thinking-mainland-spokesperson": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "1st LD-Writethru: DPP's attempt to seek \"Taiwan independence\" with foreign support is wishful thinking: mainland spokesperson"
+  },
+  "https://fr.euronews.com/2026/12/30/a-la-tete-de-lue-la-lituanie-face-au-casse-tete-chinois": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "À la tête de l’UE, la Lituanie face au casse-tête chinois | Euronews"
+  },
+  "https://www.unian.net/world/operaciya-ssha-protiv-kuby-mozhet-izmenit-raschety-kitaya-v-otnoshenii-tayvanya-chto-govoryat-analitiki-13607241.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Операция США против Кубы может изменить расчеты Китая в отношении Тайваня: что говорят аналитики"
+  },
+  "https://www.skai.gr/news/world/to-sxedio-eisvolis-tis-kinas-stin-taivan-kai-i-ektimisi-tou-pentagonou": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 9,
+   "title": "Η Κίνα προετοιμάζεται για εισβολή στην Ταϊβάν, λέει το Αμερικανικό Πεντάγωνο"
+  },
+  "https://english.news.cn/20261230/95e683ed23964ed8b0e5dcbcee9722f6/c.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Direct flights resume between mainland's Wuhan and Taiwan's Tainan-Xinhua"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/31/2003870363": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "EDITORIAL: Framing Chinese maritime moves - Taipei Times"
+  },
+  "https://www.morningstar.com/stocks/nvidias-role-ai-banker-faces-test-2027": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Nvidia’s Role as AI Banker Faces a Test in 2027 | Morningstar"
+  },
+  "https://www.ibtimes.co.uk/trump-supporter-warns-cuba-strike-could-threaten-taiwan-1841936": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Retired Air Force Vet Who Voted Trump Calls Cuba Strike a 'Pandora's Box' That Could Embolden China | IBTimes UK"
+  },
+  "https://www.aa.com.tr/tr/dunya/abdli-gazetenin-analistine-gore-trump-cinin-tayvana-olasi-saldirisinda-abd-mudahalesini-reddediyor/4175651": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "ABD'li gazetenin analistine göre Trump, Çin'in Tayvan'a olası saldırısında ABD müdahalesini reddediyor"
+  },
+  "https://biznes.interia.pl/gospodarka/news-chiny-oskarzaja-tajwan-w-sprawie-chipow-ai-w-tle-ustawa-trum,nId,23594339": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "USA chcą ograniczyć Chinom dostęp do chipów AI. Pekin ostrzega Tajwan - Biznes w INTERIA.PL"
+  },
+  "https://www.wnp.pl/bezpieczenstwo/grozne-ruchy-chiskiego-wojska-armia-ma-byc-gotowa-do-inwazji,1134306.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Groźne ruchy chiskiego wojska. Armia ma być gotowa do inwazji"
+  },
+  "https://www.vetogate.com/5801925": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "الصين تسيِّر دوريات في المياه الواقعة شرق تايوان"
+  },
+  "https://www.rtvusk.ba/clanak/analiza-jednog-slucaja-trump-rekao-da-je-sad-nemocan-u-slucaju-kineskog-napada-na-tajvan/20428": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "ANALIZA JEDNOG SLUČAJA: Trump rekao da je SAD nemoćan u slučaju kineskog napada na Tajvan - RTV USK"
+  },
+  "https://www.manilatimes.net/2026/12/31/opinion/columns/after-record-sleaze-marcos-may-well-bring-war/2499229": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "After record sleaze, Marcos may well bring war | The Manila Times"
+  },
+  "https://www.newsweek.com/china-uses-trump-taiwan-comment-to-issue-independence-warning-12894249": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China Uses Trump Taiwan Comment To Issue Independence Warning - Newsweek"
+  },
+  "https://www.kathimerini.gr/world/564684859/kina-enischyei-tis-stratiotikes-dynatotites-tis-me-fonto-tin-taivan-ti-apokalyptei-ekthesi-toy-pentagonoy/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Ενισχύεται στρατιωτικά, προετοιμάζεται για την Ταϊβάν – Τι αποκαλύπτει έκθεση του Πενταγώνου για την Κίνα | Η ΚΑΘΗΜΕΡΙΝΗ"
+  },
+  "https://unn.ua/ru/news/tramp-zayavil-chto-ssha-ne-smogut-pomoch-taivanyu-v-sluchae-vtorzheniya-kitaya-cnn": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Трамп заявил, что США не смогут помочь Тайваню в случае вторжения Китая — CNN | УНН"
+  },
+  "https://business24.ro/china/estimari-americane-buget-militar-china-depasire-cifra-1680311": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Estimările americane privind bugetul militar al Chinei depășesc cu mult cifra oficială"
+  },
+  "https://www.mundiario.com/internacional/trump-remueve-incertidumbre-taiwan-china-califica-independencia-quimera/20261230115229461411.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China califica la independencia de Taiwán de “quimera” tras palabras de Trump"
+  },
+  "https://www.independent.co.uk/news/world/americas/taiwanese-f16-jets-fire-crash-tucson-airport-arizona-b3109947.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Two Taiwanese F-16 jets catch fire after collision at Arizona airport | The Independent"
+  },
+  "https://www.inewsgr.com/27/pentagono-i-kina-chtizei-stratiotiki-obrela-eisvolis-gia-tin-taivan.htm": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 7,
+   "title": "Πεντάγωνο: Η Κίνα χτίζει στρατιωτική «ομπρέλα» εισβολής για την Ταϊβάν - pentagono: i kina chtizei stratiotiki «obrela» eisvolis gia tin taivan"
+  },
+  "https://24tv.ua/geopolitics/ru/tramp-nazval-tajvan-chastju-kitaja-na-ostrove-zajavili-o-posledstvijah-dlja-ssha_n3235915": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Трамп назвал Тайвань частью Китая – на острове заявили о последствиях для США"
+  },
+  "https://globalvoices.org/2026/12/30/piecing-taiwan-into-the-world-one-puzzle-at-a-time/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Piecing Taiwan into the world, one puzzle at a time · Global Voices"
+  },
+  "https://www.donga.com/news/Inter/article/all/20261231/135294620/2": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "쿠바 공습에 “中 침공 빌미” 불안감 커진 대만｜동아일보"
+  },
+  "https://adevarul.ro/stiri-externe/china/pentagonul-avertizeaza-china-isi-consolideaza-2582877.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Pentagonul avertizeazÄ: China Ã®Èi consolideazÄ rapid capacitÄÈile militare pentru o posibilÄ invazie a Taiwanului | adevarul.ro"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2026/12/31/2003870365": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "The NSP’s lesson from Indonesia - Taipei Times"
+  },
+  "https://nypost.com/2026/12/30/us-news/china-getting-firepower-necessary-for-taiwan-invasion-as-us-decline-emboldens-communists-pentagon/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "China getting firepower necessary for Taiwan invasion — as US ‘decline’ emboldens communists: Pentagon"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870377": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "DPP, KMT call for investigation of controversial CUPP - Taipei Times"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5688461": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "《TAIPEI TIMES》 DPP, KMT call for investigation of controversial CUPP - 焦點 - 自由時報電子報"
+  },
+  "https://www.shorouknews.com/columns/view.aspx?cdate=30122026&id=8df15f5e-5343-4c4a-bc35-856cc1df4e3a": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "من «خليج الخنازير» إلى ضربة هافانا.. هل يُكرّر ترامب التاريخ؟ - قضايا عالمية - \r\n        بوابة الشروق"
+  },
+  "https://ru.euronews.com/2026/12/30/litva-vozglavit-sovet-es-i-popytaetsya-pomiritsya-s-kitaem": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Литва возглавит Совет ЕС и попытается помириться с Китаем | Евронью́с"
+  },
+  "https://economictimes.indiatimes.com/news/international/world-news/china-calls-taiwan-independence-a-dead-end-warns-against-seeking-foreign-support-amid-tensions/articleshow/137158432.cms": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "China calls Taiwan independence a 'dead end', warns against seeking foreign support amid tensions - The Economic Times"
+  },
+  "https://www.bankingnews.gr/diethni/articles/919938/trump-strikes-cuba-and-sends-a-message-to-china-over-taiwan-a-21st-century-overthrow-scenario": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 6,
+   "title": "Trump strikes Cuba and sends a message to China over Taiwan - A 21st-century overthrow scenario"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870375": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "China’s economy weakening: report - Taipei Times"
+  },
+  "https://www.thegardenisland.com/2026/12/30/hawaii-news/hawaii-lawmakers-denounce-reckless-military-strike/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Hawaii lawmakers denounce ‘reckless’ military strike | The Garden Island"
+  },
+  "https://www.washingtonexaminer.com/opinion/editorials/4846538/trump-deference-china-american-security-risk/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Trump’s deference to China puts American security at risk"
+  },
+  "https://www.dialog.ua/world/tramp-rasskazal-o-bessilii-ssha-v-sluchae-napadeniya-kitaya-na.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Трамп рассказал о бессилии США в случае нападения Китая на Тайвань – СМИ  | Диалог.UA"
+  },
+  "https://www.indiablooms.com/world/trumps-cuba-strike-could-give-china-a-new-opening-in-its-taiwan-ambitions/details": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "How Trump’s Cuba strike could give China a new opening in its Taiwan ambitions | Indiablooms - First Portal on Digital News Management"
+  },
+  "https://www.gjsentinel.com/news/us/ap-news-summary-at-1-44-a-m-est/article_4ce73456-9a8d-528c-be28-ab17e53e3873.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "AP News Summary at 1:44 a.m. EST | U.S. | gjsentinel.com"
+  },
+  "https://isp.netscape.com:443/news/story/0001/20261230/6a35443f1cb5f7b9892418469c336147": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport - Netscape News"
+  },
+  "https://www.ghanamma.com/2026/12/30/taiwans-military-jets-collide-at-arizona-airport/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Taiwan’s military jets collide at Arizona airport – Ghanamma.com"
+  },
+  "https://www.oneindia.com/international/pentagon-flags-chinas-military-expansion-plans-around-india-names-pakistan-bangladesh-myanmar-8304389.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Pentagon Flags China's Military Expansion Plans Around India, Names Pakistan, Bangladesh, Myanmar & Sri Lanka - Oneindia News"
+  },
+  "https://news.bg/int-politics/voyna-za-tayvan-i-sblasak-sas-sasht-pentagonat-preduprezhdava-za-planovete-na-kitay.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Война за Тайван и сблъсък със САЩ? Пентагонът предупреждава за плановете на Китай - News.bg"
+  },
+  "https://www.livemint.com/companies/news/google-microsoft-and-meta-turn-away-from-nvidia-how-jensen-huangs-chip-empire-is-losing-its-grip-11798636694473.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Google, Microsoft and Meta turn away from Nvidia? How Jensen Huang's chip empire is losing its grip | Company Business News"
+  },
+  "https://www.taipeitimes.com/News/front/archives/2026/12/31/2003870379": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "China conducts naval, air patrols near Scarborough - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870360": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Nvidia secures approval for NT$1.5 billion office development - Taipei Times"
+  },
+  "https://gr.euronews.com/2026/12/30/lithuania-etoimazetai-gia-tin-proedria-tou-euco-me-tin-china-sto-epikentro": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Η Λιθουανία ετοιμάζεται για την προεδρία του Συμβουλίου της ΕΕ με φόντο κρίσιμες συζητήσεις για την Κίνα | Euronews"
+  },
+  "https://www.publico.es/internacional/asia/pentagono-advierte-avances-militares-china-posible-ataque-taiwan.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "El Pentágono advierte de los avances militares de China para un posible ataque a Taiwán | Público"
+  },
+  "https://www.theboneonline.com/news/trending/2-taiwanese-military-jets-catch-fire-after-ground-collision-tucson-airport/WLHXZNP7DREANHK3S4YJZDLPRQ/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "2 Taiwanese military jets catch fire after ground collision at Tucson airport – 102.5 The Bone"
+  },
+  "https://2paragraphs.com/2026/12/josh-rogin-says-trump-told-him-u-s-was-too-far-away-to-defend-taiwan-mark-levin-this-then-is-serious-trouble/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Josh Rogin Says Trump Told Him U.S. Was “Too Far Away” to Defend Taiwan — Mark Levin: “This Then Is Serious Trouble”"
+  },
+  "https://www.nbcconnecticut.com/news/national-international/taiwanese-military-jets-collide-tucson/3809747/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "2 Taiwanese military jets catch fire on the ground in Tucson – NBC Connecticut"
+  },
+  "https://www.nbcphiladelphia.com/news/national-international/taiwanese-military-jets-collide-tucson/4519119/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "2 Taiwanese military jets catch fire on the ground in Tucson – NBC10 Philadelphia"
+  },
+  "https://www.nbcdfw.com/news/national-international/taiwanese-military-jets-collide-tucson/4123056/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "2 Taiwanese military jets catch fire on the ground in Tucson – NBC 5 Dallas-Fort Worth"
+  },
+  "https://www.nbcnewyork.com/news/national-international/taiwanese-military-jets-collide-tucson/6589887/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "2 Taiwanese military jets catch fire on the ground in Tucson – NBC New York"
+  },
+  "https://www.thehindu.com/news/international/chinas-support-to-pakistan-yarlung-tsangpo-dam-undercut-efforts-to-improve-ties-with-india-us-report/article71872406.ece": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report - The Hindu"
   }
  }
 }
