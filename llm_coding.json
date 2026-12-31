@@ -1,29 +1,89 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T08:40:55.514868",
+ "generated_at": "2026-12-31T20:45:09.967095",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 25,
- "n_coded": 25,
- "n_relevant": 7,
+ "n_articles": 74,
+ "n_coded": 73,
+ "n_relevant": 29,
  "stats": {
-  "api_calls": 25,
+  "api_calls": 49,
   "api_failures": 0,
-  "unparseable": 0,
+  "unparseable": 1,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 264864,
-  "input_uncached": 5244,
+  "cache_read": 529728,
+  "input_uncached": 19209,
   "folded": 0
  },
  "articles": {
-  "https://www.hani.co.kr/arti/international/america/1294519.html": {
+  "https://www.newsday.com/news/nation/china-xi-new-year-address-y08492": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 24,
+   "title": "Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message - Newsday"
+  },
+  "https://www.manilatimes.net/2026/12/31/world/xi-urges-more-taiwanese-to-support-reunification-in-new-year-message/2499662": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 14,
+   "title": "Xi urges more Taiwanese to support ‘reunification’ in New Year message | The Manila Times"
+  },
+  "https://2paragraphs.com/2026/12/trump-signs-taiwan-arms-fast-track-law-after-saying-taiwan-is-part-of-china-defense-analyst-one-step-forward-two-steps-back/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Trump Signs Taiwan Arms Fast-Track Law After Saying Taiwan Is Part of China — Defense Analyst: “One Step Forward, Two Steps Back”"
+  },
+  "https://glavcom.ua/world/world-politics/si-tszinpin-nadislav-tajvanju-poslannja-i-zhadav-pro-armiju-kitaju-1166231.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Сі Цзіньпін надіслав Тайваню послання і згадав про армію Китаю - Главком"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870437": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Taipei Times"
+  },
+  "https://www.sozcu.com.tr/dunya-2027-yi-karsiliyor-yeni-yil-coskusu-basladi-p395282": {
    "tags": {
     "v1": "no"
    },
    "mentions": 10,
-   "title": "미, 동맹 무기 ‘대만 이전’ 간소화…한국 공급 의무는 없어"
+   "title": "Dünya 2027'yi karşılıyor: Yeni yıl coşkusu başladı - Sözcü"
   },
   "https://www.leparisien.fr/international/vers-une-invasion-de-taiwan-en-2027-pour-le-pentagone-la-chine-se-prepare-militairement-a-une-agression-31-12-2026-LSCNXDETWRALLBTBCBD3SYBLQE.php": {
    "tags": {
@@ -31,6 +91,75 @@
    },
    "mentions": 10,
    "title": "Vers une invasion de Taïwan en 2027 ? Pour le Pentagone, la Chine se prépare militairement à une agression"
+  },
+  "https://sapo.pt/artigo/xi-jinping-apela-a-reunificacao-com-taiwan-e-elogia-cimeira-historica-com-eua-e-russia-6b3680e3425707e5ab5ce5fe": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Xi Jinping apela à \"reunificação\" com Taiwan e elogia cimeira histórica com EUA e Rússia"
+  },
+  "https://english.news.cn/20261231/2397d1c4826246c7b7b13ce6527aa6bd/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Chinese defense spokesperson urges U.S. to stop arming Taiwan-Xinhua"
+  },
+  "https://zn.ua/ukr/WORLD/vijna-za-tajvan-kitaj-hotuje-armiju-do-vtruchannja-ssha.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Війна за Тайвань - як Китай готується протистояти США - новини світу – ZN.ua"
+  },
+  "https://www.wokv.com/news/world/xi-calls-more-people/DVNW7T3BXU55VM45DQZKY6XBRI/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Xi Jinping urges Taiwan to join reunification cause in New Year message - 104.5 WOKV"
+  },
+  "https://g1.globo.com/mundo/noticia/2026/12/31/em-mensagem-de-ano-novo-xi-jinping-cita-taiwan-para-defender-grande-reunificacao-nacional.ghtml": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Xi cita Taiwan para defender reunificação em mensagem de Ano Novo | G1"
+  },
+  "https://www.hani.co.kr/arti/international/america/1294519.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "미, 동맹 무기 ‘대만 이전’ 간소화…한국 공급 의무는 없어"
+  },
+  "https://makfax.com.mk/svet/pentagon-predupreduva-kina-zabrzano-se-podgotvuva-za-mozhna-invazija-na-tajvan/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Пентагон предупредува: Кина забрзано се подготвува за можна инвазија на Тајван"
   },
   "https://vz.ru/news/2026/12/31/1496093.html": {
    "tags": {
@@ -51,12 +180,38 @@
    "mentions": 10,
    "title": "Taiwan's wind energy ambition collides with island’s endangered white dolphins"
   },
-  "https://zn.ua/ukr/WORLD/vijna-za-tajvan-kitaj-hotuje-armiju-do-vtruchannja-ssha.html": {
+  "https://www.independent.co.uk/asia/china/taiwan-china-xi-new-year-trump-b3110762.html": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 10,
-   "title": "Війна за Тайвань - як Китай готується протистояти США - новини світу – ZN.ua"
+   "mentions": 8,
+   "title": "China’s Xi strikes a different tone in New Year address after outcry over Trump’s Taiwan remarks | The Independent"
+  },
+  "https://www.latintimes.com/xi-calls-taiwanese-support-unification-603759": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Xi Jinping Makes New Taiwan \"Reunification\" Appeal Days After Pentagon War Warning"
+  },
+  "https://www.ratopati.com/story/615407/rule-of-force-or-rule-of-law-questions-raised-by-the-us-invasion-of-cuba": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "शक्तिको शासन कि कानुनको ? क्युबामाथि अमेरिकी आक्रमणले उठाएका प्रश्न |\n         Nepal's first 24-hour updated news portal - Ratopati"
+  },
+  "https://www.elfinanciero.com.mx/mundo/2026/12/30/china-se-prepara-para-invadir-taiwan-pentagono-advierte-sobre-avances-militares-rumbo-a-2027/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "China se prepara para invadir Taiwán: Pentágono advierte sobre avances militares rumbo a 2027 – El Financiero"
   },
   "https://dunyanews.tv/en/World/991180-trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi": {
    "tags": {
@@ -70,19 +225,36 @@
    "mentions": 8,
    "title": "Trump's Taiwan comments become backdrop to annual speech by China's Xi | Dunya News"
   },
-  "https://lenta.ru/news/2026/12/31/analitik-wp-podelilsya-myslyami-trampa-o-tayvane/": {
+  "https://focustaiwan.tw/politics/202612310016": {
    "tags": {
-    "v1": "no"
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "060",
+    "conf": "high"
    },
    "mentions": 8,
-   "title": "Аналитик WP поделился мыслями Трампа о Тайване: Пресса: Интернет и СМИ: Lenta.ru"
+   "title": "Taiwan says US$14B arms package on track despite Trump's China remarks - Focus Taiwan"
   },
-  "https://www.elfinanciero.com.mx/mundo/2026/12/30/china-se-prepara-para-invadir-taiwan-pentagono-advierte-sobre-avances-militares-rumbo-a-2027/": {
+  "http://www.bignewsnetwork.com/news/279535399/chinese-defense-spokesperson-urges-us-to-stop-arming-taiwan": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Chinese defense spokesperson urges U.S. to stop arming Taiwan"
+  },
+  "https://www.antena3.ro/externe/trump-a-reaprins-tensiunile-china-taiwan-inaintea-discursului-de-anul-nou-al-lui-xi-jinping-ce-ar-pregati-beijingul-in-2027-816639.html": {
    "tags": {
     "v1": "no"
    },
    "mentions": 8,
-   "title": "China se prepara para invadir Taiwán: Pentágono advierte sobre avances militares rumbo a 2027 – El Financiero"
+   "title": "Trump a reaprins tensiunile China-Taiwan înaintea discursului de Anul Nou al lui Xi Jinping. Ce ar pregăti Beijingul în 2027 | Antena 3 CNN"
   },
   "https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html": {
    "tags": {
@@ -96,6 +268,60 @@
    "mentions": 8,
    "title": "America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership   â NaturalNews.com"
   },
+  "https://lenta.ru/news/2026/12/31/analitik-wp-podelilsya-myslyami-trampa-o-tayvane/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Аналитик WP поделился мыслями Трампа о Тайване: Пресса: Интернет и СМИ: Lenta.ru"
+  },
+  "https://www.theepochtimes.com/china/china-ratcheting-up-military-threat-to-taiwan-pentagon-report-6143171": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China Ratcheting Up Military Threat to Taiwan: Pentagon Report | The Epoch Times"
+  },
+  "https://tech.wp.pl/chiny-patrza-w-strone-tajwanu-usa-moga-myslec-o-operacji-wojskowej,7367467991575008a": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Chiny patrzą w stronę Tajwanu. USA: mogą myśleć o operacji wojskowej"
+  },
+  "https://news.webindia123.com/news/Articles/World/20261231/4538960.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "China again claims Arunachal Pradesh as Chinese Territory, refers to it as 'Zangnan'"
+  },
+  "http://www.bignewsnetwork.com/news/279535198/china-again-claims-arunachal-pradesh-as-chinese-territory-refers-to-it-as-zangnan": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "China again claims Arunachal Pradesh as Chinese Territory, refers to it as 'Zangnan'"
+  },
+  "https://english.aawsat.com/business/5358747-analysts-say-trump-aims-soothe-china-us-chips-law": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Analysts Say Trump Aims to Soothe China on US Chips Law"
+  },
+  "https://www.alo.rs/vesti/svet/17120116/tramp-otkiro-sta-ce-amerika-uraditi-ako-kina-napadne-tajvan.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Tramp otkiro šta će Amerika uraditi ako Kina napadne Tajvan | Svet | Alo"
+  },
   "http://www.chinanationalnews.com/news/279535044/taiwan-president-accuses-china-of-unilaterally-changing-taiwan-strait-status-quo-through-military-activities": {
    "tags": {
     "v1": "yes",
@@ -107,6 +333,44 @@
    },
    "mentions": 6,
    "title": "Taiwan President accuses China of unilaterally changing Taiwan Strait status quo through military activities"
+  },
+  "https://www.clubic.com/actualite-646276-loi-americaine-sur-les-equipements-pour-puces-ia-pekin-accuse-taiwan-de-trahir-ses-propres-interets.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "economic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Loi américaine sur les équipements pour puces IA : Pékin accuse Taïwan de trahir ses propres intérêts"
+  },
+  "https://newsmonkey.be/trump-zet-amerikaanse-steun-aan-taiwan-onder-druk-met-toenadering-tot-china/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 6,
+   "title": "Trump zet Amerikaanse steun aan Taiwan onder druk met toenadering tot China - Newsmonkey"
+  },
+  "http://www.austinglobe.com/news/279535198/china-again-claims-arunachal-pradesh-as-chinese-territory-refers-to-it-as-zangnan": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "China again claims Arunachal Pradesh as Chinese Territory, refers to it as 'Zangnan'"
+  },
+  "https://www.idnes.cz/zpravy/zahranicni/cina-si-tin-pching-tchaj-wan-politika-rusko-usa-summit.A261231_162016_zahranicni_pluh": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Si Ťin-pching vyzval Tchajwance ke sjednocení s Čínou - iDNES.cz"
   },
   "http://www.idahostatejournal.com/news/local/idaho-potato-beef-wheat-and-dairy-groups-join-governor-on-trade-mission-to-asia/article_1ab6a5e6-a282-4d27-bbdd-2d1800949ecb.html": {
    "tags": {
@@ -122,6 +386,30 @@
    "mentions": 6,
    "title": "쿠바 공습에 “中 침공 빌미” 불안감 커진 대만｜동아일보"
   },
+  "http://arabic.news.cn/20261231/171696f21c1f443d8ebdd77707fddf88/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "وزارة الدفاع الوطني الصينية تدعو الولايات المتحدة إلى التوقف عن تسليح تايوان"
+  },
+  "https://aa.com.tr/en/asia-pacific/chinas-xi-says-he-hopes-taiwan-will-promote-peaceful-cross-strait-relations-reunification-with-mainland/4176979": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "China's Xi says he hopes Taiwan will promote peaceful cross-strait relations, 'reunification' with mainland"
+  },
   "https://abc7chicago.com/post/16-crash-2-taiwanese-military-fighter-jets-catch-fire-colliding-ground-tucson-arizona-international-airport/20210380/": {
    "tags": {
     "v1": "no"
@@ -129,12 +417,19 @@
    "mentions": 6,
    "title": "F-16 crash: 2 Taiwanese military fighter jets catch fire after colliding on the ground at Tucson, Arizona International Airport - ABC7 Chicago"
   },
-  "https://www.albayan.ae/news/the-year-harvest/1575285": {
+  "http://www.afghanpaper.com/nbody.php?id=201617": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
-   "title": "2026.. عام المصافحات الأربع بين واشنطن وبكين"
+   "title": "دکترین ترامپ؛ محاصره چین پیش از آغاز جنگ"
+  },
+  "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Gwangju Biennale Foundation Dismisses President Over Taiwan Pavilion"
   },
   "https://www.investmentwatchblog.com/trump-reportedly-tells-reporter-america-can-do-nothing-if-china-invades-taiwan-beijing-couldnt-ask-for-a-better-signal/": {
    "tags": {
@@ -148,12 +443,73 @@
    "mentions": 5,
    "title": "Pentagon warns China is preparing to invade Taiwan; Trump reportedly says America can do NOTHING to stop it. - Investment Watch Blog"
   },
-  "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/": {
+  "https://www.albayan.ae/news/the-year-harvest/1575285": {
    "tags": {
     "v1": "no"
    },
    "mentions": 5,
-   "title": "Gwangju Biennale Foundation Dismisses President Over Taiwan Pavilion"
+   "title": "2026.. عام المصافحات الأربع بين واشنطن وبكين"
+  },
+  "https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might. - Atlantic Council"
+  },
+  "https://www.theepochtimes.com/us/trump-signs-bill-to-fast-track-us-arms-sales-to-taiwan-6143270": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "military",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Trump Signs Bill to Fast-Track US Arms Sales to Taiwan | The Epoch Times"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870439": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Trump aims to soothe China on US chips law, analysts say - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870436": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Groups urge Trump to reaffirm policy - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/feat/archives/2027/01/01/2003870423": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "What Taiwan’s nuclear vote leaves unresolved - Taipei Times"
+  },
+  "https://www.theyeshivaworld.com/news/general/2643083/taiwan-concerns-analysts-warn-president-trumps-cuba-strikes-could-embolden-beijing.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "TAIWAN CONCERNS: Analysts Warn President Trump’s Cuba Strikes Could Embolden Beijing – The Yeshiva World"
+  },
+  "https://www.independent.co.uk/asia/china/taiwan-2027-invasion-china-xi-jinping-us-militaries-b3100086.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "China is preparing to attack Taiwan. Is the world ready? | The Independent"
+  },
+  "https://www.dailyprincetonian.com/article/2026/12/princeton-features-profiles-fields-medals-mathematicians-alumni": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "The mathematicians behind the 2026 Fields Medalists - The Princetonian"
   },
   "https://cedarnews.net/newstasks/1377392/2-taiwanese-military-jets-catch-fire-colliding-2/": {
    "tags": {
@@ -162,12 +518,64 @@
    "mentions": 4,
    "title": "2 Taiwanese military jets catch fire after colliding on ground at Arizona airport"
   },
-  "https://www.theyeshivaworld.com/news/general/2643083/taiwan-concerns-analysts-warn-president-trumps-cuba-strikes-could-embolden-beijing.html": {
+  "https://news.webindia123.com/news/Articles/World/20261231/4539015.html": {
    "tags": {
     "v1": "no"
    },
-   "mentions": 4,
-   "title": "TAIWAN CONCERNS: Analysts Warn President Trump’s Cuba Strikes Could Embolden Beijing – The Yeshiva World"
+   "mentions": 3,
+   "title": "Xi says \"historic\" China-US-Russia summit boosted global stability in New Year address"
+  },
+  "https://www.stripes.com/theaters/asia_pacific/2026-12-31/trump-taiwan-china-chips-23909499.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Trump’s remarks could open Taiwan to increased pressure from Beijing, analysts say | Stars and Stripes"
+  },
+  "https://www.newsbomb.gr/kosmos/story/1786931/o-si-tzinpingk-apefthynei-kalesma-stin-taivan-gia-eiriniki-epanenosi-meta-tis-diloseis-tramp": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Ο Σι Τζινπίνγκ απευθύνει κάλεσμα στην Ταϊβάν για ειρηνική «επανένωση» μετά τις δηλώσεις Τραμπ - Newsbomb"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870438": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Xi has reasons to wait on Taiwan, despite Trump - Taipei Times"
+  },
+  "https://www.theepochtimes.com/china/taiwan-police-question-580-at-pro-beijing-party-forum-identify-32-with-gang-ties-6143211": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Taiwan Police Question 580 at Pro-Beijing Party Forum, Identify 32 With Gang Ties | The Epoch Times"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5689387": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "《TAIPEI TIMES》Groups urge Trump to reaffirm policy - 焦點 - 自由時報電子報"
+  },
+  "https://www.wwaytv3.com/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan - WWAYTV3"
   },
   "https://drudge.com/news/296378/pentagon-warns-sense-us-decline": {
    "tags": {
@@ -188,13 +596,6 @@
    "mentions": 2,
    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
   },
-  "https://www.idahostatejournal.com/news/local/gov-little-leads-agricultural-businesses-on-trade-mission-to-asia/article_1ab6a5e6-a282-4d27-bbdd-2d1800949ecb.html": {
-   "tags": {
-    "v1": "no"
-   },
-   "mentions": 2,
-   "title": "Idaho potato, beef, wheat and dairy groups join governor on trade mission to Asia"
-  },
   "https://www.koreaherald.com/article/10985281": {
    "tags": {
     "v1": "no"
@@ -202,17 +603,50 @@
    "mentions": 2,
    "title": "Shinsegae chief heads to Mar-a-Lago for talks on US tech investment - The Korea Herald"
   },
-  "https://www.wwaytv3.com/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/": {
+  "https://www.idahostatejournal.com/news/local/gov-little-leads-agricultural-businesses-on-trade-mission-to-asia/article_1ab6a5e6-a282-4d27-bbdd-2d1800949ecb.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Idaho potato, beef, wheat and dairy groups join governor on trade mission to Asia"
+  },
+  "https://www.yahoo.com/news/politics/articles/analysts-trump-aims-soothe-china-064400765.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Analysts say Trump aims to soothe China on US chips law"
+  },
+  "https://www.asiaone.com/world/trumps-taiwan-comments-become-backdrop-annual-speech-chinas-xi": {
    "tags": {
     "v1": "yes",
     "v2": "CHN",
     "v3": "threat",
-    "v4": "military",
-    "v5": "150",
-    "conf": "high"
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
    },
    "mentions": 2,
-   "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan - WWAYTV3"
+   "title": "Trump's Taiwan comments become backdrop to annual speech by China's Xi, World News - AsiaOne"
+  },
+  "https://www.latimes.com/world-nation/story/2026-12-31/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message - Los Angeles Times"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2027/01/01/2003870415": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Lessons in Vietnam’s identity journey - Taipei Times"
   },
   "https://www2.ljworld.com/opinion/national-columns/2026/dec/30/opinion-ai-chips-scandal-is-worse-than-watergate/": {
    "tags": {
@@ -227,6 +661,18 @@
    },
    "mentions": 1,
    "title": "Towers of Babel are never the end of things - Christian Daily International"
+  },
+  "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "Xi calls on more people in Taiwan to join ’reunification’ cause in New Year message - The Hindu"
   }
  }
 }
