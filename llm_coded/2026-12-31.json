@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T08:40:55.514868",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 25,
+ "n_coded": 25,
+ "n_relevant": 7,
+ "stats": {
+  "api_calls": 25,
+  "api_failures": 0,
+  "unparseable": 0,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 264864,
+  "input_uncached": 5244,
+  "folded": 0
+ },
+ "articles": {
+  "https://www.hani.co.kr/arti/international/america/1294519.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "미, 동맹 무기 ‘대만 이전’ 간소화…한국 공급 의무는 없어"
+  },
+  "https://www.leparisien.fr/international/vers-une-invasion-de-taiwan-en-2027-pour-le-pentagone-la-chine-se-prepare-militairement-a-une-agression-31-12-2026-LSCNXDETWRALLBTBCBD3SYBLQE.php": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Vers une invasion de Taïwan en 2027 ? Pour le Pentagone, la Chine se prépare militairement à une agression"
+  },
+  "https://vz.ru/news/2026/12/31/1496093.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "military",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Bloomberg: Президент призвал военных Тайваня приготовиться к давлению КНР ::  Новости дня  / ВЗГЛЯД"
+  },
+  "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan's wind energy ambition collides with island’s endangered white dolphins"
+  },
+  "https://zn.ua/ukr/WORLD/vijna-za-tajvan-kitaj-hotuje-armiju-do-vtruchannja-ssha.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Війна за Тайвань - як Китай готується протистояти США - новини світу – ZN.ua"
+  },
+  "https://dunyanews.tv/en/World/991180-trumps-taiwan-comments-become-backdrop-to-annual-speech-by-chinas-xi": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 8,
+   "title": "Trump's Taiwan comments become backdrop to annual speech by China's Xi | Dunya News"
+  },
+  "https://lenta.ru/news/2026/12/31/analitik-wp-podelilsya-myslyami-trampa-o-tayvane/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Аналитик WP поделился мыслями Трампа о Тайване: Пресса: Интернет и СМИ: Lenta.ru"
+  },
+  "https://www.elfinanciero.com.mx/mundo/2026/12/30/china-se-prepara-para-invadir-taiwan-pentagono-advierte-sobre-avances-militares-rumbo-a-2027/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "China se prepara para invadir Taiwán: Pentágono advierte sobre avances militares rumbo a 2027 – El Financiero"
+  },
+  "https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "America’s AI empire runs through Taiwan, and Trump’s China rhetoric is testing the partnership   â NaturalNews.com"
+  },
+  "http://www.chinanationalnews.com/news/279535044/taiwan-president-accuses-china-of-unilaterally-changing-taiwan-strait-status-quo-through-military-activities": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Taiwan President accuses China of unilaterally changing Taiwan Strait status quo through military activities"
+  },
+  "http://www.idahostatejournal.com/news/local/idaho-potato-beef-wheat-and-dairy-groups-join-governor-on-trade-mission-to-asia/article_1ab6a5e6-a282-4d27-bbdd-2d1800949ecb.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Idaho potato, beef, wheat and dairy groups join governor on trade mission to Asia"
+  },
+  "https://www.donga.com/news/article/all/20261231/135294620/2": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "쿠바 공습에 “中 침공 빌미” 불안감 커진 대만｜동아일보"
+  },
+  "https://abc7chicago.com/post/16-crash-2-taiwanese-military-fighter-jets-catch-fire-colliding-ground-tucson-arizona-international-airport/20210380/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "F-16 crash: 2 Taiwanese military fighter jets catch fire after colliding on the ground at Tucson, Arizona International Airport - ABC7 Chicago"
+  },
+  "https://www.albayan.ae/news/the-year-harvest/1575285": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "2026.. عام المصافحات الأربع بين واشنطن وبكين"
+  },
+  "https://www.investmentwatchblog.com/trump-reportedly-tells-reporter-america-can-do-nothing-if-china-invades-taiwan-beijing-couldnt-ask-for-a-better-signal/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 5,
+   "title": "Pentagon warns China is preparing to invade Taiwan; Trump reportedly says America can do NOTHING to stop it. - Investment Watch Blog"
+  },
+  "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 5,
+   "title": "Gwangju Biennale Foundation Dismisses President Over Taiwan Pavilion"
+  },
+  "https://cedarnews.net/newstasks/1377392/2-taiwanese-military-jets-catch-fire-colliding-2/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "2 Taiwanese military jets catch fire after colliding on ground at Arizona airport"
+  },
+  "https://www.theyeshivaworld.com/news/general/2643083/taiwan-concerns-analysts-warn-president-trumps-cuba-strikes-could-embolden-beijing.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "TAIWAN CONCERNS: Analysts Warn President Trump’s Cuba Strikes Could Embolden Beijing – The Yeshiva World"
+  },
+  "https://drudge.com/news/296378/pentagon-warns-sense-us-decline": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Pentagon Warns of a Sense of 'US Decline' | Drudge Retort"
+  },
+  "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
+  },
+  "https://www.idahostatejournal.com/news/local/gov-little-leads-agricultural-businesses-on-trade-mission-to-asia/article_1ab6a5e6-a282-4d27-bbdd-2d1800949ecb.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Idaho potato, beef, wheat and dairy groups join governor on trade mission to Asia"
+  },
+  "https://www.koreaherald.com/article/10985281": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Shinsegae chief heads to Mar-a-Lago for talks on US tech investment - The Korea Herald"
+  },
+  "https://www.wwaytv3.com/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan - WWAYTV3"
+  },
+  "https://www2.ljworld.com/opinion/national-columns/2026/dec/30/opinion-ai-chips-scandal-is-worse-than-watergate/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Opinion: AI chips scandal is worse than Watergate | News, Sports, Jobs - Lawrence Journal-World: news, information, headlines and events in Lawrence, Kansas"
+  },
+  "https://www.christiandaily.com/opinion/towers-of-babel-are-never-the-end-of-things": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Towers of Babel are never the end of things - Christian Daily International"
+  }
+ }
+}
