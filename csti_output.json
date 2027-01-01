@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:53:34.496367",
+  "generated_at": "2027-01-01T20:59:43.260911",
   "query_date": "2027-01-01",
   "total_rows": 123,
   "dates": [
@@ -100,7 +100,7 @@
       -0.0138,
       1.4019,
       0.0584,
-      0.8072
+      -0.0339
     ],
     "CHN_response": [
       0.5714,
@@ -133,7 +133,7 @@
       0.1558,
       1.3095,
       0.4186,
-      0.0884
+      0.3651
     ],
     "USA_threat": [
       -0.9692,
@@ -166,7 +166,7 @@
       -0.2368,
       0.1801,
       -1.0494,
-      -3.2764
+      -2.4326
     ],
     "USA_response": [
       -1.1591,
@@ -199,14 +199,14 @@
       -0.887,
       1.2542,
       0.3037,
-      -3.0
+      -2.0395
     ]
   },
   "current": {
-    "CHN_threat": 0.8072,
-    "CHN_response": 0.0884,
-    "USA_threat": -3.2764,
-    "USA_response": -3.0
+    "CHN_threat": -0.0339,
+    "CHN_response": 0.3651,
+    "USA_threat": -2.4326,
+    "USA_response": -2.0395
   },
   "level": {
     "CHN_threat": "mod",
@@ -248,7 +248,7 @@
           -0.0138,
           1.4019,
           0.0584,
-          0.8072
+          -0.0339
         ],
         "CHN_response": [
           0.5714,
@@ -281,7 +281,7 @@
           0.1558,
           1.3095,
           0.4186,
-          0.0884
+          0.3651
         ],
         "USA_threat": [
           -0.9692,
@@ -314,7 +314,7 @@
           -0.2368,
           0.1801,
           -1.0494,
-          -3.2764
+          -2.4326
         ],
         "USA_response": [
           -1.1591,
@@ -347,14 +347,14 @@
           -0.887,
           1.2542,
           0.3037,
-          -3.0
+          -2.0395
         ]
       },
       "current": {
-        "CHN_threat": 0.8072,
-        "CHN_response": 0.0884,
-        "USA_threat": -3.2764,
-        "USA_response": -3.0
+        "CHN_threat": -0.0339,
+        "CHN_response": 0.3651,
+        "USA_threat": -2.4326,
+        "USA_response": -2.0395
       },
       "level": {
         "CHN_threat": "mod",
@@ -527,8 +527,8 @@
           2.3233,
           1.1026,
           1.2179,
-          -0.0271,
-          -1.9476
+          -0.0875,
+          -1.3311
         ],
         "CHN_response": [
           -0.28,
@@ -560,8 +560,8 @@
           0.7903,
           0.7056,
           1.0572,
-          -0.1337,
-          -1.7297
+          -0.1474,
+          -1.2053
         ],
         "USA_threat": [
           -1.8954,
@@ -594,7 +594,7 @@
           -0.0582,
           -1.1144,
           -0.3064,
-          -2.3752
+          -0.7743
         ],
         "USA_response": [
           1.4685,
@@ -627,7 +627,7 @@
           -0.0044,
           4.3533,
           2.9385,
-          -2.1931
+          -1.2022
         ]
       }
     },
@@ -664,7 +664,7 @@
           0.0679,
           1.7003,
           0.9297,
-          0.8146
+          1.1051
         ],
         "CHN_response": [
           0.7366,
@@ -697,7 +697,7 @@
           1.2,
           1.0286,
           -0.0,
-          3.6397
+          3.7338
         ],
         "USA_threat": [
           0.0,
@@ -763,20 +763,20 @@
           0.0,
           0.0,
           0.9091,
-          3.1034
+          2.5
         ]
       },
       "current": {
-        "CHN_threat": 0.8146,
-        "CHN_response": 3.6397,
+        "CHN_threat": 1.1051,
+        "CHN_response": 3.7338,
         "USA_threat": 0.6545,
-        "USA_response": 3.1034
+        "USA_response": 2.5
       },
       "level": {
         "CHN_threat": "mod",
         "CHN_response": "crit",
         "USA_threat": "mod",
-        "USA_response": "crit"
+        "USA_response": "high"
       },
       "measured": {
         "CHN_threat": [
@@ -944,7 +944,7 @@
           0.9398,
           0.5,
           1.2,
-          -0.5
+          -1.3594
         ],
         "CHN_response": [
           0.0,
@@ -1043,8 +1043,11 @@
           0.0,
           5.2102,
           5.0,
-          4.3746
+          -0.5
         ]
+      },
+      "carried_forward": {
+        "USA_response": true
       }
     },
     "supply": {
@@ -1080,7 +1083,7 @@
           -1.92,
           -1.92,
           -1.8286,
-          -1.8348
+          -2.3348
         ],
         "CHN_response": [
           -2.3446,
@@ -1113,7 +1116,7 @@
           -0.48,
           -2.2755,
           -0.9866,
-          -2.8633
+          -1.8286
         ],
         "USA_threat": [
           -0.3149,
@@ -1183,14 +1186,14 @@
         ]
       },
       "current": {
-        "CHN_threat": -1.8348,
-        "CHN_response": -2.8633,
+        "CHN_threat": -2.3348,
+        "CHN_response": -1.8286,
         "USA_threat": -2.5726,
         "USA_response": -1.2412
       },
       "level": {
         "CHN_threat": "mod",
-        "CHN_response": "low",
+        "CHN_response": "mod",
         "USA_threat": "low",
         "USA_response": "mod"
       },
@@ -1360,7 +1363,7 @@
           -2.4,
           -4.2616,
           -2.9185,
-          -3.2889
+          -4.4718
         ],
         "CHN_response": [
           0.0,
@@ -1393,7 +1396,7 @@
           -2.8444,
           -1.2333,
           -2.4,
-          -4.7481
+          -4.3914
         ],
         "USA_threat": [
           0.0,
@@ -1463,6 +1466,7 @@
         ]
       },
       "carried_forward": {
+        "CHN_threat": true,
         "USA_threat": true,
         "USA_response": true
       }
@@ -1500,7 +1504,7 @@
           0.0224,
           0.3189,
           -0.4017,
-          0.5579
+          0.4303
         ],
         "CHN_response": [
           1.3615,
@@ -1533,7 +1537,7 @@
           -0.0,
           -0.0,
           1.0679,
-          0.5896
+          0.5642
         ],
         "USA_threat": [
           -0.1692,
@@ -1566,7 +1570,7 @@
           0.2517,
           0.32,
           0.0606,
-          -2.122
+          -1.9726
         ],
         "USA_response": [
           -0.0231,
@@ -1599,20 +1603,20 @@
           -0.0,
           -0.1361,
           0.2381,
-          -1.858
+          -2.108
         ]
       },
       "current": {
-        "CHN_threat": 0.5579,
-        "CHN_response": 0.5896,
-        "USA_threat": -2.122,
-        "USA_response": -1.858
+        "CHN_threat": 0.4303,
+        "CHN_response": 0.5642,
+        "USA_threat": -1.9726,
+        "USA_response": -2.108
       },
       "level": {
         "CHN_threat": "mod",
         "CHN_response": "mod",
-        "USA_threat": "low",
-        "USA_response": "mod"
+        "USA_threat": "mod",
+        "USA_response": "low"
       },
       "measured": {
         "CHN_threat": [
@@ -1779,8 +1783,8 @@
           0.4583,
           2.0444,
           -1.1111,
-          -0.731,
-          -1.5065
+          -0.7749,
+          -1.961
         ],
         "CHN_response": [
           -0.4444,
@@ -1812,8 +1816,8 @@
           1.2196,
           1.0545,
           0.8858,
-          2.0065,
-          -1.5503
+          1.9597,
+          -1.5008
         ],
         "USA_threat": [
           -0.5667,
@@ -1879,7 +1883,7 @@
           -0.2722,
           1.4909,
           0.9433,
-          -2.2484
+          -0.9655
         ]
       }
     },
@@ -2030,26 +2034,26 @@
     "window_days": 30,
     "run_date": "2027-01-01",
     "events": {
-      "total_events_matched": 4589,
-      "total_mentions_matched": 18632,
-      "military_events": 87,
-      "military_mentions": 308,
-      "supply_events": 119,
-      "supply_mentions": 623,
-      "diplomatic_events": 528,
-      "diplomatic_mentions": 1993,
+      "total_events_matched": 4739,
+      "total_mentions_matched": 19346,
+      "military_events": 90,
+      "military_mentions": 324,
+      "supply_events": 130,
+      "supply_mentions": 647,
+      "diplomatic_events": 569,
+      "diplomatic_mentions": 2211,
       "by_partner": {
         "CHN": {
-          "events_all": 3066,
-          "events_military": 63,
-          "events_supply": 85,
-          "events_diplomatic": 346
+          "events_all": 3199,
+          "events_military": 65,
+          "events_supply": 96,
+          "events_diplomatic": 384
         },
         "USA": {
-          "events_all": 1523,
-          "events_military": 24,
+          "events_all": 1540,
+          "events_military": 25,
           "events_supply": 34,
-          "events_diplomatic": 182
+          "events_diplomatic": 185
         }
       }
     },
@@ -2063,124 +2067,150 @@
     "audit": {
       "enabled": true,
       "date_audited": "2027-01-01",
-      "checked": 120,
-      "flagged": 96,
+      "checked": 135,
+      "flagged": 120,
       "flagged_urls": [
-        "https://www.livemint.com/opinion/owl-guide-us-china-coexistence-rogue-ai-warming-planet-11798109816411.html",
-        "https://www.larazon.es/internacional/china-tilda-quimera-independencia-taiwan-palabras-trump-isla_202612306b34bf4eca3ee244ee0fd952.html",
-        "https://www.wokv.com/news/world/xi-calls-more-people/DVNW7T3BXU55VM45DQZKY6XBRI/",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5685339",
-        "https://www.ibtimes.com/taiwan-rebukes-trump-over-china-comments-chip-restrictions-3811329",
-        "http://www.thejakartapost.com/world/2026/12/29/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift",
-        "https://www.etoday.co.kr/news/view/2667017",
-        "https://www.dailymirror.lk/international/Chinas-information-manipulation-hits-Japan-Philippines-Taiwan-researchers-say/107-358076",
-        "https://fr.euronews.com/2026/12/30/taiwan-est-taiwan-lile-replique-aux-declarations-de-trump-sur-son-appartenance-a-la-chine",
-        "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582",
-        "https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html",
-        "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459",
-        "https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom",
-        "https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/",
-        "https://sapo.pt/artigo/xi-jinping-apela-a-reunificacao-com-taiwan-e-elogia-cimeira-historica-com-eua-e-russia-6b3680e3425707e5ab5ce5fe",
-        "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms",
-        "https://www.brisbanetimes.com.au/world/asia/trump-s-remarks-on-taiwan-hint-at-major-policy-change-20261229-p61p4j.html",
-        "https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/",
-        "https://kathmandupost.com/world/2027/01/01/china-s-xi-calls-for-peaceful-taiwan-ties-as-trump-remarks-stir-concern",
+        "https://www.wsbradio.com/news/world/taiwans-lai-calls/3NHBJD3A2Q2L7FYOKYUYDO7PCQ/",
+        "https://news.az/news/former-taiwanese-official-trump-could-use-taiwan-arms-sales-as-leverage-with-beijing-exclusive-interview",
         "https://jang.com.pk/news/1646059",
+        "https://www.newsday.com/news/nation/taiwan-president-new-year-speech-china-b76979",
         "https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/",
+        "https://economictimes.indiatimes.com/news/international/world-news/trump-calls-taiwan-part-of-china-in-social-media-post/articleshow/137096737.cms",
+        "https://www.wokv.com/news/world/xi-calls-more-people/DVNW7T3BXU55VM45DQZKY6XBRI/",
+        "https://www.ibtimes.com/trump-china-ai-chip-restrictions-law-3811336",
         "https://lb.ua/world/2026/12/31/792412_si_tszinpin_novorichnomu.html",
-        "https://www.dailysabah.com/world/asia-pacific/taiwan-alarmed-after-trump-describes-island-as-part-of-china",
-        "https://www.breitbart.com/news/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/",
-        "https://biznes.interia.pl/gospodarka/news-chiny-oskarzaja-tajwan-w-sprawie-chipow-ai-w-tle-ustawa-trum,nId,23594339",
-        "https://www.nbcdfw.com/news/national-international/taiwanese-military-jets-collide-tucson/4123056/",
-        "https://www.thenews.com.pk/latest/1429482-alarm-bells-rise-in-taipei-after-president-donald-trumps-description-of-taiwan",
-        "https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html",
-        "https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern",
-        "https://www.echoroukonline.com/%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%B5%D9%81-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A8%D8%A3%D9%86%D9%87%D8%A7-%D8%AC%D8%B2%D8%A1-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%A3",
-        "https://business24.ro/china/estimari-americane-buget-militar-china-depasire-cifra-1680311",
-        "https://www.insight.co.kr/news/587962",
-        "https://www.inewsgr.com/27/Axios-o-trab-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip--i-kina-tha-epitethei-stin-taivan.htm",
-        "https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification",
-        "https://www.therecord.com/news/world/asia/taiwan-s-lai-calls-for-peace-with-china-as-xi-urges-reunification/article_cde0e10e-994a-5ca0-b4c9-d149af45e4ef.html",
-        "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870439",
-        "https://www.hankookilbo.com/news/article/A2026123021590002586",
-        "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
-        "https://listindiario.com/las-mundiales/20270101/mensaje-ano-nuevo-presidente-chino-pide-mas-taiwaneses-sumarse-reunificacion_935701.html",
-        "https://www.newindianexpress.com/world/2027/Jan/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification",
-        "https://www.wsls.com/news/national/2026/12/29/two-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport/",
-        "https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/",
-        "https://www.nbcconnecticut.com/news/national-international/taiwanese-military-jets-collide-tucson/3809747/",
-        "https://www.eltiempo.com/mundo/asia/el-pentagono-alerta-sobre-los-preparativos-militares-de-china-para-una-posible-invasion-de-taiwan-por-que-declaraciones-de-trump-elevan-la-tension-3612787",
-        "https://www.huffingtonpost.co.uk/entry/trump-cuba-rules-based-order-usa_uk_6b3364a6e4b01dd576d7a92f",
-        "https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/",
         "https://www.newsweek.com/china-uses-trump-taiwan-comment-to-issue-independence-warning-12894249",
         "https://www.nbcnewyork.com/news/national-international/taiwanese-military-jets-collide-tucson/6589887/",
-        "https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
-        "https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html",
-        "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196",
-        "https://www.ibtimes.com/trump-china-ai-chip-restrictions-law-3811336",
-        "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
-        "https://www.nbcphiladelphia.com/news/national-international/taiwanese-military-jets-collide-tucson/4519119/",
-        "https://www.news4jax.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/",
-        "https://www.gjsentinel.com/news/us/ap-news-summary-at-1-44-a-m-est/article_4ce73456-9a8d-528c-be28-ab17e53e3873.html",
-        "https://www.newsday.com/news/nation/taiwan-president-new-year-speech-china-b76979",
-        "https://www.watoday.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
-        "https://www.wsls.com/business/2026/12/29/taiwan-pushes-back-against-trumps-repeated-suggestions-the-island-is-part-of-china/",
-        "https://jo24.net/article/587799",
-        "https://www.theepochtimes.com/china/taiwan-criticizes-chinas-maritime-operations-in-waters-east-of-island-6141720",
-        "https://canadianinquirer.net/2026/12/29/will-taiwan-be-the-next-flashpoint-as-trumps-remarks-raise-concerns-over-us-china-tensions/",
-        "https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification",
-        "https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67",
-        "https://news.ltn.com.tw/news/focus/breakingnews/5689387",
-        "https://www.voanews.com/a/us-uk-and-taiwan-urge-jimmy-lai-s-release-after-reports-of-hospitalization-20261225/8240127.html",
-        "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
-        "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/",
-        "https://glavcom.ua/world/world-politics/si-tszinpin-nadislav-tajvanju-poslannja-i-zhadav-pro-armiju-kitaju-1166231.html",
-        "https://www.pakistantoday.com.pk/2026/12/28/trump-describes-taiwan-as-part-of-china-drawing-criticism-from-taipei",
-        "https://krcrtv.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
-        "https://www.eurasiareview.com/26122026-chinas-information-manipulation-hits-japan-philippines-taiwan-researchers-say/",
-        "https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls",
-        "https://www.ghanamma.com/2026/12/30/taiwans-military-jets-collide-at-arizona-airport/",
-        "http://arabic.news.cn/20261231/171696f21c1f443d8ebdd77707fddf88/c.html",
-        "https://focustaiwan.tw/business/202612270008",
-        "https://isp.netscape.com:443/news/story/0001/20261230/6a35443f1cb5f7b9892418469c336147",
-        "https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722",
-        "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
         "https://www.idnes.cz/zpravy/zahranicni/cina-si-tin-pching-tchaj-wan-politika-rusko-usa-summit.A261231_162016_zahranicni_pluh",
-        "https://abc7chicago.com/post/16-crash-2-taiwanese-military-fighter-jets-catch-fire-colliding-ground-tucson-arizona-international-airport/20210380/",
-        "https://econotimes.com/Taiwan-Passes-China-as-Third-Largest-U-S-Goods-Supplier-1790577",
-        "http://www.shanghaisun.com/news/279529356/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years",
-        "https://www.indiablooms.com/world/trumps-cuba-strike-could-give-china-a-new-opening-in-its-taiwan-ambitions/details",
+        "https://isp.netscape.com:443/news/story/0001/20261230/6a35443f1cb5f7b9892418469c336147",
+        "https://sapo.pt/artigo/xi-jinping-apela-a-reunificacao-com-taiwan-e-elogia-cimeira-historica-com-eua-e-russia-6b3680e3425707e5ab5ce5fe",
         "https://www.latintimes.com/xi-calls-taiwanese-support-unification-603759",
-        "https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351",
-        "https://www.tribuneindia.com/news/usa-news/2-taiwanese-military-jets-catch-fire-after-colliding-at-tucson-international-airport-in-us/",
         "https://www.hani.co.kr/arti/international/america/1294365.html",
-        "https://focustaiwan.tw:443/politics/202701010005",
+        "https://www.theblaze.com/columns/opinion/bernie-sanders-and-aoc-want-a-timeout-in-a-race-china-can-win",
+        "https://www.indiablooms.com/world/trumps-cuba-strike-could-give-china-a-new-opening-in-its-taiwan-ambitions/details",
+        "https://www.unian.ua/world/ssha-ta-kitay-tramp-poperediv-pro-rizik-tretoji-svitovoji-viyni-13604529.html",
+        "https://listindiario.com/las-mundiales/20270101/mensaje-ano-nuevo-presidente-chino-pide-mas-taiwaneses-sumarse-reunificacion_935701.html",
+        "https://cedarnews.net/newstasks/1377392/2-taiwanese-military-jets-catch-fire-colliding-2/",
+        "http://www.thejakartapost.com/world/2026/12/29/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift",
+        "https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250",
+        "https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67",
+        "https://www.outlookindia.com/international/trump-china-taiwan-remark-us-policy-chip-export-controls",
+        "https://lb.ua/world/2027/01/01/792540_reuters_prezident_tayvanyu.html",
+        "https://politicalwire.com/2026/12/29/pentagon-says-chinas-military-skills-advanced/",
+        "https://www.hankookilbo.com/news/article/A2026123021590002586",
+        "https://foxsanantonio.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
+        "https://www.gjsentinel.com/news/us/ap-news-summary-at-1-44-a-m-est/article_4ce73456-9a8d-528c-be28-ab17e53e3873.html",
+        "https://www.watoday.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
+        "https://tv.rediff.com/news/china-preparing-for-taiwan-invasion-warns-us-report/421161",
+        "https://www.dailysabah.com/world/asia-pacific/taiwan-alarmed-after-trump-describes-island-as-part-of-china",
+        "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+        "https://www.theepochtimes.com/china/taiwan-criticizes-chinas-maritime-operations-in-waters-east-of-island-6141720",
+        "https://www.wsls.com/news/national/2026/12/29/two-military-jets-catch-fire-after-colliding-on-the-ground-at-tucson-international-airport/",
+        "https://focustaiwan.tw/business/202612270008",
+        "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+        "https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/",
+        "https://arvamus.delfi.ee/artikkel/120634827/poliithoroskoop-2027-mida-toovad-riigikogu-valimised-kas-trump-tagandatakse-ja-mis-saab-natost/",
+        "https://bravenewcoin.com/insights/nvidia-in-focus-as-trump-allows-new-china-ai-chip-export-restrictions",
+        "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address",
+        "https://joglosemar.co/trump-sebut-taiwan-bagian-china/",
+        "https://www.larazon.es/internacional/china-tilda-quimera-independencia-taiwan-palabras-trump-isla_202612306b34bf4eca3ee244ee0fd952.html",
+        "https://www.ghanamma.com/2026/12/30/taiwans-military-jets-collide-at-arizona-airport/",
+        "https://www.asiaone.com/asia/taiwans-lai-calls-peace-china-xi-urges-reunification",
+        "https://www.nbcdfw.com/news/national-international/taiwanese-military-jets-collide-tucson/4123056/",
+        "https://www.voanews.com/a/us-uk-and-taiwan-urge-jimmy-lai-s-release-after-reports-of-hospitalization-20261225/8240127.html",
+        "https://www.etoday.co.kr/news/view/2667017",
+        "https://news.bg/int-politics/taype-popravya-tramp-tayvan-si-e-tayvan-kitay-si-e-kitay.html",
+        "https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification",
+        "https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern",
+        "https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html",
+        "https://www.ibtimes.co.uk/taiwan-president-rejects-trump-claim-chip-industry-chinese-1842267",
         "https://www.lavanguardia.com/internacional/20261230/11719284/china-taiwan-trump-quimera-independencia.html",
-        "https://www.tgrthaber.com/aktuel/trumptan-cine-cip-ambargosuna-itiraz-ucuncu-dunya-savasi-cikabilir-3379961",
+        "https://www.inewsgr.com/27/Axios-o-trab-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip--i-kina-tha-epitethei-stin-taivan.htm",
+        "https://glavcom.ua/world/world-politics/si-tszinpin-nadislav-tajvanju-poslannja-i-zhadav-pro-armiju-kitaju-1166231.html",
+        "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870439",
+        "https://www.echoroukonline.com/%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%B5%D9%81-%D8%AA%D8%A7%D9%8A%D9%88%D8%A7%D9%86-%D8%A8%D8%A3%D9%86%D9%87%D8%A7-%D8%AC%D8%B2%D8%A1-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%88%D8%A7%D9%84%D8%A3",
         "https://www.freemalaysiatoday.com/category/world/2026/12/29/trump-s-taiwan-remarks-raise-concerns-over-us-policy-shift",
-        "https://www2.ljworld.com/opinion/national-columns/2026/dec/30/opinion-ai-chips-scandal-is-worse-than-watergate/",
-        "https://www.tanea.gr/2026/12/27/world/axios-o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan/",
+        "https://econotimes.com/Taiwan-Passes-China-as-Third-Largest-U-S-Goods-Supplier-1790577",
+        "https://www.insight.co.kr/news/587962",
+        "https://alkhabarkw.com/world/5751",
+        "https://krcrtv.com/news/nation-world/trump-abandons-pledge-to-sign-chip-bill-leaving-china-export-curbs-to-take-effect",
         "https://www.koreatimes.com/article/11636988",
-        "https://news.bg/int-politics/taype-popravya-tramp-tayvan-si-e-tayvan-kitay-si-e-kitay.html"
+        "http://www.sitkasentinel.com/stories/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification,196659",
+        "https://www.freepressjournal.in/business/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years-amid-ai-chip-demand-boom",
+        "https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351",
+        "https://www.pakistantoday.com.pk/2026/12/28/trump-describes-taiwan-as-part-of-china-drawing-criticism-from-taipei",
+        "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
+        "https://www.livemint.com/opinion/owl-guide-us-china-coexistence-rogue-ai-warming-planet-11798109816411.html",
+        "http://arabic.news.cn/20261231/171696f21c1f443d8ebdd77707fddf88/c.html",
+        "http://en.people.cn/n3/2027/0101/c90000-20535739.html",
+        "http://www.shanghaisun.com/news/279529356/taiwan-overtakes-china-as-third-largest-us-import-source-for-first-time-in-34-years",
+        "https://www.skai.gr/news/world/politiki-thyella-stin-taivan-meta-tis-diloseis-tramp-fovoi-gia-istoriki-strofi-tis-ouasigk",
+        "https://www.americanthinker.com/blog/2027/01/about-those-cuban-drones/",
+        "https://www.sofokleousin.gr/epikairotita/diethni/pos-i-kina-proetoimazetai-na-mplokarei-tis-ipa",
+        "https://www.breitbart.com/news/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/",
+        "https://www.staradvertiser.com/2026/12/28/breaking-news/trumps-remarks-on-taiwan-hint-at-major-policy-change/",
+        "https://www.dailymirror.lk/international/Chinas-information-manipulation-hits-Japan-Philippines-Taiwan-researchers-say/107-358076",
+        "https://www.newindianexpress.com/world/2027/Jan/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification",
+        "https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/",
+        "https://www.eurasiareview.com/26122026-chinas-information-manipulation-hits-japan-philippines-taiwan-researchers-say/",
+        "https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/",
+        "https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/",
+        "https://www.tgrthaber.com/aktuel/trumptan-cine-cip-ambargosuna-itiraz-ucuncu-dunya-savasi-cikabilir-3379961",
+        "https://fr.euronews.com/2026/12/30/taiwan-est-taiwan-lile-replique-aux-declarations-de-trump-sur-son-appartenance-a-la-chine",
+        "https://www.rp.pl/konflikty-zbrojne/art45706501-trump-dal-pekinowi-to-o-co-chiny-zabiegaly-od-dekad-xi-odpowiada-lagodniejszym-tonem",
+        "https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification",
+        "https://www.therecord.com/news/world/asia/taiwan-s-lai-calls-for-peace-with-china-as-xi-urges-reunification/article_cde0e10e-994a-5ca0-b4c9-d149af45e4ef.html",
+        "https://www.news4jax.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/",
+        "https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722",
+        "https://www.naturalnews.com/2026-12-30-americas-ai-empire-runs-through-taiwan-and-trumps-china-rhetoric-is-testing-partnership.html",
+        "https://www.nbcconnecticut.com/news/national-international/taiwanese-military-jets-collide-tucson/3809747/",
+        "https://www.shorouknews.com/news/view.aspx?cdate=01012027&id=2272259e-5ca5-428e-9ee1-d81254eb1a68",
+        "http://www.gazettextra.com/news/nation_world/ap-news-summary-at-1-44-a-m-est/article_0d1a345c-9139-53cf-9348-d2b36284016c.html",
+        "https://www.taipeitimes.com/News/front/archives/2026/12/28/2003870196",
+        "https://www.forbes.ro/trump-afirma-ca-taiwanul-face-parte-din-china-contrazicand-pozitia-traditionala-a-sua-539466",
+        "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
+        "https://cedarnews.net/newstasks/1370013/2-taiwanese-military-jets-catch-fire-colliding/",
+        "https://www.thenews.com.pk/latest/1429482-alarm-bells-rise-in-taipei-after-president-donald-trumps-description-of-taiwan",
+        "https://www.tanea.gr/2026/12/27/world/axios-o-tramp-proeidopoiei-gia-g-pagkosmio-polemo-me-fonto-ta-mikrotsip-i-kina-tha-epitethei-stin-taivan/",
+        "https://glavcom.ua/world/world-politics/bilij-dim-faktichno-viznav-tajvan-chastinoju-kitaju-axios-1165110.html",
+        "https://www.tribuneindia.com/news/usa-news/2-taiwanese-military-jets-catch-fire-after-colliding-at-tucson-international-airport-in-us/",
+        "https://business24.ro/china/estimari-americane-buget-militar-china-depasire-cifra-1680311",
+        "https://www.digi24.ro/stiri/externe/mapamond/taiwanul-este-taiwan-iar-china-este-china-replica-presedintelui-taiwanez-dupa-afirmatiile-lui-donald-trump-despre-cipuri-4102589",
+        "https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5689387",
+        "https://news.az/news/shih-min-chen-trumps-taiwan-remarks-could-severely-damage-us-credibility-exclusive",
+        "https://www.nbcphiladelphia.com/news/national-international/taiwanese-military-jets-collide-tucson/4519119/",
+        "https://news.ltn.com.tw/news/focus/breakingnews/5685339",
+        "https://jo24.net/article/587799",
+        "https://www.eltiempo.com/mundo/asia/el-pentagono-alerta-sobre-los-preparativos-militares-de-china-para-una-posible-invasion-de-taiwan-por-que-declaraciones-de-trump-elevan-la-tension-3612787",
+        "https://www.huffingtonpost.co.uk/entry/trump-cuba-rules-based-order-usa_uk_6b3364a6e4b01dd576d7a92f",
+        "https://abc7chicago.com/post/16-crash-2-taiwanese-military-fighter-jets-catch-fire-colliding-ground-tucson-arizona-international-airport/20210380/",
+        "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582",
+        "https://www2.ljworld.com/opinion/national-columns/2026/dec/30/opinion-ai-chips-scandal-is-worse-than-watergate/",
+        "https://www.dailykos.com/stories/2027/1/1/800149539/community/we-do-not-own-greenland/",
+        "https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/",
+        "https://www.bursa.ro/dpa-pentagonul-china-isi-dezvolta-capacitatea-de-a-invada-taiwanul-chiar-si-in-cazul-unei-interventii-americane-81795169"
       ],
       "corrections_applied": 16,
       "audit_log_file": "audit_log.json",
       "degraded": false,
-      "api_calls": 106,
+      "api_calls": 44,
       "api_failures": 0,
       "tokens": {
-        "input_tokens": 194269,
-        "output_tokens": 28903,
+        "input_tokens": 80347,
+        "output_tokens": 11959,
         "cache_write": 0,
         "cache_read": 0
       },
-      "cache_hits": 0,
+      "cache_hits": 91,
       "skipped_over_cap": 0,
       "carried_forward_fields": [
+        "military.USA_response",
+        "supply.CHN_threat",
         "supply.USA_response",
         "supply.USA_threat"
       ],
-      "carried_forward_count": 2
+      "carried_forward_count": 4
     }
   },
   "partner_names": {
@@ -2189,167 +2219,7 @@
   },
   "note": "CSTI = Goldstein(1992,JCR) x NumMentions weighted avg x (-1); cyber = GKG V2Tone-based proxy, no directionality",
   "top_articles": {
-    "overall": {
-      "CHN_response": [
-        {
-          "url": "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html",
-          "goldstein": -4.0,
-          "mentions": 20,
-          "actor1": "TAIWAN",
-          "actor2": "XI JINPING",
-          "event_code": "120",
-          "title": "Taiwan-China relations: President Lai Ching-te rejects coercion as Xi Jinping calls for unification",
-          "days_ago": 0
-        },
-        {
-          "url": "https://magyarhirlap.hu/kulfold/20270101-trump-szabad-utat-adhat-kinanak",
-          "goldstein": -10.0,
-          "mentions": 4,
-          "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "190",
-          "title": "Trump szabad utat adhat Kínának? | Magyar Hírlap",
-          "days_ago": 0
-        }
-      ],
-      "CHN_threat": [
-        {
-          "url": "https://aa.com.tr/en/asia-pacific/taiwanese-leader-says-taiwan-committed-to-maintaining-status-quo-across-strait/4177802",
-          "goldstein": 6.0,
-          "mentions": 4,
-          "actor1": "CHINESE",
-          "actor2": "TAIWAN",
-          "event_code": "060",
-          "title": null,
-          "days_ago": 0
-        },
-        {
-          "url": "https://focustaiwan.tw/politics/202701010008",
-          "goldstein": -4.0,
-          "mentions": 4,
-          "actor1": "BEIJING",
-          "actor2": "TAIWANESE",
-          "event_code": "120",
-          "title": null,
-          "days_ago": 0
-        }
-      ],
-      "USA_response": [
-        {
-          "url": "https://focustaiwan.tw:443/sci-tech/202701010009",
-          "goldstein": 8.0,
-          "mentions": 6,
-          "actor1": "TAIWAN",
-          "actor2": "NASA",
-          "event_code": "057",
-          "title": "Trump signs NASA act into law; expands space cooperation with Taiwan - Focus Taiwan",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870463",
-          "goldstein": 8.0,
-          "mentions": 1,
-          "actor1": "TAIWAN",
-          "actor2": "THE WHITE HOUSE",
-          "event_code": "057",
-          "title": "Trump signs NASA act; expands space cooperation with Taiwan - Taipei Times",
-          "days_ago": 0
-        }
-      ],
-      "USA_threat": [
-        {
-          "url": "https://focustaiwan.tw:443/sci-tech/202701010009",
-          "goldstein": 8.0,
-          "mentions": 6,
-          "actor1": "NASA",
-          "actor2": "TAIWAN",
-          "event_code": "057",
-          "title": "Trump signs NASA act into law; expands space cooperation with Taiwan - Focus Taiwan",
-          "days_ago": 0
-        },
-        {
-          "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870463",
-          "goldstein": 8.0,
-          "mentions": 1,
-          "actor1": "THE WHITE HOUSE",
-          "actor2": "TAIWAN",
-          "event_code": "057",
-          "title": "Trump signs NASA act; expands space cooperation with Taiwan - Taipei Times",
-          "days_ago": 0
-        }
-      ]
-    },
-    "supply": {
-      "CHN_response": [
-        {
-          "url": "http://arabic.peopledaily.com.cn/n3/2027/0101/c31664-20535697.html",
-          "goldstein": 6.4,
-          "mentions": 6,
-          "actor1": "TAIWAN",
-          "actor2": "CHINESE",
-          "event_code": "061",
-          "title": "ÙØ²Ø§Ø±Ø© Ø§ÙØ¯ÙØ§Ø¹ Ø§ÙÙØ·ÙÙ Ø§ÙØµÙÙÙØ© ØªØ¯Ø¹Ù Ø§ÙÙÙØ§ÙØ§Øª Ø§ÙÙØªØ­Ø¯Ø© Ø¥ÙÙ Ø§ÙØªÙÙÙ Ø¹Ù ØªØ³ÙÙØ­ ØªØ§ÙÙØ§Ù",
-          "days_ago": 0
-        },
-        {
-          "url": "https://news.az/news/shih-min-chen-trumps-taiwan-remarks-could-severely-damage-us-credibility-exclusive",
-          "goldstein": 6.4,
-          "mentions": 6,
-          "actor1": "TAIWAN",
-          "actor2": "CHINA",
-          "event_code": "061",
-          "title": null,
-          "days_ago": 3
-        }
-      ],
-      "CHN_threat": [
-        {
-          "url": "https://www.sofokleousin.gr/epikairotita/diethni/pos-i-kina-proetoimazetai-na-mplokarei-tis-ipa",
-          "goldstein": 6.4,
-          "mentions": 8,
-          "actor1": "CHINA",
-          "actor2": "TAIWAN",
-          "event_code": "061",
-          "title": null,
-          "days_ago": 1
-        },
-        {
-          "url": "https://www.forbes.ro/trump-afirma-ca-taiwanul-face-parte-din-china-contrazicand-pozitia-traditionala-a-sua-539466",
-          "goldstein": 6.4,
-          "mentions": 6,
-          "actor1": "CHINESE",
-          "actor2": "TAIWAN",
-          "event_code": "061",
-          "title": "One moment, please...",
-          "days_ago": 4
-        }
-      ],
-      "USA_threat": [],
-      "USA_response": []
-    },
     "diplomatic": {
-      "CHN_response": [
-        {
-          "url": "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html",
-          "goldstein": -4.0,
-          "mentions": 20,
-          "actor1": "TAIWAN",
-          "actor2": "XI JINPING",
-          "event_code": "120",
-          "title": "Taiwan-China relations: President Lai Ching-te rejects coercion as Xi Jinping calls for unification",
-          "days_ago": 0
-        },
-        {
-          "url": "https://vz.ru/news/2026/12/31/1496093.html",
-          "goldstein": -4.0,
-          "mentions": 10,
-          "actor1": "TAIWAN",
-          "actor2": "BEIJING",
-          "event_code": "120",
-          "title": null,
-          "days_ago": 1
-        }
-      ],
       "CHN_threat": [
         {
           "url": "https://focustaiwan.tw/politics/202701010008",
@@ -2372,6 +2242,28 @@
           "days_ago": 0
         }
       ],
+      "CHN_response": [
+        {
+          "url": "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html",
+          "goldstein": -4.0,
+          "mentions": 20,
+          "actor1": "TAIWAN",
+          "actor2": "XI JINPING",
+          "event_code": "120",
+          "title": "Taiwan-China relations: President Lai Ching-te rejects coercion as Xi Jinping calls for unification",
+          "days_ago": 0
+        },
+        {
+          "url": "https://vz.ru/news/2026/12/31/1496093.html",
+          "goldstein": -4.0,
+          "mentions": 10,
+          "actor1": "TAIWAN",
+          "actor2": "BEIJING",
+          "event_code": "120",
+          "title": "Bloomberg: Президент призвал военных Тайваня приготовиться к давлению КНР ::  Новости дня  / ВЗГЛЯД",
+          "days_ago": 1
+        }
+      ],
       "USA_response": [
         {
           "url": "https://focustaiwan.tw:443/sci-tech/202701010009",
@@ -2417,6 +2309,113 @@
         }
       ]
     },
+    "overall": {
+      "CHN_threat": [
+        {
+          "url": "https://news.webindia123.com/news/Articles/World/20270101/4539407.html",
+          "goldstein": -7.2,
+          "mentions": 10,
+          "actor1": "CHINA",
+          "actor2": "TAIWAN",
+          "event_code": "154",
+          "title": "China accelerates military preparations for Taiwan invasion, warns US report",
+          "days_ago": 0
+        },
+        {
+          "url": "https://focustaiwan.tw:443/politics/202701010005",
+          "goldstein": 2.8,
+          "mentions": 12,
+          "actor1": "CHINA",
+          "actor2": "TAIWANESE",
+          "event_code": "043",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "USA_threat": [
+        {
+          "url": "https://focustaiwan.tw:443/sci-tech/202701010009",
+          "goldstein": 8.0,
+          "mentions": 6,
+          "actor1": "NASA",
+          "actor2": "TAIWAN",
+          "event_code": "057",
+          "title": "Trump signs NASA act into law; expands space cooperation with Taiwan - Focus Taiwan",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/us-congress-talked-tough-on-china-but-passed-few-bills",
+          "goldstein": -4.0,
+          "mentions": 4,
+          "actor1": "THE US",
+          "actor2": "TAIWAN",
+          "event_code": "160",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "CHN_response": [
+        {
+          "url": "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html",
+          "goldstein": -4.0,
+          "mentions": 20,
+          "actor1": "TAIWAN",
+          "actor2": "XI JINPING",
+          "event_code": "120",
+          "title": "Taiwan-China relations: President Lai Ching-te rejects coercion as Xi Jinping calls for unification",
+          "days_ago": 0
+        },
+        {
+          "url": "https://zn.ua/ukr/WORLD/prezident-tajvanju-vidkinuv-zajavu-trampa-jakij-nazvav-ostriv-chastinoju-kitaju-reuters.html",
+          "goldstein": -4.0,
+          "mentions": 10,
+          "actor1": "TAIWAN",
+          "actor2": "CHINA",
+          "event_code": "120",
+          "title": null,
+          "days_ago": 0
+        }
+      ],
+      "USA_response": [
+        {
+          "url": "https://focustaiwan.tw:443/sci-tech/202701010009",
+          "goldstein": 8.0,
+          "mentions": 6,
+          "actor1": "TAIWAN",
+          "actor2": "NASA",
+          "event_code": "057",
+          "title": "Trump signs NASA act into law; expands space cooperation with Taiwan - Focus Taiwan",
+          "days_ago": 0
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870463",
+          "goldstein": 8.0,
+          "mentions": 1,
+          "actor1": "TAIWAN",
+          "actor2": "THE WHITE HOUSE",
+          "event_code": "057",
+          "title": "Trump signs NASA act; expands space cooperation with Taiwan - Taipei Times",
+          "days_ago": 0
+        }
+      ]
+    },
+    "supply": {
+      "CHN_response": [
+        {
+          "url": "http://arabic.peopledaily.com.cn/n3/2027/0101/c31664-20535697.html",
+          "goldstein": 6.4,
+          "mentions": 6,
+          "actor1": "TAIWAN",
+          "actor2": "CHINESE",
+          "event_code": "061",
+          "title": "ÙØ²Ø§Ø±Ø© Ø§ÙØ¯ÙØ§Ø¹ Ø§ÙÙØ·ÙÙ Ø§ÙØµÙÙÙØ© ØªØ¯Ø¹Ù Ø§ÙÙÙØ§ÙØ§Øª Ø§ÙÙØªØ­Ø¯Ø© Ø¥ÙÙ Ø§ÙØªÙÙÙ Ø¹Ù ØªØ³ÙÙØ­ ØªØ§ÙÙØ§Ù",
+          "days_ago": 0
+        }
+      ],
+      "CHN_threat": [],
+      "USA_threat": [],
+      "USA_response": []
+    },
     "military": {
       "CHN_response": [
         {
@@ -2436,6 +2435,18 @@
           "actor1": "TAIWAN",
           "actor2": "CHINA",
           "event_code": "150",
+          "title": "China is preparing to attack Taiwan. Is the world ready? | The Independent",
+          "days_ago": 1
+        }
+      ],
+      "USA_threat": [
+        {
+          "url": "https://www.independent.co.uk/asia/china/taiwan-2027-invasion-china-xi-jinping-us-militaries-b3100086.html",
+          "goldstein": -7.2,
+          "mentions": 3,
+          "actor1": "AMERICAN",
+          "actor2": "TAIWAN",
+          "event_code": "154",
           "title": "China is preparing to attack Taiwan. Is the world ready? | The Independent",
           "days_ago": 1
         }
@@ -2462,46 +2473,13 @@
           "days_ago": 1
         }
       ],
-      "USA_threat": [
-        {
-          "url": "https://www.independent.co.uk/asia/china/taiwan-2027-invasion-china-xi-jinping-us-militaries-b3100086.html",
-          "goldstein": -7.2,
-          "mentions": 3,
-          "actor1": "AMERICAN",
-          "actor2": "TAIWAN",
-          "event_code": "154",
-          "title": "China is preparing to attack Taiwan. Is the world ready? | The Independent",
-          "days_ago": 1
-        }
-      ],
-      "USA_response": [
-        {
-          "url": "https://cedarnews.net/newstasks/1377392/2-taiwanese-military-jets-catch-fire-colliding-2/",
-          "goldstein": -10.0,
-          "mentions": 4,
-          "actor1": "TAIWANESE",
-          "actor2": "ARIZONA",
-          "event_code": "190",
-          "title": "2 Taiwanese military jets catch fire after colliding on ground at Arizona airport | Cedar News",
-          "days_ago": 1
-        },
-        {
-          "url": "https://cedarnews.net/newstasks/1370013/2-taiwanese-military-jets-catch-fire-colliding/",
-          "goldstein": -10.0,
-          "mentions": 6,
-          "actor1": "TAIWANESE",
-          "actor2": "ARIZONA",
-          "event_code": "190",
-          "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson, Arizona International Airport | Cedar News",
-          "days_ago": 2
-        }
-      ]
+      "USA_response": []
     }
   },
   "commentary": {
-    "ko": "대만-중국 관계에서 군사 채널이 양쪽 모두 긴장을 높였다. 중국 쪽에서는 펜타곤의 침략 준비 경고 보도가, 대만 쪽에서는 애리조나 공항에서의 전투기 충돌 사건 보도가 긴장을 밀어올렸다. 외교 채널에서도 대만 정부의 강압 거부 입장과 트럼프 행정부의 정책 관련 보도가 긴장을 더했으며, 공급망 채널에서만 양쪽이 협력 방향으로 움직였다. 대만-미국 관계는 전체적으로 협력 쪽으로 개선되었으나, 군사 채널에서만 양쪽 모두 긴장이 높아졌다. 우주 협력 확대 소식은 외교 채널에서 협력을 강화했다.",
-    "en": "In Taiwan-China ties, military channels showed heightened tension on both sides. Pentagon warnings about Chinese invasion preparations and reports of Taiwanese fighter jets colliding at an Arizona airport contributed to rising tensions. Diplomatic channels also saw increased tensions from Taiwan's rejection of coercion and policy-related coverage, while supply chain channels moved toward cooperation on both sides. Taiwan-US relations improved overall but military channels recorded tension increases from both directions. NASA space cooperation expansion reports reinforced diplomatic collaboration.",
-    "zh": "臺灣與中國的關係中，軍事管道雙向緊張升高。五角大廈關於中國侵略準備的警告和臺灣戰鬥機在亞利桑那州機場碰撞事件的報導推高了緊張局勢。外交管道中，臺灣政府拒絕脅迫的立場和相關政策報導也增加了緊張氣氛，而供應鏈管道則朝著協力方向發展。臺灣與美國的關係整體趨向協力，但軍事管道雙向都出現緊張升高。美國太空總署擴大合作的報導則強化了外交協力。",
+    "ko": "대만-중국 관계에서 군사 채널이 가장 큰 움직임을 보였다. 중국 -> 대만 방향 군사 긴장이 +1.11로 상승했는데, 펜타곤의 중국 침략 준비 경고 보도들이 이를 주도했다. 대만 -> 중국 방향 군사 긴장은 +3.73으로 더욱 급상승했다. 한편 대만-미국 관계는 협력 쪽으로 움직였다. 미국 -> 대만 방향 전체 긴장이 -2.43으로 하락했으며, NASA와의 우주 협력 확대 법안 서명이 이를 견인했다. 대만 -> 미국 방향도 외교 채널에서 -2.11로 협력이 강화되는 모습을 보였다.",
+    "en": "In Taiwan-China relations, the military channel showed the largest movement. China-to-Taiwan military tensions rose to +1.11, driven by Pentagon warnings about China's invasion preparations. Taiwan-to-China military tensions surged more sharply to +3.73. Meanwhile, Taiwan-US relations moved toward cooperation. US-to-Taiwan overall tensions fell to -2.43, led by the NASA space cooperation expansion bill signing. The Taiwan-to-US direction also showed strengthening cooperation in the diplomatic channel at -2.11.",
+    "zh": "臺灣與中國關係中，軍事管道出現最大幅度變動。中國→臺灣方向軍事緊張升至+1.11，五角大廈關於中國侵台準備的警告報導為主要推手。臺灣→中國方向軍事緊張更急劇上升至+3.73。與此同時，臺灣與美國關係朝向合作方向發展。美國→臺灣方向整體緊張降至-2.43，由NASA太空合作擴大法案簽署推動。臺灣→美國方向在外交管道亦呈現合作強化，達-2.11。",
     "sources": [
       {
         "url": "https://www.walla.co.il:443/news/world/383968699",
@@ -2516,16 +2494,16 @@
         "actor2": "XI JINPING"
       },
       {
-        "url": "https://cedarnews.net/newstasks/1370013/2-taiwanese-military-jets-catch-fire-colliding/",
-        "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson, Arizona International Airport | Cedar News",
-        "actor1": "TAIWANESE",
-        "actor2": "ARIZONA"
+        "url": "https://news.webindia123.com/news/Articles/World/20270101/4539407.html",
+        "title": "China accelerates military preparations for Taiwan invasion, warns US report",
+        "actor1": "CHINA",
+        "actor2": "TAIWAN"
       },
       {
         "url": "https://focustaiwan.tw:443/sci-tech/202701010009",
         "title": "Trump signs NASA act into law; expands space cooperation with Taiwan - Focus Taiwan",
-        "actor1": "TAIWAN",
-        "actor2": "NASA"
+        "actor1": "NASA",
+        "actor2": "TAIWAN"
       },
       {
         "url": "https://makfax.com.mk/svet/pentagon-predupreduva-kina-zabrzano-se-podgotvuva-za-mozhna-invazija-na-tajvan/",
@@ -2540,28 +2518,10 @@
         "actor2": "CHINESE"
       },
       {
-        "url": "https://cedarnews.net/newstasks/1377392/2-taiwanese-military-jets-catch-fire-colliding-2/",
-        "title": "2 Taiwanese military jets catch fire after colliding on ground at Arizona airport | Cedar News",
-        "actor1": "TAIWANESE",
-        "actor2": "ARIZONA"
-      },
-      {
-        "url": "http://arabic.peopledaily.com.cn/n3/2027/0101/c31664-20535697.html",
-        "title": "ÙØ²Ø§Ø±Ø© Ø§ÙØ¯ÙØ§Ø¹ Ø§ÙÙØ·ÙÙ Ø§ÙØµÙÙÙØ© ØªØ¯Ø¹Ù Ø§ÙÙÙØ§ÙØ§Øª Ø§ÙÙØªØ­Ø¯Ø© Ø¥ÙÙ Ø§ÙØªÙÙÙ Ø¹Ù ØªØ³ÙÙØ­ ØªØ§ÙÙØ§Ù",
+        "url": "https://vz.ru/news/2026/12/31/1496093.html",
+        "title": "Bloomberg: Президент призвал военных Тайваня приготовиться к давлению КНР ::  Новости дня  / ВЗГЛЯД",
         "actor1": "TAIWAN",
-        "actor2": "CHINESE"
-      },
-      {
-        "url": "https://www.forbes.ro/trump-afirma-ca-taiwanul-face-parte-din-china-contrazicand-pozitia-traditionala-a-sua-539466",
-        "title": "One moment, please...",
-        "actor1": "CHINESE",
-        "actor2": "TAIWAN"
-      },
-      {
-        "url": "https://www.independent.co.uk/asia/china/taiwan-2027-invasion-china-xi-jinping-us-militaries-b3100086.html",
-        "title": "China is preparing to attack Taiwan. Is the world ready? | The Independent",
-        "actor1": "TAIWAN",
-        "actor2": "CHINA"
+        "actor2": "BEIJING"
       },
       {
         "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870463",
@@ -2571,7 +2531,7 @@
       }
     ],
     "model": "claude-haiku-4-5-20251001",
-    "generated_at": "2027-01-01T09:01:28.780703",
+    "generated_at": "2027-01-01T21:04:13.271153",
     "basis": "index values and the audited records listed in sources; no external search"
   }
 }

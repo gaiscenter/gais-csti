@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "prompt_version": 3,
-  "saved_at": "2027-01-01T08:59:44.517023",
+  "saved_at": "2027-01-01T21:02:14.199313",
   "entries": {
     "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html|120|neg": {
       "ok": true,
@@ -1485,6 +1485,622 @@
         "c2": false,
         "c3": null,
         "reason": "조건1: 예 — 기사는 중국의 대만 관련 군사력 강화, 2027년까지 대만 분쟁에서 미국 개입 시에도 승리 목표, 대만 근처 해공군 연습 확대 등 대만을 직접 겨냥한 중국의 군사 행위와 능력 과시를 주요 내용으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사 강화, 대만 통일 목표, 군사 연습 확대 등 대만에 대한 위협과 갈등을 다루고 있으나, GDELT는 이를 Gol"
+      }
+    },
+    "https://www.digi24.ro/stiri/externe/mapamond/taiwanul-este-taiwan-iar-china-este-china-replica-presedintelui-taiwanez-dupa-afirmatiile-lui-donald-trump-despre-cipuri-4102589|070|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "„Taiwanul este Taiwan, iar China este China”. Replica președintelui taiwanez după afirmațiile lui Donald Trump despre cipuri | Digi24",
+      "text_len": 2500,
+      "paragraph_1": "Președintele Taiwanului, Lai Ching-te, i-a răspuns lui Donald Trump după ce liderul american a descris insula ca făcând parte din China și a afirmat că aproape toate cipurile sunt fabricate acolo. Lai a respins această interpretare și a subliniat că industria taiwaneză a semiconductorilor este rezultatul a patru decenii de investiții și eforturi comune. Declarațiile lui Trump au stârnit îngrijorare la Taipei, pe fondul tensiunilor dintre Taiwan și Beijing, relatează Reuters .",
+      "paragraph_2": "Reacția vine după ce Donald Trump a afirmat, într-o postare publicată pe rețelele sociale la începutul săptămânii, că Taiwanul face parte din China și că „aproape toate cipurile sunt fabricate în China (Taiwan!)”.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 미국 트럼프 대통령의 발언에 대한 대만 총통의 언어적 반박을 다루고 있으며, 중국-대만 간의 직접적인 국가급 행위(군사행동, 영토침범, 공식 위협 등)가 아니라 제3국(미국)의 발언에 대한 외교적 입장 표명입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적·대립적이며(대만이 중국과의 분리를 강조, 미국 대통령의 발언에 거부 반응), Goldstein Sca"
+      }
+    },
+    "https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan: Xi softens his words, Lai says peace needs strength",
+      "text_len": 2500,
+      "paragraph_1": "China’s president and Taiwan’s have opened 2027 with speeches about peace that do not describe the same thing. Xi Jinping asked more people in Taiwan to join the cause of reunification. Lai Ching-te replied, in effect, that peace on those terms could not be trusted.",
+      "paragraph_2": "Xi spoke first, in his televised New Year message on Thursday evening. “We hope that more of our fellow compatriots in Taiwan will get involved,” he said, referring to the peaceful development of ties across the strait and to reunification.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 시진핑과 라이칭더의 신년 연설을 통해 대만-중국 간 통일, 평화, 군사 위협 등 양국 간 핵심 안보 및 정치 이슈를 직접 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적이며, 라이가 \"평화는 서명된 문서 이상이 필요하며 중국의 위협이 증가하는 만큼 방위력을 계속 강화해야 한다\"고 주장하고, 홍콩의 일국양제 실패 사례를 들며 중국의 약속을 신뢰할 수 없음"
+      }
+    },
+    "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Xi Jinping renews call for Taiwan reunification in New Year address | Fox News",
+      "text_len": 2500,
+      "paragraph_1": "U.S.-China commission leaders warn of growing Chinese military capabilities, threats to Taiwan and risks to American security ahead of Trump’s summit with Xi and Putin.",
+      "paragraph_2": "Chinese President Xi Jinping renewed his call for reunification with Taiwan in his New Year's Eve address Thursday, amid growing uncertainty over Washington’s approach to the self-governed island following President Donald Trump’s recent remarks and House Democrats’ decision to delay renewing a bipartisan committee focused on countering China.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 시진핑의 대만 통일 촉구, 중국의 대만 주변 군사 능력 강화, 미국의 대만 방위 정책 불확실성 등 중국과 대만 사이의 직접적인 안보 사건과 갈등을 주요 내용으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사력 증강, 대만 주변 작전 심화, 지역 위기 위험 증가 등 대만에 대한 위협적 내용을 강조하고 있으므로, 긍정적/협력적(+3.0)이라는 코드와"
+      }
+    },
+    "https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's Lai calls for peace with China as Xi urges reunification, Asia News - AsiaOne",
+      "text_len": 2016,
+      "paragraph_1": "TAIPEI, Taiwan - Taiwan's President Lai Ching-te called for peace with China and preservation of the status quo on Friday (Jan 1) in his annual New Year's address, even as China's President Xi Jinping called for reunification the day prior.",
+      "paragraph_2": "\"The people of Taiwan have the right to pursue a way of life based on freedom, democracy, and human rights; this should not be viewed as a provocation,\" Lai said Friday morning.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만 총통 뢰칭더와 중국 국가주석 시진핑 간의 직접적인 상호작용을 다루고 있으며, 양측의 안보 관심사(군사 위협, 국방 강화, 통일 주장)가 핵심 내용입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적/긴장 상황을 다루고 있습니다(중국의 군사 위협 언급, 대만의 국방력 강화 필요성 강조, 양측의 근본적 입장 차이)는데, GoldsteinScale +3.0의 \"협력적"
+      }
+    },
+    "https://lb.ua/world/2027/01/01/792540_reuters_prezident_tayvanyu.html|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Президент Тайваню відкинув заяву Трампа про острів і Китай новини LB.ua",
+      "text_len": 2500,
+      "paragraph_1": "Лай Цінде наголосив, що Тайвань і Китай є різними політичними утвореннями",
+      "paragraph_2": "Президент Тайваню Лай Цінде відкинув заяву президента США Дональда Трампа про те, що острів є частиною Китаю. Слова Трампа викликали занепокоєння в Тайбеї щодо подальшої політики Вашингтона стосовно острова.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사의 핵심은 미국 트럼프 대통령의 발언에 대한 대만의 반발이며, 대만-중국 간 직접적인 일방적 행위(군사행동, 위협, 침범 등)가 아니라 미국의 제3자 발언에 대한 대응입니다. 조건2: 예 — 기사의 논조는 대만이 중국의 영토 주장을 거부하고 자신의 독립성을 강조하는 내용으로, 갈등적/부정적 기조와 일치합니다. 조건3: 아니오 — 기사의 부정적 논조는 미국 대통령(제3자"
+      }
+    },
+    "https://bravenewcoin.com/insights/nvidia-in-focus-as-trump-allows-new-china-ai-chip-export-restrictions|120|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Nvidia in Focus as Trump Allows New China AI Chip Export Restrictions",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 중국 반도체 수출 제한 법안에 관한 것이며, 대만과 중국 사이의 직접적인 국가 간 행위(군사 행동, 위협, 충돌 등)를 다루고 있지 않습니다. 조건2: 예 — 기사의 논조는 중국에 대한 제한과 규제를 내용으로 하므로 부정적/갈등적 방향과 일치합니다. 조건3: 예|아니오 — 해당 없음 (조건1에서 이미 불만족). 최종: 아니오"
+      }
+    },
+    "https://vz.ru/news/2026/12/31/1496093.html|120|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Bloomberg: Президент призвал военных Тайваня приготовиться к давлению КНР ::  Новости дня  / ВЗГЛЯД",
+      "text_len": 1655,
+      "paragraph_1": "Bloomberg: Лай призвал военных Тайваня внедрить беспилотники",
+      "paragraph_2": "Tекст: Катерина Туманова",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 대만 총통 라이가 중국의 군사적 압박에 대응하여 대만군의 무인기 통합, 비대칭 전력 강화를 촉구하고, 중국이 대만해협 군사훈련과 함정 순찰로 현상변경을 시도한다고 명시하고 있어, 양국 간의 직접적인 군사 안보 갈등을 다루고 있습니다. 조건2: 예 — 기사의 실제 내용은 중국의 군사적 압박, 대만의 군사력 강화 필요성, 양국 간 긴장 상황을 다루고 있으며, 이는 Gold"
+      }
+    },
+    "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894|027|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan president calls for peace as China urges reunification in New Year address - ABC News",
+      "text_len": 2500,
+      "paragraph_1": "Topic: World Politics",
+      "paragraph_2": "Taiwan President Lai Ching-te calls for peace with China in his New Year address. ( Reuters: Ann Wang )",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만 총통의 평화 호소와 중국의 통일 촉구, 중국의 군사 위협(항공기·군함 파견, 군사훈련), 대만의 방위력 강화 필요성 등 양국 간 직접적인 안보·정치 상황을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 군사 위협 강화, 대만의 방위 필요성 강조, 긴장 상황 설명 등 갈등과 위협을 주로 다루고 있어 GoldsteinScale +4.0(협력적/긍정적"
+      }
+    },
+    "https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/|027|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's Lai urges peace as Xi pushes reunification | The Northern Daily Leader | Tamworth, NSW",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan President Lai Ching-te has called for peace with China and preservation of the status quo in his annual New Year's address, even as China's President Xi Jinping calls for reunification.",
+      "paragraph_2": "He also hit out at US President ‌Donald Trump's characterisation of the island and its semiconductor industry as being mainly China-based, saying \"Taiwan is Taiwan, and China is China\".",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만 총통 뢰청더와 중국 국가주석 시진핑 간의 직접적인 정치적·안보적 상호작용(통일 주장 vs 현상유지 요구, 중국의 군사위협에 대한 대만의 국방강화 계획)을 다루고 있으며, 중국의 정기적인 군사기 파견과 군사훈련이 대만을 겨냥한 행위로 명시되어 있습니다. 조건2: 아니오 — 기사의 실제 논조는 긴장·갈등 기조(중국의 위협 강화, 대만의 국방력 강화 필요성, 양측 입장"
+      }
+    },
+    "https://www.wsbradio.com/news/world/taiwans-lai-calls/3NHBJD3A2Q2L7FYOKYUYDO7PCQ/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's Lai calls for preservation of status quo as China's President Xi calls for reunification - 95.5 WSB",
+      "text_len": 2193,
+      "paragraph_1": "TAIPEI, Taiwan — Taiwan's President Lai Ching-te called for peace with China and preservation of the status quo on Friday in his annual New Year's address, even as China's President Xi Jinping called for reunification the day prior.",
+      "paragraph_2": "“The people of Taiwan have the right to pursue a way of life based on freedom, democracy, and human rights; this should not be viewed as a provocation,” Lai said Friday morning.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만 총통의 신년사와 중국 주석의 통일 촉구 발언, 그리고 중국의 군사 위협(군용기·함선 송출, 군사훈련)을 직접 다루고 있어 양측 국가 간의 핵심 사건을 중심으로 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 중국의 군사적 위협 증가, 대만의 국방력 강화 필요성, 긴장 상황을 강조하고 있어 본질적으로 갈등/긴장 기조이므로, +3.0의 긍정적 코드와 불일치합"
+      }
+    },
+    "https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan’s Lai calls for peace with China as Xi urges reunification – Winnipeg Free Press",
+      "text_len": 2500,
+      "paragraph_1": "TAIPEI, Taiwan (AP) — Taiwan's President Lai Ching-te called for peace with China and preservation of the status quo on Friday in his annual New Year's address, even as China's President Xi Jinping called for reunification the day prior.",
+      "paragraph_2": "Read this article for free:",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 대만의 뤼청더 총통과 중국의 시진핑 주석 간의 직접적인 정치적 입장 표명(평화 촉구 vs 통일 주장)으로, 양측의 대만 문제에 대한 상이한 국가 정책과 입장을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 대만의 \"평화와 현상유지 추구\"와 중국의 \"통일 주장\"이라는 근본적으로 상충하는 입장의 충돌을 다루고 있으며, 이는 협력적·긍정적 방향과 불일치합니다. 최종: 아"
+      }
+    },
+    "https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html|027|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan’s Lai calls for peace with China and preservation of status quo | The Independent",
+      "text_len": 2149,
+      "paragraph_1": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+      "paragraph_2": "Already a member? Log in",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 핵심은 대만 총통의 평화 호소와 현상유지 입장 표명이며, 중국의 위협적 행동(군사 훈련, 함정 파견)은 배경 설명일 뿐 이 기사가 다루는 주요 사건이 아니다. 조건2: 아니오 — 기사의 실제 논조는 긴장과 갈등(중국의 위협 강화, 군사 드릴, 방어력 강화 필요성 강조)을 주로 다루고 있어서 양수 점수(+4.0, 협력적/긍정적)와 불일치한다. 최종: 아니오"
+      }
+    },
+    "https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's Lai calls for peace with China as Xi urges reunification - Netscape News",
+      "text_len": 2341,
+      "paragraph_1": "TAIPEI, Taiwan (AP) — Taiwan's President Lai Ching-te called for peace with China and preservation of the status quo on Friday in his annual New Year's address, even as China's President Xi Jinping called for reunification the day prior.",
+      "paragraph_2": "“The people of Taiwan have the right to pursue a way of life based on freedom, democracy, and human rights; this should not be viewed as a provocation,” Lai said Friday morning.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만 총통 뤼칭더와 중국 주석 시진핑 간의 직접적인 상호작용을 다루고 있으며, 중국의 군사 위협(군용기·함선 파견, 군사훈련)과 대만의 방위력 강화 필요성이 명시되어 있어 양국 간 안보 문제의 핵심을 다룹니다. 조건2: 아니오 — 기사의 실제 논조는 긴장 상황(중국의 군사 위협, 대만의 방위력 강화 촉구, 상태 유지 강조)을 담고 있어 갈등적 성격이 강하므로, +3.0"
+      }
+    },
+    "https://tv.rediff.com/news/china-preparing-for-taiwan-invasion-warns-us-report/421161|154|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "China preparing for Taiwan invasion, warns US report | Rediff-TV | Rediff.com",
+      "text_len": 558,
+      "paragraph_1": "Bharatiya Kisan Union Leader Murdered In Hapur After Minor Dispute",
+      "paragraph_2": "Mohammed Shami questions Gambhir's coaching style, alleges selection bias",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": false,
+        "reason": "조건1: 아니오 — 기사 본문이 극도로 단편적이며, 제시된 텍스트에는 중국의 대만 침략 준비에 관한 구체적 내용이 없고, \"US report\"라는 제3국 출처만 언급되어 있어 두 나라 간 직접적 행위의 구체적 내용을 확인할 수 없습니다. 조건2: 예 — 기사 제목 \"China preparing for Taiwan invasion\"은 명백히 중국의 위협적/갈등적 행위를 나타내고 있으며, 이는 "
+      }
+    },
+    "https://news.webindia123.com/news/Articles/World/20270101/4539407.html|154|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "China accelerates military preparations for Taiwan invasion, warns US report",
+      "text_len": 2500,
+      "paragraph_1": "According to The Taipei Times, the 85-page report referred to Taiwan 88 times, highlighting growing concerns over China's military expansion and increasingly sophisticated preparations for a potential conflict across the Taiwan Strait. The report acknowledged Taiwan's efforts to strengthen its defence posture through higher military expenditure, expanded troop strength, improved reserve mobilisation, military exercises and measures to enhance societal resilience. Taiwan has proposed a defence budget of USD 31.1 billion for this year, representing a 22.9 per cent increase over the previous year's allocation. It is also pursuing a special defence budget to facilitate American arms purchases and expand domestic weapons manufacturing, particularly in uncrewed military systems. The Pentagon noted that Washington and Taipei have been coordinating defence expenditure and procurement to ensure that Taiwan's military requirements are addressed in different potential conflict scenarios. Meanwhile, China's military modernisation continues at a rapid pace. Beijing's roadmap envisages achieving basic mechanisation and information-based military capabilities by 2027, comprehensive modernisation by 2035 and developing a world-class military by 2049. The Pentagon identified three major Chinese military objectives for 2027: achieving decisive victories in conflicts, counterbalancing American military superiority and strengthening strategic deterrence to restrict escalation and foreign intervention, as highlighted by The Taipei Times. The report also highlighted the People's Liberation Army's expanding preparations for a possible military takeover of Taiwan. Its exercises have increasingly incorporated amphibious operations, naval and ground strikes, port activities and measures aimed at obstructing potential US intervention, as reported by The Taipei Times. (ANI)",
+      "paragraph_2": "According to The Taipei Times, the 85-page report referred to Taiwan 88 times, highlighting growing concerns over China's military expansion and increasingly sophisticated preparations for a potential conflict across the Taiwan Strait.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 중국의 대만 침략을 위한 군사 준비 가속화와 인민해방군의 대만 군사 인수를 위한 확대되는 준비(양서 작전, 해상·지상 타격, 미국 개입 봉쇄 조치 등)를 다루고 있으며, 이는 중국이 대만을 겨냥한 일방적 군사 행위로서 대만의 안보에 직접 영향을 주는 사건입니다. 조건2: 예 — 기사의 실제 내용은 중국의 군사 현대화 가속화, 대만 침략 준비, PLA의 확대되는 군사 연"
+      }
+    },
+    "https://www.shorouknews.com/news/view.aspx?cdate=01012027&id=2272259e-5ca5-428e-9ee1-d81254eb1a68|1384|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "الاتحاد الأوروبي يدين الأنشطة الصينية شرق تايوان - \r\n        بوابة الشروق",
+      "text_len": 1164,
+      "paragraph_1": "ذكر متحدث باسم الاتحاد الأوروبي اليوم الجمعة، أن الأنشطة الصينية الأخيرة في المياه الواقعة شرق تايوان تشكل مخاطر على الاستقرار الإقليمي وسلامة الملاحة الدولية.",
+      "paragraph_2": "ونشر المتحدث باسم الاتحاد الأوروبي للشئون الخارجية كريستيان ويجاند، بيانا يدعو لتعزيز السلام والاستقرار عبر مضيق تايوان على موقع التواصل الاجتماعي، إكس.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 예 — 중국이 대만 동쪽 해역에서 해경선을 파견하여 군사활동을 수행한 행위로, 대만의 안보에 직접 영향을 주는 일방적 무력시위이며 두 국가 간 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 행위 자체가 아니라 EU의 비판과 우려에 초점이 맞춰져 있으며, 부정적 논조의 주요 출처가 제3자(EU 대변인)의 반응입니다. 조건3: 아니오 — 부정적 논조가 중국과 대만 간의 직접"
+      }
+    },
+    "https://www.rp.pl/konflikty-zbrojne/art45706501-trump-dal-pekinowi-to-o-co-chiny-zabiegaly-od-dekad-xi-odpowiada-lagodniejszym-tonem|054|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Orędzie Xi Jinpinga 2027. Chiny apelują do Tajwanu o „pokojowe zjednoczenie” - rp.pl",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 Xi의 \"평화로운 통일\" 호소라는 단방향 선언이 아니라, 트럼프의 대만 칩 수출 제한 정책 비판과 \"대만은 중국\"이라는 발언이 핵심이므로, 제3국(미국) 사건에 대만-중국 관계가 부수적으로 언급된 구조입니다. 조건2: 아니오 — 기사의 실제 논조는 긴장 고조와 우려(대만의 \"불안\", 트럼프의 위협적 발언, 미국 방위 약속의 약화 우려)가 지배적이므로 \""
+      }
+    },
+    "https://arvamus.delfi.ee/artikkel/120634827/poliithoroskoop-2027-mida-toovad-riigikogu-valimised-kas-trump-tagandatakse-ja-mis-saab-natost/|138|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "POLIITHOROSKOOP 2027 | Mida toovad riigikogu valimised, kas Trump tagandatakse ja mis saab NATOst? - Arvamus",
+      "text_len": 2500,
+      "paragraph_1": "„ Poliitikaguru “ suurejoonelises uusaastasaates istuvad laua taga Tõnis Leht, Annika Uudelepp, Erik Moora, Põim Kama ja Taavi Linnamäe. Koos võetakse alanud aasta üksipulgi ette – milline tõotab tulla Eesti ja välismaine poliitmaastik 2027. aastal?",
+      "paragraph_2": "„Poliitikaguru“ on nüüdseks juba kümnendi jagu helgemad pead uue aasta eel kokku kutsunud ja ennustanud, mis hakkab järgneval kaheteistkümnel kuul saama. Nii ka seekord. Lauataga on tavapärase kolme arutleja asemel viis eksperti ning koos pannakse paika ennustused iga tuleva kuu ja nendele vastavate sündmuste kohta.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 에스토니아 정치, 미국 정치(트럼프 탄핵), 프랑스 선거 등을 다루는 2027년 정치 전망 기사이며, 중국과 대만 간의 구체적인 사건이나 행위를 전혀 다루지 않고 있습니다. 조건2: 해당 없음 — 조건1에서 기사가 중국-대만 관계 사건을 다루지 않으므로 평가 대상이 아닙니다. 조건3: 해당 없음 — 조건1에서 기사가 중국-대만 관계 사건을 다루지 않으므로 평가 대상"
+      }
+    },
+    "http://en.people.cn/n3/2027/0101/c90000-20535739.html|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Chinese defense spokesperson urges U.S. to stop arming Taiwan - People's Daily Online",
+      "text_len": 1746,
+      "paragraph_1": "BEIJING, Dec. 31 (Xinhua) -- A Chinese defense spokesperson on Thursday urged the United States to stop arming China's Taiwan region and translate Washington's stated non-support for \"Taiwan independence\" into concrete action.",
+      "paragraph_2": "Zhang Xiaogang, spokesperson for China's Ministry of National Defense, made the remarks in response to a media inquiry about the Porcupine Act recently passed by the U.S. Congress, which extends certain provisions of the Arms Export Control Act to Taiwan.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국 국방부 대변인이 미국의 대만 무기 판매를 중단하라고 촉구하며, 대만 문제를 중국의 내부 문제로 규정하고 외부 간섭을 거부하는 중국-대만 간 핵심 안보 갈등을 직접 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 강력한 비난, 경고(\"단호한 대응으로 맞서겠다\"), 위협(\"방해 시도는 절대 성공하지 못할 것\")을 담은 갈등적·적대적 내용이지만, GDELT 코"
+      }
+    },
+    "https://alkhabarkw.com/world/5751|161|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "رئيس تايوان: العلاقة مع واشنطن لم تتغير | الكويت الإخباري",
+      "text_len": 1829,
+      "paragraph_1": "أكد الرئيس التايواني لاي تشينغ تي، الجمعة الأول من يناير، أن علاقة بلاده بالولايات المتحدة لا تزال «قوية ومتينة»، بعدما أثار الرئيس الأميركي دونالد ترامب قلقاً بشأن التزام واشنطن تجاه الجزيرة.",
+      "paragraph_2": "وكان ترامب قد خرج في ديسمبر على لغة دبلوماسية أميركية متبعة منذ عقود، إذ وصف تايوان مراراً بأنها جزء من الصين، وهو وصف ترفضه تايبيه، ما أثار تكهنات بإمكان تغير السياسة الأميركية.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": true,
+        "reason": "조건1: 예 — 기사는 대만과 미국 간의 국가급 행위(무기 판매, 칩 수출 정책, 외교 언급)를 직접 다루고 있으며, 이러한 행위들은 대만의 안보에 직접 영향을 미칩니다. 조건2: 아니오 — 기사의 실제 논조는 우호적이고 협력적입니다(미국의 무기 판매 법안 서명, 대만 총장의 양국 관계가 \"강하고 견고하다\"는 확인, 무기 구매 승인 기대)는 내용이 주를 이루고 있으며, 이는 Goldstein"
+      }
+    },
+    "https://www.ibtimes.co.uk/taiwan-president-rejects-trump-claim-chip-industry-chinese-1842267|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's President Denies Chips Are Made in China After Trump Post Sparks Alarm in Taipei | IBTimes UK",
+      "text_len": 2500,
+      "paragraph_1": "Taiwan's president has rejected Donald Trump's description of the island's chip industry as Chinese, insisting that 'Taiwan is Taiwan, and China is China'. Lai Ching-te made the comments on Friday, days after Trump wrote in a social media post that almost all chips are made in China, adding '(Taiwan!)' in brackets.",
+      "paragraph_2": "Lai spoke to reporters after his New Year address in Taipei. He said the characterisation was basically not factual.",
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 핵심은 트럼프의 소셜미디어 발언에 대한 대만 총통의 반박이며, 대만과 미국 간의 직접적인 국가 간 행위(군사행동, 위협, 제재 등)가 아니라 언론 보도 대상인 발언과 그에 대한 입장 표명이다. 조건2: 예 — 기사의 실제 논조는 대만이 미국 대통령의 발언으로 인해 '경보를 느끼고' '우려'하는 부정적/갈등적 상황을 다루고 있으며, 이는 GoldsteinScale -"
+      }
+    },
+    "https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "2 Taiwan-Owned Fighter Jets Collide on Tucson Tarmac, Bursting Into Flames | The Epoch Times",
+      "text_len": 2500,
+      "paragraph_1": "Two F-16 fighter jets owned by Taiwan collided and caught fire on the tarmac in Tucson, Arizona, on Dec. 29.",
+      "paragraph_2": "The collision happened around 12:53 p.m. local time at an airfield shared by Morris Air National Guard Base and Tucson International Airport.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 미국 애리조나주 투손 공항에서 발생한 대만 소유 F-16 전투기의 충돌 사고이며, 이는 미국 영토에서 일어난 제3국(미국) 내 사건이지 미국-대만 양국 간의 직접적인 국가급 행위(위협, 시위, 침범, 훈련 대결 등)가 아닙니다. 조건2: 아니오 — 기사는 전투기 충돌, 화재, 비상 상황 등 부정적인 사건을 다루고 있으나, GoldsteinScale +2"
+      }
+    },
+    "https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "2027: The Good, the Bad and the Ugly - The Tribune",
+      "text_len": 2500,
+      "paragraph_1": "The year 2027 has a crowded calendar — G20, BRICS and SCO summits, the 21st National Congress of the Communist Party of China, presidential election in France and Assembly polls in seven states (notably Uttar Pradesh) back home.",
+      "paragraph_2": "Then come the “known unknowns”: Donald Trump’s prospects, Taiwan's trajectory, artificial intelligence, climate change, public health and the global economy. The timing and consequences of events are complicated. Summits and elections may provide milestones, but crises and political choices are more likely to determine which way the year goes.",
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 2027년의 국제정치 전망을 다루면서 대만을 언급하지만(\"Taiwan's trajectory\"), 미국과 대만 사이의 구체적인 행위(군사활동, 위협, 제재 등)를 다루지 않으며 단지 \"알려진 미지수\"로 나열할 뿐이다. 조건2: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아니다. 조건3: 해당 없음 — 조건1이 충족되지 않으므로 평가 대상이 아니다. 최종:"
+      }
+    },
+    "https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250|130|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Xi Jinping Serukan Reunifikasi Damai dengan Taiwan",
+      "text_len": 2500,
+      "paragraph_1": "Presiden Cina Xi Jinping mengajak masyarakat Taiwan untuk turut mendorong hubungan damai dan \"reunifikasi\" dengan Cina dalam pidato malam pergantian tahun pada Kamis (31/12).",
+      "paragraph_2": "Dalam pidatonya kali ini, Xi menggunakan nada yang lebih lunak dibandingkan beberapa tahun sebelumnya. Ia lebih menekankan pentingnya membangun hubungan damai antara kedua pihak.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 시진핑의 대만 통일 촉구 연설과 중국의 대만 주변 군사훈련을 주로 다루고 있으며, 이는 중국이 대만을 겨냥한 일방적 행위(통일 촉구, 군사훈련)로서 대만-중국 간 직접적인 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 시진핑이 \"더 부드러운 톤\"으로 \"평화로운 관계 구축\"을 강조하는 것으로 서술되어 있으며, 이는 협력적·우호적 내용이나, GoldsteinScale"
+      }
+    },
+    "https://news.az/news/shih-min-chen-trumps-taiwan-remarks-could-severely-damage-us-credibility-exclusive|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Shih-min Chen: Trump’s Taiwan remarks could severely damage US credibility — EXCLUSIVE  | News.az",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 Trump의 대만 언급이 미국의 신뢰성을 손상할 수 있다는 의견 기사일 뿐, 대만과 중국 간의 직접적인 국가급 행위(미사일, 군사 행동, 영해 침범 등)를 다루고 있지 않습니다. 조건2: 아니오 — 기사의 논조는 Trump 발언에 대한 비판적/우려 톤으로 부정적이나, GDELT의 분류는 +6.4의 협력적/긍정적 코드(CAMEO 061)를 부여하여 불일치합니다. 최종"
+      }
+    },
+    "https://www.theblaze.com/columns/opinion/bernie-sanders-and-aoc-want-a-timeout-in-a-race-china-can-win|163|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Bernie Sanders and AOC want a timeout in a race China can win | Blaze Media",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": null,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 미국의 AI 칩 수출 정책과 Bernie Sanders·AOC의 데이터센터 건설 제한 주장을 다루고 있으며, 대만과 대만-중국 간의 직접적인 국가급 행위나 상호작용을 다루지 않습니다. 조건2: 예|아니오 — 기사의 실제 내용은 미국 국내 정책 논쟁(AI 규제 vs 경쟁력)이며, 대만-중국 간 갈등적 행위를 다루지 않으므로 부정적 코드와 불일치합니다. 조건3: 예|아"
+      }
+    },
+    "https://www.asiaone.com/asia/taiwans-lai-calls-peace-china-xi-urges-reunification|071|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's Lai calls for peace with China as Xi urges reunification, Asia News - AsiaOne",
+      "text_len": 2016,
+      "paragraph_1": "TAIPEI, Taiwan - Taiwan's President Lai Ching-te called for peace with China and preservation of the status quo on Friday (Jan 1) in his annual New Year's address, even as China's President Xi Jinping called for reunification the day prior.",
+      "paragraph_2": "\"The people of Taiwan have the right to pursue a way of life based on freedom, democracy, and human rights; this should not be viewed as a provocation,\" Lai said Friday morning.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만 총통의 신년사와 중국 주석의 통일 촉구 발언, 그리고 대만의 국방력 강화 필요성을 직접 다루고 있으며, 양측 지도자의 대응적 입장 표명과 중국의 군사 위협(군용기·함선 파견, 군사훈련)이 명시되어 있어 양국 간 직접적인 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 긴장·대립·갈등이 주요 내용(중국의 군사 위협 강화, 대만의 국방력 강화 필요, 양측의 상충하"
+      }
+    },
+    "https://www.newindianexpress.com/world/2027/Jan/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification|071|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
+      "text_len": 2107,
+      "paragraph_1": "TAIPEI: Taiwan's President Lai Ching-te called for peace with China and preservation of the status quo on Friday in his annual New Year's address, even as China's President Xi Jinping called for reunification the day prior.",
+      "paragraph_2": "\"The people of Taiwan have the right to pursue a way of life based on freedom, democracy, and human rights; this should not be viewed as a provocation,\" Lai said Friday morning.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만 총통의 평화 호소와 중국 주석의 통일 촉구, 그리고 중국의 군사 위협(군용기·함선 파견, 군사훈련)이라는 대만-중국 간의 직접적인 국가급 상호작용을 명확히 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적입니다. 중국의 지속적인 군사 위협 언급, 대만의 국방력 강화 필요성 강조, 미국 대통령의 대만-중국 구분 요구 등이 주요 내용이며, 평화 호소도 "
+      }
+    },
+    "http://www.sitkasentinel.com/stories/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification,196659|071|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 대만 총통 뢰청더와 중국 국가주석 시진핑 간의 직접적인 정치·안보 메시지 교환(평화 촉구 vs 통일 촉구)과 중국의 군사위협(군용기·함선 파견, 군사훈련)을 다루고 있으며, 이는 두 국가 간 핵심 쟁점에 관한 사건입니다. 조건2: 아니오 — 기사의 실제 논조는 긴장·갈등을 강조합니다. 중국의 \"지속적인 위협 증대\", 대만의 국방력 강화 필요성, 군사훈련 언급 등 대부분"
+      }
+    },
+    "https://www.skai.gr/news/world/politiki-thyella-stin-taivan-meta-tis-diloseis-tramp-fovoi-gia-istoriki-strofi-tis-ouasigk|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Πολιτική θύελλα στην Ταϊβάν μετά τις δηλώσεις Τραμπ - Φόβοι για ιστορική στροφή της Ουάσιγκτον υπέρ του…",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주요 내용은 트럼프 미국 대통령의 대만 관련 발언과 그에 대한 대만 내 정치적 반응이며, 대만과 중국 간 직접적인 국가급 행위(군사행동, 위협, 협력 등)가 아니라 제3국(미국)의 정책 선언에 대한 반응을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 친중 입장 표명이 대만에서 '정치적 소용돌이'와 '우려'를 야기한 부정적/갈등적 상황이며, Go"
+      }
+    },
+    "https://www.americanthinker.com/blog/2027/01/about-those-cuban-drones/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "About those Cuban drones... - American Thinker",
+      "text_len": 2500,
+      "paragraph_1": "Foreign Policy > Cuba Link copied",
+      "paragraph_2": "There has been way too much time spent on the argument as to “whether Cuba’s drones and missiles could have reached Florida.”",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 주로 쿠바-미국 간 드론/미사일 위협을 다루고 있으며, 대만은 중국의 대만 침략 시나리오의 맥락에서만 부수적으로 언급될 뿐 대만-미국 간의 직접적인 사건이나 상호작용을 다루지 않습니다. 조건2: 아니오 — 기사의 실제 논조는 쿠바의 드론·미사일 위협, 해협 봉쇄 가능성, 중국-이란의 협력으로 인한 미국 안보 위협을 다루고 있어 명백히 갈등/위협 성격이나, GDELT"
+      }
+    },
+    "https://news.az/news/former-taiwanese-official-trump-could-use-taiwan-arms-sales-as-leverage-with-beijing-exclusive-interview|040|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Former Taiwanese official: Trump could use Taiwan arms sales as leverage with Beijing – EXCLUSIVE INTERVIEW  | News.az",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 대만-미국 간 직접적인 국가급 행위(무력시위, 영토침범, 위협 등)를 다루지 않으며, 트럼프의 대만 정책 발언과 무기판매 활용 가능성에 대한 전문가 해석만 제시하고 있다. 조건2: 아니오 — 기사의 실제 논조는 \"대만의 우려(concerns in Taipei)\", \"협상 수단으로서의 무기판매 활용 가능성\", \"정책 불확실성\"을 강조하며 부정적·갈등적 성격을 띠고 있"
+      }
+    },
+    "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870439|043|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump aims to soothe China on US chips law, analysts say - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "When US President Donald Trump last month reportedly warned that US legislation curbing microchip exports to China could spark “World War III,” analysts said he might have been seeking to assuage Beijing.",
+      "paragraph_2": "However, experts are not sure he would succeed.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 주된 내용은 미국-중국 간 칩 수출 규제 법안과 트럼프의 중국 달래기 시도이며, 대만은 제3자로서 미국의 대만 무기판매 지연 가능성만 곁가지로 언급될 뿐 대만-미국 간의 직접적인 국가 행위(위협, 무력시위, 영토침범 등)가 기사의 중심 주제가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 중국 달래기, 칩 수출 규제로 인한 미중 긴장, 대만 무기판매 지"
+      }
+    },
+    "https://news.ltn.com.tw/news/focus/breakingnews/5690005|040|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "《TAIPEI TIMES》Trump signs NASA-Taiwan cooperation act into law - 焦點 - 自由時報電子報",
+      "text_len": 2500,
+      "paragraph_1": "為達最佳瀏覽效果，建議使用 Chrome、Firefox 或 Microsoft Edge 的瀏覽器。",
+      "paragraph_2": "US President Donald Trump attends the UP Summit technology showcase at NASA’s Kennedy Space Center in Cape Canaveral, Florida, on Nov. 6 last year.\r\nPhoto: Getty Images via AFP",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국(트럼프 대통령)이 대만과의 우주협력을 명시적으로 포함한 NASA 인가법에 서명한 사건으로, 양국 정부 간의 직접적인 협력 관계를 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 우주기술 협력, 위성 프로젝트, 과학교육 등 민간 우주협력 확대에 관한 내용으로 명확히 협력적이고 긍정적이며, GoldsteinScale +1.0의 협력/우호 코드와 일치합니다. 최종"
+      }
+    },
+    "https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870485|040|pos": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Trump signs NASA-Taiwan cooperation act into law - Taipei Times",
+      "text_len": 2500,
+      "paragraph_1": "US President Donald Trump on Wednesday signed last year’s NASA Authorization Act into law, which includes provisions aimed at expanding space cooperation with Taiwan, the White House said.",
+      "paragraph_2": "The provisions are contained in the Taiwan and American Space Assistance Act (TASA Act), which was incorporated into the NASA Authorization Act.",
+      "detail": {
+        "c1": true,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 미국(Trump 행정부)과 대만 간의 우주 협력 법안 서명이라는 양국 정부 간의 직접적인 사건을 다루고 있습니다. 조건2: 예 — 기사의 실제 논조는 NASA-대만 우주 협력 확대, 양국 간 우호적 협력 강화라는 명확하게 협력적/긍정적인 내용이며, 이는 GoldsteinScale +1.0 점수와 완전히 일치합니다. 최종: 예"
+      }
+    },
+    "https://www.sofokleousin.gr/epikairotita/diethni/pos-i-kina-proetoimazetai-na-mplokarei-tis-ipa|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Πώς η Κίνα προετοιμάζεται να μπλοκάρει τις ΗΠΑ | Sofokleousin.gr",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 대만을 겨냥한 군사 훈련, 미사일 시험, 해상 봉쇄 연습 등 대만의 안보에 직접 영향을 주는 일방적 군사행동을 다루고 있습니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사적 위협, 봉쇄 준비, 침략 능력 강화 등 갈등적이고 위협적인 내용이지만, GDELT 코드는 GoldsteinScale +6.4(협력적/긍정적)로 분류되어 있어 심각한 불일치를 보입니다"
+      }
+    },
+    "https://www.forbes.ro/trump-afirma-ca-taiwanul-face-parte-din-china-contrazicand-pozitia-traditionala-a-sua-539466|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump afirmă că Taiwanul face parte din China, contrazicând poziția tradițională a SUA - Forbes.ro",
+      "text_len": 2500,
+      "paragraph_1": "Președintele american Donald Trump a descris Taiwanul drept parte a Chinei, într-o postare publicată pe rețeaua sa socială Truth Social. Afirmația, făcută în contextul criticilor la adresa unui proiect de lege privind restricțiile asupra exporturilor de tehnologie pentru fabricarea semiconductorilor către Beijing, a provocat o reacție fermă din partea autorităților de la Taipei.",
+      "paragraph_2": "Trump a criticat inițiativa legislativă adoptată de Congresul american, susținând că ar putea afecta grav relațiile dintre Washington și Beijing. În mesajul său, liderul de la Casa Albă a scris: „Să nu uităm, aproape toate cipurile sunt fabricate în China (Taiwan)”.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 핵심은 미국 트럼프 대통령의 개인적 발언과 그에 대한 대만의 외교적 반박이며, 중국-대만 간의 직접적 국가 행위(군사행동, 위협, 무력시위 등)가 아니라 제3국(미국) 지도자의 발언이 촉발한 외교적 언쟁입니다. 조건2: 아니오 — 기사의 실제 논조는 갈등적/부정적입니다(트럼프의 대만 주권 부정 발언, 대만의 강력한 항의, 양국 간 외교적 긴장 고조). GDELT의 "
+      }
+    },
+    "https://www.dailykos.com/stories/2027/1/1/800149539/community/we-do-not-own-greenland/|061|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "We Do Not Own Greenland - Daily Kos",
+      "text_len": 2500,
+      "paragraph_1": "This content is not subject to review by Daily Kos staff prior to\n\t\t\tpublication.",
+      "paragraph_2": "We Do Not Own Greenland",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 트럼프의 그린란드 영유권 주장, 미국 국내 정치, 부패 혐의 등을 다루고 있으며, 중국-대만 간의 국가급 행위나 상호작용을 전혀 다루지 않고 있습니다. 조건2: 아니오 — 기사의 실제 내용은 트럼프 행정부의 정책과 발언을 비판하는 부정적 논조이므로, 긍정적 코드(GoldsteinScale +6.4)와 일치하지 않습니다. 최종: 아니오"
+      }
+    },
+    "https://joglosemar.co/trump-sebut-taiwan-bagian-china/|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Trump Sebut Taiwan Bagian dari China, Taipei Membantah",
+      "text_len": 2500,
+      "paragraph_1": "Joglosemar.co Washington 28 Desember 2026. Presiden Amerika Serikat Donald Trump menyebut Taiwan sebagai bagian dari China dalam unggahan Truth Social pada Minggu, 27 Desember 2026, ketika menolak menandatangani rancangan undang-undang pembatasan ekspor cip AI canggih ke China. Pernyataan itu memicu bantahan Kementerian Luar Negeri Taiwan dan dinilai menyimpang dari kebijakan lama Washington soal status pulau tersebut.",
+      "paragraph_2": "Trump menyampaikan komentar itu dalam unggahan panjang yang menjelaskan alasan dirinya tidak berencana menandatangani undang-undang pembatasan ekspor cip AI canggih. Ia menilai aturan tersebut merusak hubungan Amerika Serikat dengan China, padahal rancangan undang-undang itu disetujui kedua kamar Kongres secara bulat bulan ini.",
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사의 핵심은 트럼프의 AI칩 수출 제한법 거부 결정(미-중 관계)이며, 대만은 반도체 제조지로서 부수적으로 언급되었을 뿐 미국-대만 간의 직접적인 국가 행위(위협, 군사행동, 정책 결정 등)가 아닙니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 대만에 대한 부정적 언급(중국의 일부라고 표현)과 이에 대한 대만의 항의로, 갈등적·부정적 성격이 명백하므로 Goldst"
+      }
+    },
+    "https://www.brisbanetimes.com.au/world/asia/trump-s-remarks-on-taiwan-hint-at-major-policy-change-20261229-p61p4j.html|110|neg": {
+      "ok": true,
+      "article_fetched": true,
+      "title": "Trump’s remarks on Taiwan hint at major policy change",
+      "text_len": 2500,
+      "paragraph_1": "Washington : President Donald Trump has frozen a $US14 billion ($21.5 billion) sale of US arms to Taiwan. He has criticised the democratic island’s president. Now he has taken the most notable step yet in siding with communist leaders in Beijing over Taiwan’s future: he has said, twice in recent weeks, that it is part of China.",
+      "paragraph_2": "In doing so, Trump appeared to be signalling that he is at least considering overturning decades of US policy on Taiwan and China. The official stance of the United States is that it does not take a position on China’s territorial claim to Taiwan or Taiwanese sovereignty. US policy on Taiwan, which is deliberately ambiguous on whether the US would defend against a Chinese invasion, has long been the source of the greatest tension in US-China relations.",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": false,
+        "reason": "조건1: 예 — 트럼프 행정부의 대만 무기 판매 동결, 대만 총통 비판, 대만의 중국 귀속 언급 등은 미국 행정부가 대만을 겨냥하거나 대만의 안보에 직접 영향을 주는 일방적 행위입니다. 조건2: 아니오 — 기사의 실제 논조는 트럼프의 대만 정책 약화가 부정적으로 평가되고 있으며, 이는 미국-대만 관계의 악화를 비판하는 내용이므로 \"부정적\" 코드와 일치하지만, 행위 자체(무기 판매 동결, 대만"
+      }
+    },
+    "https://politicalwire.com/2026/12/29/pentagon-says-chinas-military-skills-advanced/|010|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "Pentagon Says China’s Military Skills Advanced",
+      "text_len": 421,
+      "paragraph_1": "“The Chinese military last year demonstrated increased prowess conducting combined air, sea and ground operations of the type needed for a cross-strait invasion of Taiwan, according to the Pentagon’s latest annual assessment of China’s armed forces,” Bloomberg reports.",
+      "paragraph_2": "Get exclusive political analysis, a trending news page, the Trial Balloon podcast, no advertising and much more. Become a member today and get 20% off!",
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국 군부의 대만 해협 침략 능력 시연을 펜타곤이 평가한 내용으로, 중국의 군사 행동이 대만을 직접 겨냥한 능력 과시에 해당합니다. 조건2: 아니오 — 기사의 실제 논조는 중국의 군사 위협과 침략 능력 강화를 다루는 부정적 내용인데, GoldsteinScale +0.0은 이를 협력적/긍정적으로 분류하여 명백한 불일치입니다. 최종: 아니오"
+      }
+    },
+    "https://www.bursa.ro/dpa-pentagonul-china-isi-dezvolta-capacitatea-de-a-invada-taiwanul-chiar-si-in-cazul-unei-interventii-americane-81795169|020|pos": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "dpa: Pentagonul - China îşi dezvoltă capacitatea de a invada Taiwanul chiar şi în cazul unei intervenţii americane",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": true,
+        "c2": false,
+        "c3": null,
+        "reason": "조건1: 예 — 기사는 중국의 대만 침략 능력 개발(미국 개입 시에도)을 다루고 있으며, 이는 대만을 겨냥한 군사 능력 과시로서 중국-대만 양자 간 직접적인 안보 사건입니다. 조건2: 아니오 — 기사의 실제 내용(중국의 침략 능력 강화, 미국 개입 대비 역량 구축)은 위협적이고 갈등적이지만, GDELT는 이를 GoldsteinScale +3.0(협력적/긍정적)으로 분류했으므로 심각한 불일치가"
+      }
+    },
+    "https://cedarnews.net/newstasks/1370013/2-taiwanese-military-jets-catch-fire-colliding/|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson, Arizona International Airport",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": true,
+        "c3": null,
+        "reason": "조건1: 아니오 — 기사는 투손 애리조나 국제공항에서 발생한 대만 군용기 충돌 사고 자체를 다루고 있으며, 이는 대만과 미국 두 국가(또는 정부) 간의 국가급 행위(미사일 발사, 무력시위, 영공 침범, 위협 등)가 아니라 단순한 항공 사고입니다. 조건2: 예 — 기사의 논조는 군용기 화재와 충돌이라는 부정적/재난적 사건을 다루고 있으며, 이는 부정적 코드(GoldsteinScale: -10."
+      }
+    },
+    "https://cedarnews.net/newstasks/1377392/2-taiwanese-military-jets-catch-fire-colliding-2/|190|neg": {
+      "ok": false,
+      "article_fetched": true,
+      "title": "2 Taiwanese military jets catch fire after colliding on ground at Arizona airport",
+      "text_len": 2500,
+      "paragraph_1": null,
+      "paragraph_2": null,
+      "detail": {
+        "c1": false,
+        "c2": false,
+        "c3": true,
+        "reason": "조건1: 아니오 — 기사는 애리조나 공항에서의 대만 군용기 충돌 사건이지만, 이것은 대만과 미국(또는 애리조나) 간의 국가 간 행위가 아니라 대만 군의 자체 사고 사건이므로 두 국가 간 상호작용이 아닙니다. 조건2: 아니오 — 기사 내용은 대만 군용기의 자체 충돌 사건으로, 실제 논조는 단순 사고 보도이지 갈등적/부정적 국제관계를 다루고 있지 않습니다. 조건3: 예 — 해당 없음 (조건1, "
       }
     }
   }

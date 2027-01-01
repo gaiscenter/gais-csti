@@ -1,188 +1,330 @@
 ﻿date,actor1,actor2,event_code,goldstein,mentions,is_military,is_supply,is_diplomatic,url
-2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.newsday.com/news/nation/taiwan-president-new-year-speech-china-b76979
-2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.newsday.com/news/nation/taiwan-president-new-year-speech-china-b76979
-2027-01-01,TAIWAN,CHINA,010,0.0,10,False,False,True,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
-2027-01-01,TAIWAN,XI JINPING,020,3.0,10,False,False,True,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
-2027-01-01,TAIWAN,CHINA,013,0.4,1,False,False,False,https://www.maravipost.com/xi-declares-china-unstoppable/
-2027-01-01,TAIWAN,CHINA,013,0.4,1,False,False,False,https://www.maravipost.com/xi-declares-china-unstoppable/
-2027-01-01,CHINA,TAIWAN,027,4.0,5,False,False,False,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
-2027-01-01,CHINA,TAIWAN,020,3.0,5,False,False,False,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
-2027-01-01,TAIWAN,CHINA,027,4.0,10,False,False,True,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
-2027-01-01,CHINESE,TAIWAN,013,0.4,4,False,False,False,https://aa.com.tr/en/asia-pacific/taiwanese-leader-says-taiwan-committed-to-maintaining-status-quo-across-strait/4177802
-2027-01-01,CHINESE,TAIWAN,060,6.0,4,False,False,False,https://aa.com.tr/en/asia-pacific/taiwanese-leader-says-taiwan-committed-to-maintaining-status-quo-across-strait/4177802
-2027-01-01,CHINESE,TAIWAN,013,0.4,6,False,False,True,https://aa.com.tr/en/asia-pacific/taiwanese-leader-says-taiwan-committed-to-maintaining-status-quo-across-strait/4177802
-2027-01-01,CHINA,TAIWAN,010,0.0,2,False,False,True,https://www.liputan6.com/global/read/8363059/pidato-tahun-baru-xi-jinping-bicara-soal-masa-depan-taiwan
-2027-01-01,BEIJING,TAIWAN,010,0.0,2,False,False,False,https://www.liputan6.com/global/read/8363059/pidato-tahun-baru-xi-jinping-bicara-soal-masa-depan-taiwan
-2027-01-01,BEIJING,TAIWAN,010,0.0,4,False,False,True,https://www.liputan6.com/global/read/8363059/pidato-tahun-baru-xi-jinping-bicara-soal-masa-depan-taiwan
-2027-01-01,CHINA,TAIPEI,010,0.0,2,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870464
-2027-01-01,TAIWAN,THE WHITE HOUSE,057,8.0,1,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870463
-2027-01-01,THE WHITE HOUSE,TAIWAN,057,8.0,1,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870463
-2027-01-01,CHINESE,TAIWAN,051,3.4,2,False,False,False,https://news.bg/int-politics/taype-popravya-tramp-tayvan-si-e-tayvan-kitay-si-e-kitay.html
-2027-01-01,CHINESE,TAIWAN,051,3.4,2,False,False,False,https://news.bg/int-politics/taype-popravya-tramp-tayvan-si-e-tayvan-kitay-si-e-kitay.html
-2027-01-01,CHINESE,TAIWAN,051,3.4,6,False,False,True,https://news.bg/int-politics/taype-popravya-tramp-tayvan-si-e-tayvan-kitay-si-e-kitay.html
-2027-01-01,TAIWAN,UNITED STATES,130,-4.4,2,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
-2027-01-01,UNITED STATES,TAIWAN,010,0.0,2,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
-2027-01-01,AMERICAN,TAIWAN,015,0.0,1,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
-2027-01-01,TAIWAN,UNITED STATES,130,-4.4,2,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
-2027-01-01,UNITED STATES,TAIWAN,010,0.0,2,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
-2027-01-01,AMERICAN,TAIWAN,015,0.0,7,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
-2027-01-01,AMERICAN,TAIWAN,130,-4.4,6,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
-2027-01-01,CHINESE,TAIWAN,020,3.0,4,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
-2027-01-01,CHINESE,TAIWAN,020,3.0,6,False,False,True,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
-2027-01-01,TAIWAN,UNITED STATES,042,1.9,9,False,False,False,https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722
+2027-01-01,BEIJING,TAIWAN,020,3.0,8,False,False,False,https://www.khaama.com/persian/archives/180176
+2027-01-01,CHINA,TAIWAN,154,-7.2,10,False,False,False,https://tv.rediff.com/news/china-preparing-for-taiwan-invasion-warns-us-report/421161
+2027-01-01,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/
+2027-01-01,CHINA,TAIPEI,010,0.0,1,False,False,True,https://news.ltn.com.tw/news/focus/breakingnews/5690004
+2027-01-01,UNITED STATES,TAIWAN,130,-4.4,2,False,False,False,https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/
+2027-01-01,CHINA,TAIWAN,130,-4.4,1,False,False,False,https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/
+2027-01-01,TAIWAN,CHINA,061,6.4,4,False,True,False,https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/
+2027-01-01,TAIWAN,CHINA,110,-2.0,4,False,False,False,https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/
+2027-01-01,TAIWAN,CHINA,130,-4.4,4,False,False,False,https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/
+2027-01-01,TAIWAN,NASA,040,1.0,1,False,False,True,https://news.ltn.com.tw/news/focus/breakingnews/5690005
+2027-01-01,UNITED STATES,TAIWAN,130,-4.4,6,False,False,False,https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/
+2027-01-01,CHINESE,TAIWAN,040,1.0,6,False,False,True,https://www.zerohedge.com/geopolitical/escalation-ladder-beijing-vows-retaliation-after-trump-bans-chinese-cars-us
+2027-01-01,CHINESE,TAIWAN,040,1.0,4,False,False,False,https://www.zerohedge.com/geopolitical/escalation-ladder-beijing-vows-retaliation-after-trump-bans-chinese-cars-us
+2027-01-01,TAIWAN,CHINESE,112,-2.0,10,False,False,False,https://www.jagran.com/world/other-taiwanese-president-lai-has-appealed-to-china-for-peace-40488697.html
+2027-01-01,CHINA,TAIWAN,010,0.0,10,False,False,False,https://www.obozrevatel.com/section-novosti-mir/news-my-ne-kytay-prezydent-tayvanyu-vidpoviv-na-zayavu-trampa-01-01-2027.html
+2027-01-01,CHINA,TAIWAN,054,6.0,2,False,False,False,https://www.rp.pl/konflikty-zbrojne/art45706501-trump-dal-pekinowi-to-o-co-chiny-zabiegaly-od-dekad-xi-odpowiada-lagodniejszym-tonem
+2027-01-01,CHINA,TAIWAN,054,6.0,8,False,False,False,https://www.rp.pl/konflikty-zbrojne/art45706501-trump-dal-pekinowi-to-o-co-chiny-zabiegaly-od-dekad-xi-odpowiada-lagodniejszym-tonem
+2027-01-01,WASHINGTON,TAIPEI,161,-4.0,10,False,False,False,https://alkhabarkw.com/world/5751
+2027-01-01,TAIWAN,BEIJING,130,-4.4,4,False,False,False,https://www.jagran.com/world/other-china-accelerates-military-prep-for-taiwan-takeover-us-report-40488635.html
+2027-01-01,TAIWAN,BEIJING,130,-4.4,6,False,False,False,https://www.jagran.com/world/other-china-accelerates-military-prep-for-taiwan-takeover-us-report-40488635.html
+2027-01-01,TAIWAN,CHINA,027,4.0,6,False,False,True,https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html
+2027-01-01,TAIWAN,CHINA,027,4.0,4,False,False,True,https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html
+2027-01-01,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html
+2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html
+2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html
+2027-01-01,CHINA,TAIWAN,061,6.4,1,False,True,False,https://www.dailykos.com/stories/2027/1/1/800149539/community/we-do-not-own-greenland/
+2027-01-01,CHINA,TAIWAN,061,6.4,1,False,True,False,https://www.dailykos.com/stories/2027/1/1/800149539/community/we-do-not-own-greenland/
 2027-01-01,TAIWAN,CHINESE,111,-2.0,1,False,False,False,https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece
-2027-01-01,TAIWAN,UNITED STATES,042,1.9,1,False,False,False,https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722
-2027-01-01,TAIWAN,CHINA,027,4.0,8,False,False,True,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,CHINA,010,0.0,5,False,False,True,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,XI JINPING,020,3.0,5,False,False,True,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,CHINA,027,4.0,2,False,False,True,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,CHINA,071,7.4,6,False,True,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,CHINA,110,-2.0,6,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,CHINESE,111,-2.0,1,False,False,False,https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece
-2027-01-01,UNITED STATES,TAIWAN,043,2.8,10,False,False,False,https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722
-2027-01-01,CHINA,TAIWAN,071,7.4,2,False,True,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,CHINA,TAIWAN,071,7.4,2,False,True,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,UNITED STATES,057,8.0,4,False,False,False,https://focustaiwan.tw:443/sci-tech/202701010009
+2027-01-01,TAIWAN,CHINA,010,0.0,10,False,False,True,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
+2027-01-01,TAIWAN,CHINA,027,4.0,2,False,False,True,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
+2027-01-01,TAIWAN,XI JINPING,051,3.4,2,False,False,True,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
+2027-01-01,TAIWAN,CHINA,014,0.0,8,False,False,False,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
+2027-01-01,TAIWAN,CHINESE,010,0.0,4,False,False,True,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
+2027-01-01,TAIWAN,CHINA,027,4.0,8,False,False,True,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
+2027-01-01,TAIWAN,CHINESE,010,0.0,6,False,False,True,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
+2027-01-01,TAIWAN,XI JINPING,051,3.4,6,False,False,True,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
+2027-01-01,TAIWAN,CHINA,020,3.0,16,False,False,False,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIWAN,CHINA,027,4.0,4,False,False,False,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.asiaone.com/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.asiaone.com/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIWAN,CHINA,020,3.0,4,False,False,False,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIPEI,CHINA,027,4.0,16,False,False,False,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIPEI,CHINA,010,0.0,20,False,False,True,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIPEI,XI JINPING,020,3.0,20,False,False,True,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIPEI,CHINESE,010,0.0,2,False,False,False,https://www.nbcnews.com/world/asia/taiwan-lai-calls-peace-china-xi-urges-reunification-rcna617332
+2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,CHINA,TAIWAN,020,3.0,10,False,False,False,https://kathmandupost.com/world/2027/01/01/china-s-xi-calls-for-peaceful-taiwan-ties-as-trump-remarks-stir-concern
+2027-01-01,CHINESE,TAIWAN,020,3.0,10,False,False,True,https://listindiario.com/las-mundiales/20270101/mensaje-ano-nuevo-presidente-chino-pide-mas-taiwaneses-sumarse-reunificacion_935701.html
+2027-01-01,TAIWAN,CHINA,051,3.4,2,False,False,False,https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250
+2027-01-01,TAIWAN,CHINA,014,0.0,2,False,False,False,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
 2027-01-01,TAIWAN,CHINA,020,3.0,10,False,False,False,https://www.newindianexpress.com/world/2027/Jan/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
 2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.newindianexpress.com/world/2027/Jan/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
 2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.newindianexpress.com/world/2027/Jan/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,TAIWAN,CHINA,016,-2.0,10,False,False,False,https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250
+2027-01-01,TAIWAN,CHINA,051,3.4,8,False,False,False,https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250
+2027-01-01,TAIWAN,CHINA,012,-0.4,8,False,False,False,https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250
+2027-01-01,TAIWAN,CHINA,111,-2.0,8,False,False,False,https://www.news247.gr/kosmos/ee-antitheti-me-ti-monomeri-metavoli-tou-status-quo-sto-steno-tis-taivan/
+2027-01-01,TAIWANESE,CHINA,160,-4.0,3,False,False,False,https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/
+2027-01-01,CHINA,TAIWAN,010,0.0,10,False,False,False,https://www.obozrevatel.com/ukr/section-novosti-mir/news-my-ne-kytay-prezydent-tayvanyu-vidpoviv-na-zayavu-trampa-01-01-2027.html
+2027-01-01,TAIWAN,CHINA,010,0.0,10,False,False,True,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,TAIWAN,XI JINPING,020,3.0,10,False,False,True,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,CHINESE,TAIPEI,042,1.9,1,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
+2027-01-01,CHINA,TAIPEI,042,1.9,1,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
+2027-01-01,TAIPEI,CHINESE,043,2.8,1,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
+2027-01-01,TAIPEI,CHINA,043,2.8,1,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
+2027-01-01,TAIWAN,CHINA,110,-2.0,3,False,False,False,https://www.sentinelassam.com/more-news/editorial/pentagaons-china-report-spotlights-siang-project
+2027-01-01,TAIWAN,CHINA,020,3.0,8,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,TAIWAN,CHINA,027,4.0,12,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,TAIWAN,CHINA,020,3.0,12,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,TAIPEI,CHINA,027,4.0,6,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,TAIPEI,CHINA,010,0.0,8,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,TAIPEI,XI JINPING,020,3.0,8,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,CHINA,TAIWAN,020,3.0,1,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,CHINA,TAIWAN,027,4.0,1,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,TAIPEI,CHINA,010,0.0,2,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,TAIPEI,XI JINPING,020,3.0,2,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,CHINESE,TAIWAN,110,-2.0,1,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
+2027-01-01,CHINA,TAIWAN,071,7.4,2,False,True,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
+2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
+2027-01-01,CHINA,TAIWAN,112,-2.0,1,False,False,False,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
+2027-01-01,TAIWAN,CHINA,020,3.0,1,False,False,True,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
+2027-01-01,TAIWAN,CHINA,020,3.0,4,False,False,True,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
+2027-01-01,TAIWAN,CHINA,027,4.0,10,False,False,False,https://www.therecord.com/news/world/asia/taiwan-s-lai-calls-for-peace-with-china-as-xi-urges-reunification/article_cde0e10e-994a-5ca0-b4c9-d149af45e4ef.html
+2027-01-01,CHINA,TAIWAN,030,4.0,2,True,False,False,https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china
+2027-01-01,THE US,TAIWAN,160,-4.0,1,False,False,False,https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/us-congress-talked-tough-on-china-but-passed-few-bills
+2027-01-01,BEIJING,TAIWANESE,138,-7.0,4,False,False,False,https://www.theepochtimes.com/china/beijing-may-exploit-cuba-strikes-to-erode-taiwans-will-to-defend-itself-analyst-warns-6143584
+2027-01-01,TAIWAN,CHINA,120,-4.0,10,False,False,False,https://zn.ua/ukr/WORLD/prezident-tajvanju-vidkinuv-zajavu-trampa-jakij-nazvav-ostriv-chastinoju-kitaju-reuters.html
+2027-01-01,TAIWAN,CHINA,020,3.0,10,False,False,True,https://www.wsbradio.com/news/world/taiwans-lai-calls/3NHBJD3A2Q2L7FYOKYUYDO7PCQ/
+2027-01-01,CHINA,TAIWAN,090,-2.0,2,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,CHINA,TAIPEI,010,0.0,2,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870464
+2027-01-01,CHINESE,TAIWAN,051,3.4,2,False,False,False,https://news.bg/int-politics/taype-popravya-tramp-tayvan-si-e-tayvan-kitay-si-e-kitay.html
+2027-01-01,TAIWAN,UNITED STATES,042,1.9,1,False,False,False,https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722
+2027-01-01,TAIPEI,BEIJING,110,-2.0,8,False,False,False,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
+2027-01-01,TAIWAN,CHINA,020,3.0,8,False,False,False,https://www.news4jax.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
+2027-01-01,TAIWAN,CHINA,071,7.4,4,False,True,True,https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
+2027-01-01,TAIWAN,CHINA,110,-2.0,4,False,False,True,https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
+2027-01-01,WASHINGTON,TAIWAN,051,3.4,2,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
+2027-01-01,TAIPEI,CHINA,027,4.0,8,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,TAIPEI,CHINA,010,0.0,10,False,False,True,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,TAIPEI,XI JINPING,020,3.0,10,False,False,True,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,TAIWAN,CHINA,027,4.0,2,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,TAIWANESE,CHINA,042,1.9,4,False,False,False,https://focustaiwan.tw:443/politics/202701010005
+2027-01-01,TAIWANESE,CHINA,042,1.9,12,False,False,False,https://focustaiwan.tw:443/politics/202701010005
+2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark
+2027-01-01,TAIWAN,BEIJING,015,0.0,2,False,False,False,https://www.ironmountaindailynews.com/news/2026/12/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/
+2027-01-01,TAIWAN,CHINA,020,3.0,8,False,False,False,https://www.ironmountaindailynews.com/news/2026/12/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/
+2027-01-01,CHINA,TAIWAN,060,6.0,10,False,False,True,https://lb.ua/world/2026/12/31/792412_si_tszinpin_novorichnomu.html
+2027-01-01,TAIWAN,BEIJING,016,-2.0,10,False,False,False,https://lb.ua/world/2026/12/31/792412_si_tszinpin_novorichnomu.html
+2027-01-01,TAIWAN,BEIJING,016,-2.0,10,False,False,False,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
+2027-01-01,TAIWAN,WASHINGTON,020,3.0,2,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
+2027-01-01,TAIWAN,CHINA,043,2.8,8,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
+2027-01-01,TAIWAN,XI JINPING,020,3.0,4,False,False,True,https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html
+2027-01-01,TAIWAN,CHINA,090,-2.0,1,False,False,False,https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870478
+2027-01-01,TAIWAN,CHINA,090,-2.0,1,False,False,True,https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870478
+2027-01-01,TAIWANESE,CHINESE,043,2.8,3,False,False,False,https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/
+2027-01-01,TAIWAN,CHINESE,040,1.0,14,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,CHINESE,TAIWAN,040,1.0,1,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,TAIWAN,CHINA,027,4.0,8,False,False,True,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,CHINA,010,0.0,5,False,False,True,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,XI JINPING,020,3.0,5,False,False,True,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,CHINA,027,4.0,2,False,False,True,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,CHINA,071,7.4,6,False,True,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
+2027-01-01,TAIWAN,CHINA,110,-2.0,6,False,False,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
+2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
+2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.news4jax.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
+2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.news4jax.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
+2027-01-01,TAIWAN,CHINA,013,0.4,1,False,False,False,https://www.maravipost.com/xi-declares-china-unstoppable/
+2027-01-01,TAIWAN,CHINA,013,0.4,1,False,False,False,https://www.maravipost.com/xi-declares-china-unstoppable/
+2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,CHINA,071,7.4,6,False,True,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,CHINA,110,-2.0,6,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,CHINA,027,4.0,8,False,False,True,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,CHINA,027,4.0,2,False,False,True,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,CHINA,010,0.0,5,False,False,True,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,TAIWAN,XI JINPING,020,3.0,5,False,False,True,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,BEIJING,TAIWANESE,138,-7.0,1,False,False,False,https://www.theepochtimes.com/china/beijing-may-exploit-cuba-strikes-to-erode-taiwans-will-to-defend-itself-analyst-warns-6143584
+2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
+2027-01-01,TAIWAN,CHINA,110,-2.0,6,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
+2027-01-01,TAIWAN,CHINESE,190,-10.0,4,True,False,False,https://magyarhirlap.hu/kulfold/20270101-trump-szabad-utat-adhat-kinanak
+2027-01-01,TAIWAN,CHINA,190,-10.0,2,True,False,False,https://magyarhirlap.hu/kulfold/20270101-trump-szabad-utat-adhat-kinanak
+2027-01-01,TAIWAN,CHINESE,036,4.0,7,False,False,False,https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/
+2027-01-01,TAIWAN,BEIJING,016,-2.0,8,False,False,True,https://lb.ua/world/2027/01/01/792540_reuters_prezident_tayvanyu.html
+2027-01-01,TAIWAN,CHINA,016,-2.0,2,False,False,True,https://lb.ua/world/2027/01/01/792540_reuters_prezident_tayvanyu.html
+2027-01-01,TAIWAN,CHINA,163,-8.0,4,False,True,False,https://www.theblaze.com/columns/opinion/bernie-sanders-and-aoc-want-a-timeout-in-a-race-china-can-win
+2027-01-01,CHINA,TAIWANESE,022,3.2,8,False,False,False,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
+2027-01-01,TAIWAN,XI JINPING,120,-4.0,20,False,False,True,https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html
+2027-01-01,TAIWAN,CHINA,020,3.0,8,False,False,False,https://www.express.co.uk/news/world/2278406/taiwan-invasion-fears-soar-xi
+2027-01-01,TAIWAN,CHINA,163,-8.0,1,False,True,False,https://www.theblaze.com/columns/opinion/bernie-sanders-and-aoc-want-a-timeout-in-a-race-china-can-win
+2027-01-01,TAIWANESE,CHINA,040,1.0,3,False,False,False,https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/
+2027-01-01,CHINA,TAIWANESE,022,3.2,2,False,False,False,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
+2027-01-01,XI JINPING,TAIWAN,020,3.0,2,False,False,True,https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china
+2027-01-01,CHINA,TAIWAN,110,-2.0,6,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
+2027-01-01,CHINESE,TAIWAN,110,-2.0,1,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
+2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
+2027-01-01,CHINESE,TAIWAN,022,3.2,2,False,False,False,https://www.thenews.com.pk/latest/1429896-taiwan-vows-to-strengthen-defences-after-xi-jinpings-reunification-call
+2027-01-01,CHINESE,TAIWAN,051,3.4,2,False,False,False,https://www.thenews.com.pk/latest/1429896-taiwan-vows-to-strengthen-defences-after-xi-jinpings-reunification-call
+2027-01-01,CHINESE,TAIWAN,036,4.0,7,False,False,False,https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/
+2027-01-01,CHINESE,TAIWAN,020,3.0,4,False,False,False,https://www.hankookilbo.com/news/article/A2026123021590002586
+2027-01-01,CHINESE,TAIWAN,020,3.0,6,True,False,False,https://www.hankookilbo.com/news/article/A2026123021590002586
+2027-01-01,CHINA,TAIWAN,010,0.0,8,False,False,False,https://www.mvariety.com/news/local/navy-refers-questions-on-base-security-after-cuba-strike-to-pentagon/article_0c050794-63f0-4690-8062-d2bf9933164b.html
+2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.sentinelassam.com/more-news/editorial/pentagaons-china-report-spotlights-siang-project
+2027-01-01,WASHINGTON,TAIWAN,050,3.5,8,False,False,False,https://focustaiwan.tw:443/sci-tech/202701010009
+2027-01-01,UNITED STATES,TAIWAN,010,0.0,2,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
+2027-01-01,AMERICAN,TAIWAN,015,0.0,7,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
+2027-01-01,AMERICAN,TAIWAN,130,-4.4,6,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
+2027-01-01,UNITED STATES,TAIWAN,010,0.0,10,False,False,False,https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250
+2027-01-01,CHINESE,TAIWAN,138,-7.0,6,False,False,False,https://arvamus.delfi.ee/artikkel/120634827/poliithoroskoop-2027-mida-toovad-riigikogu-valimised-kas-trump-tagandatakse-ja-mis-saab-natost/
+2027-01-01,CHINA,TAIWAN,138,-7.0,2,False,False,False,https://arvamus.delfi.ee/artikkel/120634827/poliithoroskoop-2027-mida-toovad-riigikogu-valimised-kas-trump-tagandatakse-ja-mis-saab-natost/
+2027-01-01,TAIWAN,CHINA,111,-2.0,10,False,False,False,https://www.sigmalive.com/news/international/1343997/h-ee-inai-antitheti-me-opoiadipote-monomeri-metavoli-toy-status-quo
+2027-01-01,CHINA,TAIWANESE,040,1.0,2,False,False,False,https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/
+2027-01-01,CHINA,TAIWAN,040,1.0,1,False,False,False,https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/
+2027-01-01,CHINESE,TAIWAN,020,3.0,4,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
+2027-01-01,CHINESE,TAIWAN,020,3.0,6,False,False,True,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
+2027-01-01,CHINA,TAIWAN,027,4.0,5,False,False,False,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,CHINA,TAIWAN,020,3.0,5,False,False,False,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,CHINA,TAIWAN,010,0.0,2,False,False,True,https://www.liputan6.com/global/read/8363059/pidato-tahun-baru-xi-jinping-bicara-soal-masa-depan-taiwan
+2027-01-01,BEIJING,TAIWAN,010,0.0,2,False,False,False,https://www.liputan6.com/global/read/8363059/pidato-tahun-baru-xi-jinping-bicara-soal-masa-depan-taiwan
+2027-01-01,BEIJING,TAIWAN,010,0.0,4,False,False,True,https://www.liputan6.com/global/read/8363059/pidato-tahun-baru-xi-jinping-bicara-soal-masa-depan-taiwan
 2027-01-01,TAIWAN,CHINA,027,4.0,10,False,False,False,https://www.newindianexpress.com/world/2027/Jan/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
 2027-01-01,TAIWAN,NASA,057,8.0,6,False,False,True,https://focustaiwan.tw:443/sci-tech/202701010009
 2027-01-01,UNITED STATES,TAIWAN,050,3.5,2,False,False,False,https://focustaiwan.tw:443/sci-tech/202701010009
 2027-01-01,UNITED STATES,TAIWAN,057,8.0,4,False,False,False,https://focustaiwan.tw:443/sci-tech/202701010009
 2027-01-01,NASA,TAIWAN,050,3.5,6,False,False,True,https://focustaiwan.tw:443/sci-tech/202701010009
 2027-01-01,NASA,TAIWAN,057,8.0,6,False,False,True,https://focustaiwan.tw:443/sci-tech/202701010009
-2027-01-01,WASHINGTON,TAIWAN,050,3.5,8,False,False,False,https://focustaiwan.tw:443/sci-tech/202701010009
-2027-01-01,CHINA,TAIWAN,020,3.0,10,False,False,False,https://kathmandupost.com/world/2027/01/01/china-s-xi-calls-for-peaceful-taiwan-ties-as-trump-remarks-stir-concern
-2027-01-01,CHINESE,TAIWAN,110,-2.0,1,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
-2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
-2027-01-01,TAIWAN,CHINA,110,-2.0,6,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
-2027-01-01,CHINA,TAIWAN,110,-2.0,6,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
-2027-01-01,CHINESE,TAIWAN,110,-2.0,1,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
-2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
 2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
 2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,False,https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region
+2027-01-01,TAIWAN,CHINESE,061,6.4,6,False,True,False,http://arabic.peopledaily.com.cn/n3/2027/0101/c31664-20535697.html
+2027-01-01,TAIWAN,CHINESE,061,6.4,4,False,True,False,http://arabic.peopledaily.com.cn/n3/2027/0101/c31664-20535697.html
+2027-01-01,TAIWAN,CHINA,130,-4.4,10,False,False,False,https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250
+2027-01-01,TAIWAN,CHINA,012,-0.4,2,False,False,False,https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250
+2027-01-01,TAIWAN,CHINA,111,-2.0,2,False,False,False,https://www.news247.gr/kosmos/ee-antitheti-me-ti-monomeri-metavoli-tou-status-quo-sto-steno-tis-taivan/
+2027-01-01,CHINESE,TAIWAN,036,4.0,1,False,False,False,https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/
+2027-01-01,TAIWAN,CHINESE,036,4.0,1,False,False,False,https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/
+2027-01-01,TAIWAN,WASHINGTON,012,-0.4,10,False,False,False,https://tpo.nl/2027/01/01/taiwan-trump-chips-china-lai-nieuwjaarstoespraak/
+2027-01-01,TAIWAN,NASA,040,1.0,1,False,False,True,https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870485
+2027-01-01,TAIWAN,CHINA,120,-4.0,10,False,False,True,https://lb.ua/world/2027/01/01/792540_reuters_prezident_tayvanyu.html
+2027-01-01,CHINA,TAIWAN,110,-2.0,1,False,False,False,https://www.sentinelassam.com/more-news/editorial/pentagaons-china-report-spotlights-siang-project
+2027-01-01,TAIWAN,THE WHITE HOUSE,057,8.0,1,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870463
+2027-01-01,THE WHITE HOUSE,TAIWAN,057,8.0,1,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870463
+2027-01-01,TAIWAN,CHINA,027,4.0,10,False,False,True,https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification
 2027-01-01,CHINA,TAIWAN,071,7.4,2,False,True,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
 2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
-2027-01-01,TAIWAN,CHINA,071,7.4,6,False,True,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
-2027-01-01,TAIWAN,CHINA,110,-2.0,6,False,False,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
-2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
-2027-01-01,CHINA,TAIWAN,071,7.4,2,False,True,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
-2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
-2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
-2027-01-01,TAIWAN,CHINA,027,4.0,8,False,False,True,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,CHINA,027,4.0,2,False,False,True,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,CHINA,010,0.0,5,False,False,True,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,TAIWAN,XI JINPING,020,3.0,5,False,False,True,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,CHINA,TAIWAN,020,3.0,4,False,False,False,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,CHINA,TAIWAN,027,4.0,5,False,False,False,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
-2027-01-01,CHINESE,TAIPEI,042,1.9,1,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
-2027-01-01,CHINA,TAIPEI,042,1.9,1,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
-2027-01-01,TAIPEI,CHINESE,043,2.8,1,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
-2027-01-01,TAIPEI,CHINA,043,2.8,1,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
-2027-01-01,CHINA,TAIWAN,112,-2.0,1,False,False,False,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
-2027-01-01,TAIPEI,BEIJING,110,-2.0,8,False,False,False,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
-2027-01-01,TAIWAN,CHINA,020,3.0,1,False,False,True,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
-2027-01-01,TAIWAN,CHINA,020,3.0,4,False,False,True,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
+2027-01-01,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,CHINA,TAIWAN,027,4.0,5,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,CHINA,TAIWAN,020,3.0,4,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,BEIJING,TAIWANESE,120,-4.0,4,False,False,False,https://focustaiwan.tw/politics/202701010008
+2027-01-01,BEIJING,TAIWANESE,120,-4.0,2,False,False,True,https://focustaiwan.tw/politics/202701010008
+2027-01-01,CHINA,TAIWANESE,010,0.0,8,False,False,False,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
+2027-01-01,XI JINPING,TAIWAN,010,0.0,10,False,False,True,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
+2027-01-01,XI JINPING,TAIWAN,051,3.4,10,False,False,True,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
+2027-01-01,CHINESE,TAIWAN,020,3.0,14,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,CHINESE,TAIWAN,040,1.0,6,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,CHINA,TAIWAN,192,-9.5,1,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,CHINESE,TAIWAN,040,1.0,1,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,CHINA,TAIWAN,090,-2.0,8,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
 2027-01-01,TAIWAN,CHINA,010,0.0,1,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870462
+2027-01-01,CHINA,TAIWAN,020,3.0,2,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,CHINA,TAIWAN,040,1.0,2,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,TAIWAN,CHINA,040,1.0,2,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,CHINESE,TAIWAN,040,1.0,6,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,CHINA,TAIWAN,192,-9.5,1,False,False,False,http://en.people.cn/n3/2027/0101/c90000-20535739.html
+2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351
+2027-01-01,TAIWAN,CHINA,027,4.0,10,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
+2027-01-01,CHINA,TAIWAN,120,-4.0,1,False,False,True,https://focustaiwan.tw/politics/202701010008
+2027-01-01,CHINA,TAIWAN,1384,-7.0,10,False,False,False,https://www.shorouknews.com/news/view.aspx?cdate=01012027&id=2272259e-5ca5-428e-9ee1-d81254eb1a68
+2027-01-01,CHINA,TAIWAN,020,3.0,4,False,False,False,"http://www.sitkasentinel.com/stories/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification,196659"
+2027-01-01,CHINA,TAIWAN,027,4.0,4,False,False,False,"http://www.sitkasentinel.com/stories/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification,196659"
+2027-01-01,CHINA,TAIWAN,020,3.0,5,False,False,False,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,CHINA,TAIWAN,027,4.0,5,False,False,False,https://www.asiaone.com:443/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
 2027-01-01,BEIJING,TAIWAN,112,-2.0,3,False,False,False,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
+2027-01-01,BEIJING,TAIWAN,112,-2.0,6,False,False,False,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
+2027-01-01,CHINA,TAIWAN,027,4.0,10,False,False,False,https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
+2027-01-01,CHINA,TAIWAN,017,0.0,7,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
+2027-01-01,CHINA,TAIWAN,020,3.0,12,False,False,False,https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
+2027-01-01,CHINA,TAIWANESE,043,2.8,4,False,False,False,https://focustaiwan.tw:443/politics/202701010005
+2027-01-01,CHINA,TAIWANESE,043,2.8,12,False,False,False,https://focustaiwan.tw:443/politics/202701010005
+2027-01-01,CHINESE,TAIWANESE,010,0.0,2,False,False,False,https://focustaiwan.tw:443/politics/202701010017
+2027-01-01,CHINESE,TAIWANESE,010,0.0,2,False,False,False,https://focustaiwan.tw/politics/202701010017
+2027-01-01,CHINESE,TAIWANESE,027,4.0,1,False,False,False,https://focustaiwan.tw:443/politics/202701010017
+2027-01-01,CHINESE,TAIWANESE,027,4.0,1,False,False,False,https://focustaiwan.tw:443/politics/202701010017
+2027-01-01,CHINESE,TAIWANESE,027,4.0,1,False,False,False,https://focustaiwan.tw/politics/202701010017
+2027-01-01,TAIPEI,BEIJING,010,0.0,2,False,False,False,https://focustaiwan.tw:443/politics/202701010017
+2027-01-01,CHINA,TAIWAN,042,1.9,8,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
+2027-01-01,BEIJING,TAIWANESE,138,-7.0,3,False,False,False,https://www.theepochtimes.com/china/beijing-may-exploit-cuba-strikes-to-erode-taiwans-will-to-defend-itself-analyst-warns-6143584
+2027-01-01,BEIJING,TAIWANESE,051,3.4,2,False,False,False,https://www.theepochtimes.com/china/beijing-may-exploit-cuba-strikes-to-erode-taiwans-will-to-defend-itself-analyst-warns-6143584
+2027-01-01,CHINA,TAIWAN,020,3.0,2,False,False,True,https://www.digi24.ro/stiri/externe/mapamond/taiwanul-este-taiwan-iar-china-este-china-replica-presedintelui-taiwanez-dupa-afirmatiile-lui-donald-trump-despre-cipuri-4102589
+2027-01-01,CHINESE,TAIWAN,020,3.0,8,False,False,True,https://www.digi24.ro/stiri/externe/mapamond/taiwanul-este-taiwan-iar-china-este-china-replica-presedintelui-taiwanez-dupa-afirmatiile-lui-donald-trump-despre-cipuri-4102589
+2027-01-01,CHINESE,TAIWAN,070,7.0,10,False,False,True,https://www.digi24.ro/stiri/externe/mapamond/taiwanul-este-taiwan-iar-china-este-china-replica-presedintelui-taiwanez-dupa-afirmatiile-lui-donald-trump-despre-cipuri-4102589
+2027-01-01,CHINESE,TAIWANESE,071,7.4,3,False,True,False,https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/
+2027-01-01,CHINESE,TAIWANESE,110,-2.0,3,False,False,False,https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/
+2027-01-01,CHINESE,TAIWANESE,042,1.9,3,False,False,False,https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/
+2027-01-01,CHINESE,TAIWAN,051,3.4,2,False,False,False,https://news.bg/int-politics/taype-popravya-tramp-tayvan-si-e-tayvan-kitay-si-e-kitay.html
+2027-01-01,CHINESE,TAIWAN,051,3.4,6,False,False,True,https://news.bg/int-politics/taype-popravya-tramp-tayvan-si-e-tayvan-kitay-si-e-kitay.html
+2027-01-01,TAIWAN,CHINESE,111,-2.0,1,False,False,False,https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece
 2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,False,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
 2027-01-01,CHINESE,TAIPEI,017,0.0,1,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
 2027-01-01,CHINESE,TAIPEI,036,4.0,7,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
 2027-01-01,CHINA,TAIWAN,043,2.8,2,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870461
-2027-01-01,BEIJING,TAIWAN,112,-2.0,6,False,False,False,http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace
 2027-01-01,CHINA,TAIPEI,017,0.0,1,False,False,True,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459
 2027-01-01,TAIWANESE,CHINA,042,1.9,6,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870461
-2027-01-01,CHINESE,TAIWAN,020,3.0,10,False,False,True,https://listindiario.com/las-mundiales/20270101/mensaje-ano-nuevo-presidente-chino-pide-mas-taiwaneses-sumarse-reunificacion_935701.html
-2027-01-01,TAIWAN,CHINESE,061,6.4,6,False,True,False,http://arabic.peopledaily.com.cn/n3/2027/0101/c31664-20535697.html
-2027-01-01,TAIWAN,CHINESE,061,6.4,4,False,True,False,http://arabic.peopledaily.com.cn/n3/2027/0101/c31664-20535697.html
-2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.news4jax.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
-2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.news4jax.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
-2027-01-01,TAIWAN,CHINA,020,3.0,8,False,False,False,https://www.news4jax.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
-2027-01-01,TAIWAN,CHINESE,190,-10.0,4,True,False,False,https://magyarhirlap.hu/kulfold/20270101-trump-szabad-utat-adhat-kinanak
-2027-01-01,TAIWAN,CHINA,190,-10.0,2,True,False,False,https://magyarhirlap.hu/kulfold/20270101-trump-szabad-utat-adhat-kinanak
-2027-01-01,TAIWAN,CHINA,027,4.0,10,False,False,False,https://www.therecord.com/news/world/asia/taiwan-s-lai-calls-for-peace-with-china-as-xi-urges-reunification/article_cde0e10e-994a-5ca0-b4c9-d149af45e4ef.html
-2027-01-01,TAIWAN,CHINA,071,7.4,4,False,True,True,https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
-2027-01-01,TAIWAN,CHINA,110,-2.0,4,False,False,True,https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
-2027-01-01,WASHINGTON,TAIWAN,051,3.4,2,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
-2027-01-01,WASHINGTON,TAIWAN,051,3.4,8,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
-2027-01-01,CHINA,TAIWAN,027,4.0,10,False,False,False,https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
-2027-01-01,CHINA,TAIWAN,017,0.0,7,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
-2027-01-01,CHINA,TAIWAN,020,3.0,12,False,False,False,https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/
 2027-01-01,CHINA,TAIWAN,020,3.0,8,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
 2027-01-01,TAIWAN,BEIJING,016,-2.0,4,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
-2027-01-01,CHINA,TAIWAN,017,0.0,1,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
-2027-01-01,TAIPEI,CHINA,027,4.0,8,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,TAIPEI,CHINA,010,0.0,10,False,False,True,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,TAIPEI,XI JINPING,020,3.0,10,False,False,True,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,TAIWAN,CHINA,027,4.0,2,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,CHINA,TAIWAN,027,4.0,5,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,CHINA,TAIWAN,020,3.0,4,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,TAIWAN,CHINA,027,4.0,10,False,False,False,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification
-2027-01-01,TAIWANESE,CHINA,042,1.9,4,False,False,False,https://focustaiwan.tw:443/politics/202701010005
-2027-01-01,TAIWANESE,CHINA,042,1.9,12,False,False,False,https://focustaiwan.tw:443/politics/202701010005
-2027-01-01,BEIJING,TAIWANESE,120,-4.0,4,False,False,False,https://focustaiwan.tw/politics/202701010008
-2027-01-01,BEIJING,TAIWANESE,120,-4.0,2,False,False,True,https://focustaiwan.tw/politics/202701010008
-2027-01-01,CHINA,TAIWAN,120,-4.0,1,False,False,True,https://focustaiwan.tw/politics/202701010008
-2027-01-01,CHINA,TAIWANESE,043,2.8,4,False,False,False,https://focustaiwan.tw:443/politics/202701010005
-2027-01-01,CHINA,TAIWANESE,043,2.8,12,False,False,False,https://focustaiwan.tw:443/politics/202701010005
+2027-01-01,TAIWAN,CHINA,027,4.0,10,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark
+2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,REUTERS,TAIPEI,010,0.0,4,False,False,False,https://news.az/news/taiwan-president-challenges-trump-s-comments-on-island-s-status
+2027-01-01,XI JINPING,TAIWAN,010,0.0,10,False,False,True,https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china
+2027-01-01,WASHINGTON,TAIWAN,050,3.5,2,False,False,False,https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china
+2027-01-01,CHINA,TAIWAN,154,-7.2,10,False,False,False,https://news.webindia123.com/news/Articles/World/20270101/4539407.html
+2027-01-01,THE US,TAIWAN,160,-4.0,4,False,False,False,https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/us-congress-talked-tough-on-china-but-passed-few-bills
+2027-01-01,WALL STREET JOURNAL,TAIWAN,190,-10.0,4,False,False,False,https://www.ibtimes.co.uk/taiwan-president-rejects-trump-claim-chip-industry-chinese-1842267
+2027-01-01,TAIWAN,CHINA,020,3.0,2,False,False,False,https://www.ironmountaindailynews.com/news/2026/12/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/
+2027-01-01,CHINA,TAIWAN,042,1.9,2,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
+2027-01-01,TAIWAN,CHINA,043,2.8,2,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
+2027-01-01,TAIWAN,XI JINPING,020,3.0,16,False,False,True,https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html
+2027-01-01,TAIWAN,CHINA,100,-5.0,2,False,False,False,https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870476
+2027-01-01,TAIWAN,CHINA,020,3.0,10,False,False,True,https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894
+2027-01-01,CHINESE,TAIWAN,071,7.4,2,False,True,False,https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/
+2027-01-01,CHINESE,TAIWAN,110,-2.0,2,False,False,False,https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/
+2027-01-01,CHINESE,TAIWANESE,042,1.9,2,False,False,False,https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/
+2027-01-01,XI JINPING,TAIWAN,020,3.0,10,False,False,True,https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/
+2027-01-01,TAIWANESE,CHINESE,043,2.8,2,False,False,False,https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/
+2027-01-01,CHINESE,TAIWAN,013,0.4,4,False,False,False,https://aa.com.tr/en/asia-pacific/taiwanese-leader-says-taiwan-committed-to-maintaining-status-quo-across-strait/4177802
+2027-01-01,CHINESE,TAIWAN,013,0.4,6,False,False,True,https://aa.com.tr/en/asia-pacific/taiwanese-leader-says-taiwan-committed-to-maintaining-status-quo-across-strait/4177802
+2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://www.newsday.com/news/nation/taiwan-president-new-year-speech-china-b76979
+2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://www.newsday.com/news/nation/taiwan-president-new-year-speech-china-b76979
+2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,"http://www.sitkasentinel.com/stories/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification,196659"
+2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,"http://www.sitkasentinel.com/stories/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification,196659"
+2027-01-01,CHINA,TAIWAN,020,3.0,4,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,TAIPEI,CHINA,027,4.0,2,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,CHINA,TAIWAN,027,4.0,4,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,UNITED STATES,TAIWAN,043,2.8,10,False,False,False,https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722
+2027-01-01,WASHINGTON,TAIWAN,051,3.4,8,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
+2027-01-01,REUTERS,TAIPEI,010,0.0,1,False,False,False,https://news.az/news/taiwan-president-challenges-trump-s-comments-on-island-s-status
+2027-01-01,CHINA,TAIWAN,010,0.0,2,False,False,False,https://www.taipeitimes.com/News/taiwan/archives/2027/01/02/2003870500
+2027-01-01,CHINESE,TAIWAN,060,6.0,4,False,False,False,https://aa.com.tr/en/asia-pacific/taiwanese-leader-says-taiwan-committed-to-maintaining-status-quo-across-strait/4177802
+2027-01-01,CHINA,TAIWAN,020,3.0,5,False,False,False,https://www.asiaone.com/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
+2027-01-01,CHINA,TAIWAN,027,4.0,5,False,False,False,https://www.asiaone.com/asia/taiwans-lai-calls-peace-china-xi-urges-reunification
 2027-01-01,BEIJING,TAIWANESE,120,-4.0,4,False,False,False,https://focustaiwan.tw:443/politics/202701010008
 2027-01-01,BEIJING,TAIWANESE,120,-4.0,2,False,False,True,https://focustaiwan.tw:443/politics/202701010008
 2027-01-01,CHINA,TAIWAN,120,-4.0,1,False,False,True,https://focustaiwan.tw:443/politics/202701010008
-2027-01-01,TAIWAN,CHINA,020,3.0,8,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIWAN,CHINA,027,4.0,12,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,CHINA,TAIWAN,020,3.0,1,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,CHINA,TAIWAN,027,4.0,1,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIWAN,CHINA,020,3.0,12,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIPEI,CHINA,027,4.0,6,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIPEI,CHINA,010,0.0,8,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIPEI,CHINA,010,0.0,2,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIPEI,XI JINPING,020,3.0,8,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIPEI,XI JINPING,020,3.0,2,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark
-2027-01-01,CHINA,TAIWAN,020,3.0,4,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIWAN,CHINA,027,4.0,10,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIPEI,CHINA,027,4.0,2,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark
-2027-01-01,CHINA,TAIWAN,027,4.0,4,False,False,False,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIWAN,CHINA,071,7.4,2,False,True,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
-2027-01-01,TAIWAN,CHINA,110,-2.0,2,False,False,True,https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67
+2027-01-01,CHINA,TAIWAN,071,7.4,2,False,True,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,CHINA,TAIWAN,071,7.4,2,False,True,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,CHINA,TAIWAN,110,-2.0,2,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,CHINA,TAIWAN,020,3.0,1,False,False,False,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,CHINA,TAIWAN,020,3.0,4,False,False,False,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,CHINA,TAIWAN,027,4.0,5,False,False,False,https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,CHINA,TAIWAN,030,4.0,8,True,False,False,https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china
+2027-01-01,THE US,TAIWAN,0311,5.2,1,False,False,False,https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/
+2027-01-01,WASHINGTON,TAIWAN,050,3.5,8,False,False,False,https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china
+2027-01-01,TAIWAN,UNITED STATES,042,1.9,9,False,False,False,https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722
+2027-01-01,CHINA,TAIWAN,017,0.0,1,False,False,False,https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern
 2027-01-01,TAIWAN,BEIJING,015,0.0,2,False,False,False,https://www.ironmountaindailynews.com/news/2026/12/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/
-2027-01-01,TAIWAN,CHINA,020,3.0,8,False,False,False,https://www.ironmountaindailynews.com/news/2026/12/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/
-2027-01-01,TAIWAN,CHINA,020,3.0,2,False,False,False,https://www.ironmountaindailynews.com/news/2026/12/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/
-2027-01-01,TAIWAN,BEIJING,015,0.0,2,False,False,False,https://www.ironmountaindailynews.com/news/2026/12/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/
-2027-01-01,CHINA,TAIWAN,060,6.0,10,False,False,True,https://lb.ua/world/2026/12/31/792412_si_tszinpin_novorichnomu.html
-2027-01-01,TAIWAN,BEIJING,016,-2.0,10,False,False,False,https://lb.ua/world/2026/12/31/792412_si_tszinpin_novorichnomu.html
-2027-01-01,TAIWANESE,CHINA,160,-4.0,3,False,False,False,https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/
-2027-01-01,TAIWAN,BEIJING,016,-2.0,10,False,False,False,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
-2027-01-01,TAIWAN,CHINESE,036,4.0,7,False,False,False,https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/
-2027-01-01,CHINA,TAIWANESE,022,3.2,8,False,False,False,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
-2027-01-01,TAIWANESE,CHINA,040,1.0,3,False,False,False,https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/
-2027-01-01,CHINA,TAIWANESE,022,3.2,2,False,False,False,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
-2027-01-01,CHINA,TAIWANESE,040,1.0,2,False,False,False,https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/
-2027-01-01,CHINESE,TAIWAN,036,4.0,7,False,False,False,https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/
-2027-01-01,CHINESE,TAIWAN,036,4.0,1,False,False,False,https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/
-2027-01-01,CHINA,TAIWAN,040,1.0,1,False,False,False,https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/
-2027-01-01,TAIWAN,CHINESE,036,4.0,1,False,False,False,https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/
-2027-01-01,CHINA,TAIWANESE,010,0.0,8,False,False,False,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
-2027-01-01,XI JINPING,TAIWAN,010,0.0,10,False,False,True,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
-2027-01-01,XI JINPING,TAIWAN,051,3.4,10,False,False,True,https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address
 2027-01-01,TAIWAN,WASHINGTON,020,3.0,8,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
-2027-01-01,TAIWAN,WASHINGTON,020,3.0,2,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
-2027-01-01,TAIWAN,CHINA,043,2.8,8,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
-2027-01-01,CHINA,TAIWAN,042,1.9,8,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
-2027-01-01,CHINA,TAIWAN,042,1.9,2,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
-2027-01-01,TAIWAN,CHINA,043,2.8,2,False,False,True,https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/
-2027-01-01,CHINESE,TAIWAN,020,3.0,4,False,False,False,https://www.hankookilbo.com/news/article/A2026123021590002586
-2027-01-01,CHINESE,TAIWAN,020,3.0,6,True,False,False,https://www.hankookilbo.com/news/article/A2026123021590002586
-2027-01-01,TAIWAN,XI JINPING,020,3.0,4,False,False,True,https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html
-2027-01-01,TAIWAN,XI JINPING,120,-4.0,20,False,False,True,https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html
-2027-01-01,TAIWAN,XI JINPING,020,3.0,16,False,False,True,https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html
+2027-01-01,TAIWAN,UNITED STATES,130,-4.4,2,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
+2027-01-01,UNITED STATES,TAIWAN,010,0.0,2,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
+2027-01-01,AMERICAN,TAIWAN,015,0.0,1,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
+2027-01-01,TAIWAN,UNITED STATES,057,8.0,4,False,False,False,https://focustaiwan.tw:443/sci-tech/202701010009
+2027-01-01,TAIWAN,UNITED STATES,120,-4.0,10,False,False,True,https://lb.ua/world/2027/01/01/792540_reuters_prezident_tayvanyu.html
+2027-01-01,TAIWAN,UNITED STATES,130,-4.4,2,False,False,False,https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582
+2027-01-01,XI JINPING,TAIWAN,020,3.0,8,False,False,True,https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china
+2027-01-01,CHINA,TAIWAN,010,0.0,2,False,False,False,https://www.mvariety.com/news/local/navy-refers-questions-on-base-security-after-cuba-strike-to-pentagon/article_0c050794-63f0-4690-8062-d2bf9933164b.html
+2027-01-01,TAIWAN,AMERICAN,020,3.0,4,False,False,False,https://www.americanthinker.com/blog/2027/01/about-those-cuban-drones/
+2027-01-01,TAIWAN,AMERICAN,020,3.0,6,True,False,False,https://www.americanthinker.com/blog/2027/01/about-those-cuban-drones/

@@ -1,20 +1,20 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T09:01:21.778763",
+ "generated_at": "2027-01-01T21:04:06.939094",
  "codebook_fingerprint": "c7f5b2daf3d781e5",
  "mode": "shadow",
  "model": "claude-haiku-4-5-20251001",
- "n_articles": 43,
- "n_coded": 39,
- "n_relevant": 22,
+ "n_articles": 89,
+ "n_coded": 79,
+ "n_relevant": 38,
  "stats": {
-  "api_calls": 43,
+  "api_calls": 50,
   "api_failures": 0,
-  "unparseable": 4,
+  "unparseable": 10,
   "unpriced": 0,
   "cache_write": 11036,
-  "cache_read": 463512,
-  "input_uncached": 6622,
+  "cache_read": 540764,
+  "input_uncached": 8689,
   "folded": 0
  },
  "articles": {
@@ -400,6 +400,366 @@
    },
    "mentions": 1,
    "title": "Taiwan president says ‘Taiwan is Taiwan, China is China’ after Trump remark - Internazionale"
+  },
+  "http://en.people.cn/n3/2027/0101/c90000-20535739.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "100",
+    "conf": "high"
+   },
+   "mentions": 14,
+   "title": "Chinese defense spokesperson urges U.S. to stop arming Taiwan - People's Daily Online"
+  },
+  "https://www.clickorlando.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 12,
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification"
+  },
+  "https://tv.rediff.com/news/china-preparing-for-taiwan-invasion-warns-us-report/421161": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "China preparing for Taiwan invasion, warns US report | Rediff-TV | Rediff.com"
+  },
+  "https://www.obozrevatel.com/section-novosti-mir/news-my-ne-kytay-prezydent-tayvanyu-vidpoviv-na-zayavu-trampa-01-01-2027.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Тайвань не Китай – президент Лай Цинде ответил Трампу | OBOZ.UA"
+  },
+  "https://alkhabarkw.com/world/5751": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "رئيس تايوان: العلاقة مع واشنطن لم تتغير | الكويت الإخباري"
+  },
+  "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Taiwan president calls for peace as China urges reunification in New Year address - ABC News"
+  },
+  "https://www.dw.com/id/xi-jinping-serukan-perdamaian-usai-trump-sebut-taiwan-bagian-cina/a-80330250": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Xi Jinping Serukan Reunifikasi Damai dengan Taiwan"
+  },
+  "https://www.obozrevatel.com/ukr/section-novosti-mir/news-my-ne-kytay-prezydent-tayvanyu-vidpoviv-na-zayavu-trampa-01-01-2027.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Тайвань не Китай – президент Лай Цінде відповів Трампу | OBOZ.UA"
+  },
+  "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Xi Jinping renews call for Taiwan reunification in New Year address | Fox News"
+  },
+  "https://www.wsbradio.com/news/world/taiwans-lai-calls/3NHBJD3A2Q2L7FYOKYUYDO7PCQ/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Taiwan's Lai calls for preservation of status quo as China's President Xi calls for reunification - 95.5 WSB"
+  },
+  "https://www.newdelhitimes.com/xi-jinping-lai-ching-te-new-year-speeches-taiwan-reunification-2027/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Taiwan: Xi softens his words, Lai says peace needs strength"
+  },
+  "https://www.sigmalive.com/news/international/1343997/h-ee-inai-antitheti-me-opoiadipote-monomeri-metavoli-toy-status-quo": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Η EE είναι αντίθετη με οποιαδήποτε μονομερή μεταβολή του status quo - Sigmalive"
+  },
+  "https://tpo.nl/2027/01/01/taiwan-trump-chips-china-lai-nieuwjaarstoespraak/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan wijst Trump terecht: chips komen niet uit China | TPO.NL"
+  },
+  "https://www.shorouknews.com/news/view.aspx?cdate=01012027&id=2272259e-5ca5-428e-9ee1-d81254eb1a68": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "الاتحاد الأوروبي يدين الأنشطة الصينية شرق تايوان - \r\n        بوابة الشروق"
+  },
+  "https://news.webindia123.com/news/Articles/World/20270101/4539407.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China accelerates military preparations for Taiwan invasion, warns US report"
+  },
+  "https://www.news247.gr/kosmos/ee-antitheti-me-ti-monomeri-metavoli-tou-status-quo-sto-steno-tis-taivan/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "ΕΕ: Αντίθετη με τη μονομερή μεταβολή του status quo στο Στενό της Ταϊβάν"
+  },
+  "https://www.mvariety.com/news/local/navy-refers-questions-on-base-security-after-cuba-strike-to-pentagon/article_0c050794-63f0-4690-8062-d2bf9933164b.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Navy refers questions on base security after Cuba strike to Pentagon | Local News | mvariety.com"
+  },
+  "https://www.tribuneindia.com/news/comment/2027-the-good-the-bad-and-the-ugly/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "2027: The Good, the Bad and the Ugly - The Tribune"
+  },
+  "https://www.zerohedge.com/geopolitical/escalation-ladder-beijing-vows-retaliation-after-trump-bans-chinese-cars-us": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Up The Escalation Ladder: Beijing Vows Retaliation After Trump Bans Chinese Cars From US | ZeroHedge"
+  },
+  "https://www.jagran.com/world/other-china-accelerates-military-prep-for-taiwan-takeover-us-report-40488635.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "ताइवान पर कब्जे के लिए चीन ने तेज की सैन्य तैयारी, अमेरिकी रिपोर्ट में चीन के 'खतरनाक प्लान' का बड़ा खुलासा\n - china accelerates military prep for taiwan takeover us report"
+  },
+  "https://www.independent.co.uk/asia/east-asia/taiwan-china-xi-jinping-trump-reunification-b3110922.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "Taiwan’s Lai calls for peace with China and preservation of status quo | The Independent"
+  },
+  "https://www.perthnow.com.au/news/politics/taiwans-lai-urges-peace-as-xi-pushes-reunification-c-23358351": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Taiwan's Lai urges peace as Xi pushes reunification | PerthNow"
+  },
+  "https://arvamus.delfi.ee/artikkel/120634827/poliithoroskoop-2027-mida-toovad-riigikogu-valimised-kas-trump-tagandatakse-ja-mis-saab-natost/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "POLIITHOROSKOOP 2027 | Mida toovad riigikogu valimised, kas Trump tagandatakse ja mis saab NATOst? - Arvamus"
+  },
+  "https://www.americanthinker.com/blog/2027/01/about-those-cuban-drones/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "About those Cuban drones... - American Thinker"
+  },
+  "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/01/us-congress-talked-tough-on-china-but-passed-few-bills": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "US Congress talked tough on China but passed few bills | The Star"
+  },
+  "https://www.theepochtimes.com/china/beijing-may-exploit-cuba-strikes-to-erode-taiwans-will-to-defend-itself-analyst-warns-6143584": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Beijing May Exploit Cuba Strikes to Erode Taiwan’s Will to Defend Itself, Analysts Warn | The Epoch Times"
+  },
+  "https://www.theblaze.com/columns/opinion/bernie-sanders-and-aoc-want-a-timeout-in-a-race-china-can-win": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Bernie Sanders and AOC want a timeout in a race China can win | Blaze Media"
+  },
+  "http://www.sitkasentinel.com/stories/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification,196659": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification"
+  },
+  "https://www.ibtimes.co.uk/taiwan-president-rejects-trump-claim-chip-industry-chinese-1842267": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 4,
+   "title": "Taiwan's President Denies Chips Are Made in China After Trump Post Sparks Alarm in Taipei | IBTimes UK"
+  },
+  "https://www.sentinelassam.com/more-news/editorial/pentagaons-china-report-spotlights-siang-project": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Pentagaon’s China report spotlights Siang project"
+  },
+  "https://www.nbcnews.com/world/asia/taiwan-lai-calls-peace-china-xi-urges-reunification-rcna617332": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Taiwan’s Lai calls for peace with China as Xi urges reunification"
+  },
+  "https://www.thenews.com.pk/latest/1429896-taiwan-vows-to-strengthen-defences-after-xi-jinpings-reunification-call": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Taiwan vows to strengthen defences after Xi Jinping’s reunification call"
+  },
+  "https://focustaiwan.tw:443/politics/202701010017": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Scholars see stability as priority for Taipei, Beijing in New Year - Focus Taiwan"
+  },
+  "https://focustaiwan.tw/politics/202701010017": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Scholars see stability as priority for Taipei, Beijing in New Year - Focus Taiwan"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870476": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "EDITORIAL: Taiwan’s year in review - Taipei Times"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2027/01/02/2003870500": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 2,
+   "title": "Opposition call for protest after Lai New Year speech - Taipei Times"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5690004": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "《TAIPEI TIMES》Taiwan freedom not provocation: Lai - 焦點 - 自由時報電子報"
+  },
+  "https://news.ltn.com.tw/news/focus/breakingnews/5690005": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "《TAIPEI TIMES》Trump signs NASA-Taiwan cooperation act into law - 焦點 - 自由時報電子報"
+  },
+  "https://www.dailykos.com/stories/2027/1/1/800149539/community/we-do-not-own-greenland/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "We Do Not Own Greenland - Daily Kos"
+  },
+  "https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870478": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Making war a risk not worth taking - Taipei Times"
   }
  }
 }
