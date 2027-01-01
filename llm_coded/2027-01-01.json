@@ -1,0 +1,405 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T09:01:21.778763",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 43,
+ "n_coded": 39,
+ "n_relevant": 22,
+ "stats": {
+  "api_calls": 43,
+  "api_failures": 0,
+  "unparseable": 4,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 463512,
+  "input_uncached": 6622,
+  "folded": 0
+ },
+ "articles": {
+  "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 20,
+   "title": "Taiwan-China relations: President Lai Ching-te rejects coercion as Xi Jinping calls for unification"
+  },
+  "https://focustaiwan.tw:443/politics/202701010005": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 12,
+   "title": "KMT chairwoman unveils New Year's wishes, eyes return to power in 2028 - Focus Taiwan"
+  },
+  "https://isp.netscape.com:443/news/world/story/0001/20270101/fa20009cd3acf4046fdb10996effae67": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 12,
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification - Netscape News"
+  },
+  "https://english.aawsat.com/world/5359131-taiwan%E2%80%99s-lai-calls-peace-china-xi-urges-reunification": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan’s Lai Calls for Peace with China as Xi Urges Reunification"
+  },
+  "https://www.theepochtimes.com/us/2-taiwan-owned-fighter-jets-collide-on-tucson-tarmac-bursting-into-flames-6142722": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "2 Taiwan-Owned Fighter Jets Collide on Tucson Tarmac, Bursting Into Flames | The Epoch Times"
+  },
+  "https://www.newindianexpress.com/world/2027/Jan/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "unjudgeable",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "low"
+   },
+   "mentions": 10,
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification"
+  },
+  "https://kathmandupost.com/world/2027/01/01/china-s-xi-calls-for-peaceful-taiwan-ties-as-trump-remarks-stir-concern": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern"
+  },
+  "https://listindiario.com/las-mundiales/20270101/mensaje-ano-nuevo-presidente-chino-pide-mas-taiwaneses-sumarse-reunificacion_935701.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "En mensaje de Año Nuevo, el presidente chino pide a más taiwaneses sumarse a la “reunificación”"
+  },
+  "https://www.therecord.com/news/world/asia/taiwan-s-lai-calls-for-peace-with-china-as-xi-urges-reunification/article_cde0e10e-994a-5ca0-b4c9-d149af45e4ef.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification"
+  },
+  "https://www.winnipegfreepress.com/world/2026/12/31/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan’s Lai calls for peace with China as Xi urges reunification – Winnipeg Free Press"
+  },
+  "https://lb.ua/world/2026/12/31/792412_si_tszinpin_novorichnomu.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Сі Цзіньпін закликав до мирних відносин із Тайванем"
+  },
+  "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address | Independence News | Al Jazeera"
+  },
+  "https://www.northerndailyleader.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "Taiwan's Lai urges peace as Xi pushes reunification | The Northern Daily Leader | Tamworth, NSW"
+  },
+  "https://focustaiwan.tw:443/sci-tech/202701010009": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Trump signs NASA act into law; expands space cooperation with Taiwan - Focus Taiwan"
+  },
+  "https://www.maitlandmercury.com.au/story/9416200/taiwans-lai-urges-peace-as-xi-pushes-reunification/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Taiwan's Lai urges peace as Xi pushes reunification | The Maitland Mercury | Maitland, NSW"
+  },
+  "http://www.shanghainews.net/news/279536844/taiwan-president-lai-calls-for-stronger-defence-capabilities-amid-china-growing-threats-stresses-need-to-preserve-peace": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "military",
+    "v5": "030",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Taiwan President Lai calls for stronger defence capabilities amid China's growing threats, stresses need to preserve peace"
+  },
+  "https://www.news4jax.com/news/world/2027/01/01/taiwans-lai-calls-for-peace-with-china-as-xi-urges-reunification/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification"
+  },
+  "https://www.asiaone.com/asia/chinas-xi-calls-peaceful-taiwan-ties-trump-remarks-stir-concern": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern, Asia News - AsiaOne"
+  },
+  "https://www.ironmountaindailynews.com/news/2026/12/xi-calls-on-more-people-in-taiwan-to-join-the-reunification-cause-in-new-year-message/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Xi calls on more people in Taiwan to join the ‘reunification’ cause in New Year message - The Daily News"
+  },
+  "https://www.eurasiareview.com/01012027-trump-signs-porcupine-act-to-streamline-us-arms-sales-to-taiwan/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "060",
+    "conf": "high"
+   },
+   "mentions": 8,
+   "title": "Trump Signs PORCUPINE Act To Streamline US Arms Sales To Taiwan - Eurasia Review"
+  },
+  "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95582": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Starnieuws - Xi roept Taiwan op tot vreedzame hereniging met China"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870459": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "Presidential flag-raising ceremony showcases defense industry, young talent - Taipei Times"
+  },
+  "https://www.wrganews.com/2026/12/31/after-tucson-f-16-ground-crash-why-taiwans-jets-train-under-us-codes-and-what-washington-gains/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 7,
+   "title": "After Tucson F-16 ground crash, why Taiwan’s jets train under US codes — and what Washington gains | Local News Now (WRGA AM)"
+  },
+  "https://aa.com.tr/en/asia-pacific/taiwanese-leader-says-taiwan-committed-to-maintaining-status-quo-across-strait/4177802": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 6,
+   "title": "Taiwanese leader says Taiwan 'committed' to maintaining status quo across Strait"
+  },
+  "https://www.sentinelassam.com/topheadlines/china-reasserts-claim-over-arunachal-pradesh-labels-it-zangnan-region": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "China Reasserts Claim Over Arunachal Pradesh, Labels It 'Zangnan Region'"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870461": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "KMT chair unveils New Year’s wishes, eyes return to power - Taipei Times"
+  },
+  "http://arabic.peopledaily.com.cn/n3/2027/0101/c31664-20535697.html": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "ÙØ²Ø§Ø±Ø© Ø§ÙØ¯ÙØ§Ø¹ Ø§ÙÙØ·ÙÙ Ø§ÙØµÙÙÙØ© ØªØ¯Ø¹Ù Ø§ÙÙÙØ§ÙØ§Øª Ø§ÙÙØªØ­Ø¯Ø© Ø¥ÙÙ Ø§ÙØªÙÙÙ Ø¹Ù ØªØ³ÙÙØ­ ØªØ§ÙÙØ§Ù"
+  },
+  "https://www.hankookilbo.com/news/article/A2026123021590002586": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 6,
+   "title": "미국, 中 핵잠 활동 '서해로 확대 추진' 분석… 美 본토 겨냥 선택지 늘듯-국제ㅣ한국일보"
+  },
+  "https://www.liputan6.com/global/read/8363059/pidato-tahun-baru-xi-jinping-bicara-soal-masa-depan-taiwan": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Pidato Tahun Baru, Xi Jinping Bicara soal Masa Depan Taiwan"
+  },
+  "https://magyarhirlap.hu/kulfold/20270101-trump-szabad-utat-adhat-kinanak": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "130",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Trump szabad utat adhat Kínának? | Magyar Hírlap"
+  },
+  "https://focustaiwan.tw/politics/202701010008": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Lai says China expanding gray-zone activities around Taiwan - Focus Taiwan"
+  },
+  "https://focustaiwan.tw:443/politics/202701010008": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 4,
+   "title": "Lai says China expanding gray-zone activities around Taiwan - Focus Taiwan"
+  },
+  "https://hyperallergic.com/gwangju-biennale-foundation-ousts-president-over-taiwan-controversy/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 3,
+   "title": "Gwangju Biennale Foundation Ousts President Over Taiwan Controversy"
+  },
+  "https://www.newsday.com/news/nation/taiwan-president-new-year-speech-china-b76979": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "Taiwan's Lai calls for peace with China as Xi urges reunification - Newsday"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870464": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "military",
+    "v5": "150",
+    "conf": "high"
+   },
+   "mentions": 2,
+   "title": "China expanding ‘gray zone’ activities around Taiwan, president says - Taipei Times"
+  },
+  "https://www.maravipost.com/xi-declares-china-unstoppable/": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 1,
+   "title": "One moment, please..."
+  },
+  "https://www.thehindu.com/news/international/taiwan-made-and-china-made-are-different-must-not-be-confused-president-lai-ching-te-after-trumps-remark/article71879005.ece": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "Taiwan-made and China-made are different, must not be confused: President Lai Ching-te after Trump’s remark - The Hindu"
+  },
+  "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870462": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 1,
+   "title": "TSMC’s US investment proves Taiwan not part of China, Lai says - Taipei Times"
+  },
+  "https://www.internazionale.it/ultime-notizie-reuters/2027/01/01/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "110",
+    "conf": "high"
+   },
+   "mentions": 1,
+   "title": "Taiwan president says ‘Taiwan is Taiwan, China is China’ after Trump remark - Internazionale"
+  }
+ }
+}
