@@ -1,0 +1,131 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T08:34:38.019092",
+ "codebook_fingerprint": "c7f5b2daf3d781e5",
+ "mode": "shadow",
+ "model": "claude-haiku-4-5-20251001",
+ "n_articles": 12,
+ "n_coded": 12,
+ "n_relevant": 5,
+ "stats": {
+  "api_calls": 12,
+  "api_failures": 0,
+  "unparseable": 0,
+  "unpriced": 0,
+  "cache_write": 11036,
+  "cache_read": 121396,
+  "input_uncached": 1362,
+  "folded": 0
+ },
+ "articles": {
+  "http://www.sydneysun.com/news/279535846/taiwan-tensions-feature-in-xi-s-new-year-message": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 24,
+   "title": "Taiwan tensions feature in Xi's New Year message"
+  },
+  "http://www.azerbaijannews.net/news/279535846/xi-praises-meeting-with-trump-putin-urges-taiwan-to-reunify": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 18,
+   "title": "Xi praises meeting with Trump, Putin, urges Taiwan to reunify"
+  },
+  "https://watchingamerica.com/2027/01/01/trumps-attack-on-cuba-will-not-make-the-world-safer/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 12,
+   "title": "Trump’s Attack on Cuba Will Not Make the World Safer | Watching America"
+  },
+  "https://www.winnipegfreepress.com/opinion/letters-to-the-editor/2027/01/02/letters-jan-2-8": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Letters, Jan. 2 – Winnipeg Free Press"
+  },
+  "https://english.news.cn/20270102/0f632a31d270483ab01bcfcf0a1eea1b/c.html": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "threat",
+    "v4": "diplomatic",
+    "v5": "010",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Mainland official calls for joint efforts toward national rejuvenation-Xinhua"
+  },
+  "https://www.tarunbharat.com/taiwan-calls-for-peace-with-china/": {
+   "tags": {
+    "v1": "yes",
+    "v2": "CHN",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "020",
+    "conf": "high"
+   },
+   "mentions": 10,
+   "title": "Taiwan calls for peace with China"
+  },
+  "https://www.lematin.ch/story/analyse-cuba-ukraine-taiwan-vers-un-nouveau-partage-du-monde-103694983": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Cuba: Les États-Unis intensifient la pression pour un changement de régime - lematin.ch"
+  },
+  "https://www.forbes.ro/pentagonul-avertizeaza-china-isi-consolideaza-rapid-armata-pentru-o-posibila-invazie-a-taiwanului-540084": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 10,
+   "title": "One moment, please..."
+  },
+  "https://bankwars.gr/i-ee-einai-antitheti-me-opoiadipote-monomeri-metavoli-tou-status-quo-sto-steno-tis-taivan/": {
+   "tags": {
+    "v1": "unjudgeable"
+   },
+   "mentions": 10,
+   "title": "One moment, please..."
+  },
+  "https://www.riotimesonline.com/which-latin-american-countries-recognise-taiwan-2026/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 10,
+   "title": "Taiwan Has 12 Allies, Seven in Latin America"
+  },
+  "https://watchingamerica.com/2027/01/01/g20-summit-result-was-a-meager-political-show/": {
+   "tags": {
+    "v1": "no"
+   },
+   "mentions": 8,
+   "title": "G20 Summit: Result Was a Meager Political Show | Watching America"
+  },
+  "https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/taiwan-vice-president-made-rare-visit-to-austria-senior-official": {
+   "tags": {
+    "v1": "yes",
+    "v2": "USA",
+    "v3": "response",
+    "v4": "diplomatic",
+    "v5": "040",
+    "conf": "low"
+   },
+   "mentions": 4,
+   "title": "Taiwan vice president visited Austria in rare ‘cultural diplomacy’ trip - Internazionale"
+  }
+ }
+}
